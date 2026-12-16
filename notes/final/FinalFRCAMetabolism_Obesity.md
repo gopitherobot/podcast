@@ -152,3 +152,24 @@ Per the Association of Anaesthetists 2015 guideline:
 - CVS: ↑blood volume, ↑CO, LVH/RVH, hypertension, IHD, failure, DVT, sudden death.
 - GI: reflux, hiatus hernia, NASH. Metabolic: insulin resistance, diabetes, hyperlipidaemia.
 - Plan: senior, antacid, RSI if reflux, head-up, preoxygenate, PCV + PEEP, BIS, awake extubation sitting up, CPAP in recovery, multimodal analgesia, no IM, VTE prophylaxis, HDU.
+
+## Flashcards
+
+- BMI formula and the viva case's BMI (150 cm, 120 kg)? :: Weight (kg) / height (m)². 120 / 2.25 = 53 kg/m², morbidly obese and close to super-morbid
+- Definition of morbid obesity? :: BMI > 40, or > 35 with significant comorbidity
+- Super-morbid obesity threshold? :: BMI > 55 (as quoted in the podcast)
+- Android vs gynaecoid fat distribution? :: Android = central, "apple", male-predominant, higher risk. Gynaecoid = peripheral, "pear", female-predominant
+- Waist-to-hip ratio indicating android distribution? :: > 0.8 in women, > 1.0 in men
+- Why do obese patients desaturate fast? :: ↓FRC (often < 1 L when BMI > 40) plus ↑O₂ consumption, so a smaller O₂ store is used up faster
+- What happens when closing capacity exceeds FRC? :: Airway closure during tidal breathing, V/Q mismatch, shunt, hypoxaemia
+- Long-term effect of OSA on ventilatory control? :: Desensitisation to CO₂, so the patient may depend on hypoxic drive; pulmonary hypertension
+- Cardiovascular changes in obesity? :: ↑blood and plasma volume, ↑cardiac output, ventricular dilatation/hypertrophy, systemic and pulmonary hypertension, IHD, failure, sudden death
+- GI and metabolic problems in obesity? :: Reflux, hiatus hernia (aspiration risk), insulin resistance, diabetes, hyperlipidaemia, fatty liver / NASH
+- Key pre-op investigations in morbid obesity? :: FBC, U&E, glucose, LFTs, CRP, ECG. Echo + cardiology if CVS disease suspected. ABG, PFTs and sleep studies if respiratory disease or right heart strain
+- AAGBI organisational requirements? :: Named lead consultant + nurse, local guidelines, BMI on the list, table/bed weight limits, extra staff, arm boards, minimal manual handling, ultrasound/CVC kit, extra time
+- Induction position and technique? :: Head-up, arms out, thorough preoxygenation monitoring end-tidal O₂, RSI if any reflux, difficult-airway kit ready
+- Ventilation strategy? :: Pressure-controlled ventilation with PEEP and higher FiO₂
+- Extubation and recovery in OSA? :: Fully awake, sitting up; start the patient's own CPAP in recovery
+- Post-op analgesia principles? :: Multimodal: regular paracetamol + NSAID, regional/nerve blocks, avoid IM, opioids with caution (avoid in OSA)
+- VTE prophylaxis? :: Intra-op calf compression, TED stockings, LMWH routinely even after minor surgery; extend after discharge for major pelvic/orthopaedic surgery
+- Weight scalar for propofol induction, suxamethonium and rocuronium? :: Propofol induction: lean body weight. Suxamethonium: total body weight. Rocuronium: ideal body weight

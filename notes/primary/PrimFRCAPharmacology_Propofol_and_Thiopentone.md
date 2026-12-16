@@ -139,3 +139,26 @@ For a weak acid: pH = pKa + log([ionised] / [un-ionised])
 - Propofol: 2,6-di-isopropylphenol; MW 178; pKa 11; 98% bound; Vd 4 L/kg; Cl 30–60 mL/kg/min; t½β 5–12 h; dose 1.5–2.5 mg/kg; infusion 4–12 mg/kg/h.
 - Thiopentone: MW 264; pKa 7.6; 61% un-ionised; 2.5% solution, pH 11; 6% Na₂CO₃ + N₂; Vd 2.5 L/kg; Cl 3.5 mL/kg/min; t½β 6–15 h; dose 4–6 mg/kg.
 - Thiopentone acts by **longer** GABA-A Cl⁻ channel opening. Offset after a bolus for both is by **redistribution**.
+
+## Flashcards
+
+- Chemical name of propofol? :: 2,6-di-isopropylphenol (an alkylphenol)
+- Chemical name of thiopentone? :: 5-ethyl-5-(1-methylbutyl)-2-thiobarbituric acid, the sulphur analogue of pentobarbitone
+- What is in the thiopentone vial, and why? :: Sodium thiopentone powder + 6% anhydrous sodium carbonate (stops CO₂ forming free acid) under nitrogen (prevents oxidation)
+- pH and strength of reconstituted thiopentone? :: 2.5% solution, pH about 10.5–11
+- Thiopentone pKa, and % un-ionised at pH 7.4? :: pKa 7.6, so about 61% un-ionised (I/U = 10^(7.4−7.6) ≈ 0.63)
+- Propofol pKa and ionisation at pH 7.4? :: pKa 11, so almost entirely un-ionised
+- Propofol emulsion constituents? :: 1–2% propofol, 10% soybean oil, 2.25% glycerol, 1.2% purified egg phosphatide, NaOH, water
+- Induction doses: propofol vs thiopentone? :: Propofol 1.5–2.5 mg/kg; thiopentone 4–6 mg/kg
+- Propofol Vd, clearance and elimination t½? :: Vd 4 L/kg; clearance 30–60 mL/kg/min (exceeds hepatic blood flow); t½β 5–12 h
+- Thiopentone Vd, clearance and elimination t½? :: Vd 2.5 L/kg; clearance 3.5 mL/kg/min; t½β 6–15 h; cumulative
+- Why does a single bolus of either drug wear off quickly? :: Redistribution from brain to muscle, then fat, not metabolism
+- What is the context-sensitive half-time? :: Time for plasma concentration to halve after stopping an infusion of a given duration. It rises slowly for propofol and steeply for thiopentone
+- Mechanism of thiopentone? :: Binds the GABA-A receptor (β-subunit) and prolongs Cl⁻ channel opening, causing hyperpolarisation
+- What does replacing the C2 sulphur with oxygen produce? :: An oxybarbiturate (e.g. pentobarbitone, phenobarbitone): slower onset, longer action, too slow for induction
+- Heart-rate effect: propofol vs thiopentone? :: Propofol can cause bradycardia; thiopentone gives a compensatory tachycardia
+- Which agent better suppresses laryngeal reflexes? :: Propofol. Thiopentone can provoke laryngospasm and bronchospasm
+- Absolute contraindication to thiopentone? :: Porphyria
+- Danger of intra-arterial thiopentone? :: Arterial spasm, crystal precipitation, thrombosis, distal ischaemia
+- Features of propofol infusion syndrome? :: Metabolic acidosis, hyperlipidaemia, rhabdomyolysis, myocardial failure, arrhythmias, death (prolonged high-dose infusions, especially children)
+- Why is propofol the ideal TIVA agent? :: High clearance, non-cumulative, linear predictable kinetics, rapid recovery; preserves autoregulation and lowers CMRO₂ and ICP

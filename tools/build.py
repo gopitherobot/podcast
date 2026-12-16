@@ -16,7 +16,7 @@ from recut import recut
 from corrections import fix
 E = html.escape
 CFG = json.load(open(os.path.join(HERE, 'site.json'), encoding='utf-8'))
-V = '3'
+V = '4'
 
 def fmt(t): t = int(t); return f'{t // 60}:{t % 60:02d}'
 
@@ -25,12 +25,24 @@ def url_slug(src, seg):
     s = re.sub(r'[^A-Za-z0-9]+', '-', s).strip('-').lower()
     return s
 
+def split_cards(md):
+    """Pull '## Flashcards' (lines '- front :: back') out of the notes markdown."""
+    m = re.search(r'^## Flashcards\s*$(.*?)(?=^## |\Z)', md, flags=re.M | re.S)
+    if not m: return md, []
+    cards = []
+    for line in m.group(1).splitlines():
+        line = line.strip()
+        if line.startswith(('- ', '* ')) and '::' in line:
+            f, b = line[2:].split('::', 1); cards.append(dict(f=f.strip(), b=b.strip()))
+    return md[:m.start()] + md[m.end():], cards
+
 def md_to_html(path):
-    if not os.path.exists(path): return None
-    out = subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html5', '--wrap=none', path], capture_output=True, text=True, check=True).stdout
+    if not os.path.exists(path): return None, []
+    md, cards = split_cards(open(path, encoding='utf-8').read())
+    out = subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html5', '--wrap=none'], input=md, capture_output=True, text=True, check=True).stdout
     out = re.sub(r'^\s*<h1[^>]*>.*?</h1>', '', out, count=1, flags=re.S)
     out = re.sub(r'(<h2[^>]*>\s*(?:The )?gist[^<]*</h2>)(.*?)(?=<h2)', r'<div class="gist">\1\2</div>', out, count=1, flags=re.I | re.S)
-    return out
+    return out, cards
 
 def load():
     segs = []
@@ -43,7 +55,8 @@ def load():
             raw = json.load(open(os.path.join(ROOT, 'data', sg['id'], 'segments', t['src'] + '.json'), encoding='utf-8'))
             for s in raw: s['text'] = fix(s['text'])
             t['segs'] = raw; t['cut'] = recut(raw); t['dur'] = raw[-1]['end']
-            t['notes'] = md_to_html(os.path.join(ROOT, 'notes', sg['id'], t['src'] + '.md'))
+            t['notes'], t['cards'] = md_to_html(os.path.join(ROOT, 'notes', sg['id'], t['src'] + '.md'))
+            t['segName'] = sg['name']; t['href'] = f"{sg['id']}/{t['slug']}.html"
             t['pdf'] = os.path.exists(os.path.join(ROOT, 'pdf', sg['id'], t['slug'] + '.pdf'))
             t['audio_url'] = sg['audio_base'] + t['audio'].replace(' ', '%20')
             t['color'] = sg['colors'].get(t['category'], sg['accent'])
@@ -70,58 +83,77 @@ def qa_html(t):
         parts.append(f'<div class="card" id="q{i}"><div class="que"><span class="qn">Q{i}</span><div>{"".join(seg_html(u) for u in c["q"])}</div></div><div class="ans">{a}</div></div>')
     return ''.join(parts)
 
+def topnav(root, here=''):
+    segs = ''.join(f'<a href="{root}index.html#{s["id"]}" class="{ "on" if here == s["id"] else "" }">{E(s["name"].split()[0])}</a>' for s in CFG['segments'])
+    return (f'<nav class="topnav"><a class="brand" href="{root}index.html">🎧 Podcast</a><div class="tn-links">{segs}'
+            f'<a href="{root}study.html" class="{ "on" if here == "study" else "" }">Study</a></div>'
+            f'<button id="btn-drawer" class="tn-btn" title="All topics (t)">☰ Topics</button><span class="sp"></span><span id="cd-mini"></span><span id="acct"></span></nav>')
+
+def scripts(root, *extra):
+    base = ['config.js', 'catalog.js', 'store.js', 'auth.js', 'app.js'] + list(extra)
+    return ''.join(f'<script src="{root}assets/{f}?v={V}"></script>' for f in base)
+
 def topic_page(sg, t, prev, nxt, idx):
     pdf_href = f'../pdf/{sg["id"]}/{t["slug"]}.pdf'
-    if t['notes']:
-        notes = f'<article class="paper"><div class="doc-head"><small>{E(sg["name"])} · {E(t["category"])}</small><h1>{E(t["title"])}</h1></div>{t["notes"]}</article>'
-    else:
-        notes = (f'<article class="paper"><div class="doc-head"><small>{E(sg["name"])} · {E(t["category"])}</small><h1>{E(t["title"])}</h1></div>'
-                 f'<div class="pending"><b>Revision notes for this topic are being written.</b><br>The full transcript is on the left. Every examiner question and answer is there, synced to the audio.</div></article>')
-    pdfbtns = (f'<a class="pill" href="{pdf_href}" download>⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the actual PDF pages">PDF view</button>') if t['pdf'] else ''
+    head = f'<div class="doc-head"><small>{E(sg["name"])} · {E(t["category"])}</small><h1>{E(t["title"])}</h1></div>'
+    notes = (f'<article class="paper">{head}{t["notes"]}</article>' if t['notes'] else
+             f'<article class="paper">{head}<div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article>')
+    pdfbtns = (f'<a class="pill" href="{pdf_href}" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button>') if t['pdf'] else ''
     pdf_frame = f'<iframe id="notes-pdf" hidden data-src="{pdf_href}#view=FitH" title="PDF"></iframe>' if t['pdf'] else ''
     data = dict(id=t['id'], seg=sg['id'], segName=sg['name'], slug=t['slug'], title=t['title'], category=t['category'],
-                prev=dict(href=f'../{prev["seg"]}/{prev["slug"]}.html', title=prev['title']) if prev else None,
-                next=dict(href=f'../{nxt["seg"]}/{nxt["slug"]}.html', title=nxt['title']) if nxt else None)
+                prev=dict(href=f'../{prev["href"]}', title=prev['title']) if prev else None,
+                next=dict(href=f'../{nxt["href"]}', title=nxt['title']) if nxt else None)
+    same = [x for x in sg['topics'] if x['category'] == t['category'] and x is not t]
+    related = ''.join(f'<a href="../{x["href"]}">{E(x["title"])}</a>' for x in same[:8])
+    conf = ''.join(f'<button data-c="{i}"><b>{i}</b><span>{l}</span></button>' for i, l in [(1, 'Lost'), (2, 'Shaky'), (3, 'OK'), (4, 'Good'), (5, 'Solid')])
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{E(t["title"])} · {E(sg["name"])} · Podcast</title>
 <link rel="stylesheet" href="../assets/site.css?v={V}"><style>:root{{--acc:{t["color"]}}}</style>
 </head><body class="topic" data-pane="left">
+{topnav('../', sg['id'])}
 <header class="top">
   <div class="row1">
-    <div class="crumbs"><a href="../index.html">Podcast</a> › <a href="../index.html#{sg["id"]}">{E(sg["name"])}</a> › {E(t["category"])} · {idx} of {len(sg["topics"])}</div>
-    <div class="chips"><span class="chip">🎧 Listened <b id="st-listens">0</b>×</span><span class="chip">📝 Revisions <b id="st-revs">0</b></span><span class="chip">⏱ <b id="st-time">0 min</b></span><span class="chip">Last <b id="st-last">—</b></span></div>
+    <div class="ttl"><div class="crumbs"><a href="../index.html#{sg["id"]}">{E(sg["name"])}</a> › {E(t["category"])} · {idx}/{len(sg["topics"])}</div><h1>{E(t["title"])}</h1></div>
+    <div class="chips"><span class="chip" title="Completed listens">🎧 <b id="st-listens">0</b>×</span><span class="chip" title="Revisions logged">📝 <b id="st-revs">0</b></span><span class="chip" title="Confidence">  <b id="st-conf">—</b></span><span class="chip" title="Next spaced-repetition review">🔁 <b id="st-due">—</b></span><span class="chip" title="Listening time">⏱ <b id="st-time">0 min</b></span>
+      <span class="revwrap"><button class="pill" id="btn-rev">Log revision</button><div id="revpop" hidden><div class="rp-h">How confident are you on this topic now?</div><div class="rp-b">{conf}</div><div class="rp-f">Sets your next review: 1–2 → tomorrow · 3 → same gap · 4–5 → longer gap</div></div></span></div>
   </div>
-  <h1>{E(t["title"])}</h1>
   <audio id="audio" src="{t["audio_url"]}" preload="metadata"></audio>
   <div class="transport">
     <button id="btn-back" title="Back 15 s">↺15</button><button id="btn-play" title="Play/pause (space)">▶</button><button id="btn-fwd" title="Forward 15 s">15↻</button><button id="btn-speed" title="Speed ([ ])">1×</button>
-    <div class="timeline"><span id="t-cur">0:00</span><div class="track"><div class="rail"></div><div id="bar-fill"></div><input id="bar" type="range" min="0" max="1000" value="0" aria-label="Seek"></div><span id="t-dur">{fmt(t["dur"])}</span></div>
+    <div class="timeline"><span id="t-cur">0:00</span><div class="track"><div class="rail"></div><div id="bar-fill"></div><div id="ticks"></div><input id="bar" type="range" min="0" max="1000" value="0" aria-label="Seek"></div><span id="t-dur">{fmt(t["dur"])}</span></div>
     <button class="pill" id="btn-auto" title="Play the next topic when this ends">Autoplay next</button>
   </div>
-  <div class="sw"><button data-pane="left" class="on">Podcast Q&amp;A</button><button data-pane="right">Notes{" & PDF" if t["pdf"] else ""}</button></div>
+  <div class="sw"><button data-pane="left" class="on">Podcast Q&amp;A</button><button data-pane="right">Notes · Cards · Marks</button></div>
 </header>
 <div class="split">
   <section class="col" id="col-left">
-    <div class="colbar"><h2>Podcast · Q&amp;A</h2><span id="qpos"></span><span class="sp"></span>
+    <div class="colbar"><select id="qjump" aria-label="Jump to question"></select><span id="qpos"></span><span class="sp"></span>
+      <button class="pill" id="btn-selftest" title="Hear each question, answer aloud, then reveal">🎤 Viva self-test</button>
       <button class="pill" id="btn-follow" title="Keep the spoken sentence in view">Follow</button>
-      <button class="pill" id="btn-practice" title="Blur answers so you answer first">Practice</button>
-      <input id="search" type="search" placeholder="Search… ( / )"><span id="hits"></span></div>
-    <div class="scroll" id="qa-scroll"><div id="resume" hidden>Resume from <b></b>? <button class="go">Resume</button><button class="x" aria-label="Dismiss">×</button></div><div id="qa">{qa_html(t)}</div></div>
+      <button class="pill" id="btn-practice" title="Blur answers so you answer first">Hide answers</button>
+      <input id="search" type="search" placeholder="Search ( / )"><span id="hits"></span></div>
+    <div id="stpanel" hidden></div>
+    <div class="scroll" id="qa-scroll"><div id="resume" hidden>Resume from <b></b>? <button class="go">Resume</button><button class="x" aria-label="Dismiss">×</button></div>
+      <div id="marktb" hidden><button data-a="b" title="Bookmark">🔖</button><button data-a="y" class="hy" title="Yellow"></button><button data-a="g" class="hg" title="Green"></button><button data-a="p" class="hp" title="Pink"></button><button data-a="n" title="Add note">📝</button><button data-a="x" title="Clear">✕</button></div>
+      <div id="qa">{qa_html(t)}</div>
+      <div class="related"><b>More in {E(t["category"])}</b>{related}</div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><h2>Revision notes</h2><span class="sp"></span>{pdfbtns}<button class="pill" id="btn-rev">Mark revision done</button></div>
-    <div class="scroll notes-wrap" id="notes-html">{notes}</div>{pdf_frame}
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span>{pdfbtns}</div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html">{notes}</div>{pdf_frame}</div>
+    <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
+    <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
   </section>
 </div>
-<footer class="foot">{f'<a href="{data["prev"]["href"]}">← {E(prev["title"])}</a>' if prev else ''}<div id="caption"></div>{f'<a href="{data["next"]["href"]}">{E(nxt["title"])} →</a>' if nxt else ''}</footer>
+<footer class="foot">{f'<a class="fprev" href="{data["prev"]["href"]}"><small>Previous</small>← {E(prev["title"])}</a>' if prev else '<span></span>'}<div id="caption"></div>{f'<a class="fnext" href="{data["next"]["href"]}"><small>Next</small>{E(nxt["title"])} →</a>' if nxt else '<span></span>'}</footer>
 <div id="toast" hidden></div>
-<script>window.TOPIC={json.dumps(data, ensure_ascii=False)};</script>
-<script src="../assets/store.js?v={V}"></script><script src="../assets/topic.js?v={V}"></script>
+<script>window.ROOT='../';window.TOPIC={json.dumps(data, ensure_ascii=False)};window.CARDS={json.dumps(t["cards"], ensure_ascii=False)};</script>
+{scripts('../', 'topic.js')}
 </body></html>'''
 
 def home_page(segs):
-    tabs, panes, meta = [], [], {}
+    tabs, panes = [], []
     total = sum(len(s['topics']) for s in segs); hours = sum(t['dur'] for s in segs for t in s['topics']) / 3600
     for sg in segs:
         cats = []
@@ -132,35 +164,55 @@ def home_page(segs):
             items = [t for t in sg['topics'] if t['category'] == c]
             col = sg['colors'].get(c, sg['accent'])
             cards = ''.join(
-                f'<a class="tc" data-id="{t["id"]}" href="{t["seg"]}/{t["slug"]}.html"><span class="tt">{E(t["title"])}</span>'
-                f'<span class="meta"><span>{len(t["cut"]["qa"])} Qs</span><span>{fmt(t["dur"])}</span>{"<span>📄 notes</span>" if t["notes"] else ""}</span>'
+                f'<a class="tc" data-id="{t["id"]}" href="{t["href"]}"><span class="tt">{E(t["title"])}</span>'
+                f'<span class="meta"><span>{len(t["cut"]["qa"])} Qs</span><span>{fmt(t["dur"])}</span>{"<span>📄 notes</span>" if t["notes"] else ""}{f"<span>🃏 {len(t[chr(99)+chr(97)+chr(114)+chr(100)+chr(115)])}</span>" if t["cards"] else ""}</span>'
                 f'<span class="badges"></span><span class="bar"><i></i></span></a>' for t in items)
             blocks.append(f'<section class="cat" style="--c:{col}"><h3><span class="dot"></span>{E(c)} <span class="cnt"></span></h3><div class="grid">{cards}</div></section>')
-            for t in items: meta[t['id']] = dict(d=round(t['dur']), s=sg['id'])
         segh = sum(t['dur'] for t in sg['topics']) / 3600
         tabs.append(f'<button class="segtab" data-seg="{sg["id"]}" style="--c:{sg["accent"]}"><div class="t">{E(sg["name"])} podcasts</div><div class="s">{len(sg["topics"])} topics · {segh:.1f} h · <span class="segp"></span></div><div class="pb"><i></i></div></button>')
         panes.append(f'<div class="segpane" id="pane-{sg["id"]}" data-seg="{sg["id"]}">{"".join(blocks)}</div>')
+    opts = [('all', 'All topics'), ('new', 'Not started'), ('prog', 'In progress'), ('heard', 'Listened'), ('unrev', 'Listened, not revised'), ('rev', 'Revised'), ('due', 'Review due'), ('weak', 'Low confidence (1–2★)'), ('notes', 'Has notes')]
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{E(CFG["name"])} · {E(CFG["subtitle"])}</title>
 <link rel="stylesheet" href="assets/site.css?v={V}">
-</head><body class="home"><div class="wrap">
-<div class="hero"><div><h1>🎧 {E(CFG["name"])}</h1><p>{E(CFG["subtitle"])} · {total} topics · {hours:.0f} hours · live Q&amp;A transcript, revision notes and PDFs</p></div></div>
+</head><body class="home">
+{topnav('', 'home')}
+<div class="wrap">
+<div class="hero"><div><h1>{E(CFG["subtitle"])}</h1><p>{total} topics · {hours:.0f} hours · live Q&amp;A transcript · revision notes · flashcards · viva self-test · spaced repetition</p></div></div>
+<div id="plan" class="plan"></div>
+<div id="due" class="due" hidden></div>
 <div class="dash">
-  <div class="stat"><div class="n" id="d-heard">0/{total}</div><div class="l">topics listened at least once</div><div class="pb"><i id="d-heard-bar"></i></div></div>
+  <div class="stat"><div class="n" id="d-heard">0/{total}</div><div class="l">topics listened</div><div class="pb"><i id="d-heard-bar"></i></div></div>
   <div class="stat"><div class="n" id="d-listens">0</div><div class="l">total listens (incl. repeats)</div></div>
   <div class="stat"><div class="n" id="d-revised">0</div><div class="l">topics revised · <span id="d-revs">0</span> revisions</div></div>
   <div class="stat"><div class="n" id="d-time">0 min</div><div class="l">listening time</div></div>
   <div class="stat"><div class="n" id="d-prog">0</div><div class="l">in progress</div></div>
 </div>
-<a id="cont" href="#"></a>
+<div class="quick"><a id="cont" href="#"></a><a id="next-new" href="#"></a></div>
 <div class="segtabs">{"".join(tabs)}</div>
-<div class="tools"><input id="filter" type="search" placeholder="Filter topics…"><select id="show"><option value="all">All topics</option><option value="new">Not started</option><option value="prog">In progress</option><option value="heard">Listened</option><option value="unrev">Listened, not revised</option><option value="rev">Revised</option><option value="notes">Has notes</option></select></div>
+<div class="tools"><input id="filter" type="search" placeholder="Filter topics…"><select id="show">{"".join(f'<option value="{v}">{l}</option>' for v, l in opts)}</select></div>
 {"".join(panes)}
-<div class="backup">Progress is saved in this browser. <button id="exp">Export progress</button><label>Import<input type="file" id="imp" accept="application/json" hidden></label><span id="bmsg"></span></div>
+<footer class="sitefoot"><div>Progress is saved in this browser{" and synced to your account when you sign in" if True else ""}. <button id="exp">Export progress</button><label>Import<input type="file" id="imp" accept="application/json" hidden></label><span id="bmsg"></span></div>
+<div class="keys">Keys on a topic page: <b>Space</b> play/pause · <b>← →</b> seek · <b>[ ]</b> speed · <b>/</b> search · <b>b</b> bookmark · <b>t</b> topics · <b>n p</b> next/previous</div></footer>
 </div>
-<script>window.META={json.dumps(meta)};</script>
-<script src="assets/store.js?v={V}"></script><script src="assets/home.js?v={V}"></script>
+<script>window.ROOT='';</script>
+{scripts('', 'home.js')}
+</body></html>'''
+
+def study_page():
+    tabs = [('due', '🔁 Due reviews'), ('cards', '🃏 Flashcards'), ('marks', '🔖 Bookmarks & highlights'), ('tests', '🎤 Self-test results'), ('conf', '★ Confidence map')]
+    return f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study hub · Podcast</title><link rel="stylesheet" href="assets/site.css?v={V}"></head><body class="home study">
+{topnav('', 'study')}
+<div class="wrap"><div class="hero"><div><h1>Study hub</h1><p>Everything that needs your attention, across all 193 topics.</p></div></div>
+<div class="stabs">{"".join(f'<button class="stab" data-t="{k}">{l}</button>' for k, l in tabs)}</div>
+{"".join(f'<section class="spane" id="{k}" hidden></section>' for k, _ in tabs)}
+</div>
+<script>window.ROOT='';</script>
+<script src="assets/cards.js?v={V}"></script>
+{scripts('', 'study.js')}
 </body></html>'''
 
 def pdf_html(sg, t):
@@ -188,6 +240,7 @@ blockquote{{background:#eff6ff;border-left:3px solid #3b82f6;margin:6px 0;paddin
 </style></head><body>
 <div class="cover"><small>{E(sg["name"])} · {E(t["category"])}</small><h1>{E(t["title"])}</h1><p>{len(cut["qa"])} viva questions · {fmt(t["dur"])} audio · Part 1: revision notes · Part 2: complete podcast transcript</p></div>
 {t["notes"] or ""}
+{('<h2>Flashcards</h2><table><tr><th style="width:42%">Question</th><th>Answer</th></tr>' + ''.join(f'<tr><td>{E(c["f"])}</td><td>{E(c["b"])}</td></tr>' for c in t["cards"]) + '</table>') if t["cards"] else ""}
 <div class="part"><h2>Part 2 · Complete podcast transcript (viva Q&amp;A)</h2>{"".join(qa)}</div>
 </body></html>'''
 
@@ -199,7 +252,9 @@ def chrome():
 def build(pdf=False, only=None):
     segs = load()
     os.makedirs(os.path.join(ROOT, 'assets'), exist_ok=True)
-    for f in os.listdir(os.path.join(HERE, 'assets')): shutil.copy(os.path.join(HERE, 'assets', f), os.path.join(ROOT, 'assets', f))
+    for f in os.listdir(os.path.join(HERE, 'assets')):
+        if f == 'config.js' and os.path.exists(os.path.join(ROOT, 'assets', f)): continue
+        shutil.copy(os.path.join(HERE, 'assets', f), os.path.join(ROOT, 'assets', f))
     if pdf:
         tmp = tempfile.mkdtemp()
         for sg in segs:
@@ -218,6 +273,14 @@ def build(pdf=False, only=None):
             prev = flat[k - 1] if k > 0 else None; nxt = flat[k + 1] if k + 1 < len(flat) else None
             open(os.path.join(ROOT, sg['id'], t['slug'] + '.html'), 'w', encoding='utf-8').write(topic_page(sg, t, prev, nxt, i + 1))
     open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(home_page(segs))
+    open(os.path.join(ROOT, 'study.html'), 'w', encoding='utf-8').write(study_page())
+    cat = dict(segs=[dict(id=s['id'], name=s['name'], accent=s['accent']) for s in segs],
+               topics=[dict(id=t['id'], seg=t['seg'], segName=t['segName'], cat=t['category'], title=t['title'], href=t['href'], dur=round(t['dur']), nq=len(t['cut']['qa']), notes=bool(t['notes']), color=t['color']) for t in flat])
+    open(os.path.join(ROOT, 'assets', 'catalog.js'), 'w', encoding='utf-8').write('window.CATALOG=' + json.dumps(cat, ensure_ascii=False, separators=(',', ':')) + ';')
+    open(os.path.join(ROOT, 'assets', 'cards.js'), 'w', encoding='utf-8').write('window.ALLCARDS=' + json.dumps({t['id']: t['cards'] for t in flat if t['cards']}, ensure_ascii=False, separators=(',', ':')) + ';')
+    cfg = os.path.join(ROOT, 'assets', 'config.js')
+    if not os.path.exists(cfg):
+        open(cfg, 'w').write("/* Fill these in to switch on accounts (see SETUP-LOGIN.md). Leave empty for guest-only mode. */\nwindow.PODCAST_CONFIG = { supabaseUrl: '', supabaseAnonKey: '' };\n")
     print('built', len(flat), 'topics;', sum(1 for t in flat if t['notes']), 'with notes;', sum(1 for t in flat if t['pdf']), 'with PDF')
 
 if __name__ == '__main__':
