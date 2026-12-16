@@ -1,0 +1,522 @@
+[
+{
+"start": 0.0,
+"end": 2.0,
+"text": "Orbital anatomy."
+},
+{
+"start": 2.0,
+"end": 4.0,
+"text": "Describe the anatomy of the orbit."
+},
+{
+"start": 4.0,
+"end": 9.0,
+"text": "This is a complicated subject, but don't get put off by the details."
+},
+{
+"start": 9.0,
+"end": 14.0,
+"text": "A description relevant to the blocks we do should see you through comfortably."
+},
+{
+"start": 16.0,
+"end": 23.0,
+"text": "The orbit is a bony cavity containing the eyeball, nerves, muscles and blood vessels"
+},
+{
+"start": 23.0,
+"end": 26.0,
+"text": "which are necessary for the functioning of the eye."
+},
+{
+"start": 27.0,
+"end": 35.0,
+"text": "The orbit can be thought of as a pyramid, the base of which is situated on the anterior part of the face."
+},
+{
+"start": 35.0,
+"end": 41.0,
+"text": "The roof is formed by the frontal bone and to the greater wing of the sphenoid."
+},
+{
+"start": 41.0,
+"end": 45.0,
+"text": "The floor is formed by the maxilla and the zygoma."
+},
+{
+"start": 45.0,
+"end": 53.0,
+"text": "The medial wall is formed by the maxilla, lacrimal bone, sphenoid and the ethmoid bone."
+},
+{
+"start": 53.0,
+"end": 60.0,
+"text": "The lateral wall is formed by the continuation of the greater wing of the sphenoid and the zygoma."
+},
+{
+"start": 60.0,
+"end": 67.0,
+"text": "The superior, inferior, medial and lateral recti muscles form a cone."
+},
+{
+"start": 67.0,
+"end": 77.0,
+"text": "The apex of which is a fibrotendinous ring surrounding the optic canal and the medial part of the superior orbital fissure."
+},
+{
+"start": 77.0,
+"end": 82.0,
+"text": "Anteriorly, the muscles are inserted onto the scleror."
+},
+{
+"start": 82.0,
+"end": 95.0,
+"text": "The extra-conal muscles are superior oblique, inferior oblique, levator palpabri superioris and orbicularis ocule."
+},
+{
+"start": 95.0,
+"end": 106.0,
+"text": "The nerves and blood vessels reach the globe via the superior orbital fissure, inferior orbital fissure and the optic canal."
+},
+{
+"start": 106.0,
+"end": 121.0,
+"text": "The superior orbital fissure transmits the superior ophthalmic vein, ocular motor, abducins, troclier, lacrimal, frontal and nasosylary nerves."
+},
+{
+"start": 121.0,
+"end": 130.0,
+"text": "The inferior orbital fissure transmits the inferior ophthalmic vein and in-for-orbital artery and nerve."
+},
+{
+"start": 130.0,
+"end": 137.0,
+"text": "The optic canal contains the ophthalmic artery and optic nerve."
+},
+{
+"start": 137.0,
+"end": 141.0,
+"text": "Describe the nerve supply to the orbit."
+},
+{
+"start": 141.0,
+"end": 156.0,
+"text": "The ocular motor nerve supplies all of the extra-ocular muscles except the superior oblique and lateral rectus, which are supplied by the troclier and abducins nerve respectively."
+},
+{
+"start": 156.0,
+"end": 167.0,
+"text": "The orbicularis ocule is innovated by the facial nerve and the levator palpabri superioris has a sympathetic innovation."
+},
+{
+"start": 167.0,
+"end": 181.0,
+"text": "The sensory nerve supply to the periorbital skin is via the superorbital super-troclier, infraorbital and lacrimal nerves, which are branches of the trigeminal nerve."
+},
+{
+"start": 181.0,
+"end": 192.0,
+"text": "As well as the skin, these nerves also supply the conjunctiver along with the long ciliary nerves, lacrimal and infraorbital nerves."
+},
+{
+"start": 192.0,
+"end": 205.0,
+"text": "The cornea and scleror are mainly supplied by the long and short ciliary nerves, which are branches of the nasosylary branch of the ophthalmic division of the trigeminal nerve."
+},
+{
+"start": 205.0,
+"end": 216.0,
+"text": "The sympathetic fibers from the first thoracic ganglion signapse in the superior cervical ganglion before joining the long and short ciliary nerves."
+},
+{
+"start": 216.0,
+"end": 228.0,
+"text": "The parasympathetic supply is from the eddinger vestfal nucleus accompanying the third nerve to signapse with the short ciliary nerves in the ciliary ganglion."
+},
+{
+"start": 228.0,
+"end": 232.0,
+"text": "Describe the anatomy of the globe."
+},
+{
+"start": 232.0,
+"end": 245.0,
+"text": "The globe is a spherical structure, which is asymmetrical and has an axial length between 20 to 25mm in an adult, with a volume of 6 to 6.5mm."
+},
+{
+"start": 245.0,
+"end": 248.0,
+"text": "It consists of three layers."
+},
+{
+"start": 248.0,
+"end": 265.0,
+"text": "The external layer, formed by the scleror and cornea, followed by the middle layer, divided into an anterior part consisting of the iris and ciliary body, and posterior part, namely the coroid layer."
+},
+{
+"start": 265.0,
+"end": 270.0,
+"text": "The inner layer, or sensory part of the eye, is the retina."
+},
+{
+"start": 270.0,
+"end": 284.0,
+"text": "The iris is a coloured disc situated between the cornea and the crystalline lens, and it divides the anterior part of the eye into the anterior and posterior chambers."
+},
+{
+"start": 284.0,
+"end": 294.0,
+"text": "In the centre of the normal iris is the pupil, which behaves like a camera shutter and helps focus the beam of light onto the retina."
+},
+{
+"start": 294.0,
+"end": 304.0,
+"text": "The aqueous humour fills the anterior and posterior chambers, and is responsible for maintaining normal intracular pressure."
+},
+{
+"start": 304.0,
+"end": 313.0,
+"text": "It is secreted by the ciliary body, and is reabsorbed through a network of trabeculi into the canal of Schlem."
+},
+{
+"start": 313.0,
+"end": 320.0,
+"text": "The posterior compartment contains the vitrious humour, which is a gel-like substance."
+},
+{
+"start": 320.0,
+"end": 327.0,
+"text": "The retina is made up of neural tissue, the axons of which eventually form the optic nerve."
+},
+{
+"start": 327.0,
+"end": 334.0,
+"text": "The macular is a small portion of the retina, which is responsible for distinct vision."
+},
+{
+"start": 334.0,
+"end": 341.0,
+"text": "Describe the pre-operative assessment of a patient presenting for ophthalmic regional annesisia."
+},
+{
+"start": 341.0,
+"end": 349.0,
+"text": "The majority of patients presenting for eye surgery are over 70 years of age, with pre-existing medical problems."
+},
+{
+"start": 349.0,
+"end": 356.0,
+"text": "A significant number of patients are pre-assessed in clinics by trained nurses."
+},
+{
+"start": 356.0,
+"end": 364.0,
+"text": "Patients with cardiac respiratory disease are likely to suffer from orthopneia and paroxysmal nocturnal dyspnea."
+},
+{
+"start": 364.0,
+"end": 368.0,
+"text": "They may be unable to lie flat for the duration of the procedure."
+},
+{
+"start": 368.0,
+"end": 377.0,
+"text": "Patients with pre-existing untreated hypertension and ischemic heart disease may have angina and ECG changes"
+},
+{
+"start": 377.0,
+"end": 381.0,
+"text": "due to the stress of having a regional technique."
+},
+{
+"start": 381.0,
+"end": 387.0,
+"text": "Patients with epilepsy and tremor should have their condition treated appropriately."
+},
+{
+"start": 387.0,
+"end": 393.0,
+"text": "Diabetics are at risk of hypoglycemia, pre-intra and postoperatively."
+},
+{
+"start": 393.0,
+"end": 397.0,
+"text": "Check for a history of allergy to local anaesthetic drugs."
+},
+{
+"start": 397.0,
+"end": 402.0,
+"text": "Patients might be on warfarin or anti-platelot drugs."
+},
+{
+"start": 402.0,
+"end": 412.0,
+"text": "Depending on the pre-existing medical conditions and drugs they are on, relevant blood tests and an ECG must be performed and reviewed prior to surgery."
+},
+{
+"start": 412.0,
+"end": 417.0,
+"text": "Patients should be instructed to continue with all of their regular medications."
+},
+{
+"start": 417.0,
+"end": 425.0,
+"text": "Some patients may be tempted to miss their diuretics as they are anxious about the location of toilets at the hospital."
+},
+{
+"start": 425.0,
+"end": 428.0,
+"text": "Reassure them that this is not necessary."
+},
+{
+"start": 428.0,
+"end": 438.0,
+"text": "The INR should be checked within 10 days of surgery and must be in the therapeutic range for the clinical condition for which they are on warfarin."
+},
+{
+"start": 438.0,
+"end": 445.0,
+"text": "It is always necessary to consider a general anaesthetic in patients with previous problems with a regional technique."
+},
+{
+"start": 445.0,
+"end": 455.0,
+"text": "Patients with uncontrolled movement disorders, patients who are deaf or have learning difficulties, suffer from dementia and in children."
+},
+{
+"start": 455.0,
+"end": 462.0,
+"text": "Ophthalmic history and examination is mandatory to assess the suitability for a regional technique."
+},
+{
+"start": 462.0,
+"end": 470.0,
+"text": "Confirm the patient details, the site of operation and rule out any contraindications."
+},
+{
+"start": 470.0,
+"end": 475.0,
+"text": "Check the axial length of the globe, normally around 23mm."
+},
+{
+"start": 475.0,
+"end": 486.0,
+"text": "If the axial length is greater than 26mm or patients have been long-standing myopics, they might have a pathological thinning of the scleror,"
+},
+{
+"start": 486.0,
+"end": 494.0,
+"text": "coroids and retina causing an outpouching of the globe more commonly in the inferior posterior pole."
+},
+{
+"start": 494.0,
+"end": 502.0,
+"text": "Such eyes are susceptible to damage from the needle, especially if an infertemporal approach is used."
+},
+{
+"start": 502.0,
+"end": 513.0,
+"text": "Patients having trabeculectomy, vitrectomy, limbal relaxation procedures, difficult lenses are likely to have long and difficult surgery."
+},
+{
+"start": 513.0,
+"end": 522.0,
+"text": "This will have implications for the type of regional block used and the ability of the patient to lie supine for a long time."
+},
+{
+"start": 522.0,
+"end": 529.0,
+"text": "Exam in the eye, looking for any variations that might make regional techniques more difficult."
+},
+{
+"start": 529.0,
+"end": 536.0,
+"text": "These include narrow palpable fissure, niestagmas and evidence of previous eye surgery."
+},
+{
+"start": 536.0,
+"end": 543.0,
+"text": "It is important to be very cautious in patients with only one eye and avoid globe injury."
+},
+{
+"start": 543.0,
+"end": 552.0,
+"text": "If there is an ophthalmos, there is an increased risk of needle damage to the globe via the inferior temporal approach."
+},
+{
+"start": 552.0,
+"end": 556.0,
+"text": "Please can you describe how you perform a subteen on block?"
+},
+{
+"start": 556.0,
+"end": 563.0,
+"text": "As for all regional techniques, it is a good idea to have a general introduction which covers preoperative assessment,"
+},
+{
+"start": 563.0,
+"end": 573.0,
+"text": "ruling out any contraindications, obtaining verbal consent and preparing the anesthetic room with equipment and emergency drugs."
+},
+{
+"start": 573.0,
+"end": 586.0,
+"text": "Obtain intravenous access and establish routine monitoring. However, the cycle time on the blood pressure cuff should be decreased if necessary to provide patient comfort."
+},
+{
+"start": 586.0,
+"end": 599.0,
+"text": "With the patient in the supine position, a few drops of topical local anesthetic, usually 0.4% oxybutyl procane, are applied to the conjunctiver."
+},
+{
+"start": 599.0,
+"end": 606.0,
+"text": "A drenlin, 1 in 100,000 can be added to minimise subconjunctiver bleeding."
+},
+{
+"start": 606.0,
+"end": 612.0,
+"text": "This is followed by a few drops of iodine to clean the conjunctiver."
+},
+{
+"start": 612.0,
+"end": 620.0,
+"text": "Apply a lid speculum to keep the eyes open and ask the patient to look upwards and outwards."
+},
+{
+"start": 620.0,
+"end": 631.0,
+"text": "Using a more field's forceps, take a smaller bite of the conjunctiver and teen on's capsule as possible in the inferior nasal quadrant of the eye."
+},
+{
+"start": 631.0,
+"end": 641.0,
+"text": "Using a westercott's scissors, a small opening is made about 2mm wide, halfway between the forceps and the globe."
+},
+{
+"start": 641.0,
+"end": 656.0,
+"text": "A 19 gauge, 25mm subteen on's cannula with a syringe containing local anesthetic is passed into the opening and advanced gently keeping the tip very close to the scleror."
+},
+{
+"start": 656.0,
+"end": 665.0,
+"text": "The syringe should be vertical and at a depth of 15-20mm before injection is delivered."
+},
+{
+"start": 665.0,
+"end": 671.0,
+"text": "Asperate before the injection to avoid intravenous injection of local anesthetic."
+},
+{
+"start": 671.0,
+"end": 677.0,
+"text": "Close the eye and gently massage to facilitate the spread of local anesthetic."
+},
+{
+"start": 677.0,
+"end": 684.0,
+"text": "2% lignacane or 0.5% levobube pivocane can be used."
+},
+{
+"start": 684.0,
+"end": 688.0,
+"text": "High-low urena days can be used as an additive."
+},
+{
+"start": 688.0,
+"end": 692.0,
+"text": "Please can you describe the parry bulb technique?"
+},
+{
+"start": 693.0,
+"end": 697.0,
+"text": "Follow the initial introduction as per the subteen on block."
+},
+{
+"start": 697.0,
+"end": 704.0,
+"text": "Topical local anesthetic is inserted into the eye. The patient should be looking straight ahead."
+},
+{
+"start": 704.0,
+"end": 714.0,
+"text": "An injection is made in fearotemporally lateral to the lateral limbus either through the conjunctiver or percutaneously."
+},
+{
+"start": 714.0,
+"end": 721.0,
+"text": "The needle should be directed parallel to the floor of the orbit and vertically backwards."
+},
+{
+"start": 721.0,
+"end": 725.0,
+"text": "The aim is to keep the tip of the needle extra-conal."
+},
+{
+"start": 725.0,
+"end": 731.0,
+"text": "Inject 5-10mm of local anesthetic after negative aspiration."
+},
+{
+"start": 731.0,
+"end": 741.0,
+"text": "This block may be supplemented by super-ownasal or medial canthus injections if required after checking muscle movements."
+},
+{
+"start": 741.0,
+"end": 746.0,
+"text": "What are the complications of regional anesthesia in the eye?"
+},
+{
+"start": 746.0,
+"end": 758.0,
+"text": "Globe penetration is more likely in patients with longer axial length and will lead to pain on injection, deviation of the globe and retinal detachment."
+},
+{
+"start": 758.0,
+"end": 761.0,
+"text": "Retrobulber hemorrhage can occur."
+},
+{
+"start": 761.0,
+"end": 767.0,
+"text": "This increases the intracular pressure and compromises retinal blood flow."
+},
+{
+"start": 767.0,
+"end": 775.0,
+"text": "Optic nerve damage, local anesthetic toxicity, muscle paulses and corneal abrasion can occur but are relatively rare."
+},
+{
+"start": 775.0,
+"end": 782.0,
+"text": "Chemosis can occur and is quite common and subsides over 24-48 hours."
+},
+{
+"start": 782.0,
+"end": 787.0,
+"text": "What are the contraindications to eye blocks?"
+},
+{
+"start": 787.0,
+"end": 793.0,
+"text": "These can be divided into absolute and relative contraindications."
+},
+{
+"start": 793.0,
+"end": 802.0,
+"text": "Absolute contraindications are patient refusal, local anesthetic allergies and localized infection of the globe."
+},
+{
+"start": 803.0,
+"end": 814.0,
+"text": "Relative contraindications are patients who are unable to lie flat either due to cardiac respiratory disease or due to learning difficulties and in children."
+},
+{
+"start": 814.0,
+"end": 823.0,
+"text": "Patients with movement disorders, bleeding diathesis and to those with previous eye surgery for example sclerobuckling."
+}
+]

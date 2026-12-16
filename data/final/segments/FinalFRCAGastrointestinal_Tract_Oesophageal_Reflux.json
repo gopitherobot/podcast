@@ -1,0 +1,447 @@
+[
+{
+"start": 0.0,
+"end": 2.0,
+"text": "There's offered you a reflux."
+},
+{
+"start": 2.0,
+"end": 5.0,
+"text": "Describe the anatomy of thisophagus."
+},
+{
+"start": 6.0,
+"end": 12.0,
+"text": "The esophagus is a muscular tube connecting the pharynx to the stomach."
+},
+{
+"start": 12.0,
+"end": 21.0,
+"text": "The upper third of the esophagus consists of an outer longitudinal and an inner circular layer of striated muscle."
+},
+{
+"start": 21.0,
+"end": 25.0,
+"text": "The lower two-thirds consists of smooth muscle."
+},
+{
+"start": 25.0,
+"end": 30.0,
+"text": "The inner lumen consists of stratified squamous epithelium."
+},
+{
+"start": 31.0,
+"end": 34.0,
+"text": "There are two esophageals fictors."
+},
+{
+"start": 34.0,
+"end": 41.0,
+"text": "The first, the cryocrypharangius muscle, acts as the functional upper esophageals fictor"
+},
+{
+"start": 41.0,
+"end": 48.0,
+"text": "and has a high resting intra-luminal pressure of 6.7 to 13.3 kilopascals."
+},
+{
+"start": 48.0,
+"end": 56.0,
+"text": "The second, the lower esophageals fictor, is a functional entity rather than an anatomical one."
+},
+{
+"start": 56.0,
+"end": 64.0,
+"text": "It results from thickened, tonically contracted smooth muscle at the lowest 2 to 4 cm of the esophagus"
+},
+{
+"start": 64.0,
+"end": 74.0,
+"text": "and it has a resting pressure of 2 to 3.3 kilopascals above the gastric pressure, which prevents gastroesophageal reflux."
+},
+{
+"start": 75.0,
+"end": 79.0,
+"text": "What is the barrier pressure and what is its significance?"
+},
+{
+"start": 80.0,
+"end": 87.0,
+"text": "Barrier pressure is the lower esophageals fictor pressure minus the intra-gastric pressure."
+},
+{
+"start": 87.0,
+"end": 94.0,
+"text": "The significance is that the lower esophageals fictor pressure is reduced by pregnancy under drugs,"
+},
+{
+"start": 94.0,
+"end": 102.0,
+"text": "such as atropine and succimethonium, and that the intra-gastric pressure is increased in the fed state."
+},
+{
+"start": 102.0,
+"end": 109.0,
+"text": "When one encroaches on the other, barrier pressure fails and reflux is possible."
+},
+{
+"start": 109.0,
+"end": 112.0,
+"text": "Describe the anatomy of the stomach."
+},
+{
+"start": 113.0,
+"end": 119.0,
+"text": "Functionally, the stomach is made up of the fundus, the body and the antrum."
+},
+{
+"start": 119.0,
+"end": 124.0,
+"text": "Each muscle layer forms a syncytium, acting as a unit."
+},
+{
+"start": 125.0,
+"end": 134.0,
+"text": "Between the stomach and the duodenum is the pyloric sphinctor, a junction formed by thickened circular smooth muscle."
+},
+{
+"start": 134.0,
+"end": 139.0,
+"text": "The stomach has an intrinsic and extrinsic nerve supply."
+},
+{
+"start": 139.0,
+"end": 145.0,
+"text": "The extrinsic nerve supply is from the sympathetic and parasympathetic nervous systems."
+},
+{
+"start": 145.0,
+"end": 152.0,
+"text": "The sympathetic supply via the celiac plexus inhibits motility."
+},
+{
+"start": 152.0,
+"end": 158.0,
+"text": "The parasympathetic supply via the vagus nerve stimulates motility."
+},
+{
+"start": 158.0,
+"end": 168.0,
+"text": "The intrinsic nerve supply is responsible for parastalsis and is formed by mysna's plexus, which is sub-mucosal,"
+},
+{
+"start": 168.0,
+"end": 175.0,
+"text": "and the our backs plexus, which lies between the circular and longitudinal muscle layers of the stomach."
+},
+{
+"start": 175.0,
+"end": 178.0,
+"text": "How is gastric emptying normally controlled?"
+},
+{
+"start": 179.0,
+"end": 182.0,
+"text": "And what are the cause of delayed gastric emptying?"
+},
+{
+"start": 182.0,
+"end": 189.0,
+"text": "As always with this sort of question, a classification will aid your answer and impress the examiner."
+},
+{
+"start": 189.0,
+"end": 197.0,
+"text": "The physical state and chemical composition of a substance affect the speed at which it is emptied from the stomach."
+},
+{
+"start": 197.0,
+"end": 201.0,
+"text": "Liquid's emptying more rapidly than solids."
+},
+{
+"start": 201.0,
+"end": 209.0,
+"text": "The rate of emptying of solids depends on the rate at which crime is broken down into small particles."
+},
+{
+"start": 209.0,
+"end": 219.0,
+"text": "Increased gastric volume produces distension, which provokes vagal reflexes leading to increased gastric emptying."
+},
+{
+"start": 219.0,
+"end": 228.0,
+"text": "Both gastric distension and high protein content of food stimulate gastric secretion, which enhances gastric emptying."
+},
+{
+"start": 228.0,
+"end": 240.0,
+"text": "Nutrients in the duodenum activate chemoreceptors which inhibit gastric emptying, allowing time for further digestion and absorption in the small intestine."
+},
+{
+"start": 240.0,
+"end": 255.0,
+"text": "Hypertonicity, fatty acids and hydrogen ions activate the secretion of colycysticinin, secretin, and gastric inhibitory peptide, which inhibit gastric emptying."
+},
+{
+"start": 255.0,
+"end": 264.0,
+"text": "Many factors cause delayed gastric emptying and can be classified as physiological, pathological, and pharmacological."
+},
+{
+"start": 264.0,
+"end": 276.0,
+"text": "Physiological causes include pain, anxiety, pregnancy and age, pathological causes include gastrointestinal obstruction,"
+},
+{
+"start": 276.0,
+"end": 285.0,
+"text": "electrolyte abnormalities, diabetes, gastritis, raised intracranial pressure and migraine."
+},
+{
+"start": 285.0,
+"end": 296.0,
+"text": "Pharmacological causes include opioids, anticholinergics, sympathetic medics, alcohol and dopamine ergics."
+},
+{
+"start": 296.0,
+"end": 300.0,
+"text": "What is gastric acid and what stimulates its production?"
+},
+{
+"start": 300.0,
+"end": 315.0,
+"text": "To help you answer the second part of this question, a simple diagram of a parietal cell, including the three main receptors and the hydrogen ion pump, will impress the examiner and will aid you if a further question about drug actions is asked."
+},
+{
+"start": 316.0,
+"end": 325.0,
+"text": "Gastric secretions include hydrochloric acid, pepsin, gastrin, mucus and intrinsic factor."
+},
+{
+"start": 325.0,
+"end": 335.0,
+"text": "The parietal cells secrete hydrochloric acid and intrinsic factor. The cells are located in the body and fundus of the stomach."
+},
+{
+"start": 336.0,
+"end": 346.0,
+"text": "A pH of 1 to 1.5 is needed for optimal pepsin activity as well as providing a degree of antimicrobial activity."
+},
+{
+"start": 346.0,
+"end": 361.0,
+"text": "Pepsin initiates protein digestion, intrinsic factor is necessary for vitamin B12 absorption in the terminal isleum and mucus is essential for protection of the mucusal cells."
+},
+{
+"start": 361.0,
+"end": 379.0,
+"text": "The three most important factors that act on the parietal cell to stimulate hydrochloric acid production are histamine, via H2 receptors, acetylcholine, via M1 muscarinic receptors and gastrin-vigastrin receptors."
+},
+{
+"start": 379.0,
+"end": 385.0,
+"text": "These receptors are located on the basalateral membrane of the parietal cell."
+},
+{
+"start": 385.0,
+"end": 391.0,
+"text": "The apical membrane contains an ATP-dependent hydrogenine pump."
+},
+{
+"start": 391.0,
+"end": 398.0,
+"text": "The three receptors on the basalateral membrane utilize second messenger systems."
+},
+{
+"start": 398.0,
+"end": 408.0,
+"text": "Acetylcholine and gastrin increase intracellular concentrations of calcium via ionocyte-altryphosphate activation."
+},
+{
+"start": 408.0,
+"end": 415.0,
+"text": "The histamine receptors activate adenyl cyclase via g-stimulatory proteins."
+},
+{
+"start": 415.0,
+"end": 420.0,
+"text": "This results in an increase in cyclic AMP levels."
+},
+{
+"start": 420.0,
+"end": 432.0,
+"text": "Increased calcium and cyclic AMP causes activation of specific protein kinases which increase the activity of the hydrogen ion pump."
+},
+{
+"start": 432.0,
+"end": 441.0,
+"text": "Hydrogen ions are produced by the reaction of carbon dioxide with water under the influence of carbonic and hydraise."
+},
+{
+"start": 441.0,
+"end": 449.0,
+"text": "The hydrogen ions are then actively transported into the lumen by the hydrogen potassium ATP-dependent pump."
+},
+{
+"start": 449.0,
+"end": 460.0,
+"text": "By carbonate ions pass across the basalateral membrane in exchange for chloride ions via an anti-port mechanism."
+},
+{
+"start": 460.0,
+"end": 469.0,
+"text": "The logical control of gastric acid production may be considered in terms of chivalic, gastric and intestinal factors."
+},
+{
+"start": 469.0,
+"end": 478.0,
+"text": "Chivalic factors such as anticipation, sight, smell and taste are mediated via the vagus nerve."
+},
+{
+"start": 478.0,
+"end": 486.0,
+"text": "This occurs before food ingestion and can be responsible for up to 50% of gastric acid secretion."
+},
+{
+"start": 486.0,
+"end": 491.0,
+"text": "The gastric phase is initiated by the entry of food into the stomach."
+},
+{
+"start": 491.0,
+"end": 495.0,
+"text": "Acid secretion is stimulated in several ways."
+},
+{
+"start": 495.0,
+"end": 508.0,
+"text": "Distention of the stomach activates mechanoreceptors, stimulating vagal reflexes, gastrin release from g-cells and acid secretion from parietal cells."
+},
+{
+"start": 508.0,
+"end": 515.0,
+"text": "The acidic pH enhances pepsinogen secretion mediated by local reflexes."
+},
+{
+"start": 515.0,
+"end": 524.0,
+"text": "The intestinal phase is initiated as chime enters the duodenum, stimulating further gastrin release."
+},
+{
+"start": 524.0,
+"end": 530.0,
+"text": "But this is of minor importance compared with chivalic and gastric factors."
+},
+{
+"start": 530.0,
+"end": 537.0,
+"text": "What factors predisposed of vomiting or regurgitation and aspiration of gastric contents?"
+},
+{
+"start": 537.0,
+"end": 540.0,
+"text": "Vomiting is an active process."
+},
+{
+"start": 540.0,
+"end": 549.0,
+"text": "As it is more likely to occur during the lighter planes of anesthesia, it is more common during induction of and emergence from anesthesia."
+},
+{
+"start": 549.0,
+"end": 553.0,
+"text": "It should not occur during maintenance of anesthesia."
+},
+{
+"start": 553.0,
+"end": 562.0,
+"text": "Regurgitation is a passive process, therefore it may occur at any time and is not always immediately apparent."
+},
+{
+"start": 562.0,
+"end": 572.0,
+"text": "Because regurgitation usually occurs during deep anesthesia, laryngeal reflexes are absent and the risk of aspiration is high."
+},
+{
+"start": 572.0,
+"end": 591.0,
+"text": "The most common factors are non-elective surgical procedures, light anesthesia, acute or chronic upper or lower gastrin-tastinal pathology, obesity, opioid medication, impaired conscious level, lyphotomy position,"
+},
+{
+"start": 591.0,
+"end": 598.0,
+"text": "physical tearway or intubation, gastrointestinal reflux and hiatus hernia."
+},
+{
+"start": 598.0,
+"end": 603.0,
+"text": "A patient with a known hiatus hernia presents for an emergency laparotomy."
+},
+{
+"start": 603.0,
+"end": 609.0,
+"text": "What drugs would you use pre-operatively to reduce the risk of regurgitation and aspiration?"
+},
+{
+"start": 609.0,
+"end": 620.0,
+"text": "My aims in this case would be to promote gastric emptying, reduce gastric acid production and neutralize gastric acidity."
+},
+{
+"start": 620.0,
+"end": 624.0,
+"text": "To promote gastric emptying I would give metaclopromide."
+},
+{
+"start": 624.0,
+"end": 636.0,
+"text": "Its prokinetic actions are mediated by antagonism of peripheral dopaminergic receptors and selective stimulation of gastric muscarinic receptors."
+},
+{
+"start": 636.0,
+"end": 644.0,
+"text": "This results in an increased lower esophageal sphincter tone and relaxation of the pylorus."
+},
+{
+"start": 644.0,
+"end": 658.0,
+"text": "To reduce gastric acid production I would use either a histamine 2 receptor antagonist such as renitidine or a proton pump inhibitor such as a meprizol or lanzoprizol."
+},
+{
+"start": 658.0,
+"end": 670.0,
+"text": "Renitidine is a competitive antagonist of H2 receptors at parietal cells, the gastric pH is raised and the volume of secretions is reduced."
+},
+{
+"start": 670.0,
+"end": 674.0,
+"text": "It does not affect the lower esophageal sphincter."
+},
+{
+"start": 674.0,
+"end": 685.0,
+"text": "A meprizol reversibly blocks the hydrogen ion pump in the apical membrane of the parietal cell, the final common pathway of gastric acid secretion."
+},
+{
+"start": 685.0,
+"end": 690.0,
+"text": "Again, it does not affect lower esophageal sphincter tone."
+},
+{
+"start": 690.0,
+"end": 700.0,
+"text": "Proton pump inhibitors have a greater potential to achieve absolute inhibition of acid secretion compared with H2 receptor antagonists."
+},
+{
+"start": 700.0,
+"end": 710.0,
+"text": "I would use an antacid such as sodium bicarbonate to raise the pH of gastric contents immediately before induction."
+},
+{
+"start": 710.0,
+"end": 716.0,
+"text": "30 millimoles of sodium citrate just prior to induction is another alternative."
+}
+]

@@ -1,0 +1,1027 @@
+[
+{
+"start": 0.0,
+"end": 2.48,
+"text": "renal replacement therapies."
+},
+{
+"start": 3.12,
+"end": 5.92,
+"text": "You were called to ITU to review a 46-year-old man."
+},
+{
+"start": 6.8,
+"end": 11.76,
+"text": "He is a known IV drug abuser and alcoholic who was brought into A&E 24 hours previously."
+},
+{
+"start": 12.8,
+"end": 16.88,
+"text": "He had been found by a neighbour collapsed in his hallway, having not been seen around for a few days."
+},
+{
+"start": 18.0,
+"end": 23.28,
+"text": "He was hyperthermic with a low GCS in admission and was intubated. He remains ventilated."
+},
+{
+"start": 24.24,
+"end": 25.68,
+"text": "His blood results are as follows."
+},
+{
+"start": 26.4,
+"end": 30.16,
+"text": "Sodium 141, potassium 6.4,"
+},
+{
+"start": 30.88,
+"end": 32.72,
+"text": "Eurea 35.6,"
+},
+{
+"start": 33.68,
+"end": 35.44,
+"text": "creatinine 760,"
+},
+{
+"start": 36.32,
+"end": 38.08,
+"text": "hemoglobin 8.5,"
+},
+{
+"start": 39.12,
+"end": 41.12,
+"text": "white cell count 18.0,"
+},
+{
+"start": 42.08,
+"end": 43.68,
+"text": "platelets 150,"
+},
+{
+"start": 44.4,
+"end": 46.88,
+"text": "creatinine kinase 15,600."
+},
+{
+"start": 47.36,
+"end": 51.36,
+"text": "He has an ECG demonstrating a rate of 64 beats per minute,"
+},
+{
+"start": 52.0,
+"end": 54.96,
+"text": "with increased PR interval and tall 10-to-t waves."
+},
+{
+"start": 54.96,
+"end": 58.72,
+"text": "This is a good example of a long case you may be faced with."
+},
+{
+"start": 58.72,
+"end": 65.68,
+"text": "There are many potential routes of questioning, and often numerous abnormal results with the potential for discussion."
+},
+{
+"start": 65.68,
+"end": 71.36,
+"text": "You will have 10 minutes to study the case and make notes. Use this time wisely."
+},
+{
+"start": 71.36,
+"end": 75.36,
+"text": "This information will be available at the exam table 2,"
+},
+{
+"start": 75.44,
+"end": 77.28,
+"text": "so you don't need to copy it out."
+},
+{
+"start": 78.16,
+"end": 81.84,
+"text": "The examiners will lead you along their desired pathway for questioning,"
+},
+{
+"start": 81.84,
+"end": 84.4,
+"text": "but they will start by asking you for a summary."
+},
+{
+"start": 85.04,
+"end": 88.0,
+"text": "It is crucial you come across well at this stage,"
+},
+{
+"start": 88.0,
+"end": 90.56,
+"text": "and a succinct summary is advisable."
+},
+{
+"start": 91.04,
+"end": 93.84,
+"text": "It is worth taking a few minutes to prepare your summary."
+},
+{
+"start": 94.72,
+"end": 96.08,
+"text": "Can you summarize the case?"
+},
+{
+"start": 98.48,
+"end": 103.6,
+"text": "The case is a 46-year-old male, who is known for substance abuse,"
+},
+{
+"start": 104.32,
+"end": 107.44,
+"text": "found, clapsed for an unknown time period."
+},
+{
+"start": 108.08,
+"end": 113.2,
+"text": "He has acute renal failure and life-threatening hyperkalemia,"
+},
+{
+"start": 113.2,
+"end": 116.4,
+"text": "which is most likely due to rabidomyelitis."
+},
+{
+"start": 117.2,
+"end": 121.6,
+"text": "It is better to give a short summary and let the examiner lead the questioning"
+},
+{
+"start": 121.6,
+"end": 124.0,
+"text": "than go into the finer details of the case."
+},
+{
+"start": 124.64,
+"end": 127.76,
+"text": "It is likely a discussion about the investigations,"
+},
+{
+"start": 127.76,
+"end": 131.12,
+"text": "particularly the causes of any abnormalities will follow."
+},
+{
+"start": 131.36,
+"end": 134.64,
+"text": "What could be the cause of his acute kidney injury?"
+},
+{
+"start": 136.88,
+"end": 145.12,
+"text": "A acute kidney injury previously known as acute renal failure can be classified into pre-renal,"
+},
+{
+"start": 145.12,
+"end": 148.24,
+"text": "intrinsic and post-renal causes."
+},
+{
+"start": 149.12,
+"end": 157.12,
+"text": "The most likely in this case is an intrinsic renal cause, secondary to rabidomyelitis,"
+},
+{
+"start": 157.12,
+"end": 163.12,
+"text": "as the patient has a history suggesting rabidomyelitis and is significantly raised"
+},
+{
+"start": 163.12,
+"end": 169.2,
+"text": "creatinine kinase. Other possibilities could be pre-renal causes,"
+},
+{
+"start": 169.2,
+"end": 174.48,
+"text": "such as severe dehydration or hemorrhage, causing hypoverlemia,"
+},
+{
+"start": 175.2,
+"end": 181.28,
+"text": "hipaterenal syndrome, thromboembolic disease, or potentially sepsis."
+},
+{
+"start": 182.24,
+"end": 190.72,
+"text": "Intrinsic renal causes could also include toxins or worsening of pre-existing renal disease,"
+},
+{
+"start": 190.72,
+"end": 195.2,
+"text": "or post-renal causes such as obstruction of the urinary tract."
+},
+{
+"start": 196.72,
+"end": 199.52,
+"text": "Do you know any classifications for acute kidney injury?"
+},
+{
+"start": 200.24,
+"end": 205.92,
+"text": "If you don't know, then just say so. Don't try to make up an answer to a question like this."
+},
+{
+"start": 205.92,
+"end": 209.04,
+"text": "It is unlikely to be a pass-failed question in itself."
+},
+{
+"start": 211.36,
+"end": 217.92,
+"text": "As far as I am aware, there are no universally accepted classifications of acute kidney injury."
+},
+{
+"start": 218.64,
+"end": 226.48,
+"text": "I am aware of two recently proposed classifications. The rifle criteria helps diagnose and"
+},
+{
+"start": 226.48,
+"end": 235.68,
+"text": "define the severity of acute kidney injury. Rifle stands for risk, injury, failure,"
+},
+{
+"start": 236.4,
+"end": 245.28,
+"text": "loss, and end-stage renal disease. Risk is if the creatinine is raised 1.5 times,"
+},
+{
+"start": 245.28,
+"end": 251.68,
+"text": "or the urinary output is less than 0.5 milliliters per kilo for six hours."
+},
+{
+"start": 253.12,
+"end": 261.92,
+"text": "Injury is if the creatinine is raised by two times, or urinary output is less than 0.5 milliliters per"
+},
+{
+"start": 261.92,
+"end": 271.76,
+"text": "kilo for 12 hours. Failure is if the creatinine is raised by three times, or urinary output is less"
+},
+{
+"start": 271.76,
+"end": 281.28,
+"text": "than 0.3 milliliters per kilo for 24 hours. Loss is persistent acute renal failure,"
+},
+{
+"start": 281.28,
+"end": 288.8,
+"text": "or complete loss of kidney function for more than four weeks, and end-stage renal disease is"
+},
+{
+"start": 288.8,
+"end": 296.32,
+"text": "complete loss of kidney function for more than three months. There is also the acute kidney injury"
+},
+{
+"start": 296.32,
+"end": 305.92,
+"text": "network staging of acute kidney injury. This divides the severity into stage 1, 2, and 3 based on"
+},
+{
+"start": 305.92,
+"end": 312.72,
+"text": "the rise in serum creatinine under the urinary output. What are your priorities in the treatment of"
+},
+{
+"start": 312.72,
+"end": 313.817,
+"text": "this patient?"
+},
+{
+"start": 313.817,
+"end": 320.4,
+"text": "My priorities in the treatment of this patient are initially administration of"
+},
+{
+"start": 320.4,
+"end": 328.64,
+"text": "oxygen and stabilization of the airway breathing and circulation. Following a swift clinical assessment,"
+},
+{
+"start": 328.64,
+"end": 336.4,
+"text": "treatment of his hyperkalemia should be undertaken immediately, as his potassium is dangerously high,"
+},
+{
+"start": 336.48,
+"end": 342.64,
+"text": "and he has significant ECG changes. How would you treat his hyperkalemia?"
+},
+{
+"start": 344.96,
+"end": 352.64,
+"text": "I would treat his hyperkalemia with 10 mills of 10% calcium gluconate to stabilize the"
+},
+{
+"start": 352.64,
+"end": 362.48,
+"text": "macardium by raising the threshold potential. I would start insulin 10 units in 50 mills of 50%"
+},
+{
+"start": 362.48,
+"end": 368.24,
+"text": "dextrose over 30 minutes to drive the potassium back into cells."
+},
+{
+"start": 369.6,
+"end": 377.52,
+"text": "Sal butamol, 5 milligrams nebulized, would also have this effect, and could be used acutely."
+},
+{
+"start": 378.16,
+"end": 384.8,
+"text": "I would then recheck his potassium, and if he is not responding, I would consider hemofiltration."
+},
+{
+"start": 385.92,
+"end": 388.64,
+"text": "What are the indications for starting hemofiltration?"
+},
+{
+"start": 388.8,
+"end": 397.36,
+"text": "Hemofiltration should be commenced for persistent hyperkalemia, volume overload,"
+},
+{
+"start": 398.0,
+"end": 407.12,
+"text": "metabolic acidosis, or symptomatic uremia. Uremic symptoms include pericarditis,"
+},
+{
+"start": 407.12,
+"end": 415.84,
+"text": "blood discrasias, or encephalopathy. It can also be indicated in drug toxicity if the drug"
+},
+{
+"start": 415.84,
+"end": 423.6,
+"text": "in question is cleared by dialysis. There are no universally agreed levels at which hemofiltration"
+},
+{
+"start": 423.6,
+"end": 432.16,
+"text": "is commenced, and there is variation between units. Generally speaking, hyperkalemia with potassium"
+},
+{
+"start": 432.16,
+"end": 441.6,
+"text": "above 6.5, or an acidosis with a pH less than 7.1 would guide towards hemofiltration."
+},
+{
+"start": 442.16,
+"end": 448.24,
+"text": "Although I believe there is some evidence available showing lower morbidity with early and"
+},
+{
+"start": 448.24,
+"end": 453.6,
+"text": "aggressive continuous renal replacement, even in critically ill patients."
+},
+{
+"start": 454.88,
+"end": 461.92,
+"text": "The rare indications for hemofiltration include cooling a hypothermic patient,"
+},
+{
+"start": 461.92,
+"end": 468.72,
+"text": "or inducing deliberate hypothermia, also in rewarming a hypothermic patient."
+},
+{
+"start": 469.6,
+"end": 474.72,
+"text": "It can also be used in this systemic inflammatory response syndrome,"
+},
+{
+"start": 474.72,
+"end": 480.4,
+"text": "or endotoxic shock, to reduce the plasma levels of inflammatory mediators."
+},
+{
+"start": 481.68,
+"end": 484.32,
+"text": "Can you give an example of drugs cleared by dialysis?"
+},
+{
+"start": 486.64,
+"end": 496.56,
+"text": "Yes. Some I'm aware of include ethylene glycol, methanol, aspirin, vancomycin,"
+},
+{
+"start": 496.56,
+"end": 502.8,
+"text": "thioffaline and lythium. Can you classify the types of renal replacement therapies?"
+},
+{
+"start": 505.12,
+"end": 511.92,
+"text": "Renal replacement therapies can be classified into intermittent and continuous techniques."
+},
+{
+"start": 512.88,
+"end": 520.16,
+"text": "Intermittent dialysis can be either intermittent hemodialysis or peritoneal dialysis."
+},
+{
+"start": 520.32,
+"end": 527.12,
+"text": "Continuous renal replacement therapies are more commonly used in the critical care setting."
+},
+{
+"start": 527.92,
+"end": 532.0,
+"text": "They consist of continuous venovenus hemofiltration,"
+},
+{
+"start": 532.88,
+"end": 541.28,
+"text": "continuous venovenus hemodialysis, continuous venovenus hemodial filtration,"
+},
+{
+"start": 542.16,
+"end": 545.36,
+"text": "and slow continuous ultra-filtration."
+},
+{
+"start": 545.76,
+"end": 550.72,
+"text": "Can you tell me a bit more about the intermittent techniques of renal replacement therapy?"
+},
+{
+"start": 551.6,
+"end": 556.4,
+"text": "This is unlikely to be asked, but it is helpful for your understanding of the subject."
+},
+{
+"start": 558.72,
+"end": 565.12,
+"text": "Intermittent renal replacement therapies are most commonly used in chronic renal failure,"
+},
+{
+"start": 565.12,
+"end": 568.0,
+"text": "whether patients are hemodynamically stable."
+},
+{
+"start": 568.16,
+"end": 577.28,
+"text": "Intermittent hemodialysis requires insertion of specialist dialysis catheters or the formation of a"
+},
+{
+"start": 577.28,
+"end": 583.28,
+"text": "fistula. It is undertaken at regular intervals, depending on the patient's needs,"
+},
+{
+"start": 583.84,
+"end": 590.72,
+"text": "commonly three times a week. It involves a large volumes of blood leaving the circulation at"
+},
+{
+"start": 590.72,
+"end": 598.64,
+"text": "any one time, so rapidly removes a solute or volume load, but is unsuitable if a patient is"
+},
+{
+"start": 598.64,
+"end": 607.28,
+"text": "hemodynamically compromised. The primary method of solute and fluid removal in hemodialysis"
+},
+{
+"start": 607.28,
+"end": 615.44,
+"text": "is diffusion. Peritoneal dialysis uses the peritoneum as the dialysis membrane,"
+},
+{
+"start": 615.44,
+"end": 621.6,
+"text": "and fluid can be introduced at regular intervals throughout the day, which is continuous"
+},
+{
+"start": 621.6,
+"end": 628.32,
+"text": "ambulatory peritoneal dialysis, or overnight in automatic peritoneal dialysis."
+},
+{
+"start": 629.28,
+"end": 636.24,
+"text": "This form of dialysis requires a permanent peritoneal catheter, which carries a considerable risk"
+},
+{
+"start": 636.24,
+"end": 643.36,
+"text": "of infection. It is also inefficient at removing large volumes of fluid or solute,"
+},
+{
+"start": 643.44,
+"end": 650.24,
+"text": "and would be inappropriate in critically ill patients, as the increase in intra-abdominal volume"
+},
+{
+"start": 650.24,
+"end": 656.96,
+"text": "could cause splinting of the diaphragm and ventilation difficulties. What are the differences"
+},
+{
+"start": 656.96,
+"end": 662.031,
+"text": "between the types of continuous renal replacement therapies?"
+},
+{
+"start": 662.031,
+"end": 665.2,
+"text": "The continuous renal replacement therapies"
+},
+{
+"start": 665.2,
+"end": 672.64,
+"text": "are based on the transfer of solute and fluid across a semi-permeable membrane by either diffusion,"
+},
+{
+"start": 672.64,
+"end": 680.48,
+"text": "in the case of hemodialysis, or convection, in the case of hemofiltration, or a combination of"
+},
+{
+"start": 680.48,
+"end": 685.92,
+"text": "the two processes in hemodire filtration. What is diffusion?"
+},
+{
+"start": 688.4,
+"end": 694.56,
+"text": "Diffusion is the spontaneous movement of substances from a region where they have a high"
+},
+{
+"start": 694.56,
+"end": 701.44,
+"text": "concentration to a region where the concentration is lower. The rate of diffusion"
+},
+{
+"start": 701.52,
+"end": 709.2,
+"text": "is proportional to the concentration gradient. Osmosis is the diffusion of a liquid solvent"
+},
+{
+"start": 709.2,
+"end": 716.8,
+"text": "when its solute is left behind, whereas dialysis is the diffusion of a solute across a membrane."
+},
+{
+"start": 718.0,
+"end": 721.18,
+"text": "What determines the rate of dialysis?"
+},
+{
+"start": 721.18,
+"end": 726.48,
+"text": "In hemodialysis, the rate of diffusion is driven by the"
+},
+{
+"start": 726.48,
+"end": 734.24,
+"text": "differing concentrations of solute between the blood and dialisate. The higher the concentration"
+},
+{
+"start": 734.24,
+"end": 741.92,
+"text": "gradient, the greater the rate of diffusion. The other factors influencing the rate of diffusion"
+},
+{
+"start": 741.92,
+"end": 749.92,
+"text": "include solute factors such as the size of the particles or their charge and any protein binding."
+},
+{
+"start": 750.8,
+"end": 759.12,
+"text": "Also, membrane factors such as the size and number of pores, its thickness and surface area,"
+},
+{
+"start": 759.12,
+"end": 763.76,
+"text": "and the rate of delivery of solute and concentration of the dialisate."
+},
+{
+"start": 764.96,
+"end": 766.0,
+"text": "What is convection?"
+},
+{
+"start": 768.4,
+"end": 775.84,
+"text": "Convection is also described as solvent drag and occurs when a moving stream sweeps a"
+},
+{
+"start": 775.92,
+"end": 782.96,
+"text": "solute molecule along causing it to pass through a membrane. A positive pressure is produced in"
+},
+{
+"start": 782.96,
+"end": 790.24,
+"text": "the blood compartment and the solute molecules are pushed into the dialisate compartment where the"
+},
+{
+"start": 790.24,
+"end": 798.48,
+"text": "fast flows create a negative pressure effectively pulling the solute along. This transmembrane force"
+},
+{
+"start": 798.48,
+"end": 806.24,
+"text": "that is created is the driving force for ultra filtration. Therefore, convection, unlike"
+},
+{
+"start": 806.24,
+"end": 811.36,
+"text": "diffusion, is independent of concentration gradients across the membrane."
+},
+{
+"start": 812.8,
+"end": 814.96,
+"text": "What factors influence the rate of convection?"
+},
+{
+"start": 817.12,
+"end": 823.2,
+"text": "The amount of convective transport is determined by the direction and magnitude of the"
+},
+{
+"start": 823.28,
+"end": 830.8,
+"text": "transmembrane force. The porosity of the membrane also influences the rate at which solutes are removed."
+},
+{
+"start": 831.76,
+"end": 837.36,
+"text": "The faster the flow rate of blood to the membrane, the greater the rate of ultra filtration"
+},
+{
+"start": 837.36,
+"end": 845.2,
+"text": "and solute clearance. Also, the greater the negative pressures in the ultra-filtrate compartment,"
+},
+{
+"start": 845.2,
+"end": 851.76,
+"text": "the greater the rate of ultra-filtration. This means that increased hydrostatic pressure in the"
+},
+{
+"start": 851.76,
+"end": 860.16,
+"text": "blood will increase transmembrane pressure and to speed up ultra-filtration. Similar effects would"
+},
+{
+"start": 860.16,
+"end": 866.4,
+"text": "occur with a reduction in the plasma colloid osmotic pressure. Can you draw a simple circuit for"
+},
+{
+"start": 866.4,
+"end": 867.789,
+"text": "continuous venovina's hemofiltration?"
+},
+{
+"start": 867.789,
+"end": 872.88,
+"text": "This could well be expected and it is recommended you spend"
+},
+{
+"start": 872.88,
+"end": 879.04,
+"text": "a bit of time practicing a simple diagram of a hemofiltration circuit. You need to understand the"
+},
+{
+"start": 879.04,
+"end": 887.12,
+"text": "differences between CvVH and CvVHDF circuits and be able to illustrate these on your diagram."
+},
+{
+"start": 888.08,
+"end": 891.36,
+"text": "Try to picture a circuit and listen to the explanation."
+},
+{
+"start": 893.68,
+"end": 900.96,
+"text": "A continuous venovina's hemofiltration circuit starts with a large bore venous access to the"
+},
+{
+"start": 900.96,
+"end": 908.88,
+"text": "patient. A single cannula has a dual lumen for removal and return of blood. The removal"
+},
+{
+"start": 908.88,
+"end": 916.88,
+"text": "flow may be from 0 to 300 mils per minute. This will pass through a pressure sensor to detect a"
+},
+{
+"start": 916.88,
+"end": 924.32,
+"text": "drop in pressure that may indicate cannula blockage. Then a pump drives the flow of blood through"
+},
+{
+"start": 924.32,
+"end": 931.44,
+"text": "the hemofilter where the ultra-filtrate is removed, pumped away into a collection bag and"
+},
+{
+"start": 931.44,
+"end": 939.12,
+"text": "disposed of. And the filtered blood continues in the circuit through another sensor to detect"
+},
+{
+"start": 939.12,
+"end": 945.76,
+"text": "low pressure which would indicate hemofilter blockage or high pressure which would indicate"
+},
+{
+"start": 945.76,
+"end": 952.8,
+"text": "downstream clotting. The blood then passes into a drip chamber where a placement fluid may be"
+},
+{
+"start": 952.8,
+"end": 959.44,
+"text": "added in and runs from there through a final pressure sensor before re-entering the patient."
+},
+{
+"start": 960.4,
+"end": 969.12,
+"text": "In summary, the components are pressure sensors, pumps, a hemofilter and drip chamber."
+},
+{
+"start": 970.0,
+"end": 977.84,
+"text": "Ultra-filtrate leaves the hemofilter and anti-comagulation and replacement fluids are added to the circuit."
+},
+{
+"start": 980.24,
+"end": 985.44,
+"text": "With reference to your diagram, describe how the stifres from continuous venovina's hemodire filtration."
+},
+{
+"start": 985.92,
+"end": 995.12,
+"text": "In continuous venovina's hemodire filtration, there is dialisate entering the hemofilter"
+},
+{
+"start": 995.12,
+"end": 1003.12,
+"text": "and filtrate leaving the filter. These two solutions must run in opposite directions to allow"
+},
+{
+"start": 1003.12,
+"end": 1011.2,
+"text": "convection to occur. The other difference is the speed of blood flow which is between 200 and 400"
+},
+{
+"start": 1011.36,
+"end": 1019.2,
+"text": "mils per minute for continuous venovina's hemodire filtration and 0 to 300 mils per minute"
+},
+{
+"start": 1019.2,
+"end": 1026.08,
+"text": "for continuous venovina's hemofilteration. Can you tell me what types of membranes are used in"
+},
+{
+"start": 1026.08,
+"end": 1028.777,
+"text": "continuous renal replacement therapy?"
+},
+{
+"start": 1028.777,
+"end": 1035.52,
+"text": "I am aware there are synthetic membranes such as polyacrylonitrile"
+},
+{
+"start": 1035.52,
+"end": 1043.44,
+"text": "membranes and cellulose-based membranes. The modern hemofilters use synthetic membranes"
+},
+{
+"start": 1043.44,
+"end": 1048.64,
+"text": "due to increased permeability and improved compatibility with patient blood."
+},
+{
+"start": 1049.68,
+"end": 1052.64,
+"text": "What are the different types of replacement fluids commonly used?"
+},
+{
+"start": 1054.72,
+"end": 1061.76,
+"text": "The replacement fluids consist of balanced solutions containing phosphate and potassium"
+},
+{
+"start": 1061.84,
+"end": 1069.6,
+"text": "and either lactate or bicarbonate as a buffer. Lactate containing solutions are cheaper and have"
+},
+{
+"start": 1069.6,
+"end": 1076.96,
+"text": "a longer shelf life but can cause an increase in plasma lactate and worsening metabolic acidosis."
+},
+{
+"start": 1077.92,
+"end": 1085.6,
+"text": "Patients with liver dysfunction are at higher risk of this. Also, those with a pre-existing raised"
+},
+{
+"start": 1085.76,
+"end": 1092.88,
+"text": "lactate or profound hypo perfusion should be considered for lactate-free replacement fluid."
+},
+{
+"start": 1093.76,
+"end": 1101.2,
+"text": "The bicarbonate solutions require pre-mixing as the bicarbonate is not stable in aqueous solution."
+},
+{
+"start": 1102.8,
+"end": 1107.04,
+"text": "What are the options for anti-coragulation when hemofiltering a patient on ITU?"
+},
+{
+"start": 1107.52,
+"end": 1116.0,
+"text": "Anti-coragulation is required for hemofiltration as the blood makes direct contact with the"
+},
+{
+"start": 1116.0,
+"end": 1124.72,
+"text": "hemofilter circuit and membrane thereby activating the clotting cascade. The aim of anti-coragulation"
+},
+{
+"start": 1124.72,
+"end": 1131.12,
+"text": "is to extend the life of the hemofilter by preventing it clotting off and to minimise the"
+},
+{
+"start": 1131.2,
+"end": 1139.12,
+"text": "systemic anti-coragulation. Usually, heparin is used initially to flush the filter and does a"
+},
+{
+"start": 1139.12,
+"end": 1146.56,
+"text": "bolus to start the filter then as an infusion whilst the filter is running. The other option for"
+},
+{
+"start": 1146.56,
+"end": 1154.88,
+"text": "anti-coragulation is prostocycline otherwise known as flowlan. This is indicated in patients with"
+},
+{
+"start": 1154.88,
+"end": 1162.4,
+"text": "low platelets and it acts to prevent platelet aggregation. It also causes vasodilitation."
+},
+{
+"start": 1163.28,
+"end": 1169.84,
+"text": "It may also be appropriate in patients with a pre-existing coagulopathy, although in some cases"
+},
+{
+"start": 1169.84,
+"end": 1176.64,
+"text": "this may mean anti-coragulation is not required at all. Other alternatives for anti-coragulation"
+},
+{
+"start": 1176.88,
+"end": 1185.2,
+"text": "are low molecular weight heparins, fonda parenux, denaperoid or citrate. Citrate is thought to be"
+},
+{
+"start": 1185.2,
+"end": 1191.76,
+"text": "advantageous as its effects are more confined to the hemofilter circuit causing less systemic"
+},
+{
+"start": 1191.76,
+"end": 1198.72,
+"text": "anti-coragulation. It acts through chelation of calcium ions causing inhibition of"
+},
+{
+"start": 1198.72,
+"end": 1205.76,
+"text": "coagulation. The calcium is then replaced after filtering to reverse this effect and residual"
+},
+{
+"start": 1205.76,
+"end": 1212.4,
+"text": "citrate is rapidly metabolised in the liver. What are the potential complications of CVVH?"
+},
+{
+"start": 1214.72,
+"end": 1222.0,
+"text": "The complications of continuous venous hemofiltration can be divided into those associated with the"
+},
+{
+"start": 1222.0,
+"end": 1230.08,
+"text": "vascaff itself, those associated with the anti-coragulation and those associated with the filtration"
+},
+{
+"start": 1230.08,
+"end": 1238.64,
+"text": "process. Cafferter-related complications include complications at insertion, which is site"
+},
+{
+"start": 1238.64,
+"end": 1246.16,
+"text": "dependent and the same as those for a standard central line. Bearing in mind, the vascaffs for"
+},
+{
+"start": 1246.16,
+"end": 1254.08,
+"text": "hemofiltration are significantly larger bore than a standard central line. These include bleeding,"
+},
+{
+"start": 1254.08,
+"end": 1263.6,
+"text": "infection, damage to surrounding structures, arteriovenous fistulas, arrhythmias, pneumothorax and"
+},
+{
+"start": 1263.6,
+"end": 1271.6,
+"text": "pain. Anti-coragulation related problems are bleeding and if heparin is used then heparin-induced"
+},
+{
+"start": 1271.84,
+"end": 1281.2,
+"text": "thrombocytopenia is a risk. General complications include cardiovascular instability and hypotension,"
+},
+{
+"start": 1281.2,
+"end": 1287.68,
+"text": "particularly when starting the filter on a critically ill patient. Also hypovalemia,"
+},
+{
+"start": 1288.24,
+"end": 1297.52,
+"text": "hypothermia, electrolyte imbalance, metabolic abnormalities, air embolism and anemia can all occur."
+},
+{
+"start": 1298.24,
+"end": 1303.12,
+"text": "There is a risk of reactions to the filter membrane and anaphylaxis can occur."
+},
+{
+"start": 1304.48,
+"end": 1307.76,
+"text": "Can you tell me more about the role of renal replacement therapies in sepsis?"
+},
+{
+"start": 1310.0,
+"end": 1315.2,
+"text": "I understand that there is a potential role for renal replacement therapies in sepsis."
+},
+{
+"start": 1315.92,
+"end": 1323.36,
+"text": "This is because most of the inflammatory mediators thought to be pathogenic in sepsis are medium-sized"
+},
+{
+"start": 1323.36,
+"end": 1330.56,
+"text": "water soluble compounds that can be removed by hemodire filtration. It has been shown that"
+},
+{
+"start": 1330.56,
+"end": 1338.4,
+"text": "standard rates of hemofiltration of around 20 mL per kilo per hour are not sufficient to reduce"
+},
+{
+"start": 1338.4,
+"end": 1345.76,
+"text": "the concentration of inflammatory mediators in sepsis. However, high volume hemofiltration"
+},
+{
+"start": 1345.76,
+"end": 1352.48,
+"text": "may result in significant reduction in the plasma concentrations of these mediators and there have"
+},
+{
+"start": 1352.48,
+"end": 1360.08,
+"text": "been animal studies demonstrating improvements in outcomes."
+}
+]

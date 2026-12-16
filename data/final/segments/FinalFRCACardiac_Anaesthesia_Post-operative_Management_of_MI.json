@@ -1,0 +1,447 @@
+[
+{
+"start": 0.0,
+"end": 6.44,
+"text": "Post-operative management of MI. A 46-year-old man who has no past medical history is having"
+},
+{
+"start": 6.44,
+"end": 11.24,
+"text": "a routine knee arthroscopy. He is fit and active and injured his knee while running a"
+},
+{
+"start": 11.24,
+"end": 18.32,
+"text": "half marathon. During the procedure, you notice a change in his ECG and he now has T-Wave"
+},
+{
+"start": 18.32,
+"end": 25.4,
+"text": "and version on the monitor. He has not had a 12-lead ECG prior to surgery."
+},
+{
+"start": 25.4,
+"end": 27.996,
+"text": "What do you do?"
+},
+{
+"start": 27.996,
+"end": 31.24,
+"text": "Start with the ABC approach."
+},
+{
+"start": 31.24,
+"end": 37.52,
+"text": "My first move would be to assess his airway and breathing. I would increase his FIO2. If"
+},
+{
+"start": 37.52,
+"end": 43.52,
+"text": "he is breathing spontaneously through an LMA, I would ensure his airway was still patent"
+},
+{
+"start": 43.52,
+"end": 49.4,
+"text": "and I would check his oxygen saturation and expired carbon dioxide levels. If there"
+},
+{
+"start": 49.4,
+"end": 55.28,
+"text": "were any suggestion that his ventilation was inadequate, I would elect to ventilate him."
+},
+{
+"start": 55.28,
+"end": 59.84,
+"text": "I would then check his pulse rate and blood pressure. I would aim to keep his pulse rate"
+},
+{
+"start": 59.84,
+"end": 66.24,
+"text": "to less than 100 and keep his blood pressure normotensive for him. I would ensure adequate"
+},
+{
+"start": 66.24,
+"end": 71.24,
+"text": "analgesia and inform the surgeons that there is a problem with a patient and that they"
+},
+{
+"start": 71.24,
+"end": 75.48,
+"text": "should aim to finish the surgery as soon as he is practical."
+},
+{
+"start": 75.48,
+"end": 81.08,
+"text": "What factors are associated with postoperative myocardial ischemia?"
+},
+{
+"start": 81.08,
+"end": 86.32,
+"text": "There are three factors that are associated with myocardial ischemia in the postoperative"
+},
+{
+"start": 86.32,
+"end": 95.52,
+"text": "period and these are pain, hypothermia and anemia. All of these will increase the heart rate,"
+},
+{
+"start": 95.52,
+"end": 102.48,
+"text": "activate sympathetic tone and increase myocardial oxygen consumption in the presence of decreased"
+},
+{
+"start": 102.48,
+"end": 104.48,
+"text": "oxygen delivery."
+},
+{
+"start": 104.48,
+"end": 107.88,
+"text": "What would you ask for when the patient is in recovery?"
+},
+{
+"start": 107.88,
+"end": 114.52,
+"text": "Start with the usual handover and then move on to the specifics for this patient."
+},
+{
+"start": 114.52,
+"end": 120.68,
+"text": "I would ask for full monitoring of this patient in recovery, comprising ECG, blood pressure"
+},
+{
+"start": 120.68,
+"end": 126.88,
+"text": "and oxygen saturation. I would inform the recovery staff of the events occurring in theatre"
+},
+{
+"start": 126.88,
+"end": 132.6,
+"text": "and ask for a 12 lead ECG to be obtained. I would continue to ensure that he was not"
+},
+{
+"start": 132.6,
+"end": 138.08,
+"text": "tacky cardic by ensuring good analgesia and I would keep his blood pressure within normal"
+},
+{
+"start": 138.08,
+"end": 144.84,
+"text": "limits for him. When the patient is able to cooperate, I would ask the patient specifically"
+},
+{
+"start": 144.84,
+"end": 150.94,
+"text": "about the presence of chest pain or dyspnea. I would also check a tropone in level and"
+},
+{
+"start": 150.94,
+"end": 153.04,
+"text": "a full blood count."
+},
+{
+"start": 153.04,
+"end": 158.16,
+"text": "How do you diagnose postoperative myocardial infarction?"
+},
+{
+"start": 158.16,
+"end": 164.68,
+"text": "Postoperative myocardial infarction is diagnosed by a rise in troponing levels plus one or more"
+},
+{
+"start": 164.68,
+"end": 170.88,
+"text": "other signs such as new ischemic symptoms such as chest pain or shortness of breath, new"
+},
+{
+"start": 170.88,
+"end": 177.8,
+"text": "pathological cue waves on the ECG, new wall motion abnormality seen on echo or myocardial"
+},
+{
+"start": 177.8,
+"end": 181.96,
+"text": "perfusion imaging or need for coronary intervention."
+},
+{
+"start": 181.96,
+"end": 186.6,
+"text": "The 12 lead ECG obtained in recovery shows deep tea wave and version across the anterior"
+},
+{
+"start": 186.6,
+"end": 189.88,
+"text": "chest leads. What would you do next?"
+},
+{
+"start": 189.88,
+"end": 195.32,
+"text": "Think about where he should be managed, who by and how."
+},
+{
+"start": 195.32,
+"end": 201.72,
+"text": "This is an abnormal ECG consistent with acute myocardial ischemia, so this patient will"
+},
+{
+"start": 201.72,
+"end": 208.16,
+"text": "need further assessment and treatment. I would contact the cardiologist on call and arrange"
+},
+{
+"start": 208.16,
+"end": 214.0,
+"text": "for this patient to be admitted to a medical area where ECG monitoring could be continued."
+},
+{
+"start": 214.0,
+"end": 219.16,
+"text": "He will need serial ECGs and serial troponins."
+},
+{
+"start": 219.16,
+"end": 226.2,
+"text": "Generally, the medical management of a non-ST elevation MI involves medical stabilization and"
+},
+{
+"start": 226.2,
+"end": 234.44,
+"text": "risk stratification, whereas ST elevation MI requires repofusion therapy with antifibrinalytics"
+},
+{
+"start": 234.44,
+"end": 241.12,
+"text": "or percutaneous coronary intervention. Treatment options in the early postoperative period may"
+},
+{
+"start": 241.12,
+"end": 244.88,
+"text": "be limited by the risk of surgical site bleeding."
+},
+{
+"start": 244.88,
+"end": 250.08,
+"text": "Can you tell me about the revised Goldman cardiac risk index?"
+},
+{
+"start": 250.08,
+"end": 256.84,
+"text": "The revised Goldman cardiac risk index is a combination of six independent predictors"
+},
+{
+"start": 256.84,
+"end": 262.56,
+"text": "that are used to stratify a patient's risk of major cardiovascular complications following"
+},
+{
+"start": 262.56,
+"end": 269.92,
+"text": "non-cardiac surgery. The independent predictors are high risk surgery, a history of a schema"
+},
+{
+"start": 269.92,
+"end": 277.08,
+"text": "heart disease, a history of heart failure, a history of cerebral vascular disease, diabetics"
+},
+{
+"start": 277.08,
+"end": 282.92,
+"text": "requiring insulin and a raised pre-operative serum creatinine."
+},
+{
+"start": 282.92,
+"end": 289.8,
+"text": "With no risk factors, the risk of cardiovascular complications is less than 1%. With one risk"
+},
+{
+"start": 289.8,
+"end": 297.36,
+"text": "factor, the risk is about 1%, with two risk factors, it jumps to 7%, and with three or"
+},
+{
+"start": 297.36,
+"end": 302.72,
+"text": "more, the risk is 11%. What factors would suggest this man may need urgent"
+},
+{
+"start": 302.72,
+"end": 304.04,
+"text": "PCI?"
+},
+{
+"start": 304.04,
+"end": 308.2,
+"text": "This is asking about patient factors that would urge you to call for urgent help from the"
+},
+{
+"start": 308.2,
+"end": 311.64,
+"text": "cardiologist."
+},
+{
+"start": 311.64,
+"end": 318.64,
+"text": "If he were hemodynamically unstable or showed signs of cardiogenic shock, then urgent percutaneous"
+},
+{
+"start": 318.64,
+"end": 324.72,
+"text": "coronary intervention would be warranted. In the absence of these signs, ongoing ischemia"
+},
+{
+"start": 324.72,
+"end": 331.0,
+"text": "on the ECG, despite medical management, would also prompt more urgent intervention."
+},
+{
+"start": 331.0,
+"end": 335.84,
+"text": "Are there any drugs that you could give him recovery that may improve outcome?"
+},
+{
+"start": 335.84,
+"end": 341.52,
+"text": "Asprin has been shown to reduce cardiac events in patients with acute coronary syndromes."
+},
+{
+"start": 341.52,
+"end": 347.04,
+"text": "It also has an anti-inflammatory action, which in addition to its anti-platelet effect,"
+},
+{
+"start": 347.04,
+"end": 352.88,
+"text": "may be beneficial in patients with unstable plaques in the coronary arteries. Beta blockers"
+},
+{
+"start": 352.88,
+"end": 359.0,
+"text": "can also be given. The effect of beta blockers is to reduce the heart rate, blood pressure,"
+},
+{
+"start": 359.0,
+"end": 365.64,
+"text": "and myocardial contractility. This may help to improve myocardial oxygen balance, and"
+},
+{
+"start": 365.64,
+"end": 372.88,
+"text": "may reduce the likelihood of plaque disruption. Beta blockers also have anti-aridmic properties."
+},
+{
+"start": 372.88,
+"end": 380.52,
+"text": "A GTN infusion can be started, titrated to the patient's blood pressure. Vaiso dilatation"
+},
+{
+"start": 380.52,
+"end": 385.2,
+"text": "will improve the blood flow to the ischemic part of the macardium, and may limit the"
+},
+{
+"start": 385.2,
+"end": 391.68,
+"text": "damage that occurs. There has been no proven survival benefit for using nitroglycerin,"
+},
+{
+"start": 391.68,
+"end": 397.28,
+"text": "but it may be helpful for symptomatic relief if the patient has chest pain, and may resolve"
+},
+{
+"start": 397.28,
+"end": 402.84,
+"text": "ongoing ST changes on the ECG. Anti-calculation with unfractionated"
+},
+{
+"start": 402.84,
+"end": 408.88,
+"text": "heparin is indicated as the risk of plaque rupture is high, and the bleeding risks are acceptable"
+},
+{
+"start": 408.88,
+"end": 415.08,
+"text": "at the surgical site. In patients following neurosurgery, for example, heparin would"
+},
+{
+"start": 415.08,
+"end": 420.92,
+"text": "be absolutely contraindicated, whereas following our throscopy, the risks and consequences"
+},
+{
+"start": 420.92,
+"end": 427.36,
+"text": "of bleeding are significantly less. During an acute MI, there is plaque instability, which"
+},
+{
+"start": 427.36,
+"end": 434.2,
+"text": "leads to tissue factor expression and subsequent thrombin generation. Unfractionated heparin binds"
+},
+{
+"start": 434.2,
+"end": 440.0,
+"text": "to anti-thrombin 3 and thus acts as an indirect thrombin inhibitor."
+},
+{
+"start": 440.0,
+"end": 444.52,
+"text": "How common is postoperative macardium fraction?"
+},
+{
+"start": 444.52,
+"end": 450.4,
+"text": "In low-risk patients, without a history of coronary artery disease, the incidence of perioperative"
+},
+{
+"start": 450.4,
+"end": 458.36,
+"text": "macardial infarction is about 1%. In high-risk patients with a history of coronary artery disease,"
+},
+{
+"start": 458.36,
+"end": 465.04,
+"text": "the risk is reported to be as high as 35%. As the population ages, and more complex"
+},
+{
+"start": 465.04,
+"end": 471.72,
+"text": "surgery is performed on increasingly high-risk patients, the incidence is likely to increase."
+},
+{
+"start": 471.72,
+"end": 476.84,
+"text": "When is the risk of postoperative MI the greatest?"
+},
+{
+"start": 476.84,
+"end": 483.36,
+"text": "The incidence of postoperative MI is highest in the first 72 hours postoperatively, when"
+},
+{
+"start": 483.36,
+"end": 488.44,
+"text": "the patient is mobilizing fluid given during the operation and when the thrombotic risk"
+},
+{
+"start": 488.44,
+"end": 494.72,
+"text": "is highest. Many postoperative MIs occur at the end of surgery during emergence from"
+},
+{
+"start": 494.72,
+"end": 501.52,
+"text": "anesthesia. It is usually seen as ST segment depression on the ECG and is often accompanied"
+},
+{
+"start": 501.52,
+"end": 507.28,
+"text": "by an increase in cardiac troponin levels. The majority of postoperative MIs are not"
+},
+{
+"start": 507.28,
+"end": 508.76,
+"text": "accompanied by chest pain."
+}
+]

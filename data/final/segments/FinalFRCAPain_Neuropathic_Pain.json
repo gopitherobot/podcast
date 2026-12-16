@@ -1,0 +1,1122 @@
+[
+{
+"start": 0.0,
+"end": 4.16,
+"text": "Neuropathic pain, complex regional pain syndrome,"
+},
+{
+"start": 4.16,
+"end": 8.0,
+"text": "tri-debonyl neuralgia and post-hepestic neuralgia."
+},
+{
+"start": 8.0,
+"end": 11.84,
+"text": "These topics are well suited to the clinical science vivas,"
+},
+{
+"start": 11.84,
+"end": 16.24,
+"text": "but equally they make them up as part of the clinical vivas."
+},
+{
+"start": 16.24,
+"end": 20.0,
+"text": "What is the definition of pain?"
+},
+{
+"start": 20.0,
+"end": 26.32,
+"text": "The definition of pain is an unpleasant sensory and emotional experience"
+},
+{
+"start": 26.4,
+"end": 30.48,
+"text": "associated with actual or potential tissue damage"
+},
+{
+"start": 30.48,
+"end": 34.32,
+"text": "and expressed in terms of such damage."
+},
+{
+"start": 34.32,
+"end": 37.92,
+"text": "What is Neuropathic pain?"
+},
+{
+"start": 37.92,
+"end": 45.2,
+"text": "Neuropathic pain is pain that is initiated or caused by a primary lesion or dysfunction"
+},
+{
+"start": 45.2,
+"end": 49.28,
+"text": "in the peripheral or central nervous system."
+},
+{
+"start": 49.28,
+"end": 54.32,
+"text": "Neuropathic pain can also be called neurogenic pain."
+},
+{
+"start": 54.32,
+"end": 56.56,
+"text": "They mean the same thing."
+},
+{
+"start": 56.56,
+"end": 63.92,
+"text": "Neuropathic pain can be in a region of motor, sensory or autonomic nerve dysfunction."
+},
+{
+"start": 63.92,
+"end": 70.08,
+"text": "It is often described by patients as a burning, tingling or numb sensation"
+},
+{
+"start": 70.08,
+"end": 72.96,
+"text": "or as a sharp or shooting pain."
+},
+{
+"start": 72.96,
+"end": 76.8,
+"text": "Another common way that patients describe neuropathic pain"
+},
+{
+"start": 76.8,
+"end": 81.6,
+"text": "is like an electric shock or like a stabbing pain."
+},
+{
+"start": 81.68,
+"end": 86.88,
+"text": "Can you give me any examples of neuropathic pain conditions?"
+},
+{
+"start": 86.88,
+"end": 90.8,
+"text": "There are seven types of neuropathic pain conditions"
+},
+{
+"start": 90.8,
+"end": 93.52,
+"text": "commonly seen in the pain clinic."
+},
+{
+"start": 93.52,
+"end": 97.52,
+"text": "The first example is trigeminal neuralgia."
+},
+{
+"start": 97.52,
+"end": 100.64,
+"text": "Secondly, post-herpetic neuralgia."
+},
+{
+"start": 100.64,
+"end": 104.56,
+"text": "The third is complex regional pain syndrome."
+},
+{
+"start": 104.56,
+"end": 107.04,
+"text": "Fourthly, phantom limb pain."
+},
+{
+"start": 107.04,
+"end": 110.32,
+"text": "Fifthly, diabetic neuropathy."
+},
+{
+"start": 110.32,
+"end": 113.6,
+"text": "Sixthly, central pain syndromes."
+},
+{
+"start": 113.6,
+"end": 119.2,
+"text": "And lastly, but most commonly, lumbarodicular pain."
+},
+{
+"start": 119.2,
+"end": 124.24,
+"text": "Can you describe the clinical features of neuropathic pain?"
+},
+{
+"start": 124.24,
+"end": 128.48,
+"text": "Neuropathic pain can be associated with spontaneous pain"
+},
+{
+"start": 128.48,
+"end": 130.96,
+"text": "in the absence of any stimulus."
+},
+{
+"start": 130.96,
+"end": 135.36,
+"text": "This spontaneous pain may be continuous or paroxysmal."
+},
+{
+"start": 135.36,
+"end": 139.92,
+"text": "Neuropathic pain is also characterized by evoked pains"
+},
+{
+"start": 140.0,
+"end": 145.12,
+"text": "such as aledinia, which is pain following an innocuous stimulus."
+},
+{
+"start": 145.12,
+"end": 148.64,
+"text": "Another evoked pain is hyperalgesia,"
+},
+{
+"start": 148.64,
+"end": 151.52,
+"text": "which is a pain of abnormal severity,"
+},
+{
+"start": 151.52,
+"end": 154.4,
+"text": "following a painful stimulus."
+},
+{
+"start": 154.4,
+"end": 158.48,
+"text": "What are the treatments for neuropathic pain?"
+},
+{
+"start": 158.48,
+"end": 162.16,
+"text": "The treatment of neuropathic pain is difficult."
+},
+{
+"start": 162.16,
+"end": 165.04,
+"text": "No one treatment works for everyone,"
+},
+{
+"start": 165.04,
+"end": 167.44,
+"text": "and nothing works well."
+},
+{
+"start": 167.44,
+"end": 170.96,
+"text": "It is worth remembering that polypharmacy"
+},
+{
+"start": 170.96,
+"end": 174.56,
+"text": "or the use of multiple therapies is rational"
+},
+{
+"start": 174.56,
+"end": 177.68,
+"text": "in the treatment of neuropathic pain."
+},
+{
+"start": 177.68,
+"end": 183.6,
+"text": "The treatment of neuropathic pain can be divided into five categories."
+},
+{
+"start": 183.6,
+"end": 186.24,
+"text": "Firstly, drug treatment."
+},
+{
+"start": 186.24,
+"end": 189.6,
+"text": "Secondly, injection treatments."
+},
+{
+"start": 189.6,
+"end": 193.2,
+"text": "Thirdly, neuromodulation therapies."
+},
+{
+"start": 193.2,
+"end": 196.0,
+"text": "Fourthly, physical therapies."
+},
+{
+"start": 196.08,
+"end": 199.6,
+"text": "Fifthly, cognitive behavioral therapy."
+},
+{
+"start": 199.6,
+"end": 203.04,
+"text": "But not necessarily in that order."
+},
+{
+"start": 203.04,
+"end": 207.2,
+"text": "What drugs do you know can be used in the treatment of neuropathic pain?"
+},
+{
+"start": 207.2,
+"end": 212.72,
+"text": "Remember to classify the type of drug before launching into individual drug names,"
+},
+{
+"start": 212.72,
+"end": 218.56,
+"text": "as there are many drugs used in the treatment of neuropathic pain."
+},
+{
+"start": 218.56,
+"end": 221.84,
+"text": "Simple analgesics such as paracetamol,"
+},
+{
+"start": 221.92,
+"end": 226.0,
+"text": "non-steeroidal anti-inflammatory drugs and weak opioids,"
+},
+{
+"start": 226.0,
+"end": 230.0,
+"text": "such as codine, should always be tried first,"
+},
+{
+"start": 230.0,
+"end": 234.8,
+"text": "and this is usually done by the patient themselves or the general practitioner."
+},
+{
+"start": 235.76,
+"end": 239.36,
+"text": "The next class of drugs commonly used in pain clinics"
+},
+{
+"start": 239.36,
+"end": 244.32,
+"text": "to treat neuropathic pain, other tricyclic antidepressants,"
+},
+{
+"start": 244.32,
+"end": 247.44,
+"text": "such as ametriptoline and nortriptoline."
+},
+{
+"start": 248.4,
+"end": 254.24,
+"text": "Tri-cyclic antidepressants act by blocking the reuptake of monoeumines,"
+},
+{
+"start": 254.24,
+"end": 259.84,
+"text": "and it is both the norantroinergic and serotonergic effects that are needed"
+},
+{
+"start": 259.84,
+"end": 261.92,
+"text": "in the treatment of neuropathic pain."
+},
+{
+"start": 262.72,
+"end": 268.64,
+"text": "It is worth explaining to the patient when prescribing tricyclic antidepressants,"
+},
+{
+"start": 268.64,
+"end": 274.0,
+"text": "that their analgesic effect is separate from their antidepressant effect."
+},
+{
+"start": 274.48,
+"end": 279.68,
+"text": "The membrane stabilizing drugs, such as the anti-convulsants,"
+},
+{
+"start": 279.68,
+"end": 282.08,
+"text": "carburetum, carburetum, carburetum, carburetum,"
+},
+{
+"start": 282.08,
+"end": 287.76,
+"text": "and pre-gablin, and local anaesthetics, such as lydocane,"
+},
+{
+"start": 287.76,
+"end": 290.8,
+"text": "are also used to treat neuropathic pain."
+},
+{
+"start": 290.8,
+"end": 296.24,
+"text": "It is thought that the mechanism of action of gaburetum and pre-gablin"
+},
+{
+"start": 296.24,
+"end": 300.48,
+"text": "is that they bind to the alpha-2 delta subunit"
+},
+{
+"start": 300.56,
+"end": 306.24,
+"text": "of the voltage-dependent calcium channel and have calcium channel blocking activity."
+},
+{
+"start": 307.44,
+"end": 313.12,
+"text": "Topical treatments used in neuropathic pain include capsacin cream,"
+},
+{
+"start": 313.12,
+"end": 317.36,
+"text": "which is thought to deplete peptide neurotransmitters in nerve endings."
+},
+{
+"start": 318.16,
+"end": 323.12,
+"text": "Lydocane patches are also used for discrete painful areas,"
+},
+{
+"start": 323.12,
+"end": 328.8,
+"text": "and non-steroidal anti-inflammatory gels are sometimes helpful with neuropathic pain."
+},
+{
+"start": 329.76,
+"end": 334.08,
+"text": "N-methyl-D-aspartate receptor antagonists,"
+},
+{
+"start": 334.08,
+"end": 341.04,
+"text": "such as ketamine and a manterdeen, are sometimes used by infusion to treat neuropathic pain."
+},
+{
+"start": 341.84,
+"end": 345.36,
+"text": "Unfortunately, their effect is short-lived,"
+},
+{
+"start": 345.36,
+"end": 347.52,
+"text": "and treatments need to be repeated."
+},
+{
+"start": 348.24,
+"end": 352.88,
+"text": "They also need to be given as an infusion in hospital with monitoring."
+},
+{
+"start": 353.68,
+"end": 360.96,
+"text": "Dextromythorthan is an orally administered NMDA antagonist, but is not commonly used."
+},
+{
+"start": 361.52,
+"end": 365.68,
+"text": "Ketamine can also be used sublingually or intranasally."
+},
+{
+"start": 367.2,
+"end": 371.52,
+"text": "Opioids can be helpful in the management of neuropathic pain,"
+},
+{
+"start": 371.52,
+"end": 374.24,
+"text": "but their use must not be undertaken lightly."
+},
+{
+"start": 375.04,
+"end": 381.52,
+"text": "Patients should undergo an opioid trial and sustain release rather than immediate release"
+},
+{
+"start": 381.52,
+"end": 387.76,
+"text": "is preferable. There should be an agreed plan between the patient's GP and the pain clinic"
+},
+{
+"start": 387.76,
+"end": 392.8,
+"text": "as to prescribing responsibility and the patient should be followed up regularly."
+},
+{
+"start": 393.6,
+"end": 398.0,
+"text": "The long-term side effects of opioids are not fully understood,"
+},
+{
+"start": 398.0,
+"end": 401.52,
+"text": "but it is thought that there may be an effect on the immune system,"
+},
+{
+"start": 401.52,
+"end": 404.56,
+"text": "and we know that tolerance and dependence develop."
+},
+{
+"start": 405.68,
+"end": 408.48,
+"text": "What injection treatments are used in neuropathic pain?"
+},
+{
+"start": 408.56,
+"end": 417.04,
+"text": "Local infiltration with steroid and local anaesthetic can be performed either into joints or soft tissue."
+},
+{
+"start": 418.08,
+"end": 423.36,
+"text": "Fasit joint injection with steroid and local anaesthetic and direct serage guidance"
+},
+{
+"start": 423.36,
+"end": 426.16,
+"text": "is a common pain clinic procedure for back pain."
+},
+{
+"start": 426.96,
+"end": 433.04,
+"text": "Lumber epidural or cordal with steroid and local anaesthetic is also commonly performed"
+},
+{
+"start": 433.04,
+"end": 435.44,
+"text": "in the pain clinic for a ridiculous leg pain."
+},
+{
+"start": 436.8,
+"end": 443.36,
+"text": "Nerve root injection can be performed at any level of the spine for nerve root pain in a single"
+},
+{
+"start": 443.36,
+"end": 449.84,
+"text": "dermatome. This pain can occur due to nerve root compressions or after surgery."
+},
+{
+"start": 450.64,
+"end": 455.36,
+"text": "Nerve root blocks can be both diagnostic and therapeutic."
+},
+{
+"start": 456.16,
+"end": 462.88,
+"text": "Soft tissue injections are performed for painful scar tissue and into painful muscular trigger points."
+},
+{
+"start": 463.76,
+"end": 470.72,
+"text": "Sympathetic blocks, such as stellate ganglion block, are used to moderate pain in the face and"
+},
+{
+"start": 470.72,
+"end": 477.84,
+"text": "upper limb. Lumber sympathetic block is used for sympathetically mediated pain in the lower limbs,"
+},
+{
+"start": 477.84,
+"end": 482.64,
+"text": "and is most useful for a schemic leg pain, especially rest pain."
+},
+{
+"start": 483.68,
+"end": 490.48,
+"text": "Celiacplexus block is most often indicated for the relief of pain from pancreatic carcinoma,"
+},
+{
+"start": 490.48,
+"end": 495.6,
+"text": "but it can be used in managing pain from malignant disease of other viscera,"
+},
+{
+"start": 495.6,
+"end": 500.08,
+"text": "such as liver, stomach, spleen, kidney and colon."
+},
+{
+"start": 501.28,
+"end": 504.24,
+"text": "What neuro-modulation treatments do you know for chronic pain?"
+},
+{
+"start": 506.48,
+"end": 513.2,
+"text": "Transcutaneous electrical nerve stimulation or tens is thought to work on the basis of the"
+},
+{
+"start": 513.2,
+"end": 521.6,
+"text": "gate theory of pain. Tens aims to stimulate the large myelinated A-beta sensory fibers"
+},
+{
+"start": 521.6,
+"end": 530.32,
+"text": "to block input from unmyelinated C-fibers. Pre-synaptic inhibition of C-fibers occurs with release"
+},
+{
+"start": 530.32,
+"end": 538.4,
+"text": "of inhibitory neurotransmitters such as GABA and glycine. Stimulation of the A-beta fibers"
+},
+{
+"start": 538.4,
+"end": 545.28,
+"text": "may also activate descending inhibitory pathways within the central nervous system to effect pain"
+},
+{
+"start": 545.28,
+"end": 554.32,
+"text": "relief. Other neuro-modulatory devices are spinal cord stimulators, which also work via stimulation"
+},
+{
+"start": 554.32,
+"end": 561.76,
+"text": "of A-beta fibers, but this time the large concentration of A-beta fibers in the dorsal columns are"
+},
+{
+"start": 561.76,
+"end": 568.32,
+"text": "targeted, which is thought to cause inhibition of C-fibers and produce pain relief."
+},
+{
+"start": 569.6,
+"end": 575.6,
+"text": "More recently, deep brain stimulators have been used for chronic pain conditions,"
+},
+{
+"start": 575.6,
+"end": 582.24,
+"text": "and this involves neurosurgical implantation of electrodes via stereotactic positioning"
+},
+{
+"start": 582.24,
+"end": 588.08,
+"text": "into areas of the thalamus. How is physical therapy important in chronic pain conditions?"
+},
+{
+"start": 588.24,
+"end": 597.2,
+"text": "The traditional role of physiotherapy is important in chronic pain conditions in restoring the"
+},
+{
+"start": 597.2,
+"end": 604.16,
+"text": "function and mobility of damaged muscle and joints, and can be helpful in restoring mobility"
+},
+{
+"start": 604.16,
+"end": 611.68,
+"text": "and relieving pain in stiff joints, back pain, and limbs affected with complex regional pain syndrome."
+},
+{
+"start": 612.4,
+"end": 618.4,
+"text": "The physiotherapist is an important part of the multidisciplinary pain clinic staff,"
+},
+{
+"start": 618.4,
+"end": 625.12,
+"text": "whose role is often to educate the patient in the active participation in managing their own pain."
+},
+{
+"start": 626.24,
+"end": 628.64,
+"text": "How can the psychologist help in pain management?"
+},
+{
+"start": 630.96,
+"end": 636.96,
+"text": "Remembering that the definition of pain is a sensory and emotional response,"
+},
+{
+"start": 636.96,
+"end": 643.68,
+"text": "it is not uncommon for people with chronic pain to suffer so much that they are unable to function"
+},
+{
+"start": 643.68,
+"end": 650.72,
+"text": "with breakdown of relationships and loss of their job. The psychological effects of chronic pain"
+},
+{
+"start": 650.72,
+"end": 658.08,
+"text": "are negative thinking, stress, disability, loss of control, and impaired mental and physical"
+},
+{
+"start": 658.08,
+"end": 665.28,
+"text": "performance. Psychologists are involved in pain management programs which are effective in improving"
+},
+{
+"start": 665.28,
+"end": 672.56,
+"text": "quality of life. The aim in the pain management program is to bring about an understanding of pain"
+},
+{
+"start": 672.56,
+"end": 680.8,
+"text": "and alteration of beliefs about pain using cognitive behavioral therapy. The patient learns coping"
+},
+{
+"start": 680.8,
+"end": 686.56,
+"text": "skills and the aim is to reduce stress and disability caused by chronic pain."
+},
+{
+"start": 687.92,
+"end": 691.6,
+"text": "What is complex regional pain syndrome or CRPS?"
+},
+{
+"start": 692.32,
+"end": 699.2,
+"text": "Don't be caught out if the examiners ask you what CRPS is and say chronic regional pain syndrome"
+},
+{
+"start": 699.2,
+"end": 707.84,
+"text": "instead of complex regional pain syndrome. Complex regional pain syndrome is a chronic pain"
+},
+{
+"start": 707.84,
+"end": 714.88,
+"text": "condition where the key symptom is continuous intense pain which is out of proportion to the"
+},
+{
+"start": 714.88,
+"end": 723.12,
+"text": "severity of the injury. There are two types of CRPS. Type 1 was formerly known as reflex"
+},
+{
+"start": 723.12,
+"end": 730.48,
+"text": "sympathetic distrophy and occurs after a minor fracture or injury to a limb without direct injury"
+},
+{
+"start": 730.48,
+"end": 739.28,
+"text": "to a nerve. CRPS type 2 was formerly known as Causalgia and to develop softer injury to a major"
+},
+{
+"start": 739.44,
+"end": 744.16,
+"text": "peripheral nerve. What are the clinical characteristics of CRPS?"
+},
+{
+"start": 746.48,
+"end": 754.48,
+"text": "There are four categories of signs and symptoms associated with CRPS. The first category is"
+},
+{
+"start": 754.48,
+"end": 761.28,
+"text": "abnormal sensory changes such as continuous burning pain of the affected extremity and"
+},
+{
+"start": 761.28,
+"end": 769.84,
+"text": "stimulus evoked pains such as mechanical and thermal allodinia. The second category of CRPS"
+},
+{
+"start": 769.84,
+"end": 776.48,
+"text": "characteristics is autonomic abnormalities such as changes in skin temperature,"
+},
+{
+"start": 776.48,
+"end": 785.2,
+"text": "hyper or hypohydrosis and swelling of the distal extremity. The third category is trophic"
+},
+{
+"start": 785.2,
+"end": 794.56,
+"text": "changes associated with CRPS such as abnormal nail and hair growth, fibrosis, osteoporosis"
+},
+{
+"start": 794.56,
+"end": 801.76,
+"text": "and thin glossy skin. The fourth category of characteristics associated with CRPS"
+},
+{
+"start": 801.76,
+"end": 810.4,
+"text": "is motor abnormalities such as weakness, dystonia, tremor and neglect like symptoms or symptoms of"
+},
+{
+"start": 810.4,
+"end": 816.96,
+"text": "disturbed body perception of the affected extremity. In addition to these four categories,"
+},
+{
+"start": 816.96,
+"end": 822.8,
+"text": "there may be a component of sympathetically maintained pain but this is not diagnostic."
+},
+{
+"start": 824.24,
+"end": 828.462,
+"text": "What treatments do you know for CRPS?"
+},
+{
+"start": 828.462,
+"end": 832.08,
+"text": "Treatments for CRPS can be pharmacological,"
+},
+{
+"start": 832.8,
+"end": 841.2,
+"text": "interventional, physical therapy or neuro stimulatory. A multidisciplinary approach is important"
+},
+{
+"start": 841.2,
+"end": 848.72,
+"text": "and treatments start immediately after diagnosis. The pharmacological treatment of CRPS"
+},
+{
+"start": 848.72,
+"end": 857.2,
+"text": "includes the tricyclic antidepressants, the anticonvulsants such as gabapentin and pre-gabolin"
+},
+{
+"start": 857.2,
+"end": 862.96,
+"text": "and drugs used to treat sympathetically maintained pain such as guanathiadine."
+},
+{
+"start": 864.32,
+"end": 869.76,
+"text": "Topical capsacin has also been used in the pharmacological treatment of CRPS."
+},
+{
+"start": 870.96,
+"end": 878.32,
+"text": "Interventional treatments used for CRPS include the sympathetic blocks such as stellate ganglion"
+},
+{
+"start": 878.32,
+"end": 883.6,
+"text": "block and lumbar sympathetic to me and more recently guanathiadine blocks."
+},
+{
+"start": 884.32,
+"end": 891.04,
+"text": "These blocks may help with the diagnosis of sympathetically mediated pain as well as being a"
+},
+{
+"start": 891.04,
+"end": 898.0,
+"text": "treatment. Physical therapy is particularly important in the first few weeks of the diagnosis"
+},
+{
+"start": 898.0,
+"end": 905.92,
+"text": "and patients must be encouraged to move the affected limb. Neurostimulatory treatments include"
+},
+{
+"start": 906.24,
+"end": 910.96,
+"text": "tens spinal cord stimulation and a deep brain stimulation."
+},
+{
+"start": 912.16,
+"end": 914.72,
+"text": "What are the clinical features of trideminal neuralgia?"
+},
+{
+"start": 916.96,
+"end": 923.68,
+"text": "Trideminal neuralgia, which is also known as tick-dollaroo, is neuropathic pain in the"
+},
+{
+"start": 923.68,
+"end": 931.04,
+"text": "distribution of the trideminal nerve. Episodes of paroxysmal pain can occur in the eyes,"
+},
+{
+"start": 931.12,
+"end": 939.76,
+"text": "lips, nose, scalp, jaw or forehead. The pain can be due to involvement of the gastroenganglion"
+},
+{
+"start": 939.76,
+"end": 946.96,
+"text": "or the peripheral branches of the trideminal nerve. The pain is shooting or sharp in nature"
+},
+{
+"start": 946.96,
+"end": 953.52,
+"text": "and the patient may describe it as electric shock-like pain. Pain is typically provoked by"
+},
+{
+"start": 953.6,
+"end": 961.68,
+"text": "innocuous stimuli such as light touch, eating, washing, talking or even air currents on the face."
+},
+{
+"start": 962.4,
+"end": 969.68,
+"text": "It is commoner in patients with multiple sclerosis and in patients over 50 years of age but can"
+},
+{
+"start": 969.68,
+"end": 977.84,
+"text": "occur in young adults. The pain is usually unilateral but can be bilateral in multiple sclerosis."
+},
+{
+"start": 979.28,
+"end": 981.28,
+"text": "What is the cause of trideminal neuralgia?"
+},
+{
+"start": 983.52,
+"end": 988.8,
+"text": "It is thought that vascular compression of the trideminal nerve near the ponds"
+},
+{
+"start": 988.8,
+"end": 996.0,
+"text": "alters electrical activity in the trideminal neurons. Many patients with trideminal neuralgia"
+},
+{
+"start": 996.0,
+"end": 1001.76,
+"text": "have an aberrant microvascular loop pressing on the nerve which is seen on MRI scan."
+},
+{
+"start": 1002.64,
+"end": 1010.48,
+"text": "Other causes are microvascular aneurysms, tumour, arachnoid cyst in the cerebellar pontine angle"
+},
+{
+"start": 1010.48,
+"end": 1017.6,
+"text": "or by traumatic events such as car accidents. What treatments do you know for trideminal neuralgia?"
+},
+{
+"start": 1019.92,
+"end": 1024.4,
+"text": "There are both drug treatments and surgical treatments for trideminal neuralgia."
+},
+{
+"start": 1025.04,
+"end": 1031.04,
+"text": "The drug treatment of choice for trideminal neuralgia is carbamazepine. If this fails,"
+},
+{
+"start": 1031.04,
+"end": 1037.6,
+"text": "GABA pentin and pre-gablin have had some success and baccalafen has also been used."
+},
+{
+"start": 1038.32,
+"end": 1043.68,
+"text": "The tricyclic antidepressants have not proved as useful in trideminal neuralgia as the"
+},
+{
+"start": 1043.68,
+"end": 1051.52,
+"text": "anticonvulsants. Surgical treatments include microvascular decompression of the aberrant vessel"
+},
+{
+"start": 1051.52,
+"end": 1057.52,
+"text": "and about 75% of patients will have immediate pain relief following the procedure,"
+},
+{
+"start": 1057.52,
+"end": 1064.32,
+"text": "although sometimes the pain does recur. Other surgical treatments include radio frequency"
+},
+{
+"start": 1064.4,
+"end": 1071.12,
+"text": "lesioning of the nerve, glycerol injection and blue inflation into the ferraiman ovale."
+},
+{
+"start": 1072.0,
+"end": 1077.12,
+"text": "All of the ablative treatments have the potential to cause anesthesia dolerossa,"
+},
+{
+"start": 1077.12,
+"end": 1083.44,
+"text": "which is pain in an area of anesthesia. What are the clinical features of post-herpetic neuralgia?"
+},
+{
+"start": 1085.44,
+"end": 1092.0,
+"text": "Post-herpetic neuralgia is the persistence of pain in the affected dermatomes after the"
+},
+{
+"start": 1092.0,
+"end": 1100.16,
+"text": "resolution of an acute terpese-oster infection, also known as shingles. The diagnosis is usually"
+},
+{
+"start": 1100.16,
+"end": 1107.12,
+"text": "given if the pain persists or arises at least three months after the skin lesions have healed."
+},
+{
+"start": 1107.84,
+"end": 1114.56,
+"text": "The communist areas for shingles are the thoracic dermatomes and the ophthalmic division of the"
+},
+{
+"start": 1114.56,
+"end": 1121.92,
+"text": "trideminal nerve. The pain of post-herpetic neuralgia is described by patients as a constant"
+},
+{
+"start": 1122.08,
+"end": 1130.08,
+"text": "burning, tingling or numb sensation. Other symptoms include parathesia and sensory loss"
+},
+{
+"start": 1130.08,
+"end": 1137.28,
+"text": "and lancinating pain which is triggered by light touch or cold air. Often patients cannot even"
+},
+{
+"start": 1137.28,
+"end": 1145.12,
+"text": "bear their clothes touching the affected area. This is typical of neuropathic pain. The affected"
+},
+{
+"start": 1145.12,
+"end": 1151.44,
+"text": "dermatomes in post-herpetic neuralgia often exhibit aledinia and hyperalgesia."
+},
+{
+"start": 1152.08,
+"end": 1158.56,
+"text": "Aledinia is the experience of pain following a normally non-painful or innocuous stimulus."
+},
+{
+"start": 1159.36,
+"end": 1165.12,
+"text": "Hyperalgesia is pain of abnormal severity following a painful stimulus."
+},
+{
+"start": 1166.16,
+"end": 1173.04,
+"text": "Post-herpetic neuralgia occurs in 9-34% of all patients with herpese-oster,"
+},
+{
+"start": 1173.6,
+"end": 1180.48,
+"text": "the incidence being the same in men and women. The onset of post-herpetic neuralgia"
+},
+{
+"start": 1180.48,
+"end": 1187.92,
+"text": "cannot be predicted by the severity of the acute herpese-oster infection, but we do know that post-herpetic"
+},
+{
+"start": 1187.92,
+"end": 1196.64,
+"text": "neuralgia is more likely to occur with advancing age. In the over 70s, about 50% of those suffering"
+},
+{
+"start": 1196.64,
+"end": 1203.52,
+"text": "with post-herpetic neuralgia may have persistent pain even a year after the initials-oster infection."
+},
+{
+"start": 1204.64,
+"end": 1207.44,
+"text": "What is the pathophysiology of post-herpetic neuralgia?"
+},
+{
+"start": 1209.52,
+"end": 1216.16,
+"text": "Following a varicella-zoster or chickenpox infection, the virus settles in the dorsal horns of"
+},
+{
+"start": 1216.16,
+"end": 1223.12,
+"text": "the sensory ganglia and remains dormant. That is, until reactivation of the virus produces"
+},
+{
+"start": 1223.12,
+"end": 1229.52,
+"text": "inflammation in the peripheral nerve and neural destruction. This then causes pain in the"
+},
+{
+"start": 1229.52,
+"end": 1236.56,
+"text": "distribution of the nerve. Reactivation of the virus is thought to be caused by immunosuppression,"
+},
+{
+"start": 1236.56,
+"end": 1243.12,
+"text": "which is more likely with increasing age. Chronic pain is thought to arise due to the loss of no"
+},
+{
+"start": 1243.6,
+"end": 1248.24,
+"text": "receptive afferent neurons and a-beta-fibre demyelination."
+},
+{
+"start": 1249.6,
+"end": 1252.16,
+"text": "What treatments do you know for post-herpetic neuralgia?"
+},
+{
+"start": 1254.4,
+"end": 1260.16,
+"text": "Treatments can be divided into three categories. Firstly, oral drugs,"
+},
+{
+"start": 1260.8,
+"end": 1266.24,
+"text": "secondly, topical treatments, and thirdly interventions or injections."
+},
+{
+"start": 1267.12,
+"end": 1273.92,
+"text": "Oral drugs used in the treatment of post-herpetic neuralgia include amatryptaline and other"
+},
+{
+"start": 1273.92,
+"end": 1282.08,
+"text": "antidepressants, the anticonvulsants, gabapentin and pre-gabbalin, conventional analgesics,"
+},
+{
+"start": 1282.08,
+"end": 1290.96,
+"text": "and opioids. Occasionally, intravenous infusion of NMDA receptor antagonists, such as ketamine"
+},
+{
+"start": 1291.04,
+"end": 1298.96,
+"text": "used. Topical treatments include the use of capsaceine cream, non-steeroidal anti-inflammatory"
+},
+{
+"start": 1298.96,
+"end": 1308.64,
+"text": "creams, and more recently, lidocaine patches. Interventional treatments for post-herpetic neuralgia"
+},
+{
+"start": 1308.64,
+"end": 1316.32,
+"text": "include tens, sympathetic blocks, such as stellate ganglion block, and epidural steroid and"
+},
+{
+"start": 1316.4,
+"end": 1323.76,
+"text": "local anaesthetic at the level of the affected dorsal root ganglion. The epidural steroid is thought"
+},
+{
+"start": 1323.76,
+"end": 1333.04,
+"text": "to interrupt the mechanisms producing chronic pain."
+}
+]

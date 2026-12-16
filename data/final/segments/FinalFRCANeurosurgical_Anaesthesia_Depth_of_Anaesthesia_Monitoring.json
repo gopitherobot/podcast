@@ -1,0 +1,1237 @@
+[
+{
+"start": 0.0,
+"end": 2.0,
+"text": "depth of anesthesia monitoring."
+},
+{
+"start": 2.0,
+"end": 7.44,
+"text": "This is an important topic that you will be expected to know about, especially in"
+},
+{
+"start": 7.44,
+"end": 12.28,
+"text": "view of recent TV documentaries and films on the subject, which have brought it to the"
+},
+{
+"start": 12.28,
+"end": 14.28,
+"text": "attention of the general public."
+},
+{
+"start": 14.28,
+"end": 17.2,
+"text": "What is awareness?"
+},
+{
+"start": 17.2,
+"end": 21.72,
+"text": "There are a few definitions that you should be able to recite and convince the examinists"
+},
+{
+"start": 21.72,
+"end": 25.88,
+"text": "that you have an understanding of this subject."
+},
+{
+"start": 26.28,
+"end": 31.6,
+"text": "Anesthetic awareness is a serious complication and one of the most feared complications of"
+},
+{
+"start": 31.6,
+"end": 34.24,
+"text": "general anesthesia."
+},
+{
+"start": 34.24,
+"end": 41.92,
+"text": "Awareness can be classified into explicit memory, implicit memory and deliberate awareness."
+},
+{
+"start": 41.92,
+"end": 48.64,
+"text": "Explicit memory can be defined as the intentional or conscious recollection of experiences."
+},
+{
+"start": 48.64,
+"end": 54.2,
+"text": "Anesthetic awareness specifically refers to explicit memory of intraoperative events,"
+},
+{
+"start": 54.2,
+"end": 58.12,
+"text": "which involve spontaneous or conscious recall."
+},
+{
+"start": 58.12,
+"end": 64.0,
+"text": "The explicit recall may occur with or without the sensation of pain and recollections may"
+},
+{
+"start": 64.0,
+"end": 71.36,
+"text": "be vivid, such as operating room conversation or vague, such as dreams or unpleasant sensations"
+},
+{
+"start": 71.36,
+"end": 75.28,
+"text": "associated with the operation."
+},
+{
+"start": 75.28,
+"end": 79.08,
+"text": "Implicit memory is perception without conscious recall."
+},
+{
+"start": 79.08,
+"end": 85.08,
+"text": "The patient denies recall but may remember something under hypnosis or with repeated"
+},
+{
+"start": 85.08,
+"end": 87.32,
+"text": "questioning."
+},
+{
+"start": 87.32,
+"end": 93.28,
+"text": "Deliberate awareness occurs when surgery is conducted under local or regional anesthesia."
+},
+{
+"start": 93.28,
+"end": 98.72,
+"text": "It also occurs during some neurosurgical procedures when the patient is woken up to assess where"
+},
+{
+"start": 98.72,
+"end": 103.68,
+"text": "the surgery has affected or will affect important areas."
+},
+{
+"start": 103.68,
+"end": 108.64,
+"text": "This however is less common now since the introduction of devices to monitor evoked"
+},
+{
+"start": 108.64,
+"end": 115.84,
+"text": "potentials intraoperatively."
+},
+{
+"start": 115.84,
+"end": 120.52,
+"text": "The incidence of awareness varies significantly depending on the clinical situation and the"
+},
+{
+"start": 120.52,
+"end": 123.32,
+"text": "type of anesthetic given."
+},
+{
+"start": 123.32,
+"end": 129.04,
+"text": "Overall the incidence of awareness with explicit recall of severe pain is commonly quoted as"
+},
+{
+"start": 129.04,
+"end": 136.0,
+"text": "being approximately 1 in 3,000 cases, that 0.03%."
+},
+{
+"start": 136.0,
+"end": 141.36,
+"text": "The incidence of awareness without recall of pain is much commoner and has been quoted"
+},
+{
+"start": 141.36,
+"end": 145.52,
+"text": "as being from 0.1 to 0.7%."
+},
+{
+"start": 145.52,
+"end": 150.0,
+"text": "That's 1 in 142 to 1 in 1,000 cases."
+},
+{
+"start": 150.0,
+"end": 155.28,
+"text": "However, it is important to note that some of these figures may be exaggerated by memories"
+},
+{
+"start": 155.28,
+"end": 160.16,
+"text": "generated during awakening or in recovery."
+},
+{
+"start": 160.16,
+"end": 165.4,
+"text": "Awareness is almost twice as likely when neuromuscular blockade is used."
+},
+{
+"start": 165.4,
+"end": 170.6,
+"text": "What are the consequences of awareness for the patient?"
+},
+{
+"start": 170.6,
+"end": 177.44,
+"text": "Awareness may have serious psychological repercussions for the patient, including insomnia, depression,"
+},
+{
+"start": 177.44,
+"end": 182.96,
+"text": "post-traumatic stress disorder and a fear of future surgery."
+},
+{
+"start": 182.96,
+"end": 186.92,
+"text": "What are the causes and risk factors for awareness?"
+},
+{
+"start": 186.92,
+"end": 192.52,
+"text": "Try to classify the causes and risk factors into a way that you will easily remember."
+},
+{
+"start": 192.52,
+"end": 194.8,
+"text": "There are many ways to do this."
+},
+{
+"start": 194.8,
+"end": 200.8,
+"text": "One might be patient factors, anesthetic factors and surgical factors."
+},
+{
+"start": 200.8,
+"end": 206.44,
+"text": "Ultimately, awareness results from an inadequate anesthetic dose."
+},
+{
+"start": 206.44,
+"end": 212.08,
+"text": "Light anesthetics, especially where a patient has received a muscle relaxant, are associated"
+},
+{
+"start": 212.08,
+"end": 215.36,
+"text": "with the highest risk of awareness."
+},
+{
+"start": 215.36,
+"end": 219.88,
+"text": "There are four main reasons why an anesthetic may be too light."
+},
+{
+"start": 219.88,
+"end": 224.28,
+"text": "Firstly, selecting an inadequate anesthetic dose."
+},
+{
+"start": 224.28,
+"end": 230.28,
+"text": "This may occur when a volatile agent is accidentally not given or started late."
+},
+{
+"start": 230.28,
+"end": 236.28,
+"text": "There may also be an inadequate dose when an anesthetic agent is withheld from a hypotensive"
+},
+{
+"start": 236.28,
+"end": 241.2,
+"text": "patient in an attempt to maintain the blood pressure."
+},
+{
+"start": 241.2,
+"end": 246.56,
+"text": "It is important to remember when selecting a dose that patients vary significantly and"
+},
+{
+"start": 246.56,
+"end": 250.92,
+"text": "often the chosen dose is based on patient averages."
+},
+{
+"start": 250.92,
+"end": 258.04,
+"text": "Mac is a population average and varies with age, gender and race."
+},
+{
+"start": 258.04,
+"end": 264.36,
+"text": "Secondly, some patients may have an element of resistance to anesthetic agents."
+},
+{
+"start": 264.36,
+"end": 272.24,
+"text": "Examples would include patients with pyrexia, hyperthyroidism, obesity, young age, alcohol"
+},
+{
+"start": 272.24,
+"end": 276.36,
+"text": "excess and those using recreational drugs."
+},
+{
+"start": 276.36,
+"end": 281.32,
+"text": "Thirdly, there may be an equipment malfunction."
+},
+{
+"start": 281.32,
+"end": 287.24,
+"text": "Breathing systems may become disconnected and vaporizers may become empty and go unnoticed."
+},
+{
+"start": 287.24,
+"end": 292.44,
+"text": "For these reasons, a pressure-fail alarm should always be used when ventilating patients"
+},
+{
+"start": 292.52,
+"end": 299.64,
+"text": "and volatile agent monitors with high and low alarm settings are widely available for use."
+},
+{
+"start": 299.64,
+"end": 305.64,
+"text": "If total intravenous anesthesia is being used, the infusion pump may malfunction or the"
+},
+{
+"start": 305.64,
+"end": 308.0,
+"text": "cannula might tissue."
+},
+{
+"start": 308.0,
+"end": 311.24,
+"text": "All of these may lead to a state of awareness."
+},
+{
+"start": 311.24,
+"end": 317.84,
+"text": "Finally, signs of awareness which would normally lead the anesthetist to increase the anesthetic"
+},
+{
+"start": 317.84,
+"end": 322.12,
+"text": "dose may be masked in some disease states."
+},
+{
+"start": 322.12,
+"end": 328.4,
+"text": "For example, patients taking beta blockers are less capable of mounting attackycardia."
+},
+{
+"start": 328.4,
+"end": 333.28,
+"text": "When discussing causes and risk factors for awareness, it is important to mention the"
+},
+{
+"start": 333.28,
+"end": 338.96,
+"text": "type of surgery and the type of anesthetic being given."
+},
+{
+"start": 338.96,
+"end": 342.56,
+"text": "Certain operations carry a much higher risk of awareness."
+},
+{
+"start": 342.56,
+"end": 347.64,
+"text": "These are generally situations where there is a risk of patient instability, so therefore"
+},
+{
+"start": 347.64,
+"end": 351.8,
+"text": "an insufficient dose of anesthetic agent may be given."
+},
+{
+"start": 351.8,
+"end": 358.4,
+"text": "These would include emergency general anesthetics as aeron sections, high risk cardiac surgery"
+},
+{
+"start": 358.4,
+"end": 364.0,
+"text": "and acute trauma with hypoverlemia, where the incidence of awareness is quoted as being"
+},
+{
+"start": 364.0,
+"end": 370.28,
+"text": "up to 1.5% depending on the severity of the trauma."
+},
+{
+"start": 370.28,
+"end": 376.28,
+"text": "Patients with airway issues including unexpected difficult intubation, or those undergoing rigid"
+},
+{
+"start": 376.28,
+"end": 382.56,
+"text": "bronchoscopy are also at higher risk of awareness due to a failure to give any further anesthetic"
+},
+{
+"start": 382.56,
+"end": 388.84,
+"text": "agent during the period where it is difficult to intubate or ventilate the patient."
+},
+{
+"start": 388.84,
+"end": 393.16,
+"text": "What methods are you aware of for monitoring depth of anesthesia?"
+},
+{
+"start": 393.16,
+"end": 398.2,
+"text": "Think of a way to classify these as there are many and you will then be less likely to"
+},
+{
+"start": 398.2,
+"end": 402.36,
+"text": "forget the main important ones."
+},
+{
+"start": 402.36,
+"end": 409.44,
+"text": "These could be classified into simple techniques, those which use a form of EEG monitoring and"
+},
+{
+"start": 409.44,
+"end": 412.0,
+"text": "other techniques."
+},
+{
+"start": 412.0,
+"end": 418.04,
+"text": "Simple techniques would include monitoring for clinical signs such as tachycardia, hypertension,"
+},
+{
+"start": 418.04,
+"end": 421.44,
+"text": "tachyupnea, sweating and lacrimation."
+},
+{
+"start": 421.44,
+"end": 427.28,
+"text": "Entidal agent monitoring is a simple monitor that is routinely used in most anesthetics"
+},
+{
+"start": 427.28,
+"end": 430.08,
+"text": "given in the United Kingdom."
+},
+{
+"start": 430.08,
+"end": 435.36,
+"text": "While this does not actually measure depth of anesthesia, it is a useful adjunct to ensure"
+},
+{
+"start": 435.36,
+"end": 439.64,
+"text": "attainment of the desired concentration of anesthesia."
+},
+{
+"start": 439.64,
+"end": 444.92,
+"text": "It does, however, have its limitations and should therefore only be used as a guide in"
+},
+{
+"start": 444.92,
+"end": 449.08,
+"text": "conjunction with other clinical signs."
+},
+{
+"start": 449.08,
+"end": 455.88,
+"text": "Techniques which use a form of EEG monitoring would include pure EEG analysis, cerebral function"
+},
+{
+"start": 455.88,
+"end": 465.84,
+"text": "monitors, frequency domain analysis, compressed spectral array, bi-spectoral analysis and entropy."
+},
+{
+"start": 465.84,
+"end": 472.24,
+"text": "Other techniques include the isolated forearm technique, lower esophageal contractility,"
+},
+{
+"start": 472.24,
+"end": 479.12,
+"text": "somatosensory evoked potentials and frontalis scalp EMG."
+},
+{
+"start": 479.12,
+"end": 485.0,
+"text": "Pure EEG tracings are obtained using a standard 19 electrode method."
+},
+{
+"start": 485.0,
+"end": 490.2,
+"text": "They are therefore time-consuming, impractical and require an expert to interpret them,"
+},
+{
+"start": 490.2,
+"end": 494.44,
+"text": "which limits their usefulness for monitoring depth of anesthesia."
+},
+{
+"start": 494.44,
+"end": 500.4,
+"text": "They also suffer from the fact that different anesthetic agents generate different EEG patterns"
+},
+{
+"start": 500.4,
+"end": 509.28,
+"text": "and that various events such as hypoxia, hypotension and hypercarbia also affect the EEG pattern."
+},
+{
+"start": 509.28,
+"end": 514.84,
+"text": "Both of these further complicate interpretation making it impractical to use these for routine"
+},
+{
+"start": 514.84,
+"end": 516.88,
+"text": "monitoring."
+},
+{
+"start": 516.88,
+"end": 522.56,
+"text": "Serial function monitors, frequency domain analysis and compressed spectral array are all"
+},
+{
+"start": 522.56,
+"end": 529.84,
+"text": "monitors which process and modify the conventional EEG to simplify the information."
+},
+{
+"start": 529.84,
+"end": 537.04,
+"text": "Furrier analysis is used to process the raw EEG data into its component sign waves."
+},
+{
+"start": 537.04,
+"end": 542.32,
+"text": "This is then further analyzed with respect to the frequency distribution, the power contained"
+},
+{
+"start": 542.32,
+"end": 547.68,
+"text": "within a waveform i.e. its amplitude and the relationships between waves of different"
+},
+{
+"start": 547.68,
+"end": 549.68,
+"text": "frequencies."
+},
+{
+"start": 549.68,
+"end": 555.04,
+"text": "The output is displayed in different ways but overall leads to a trace that is easier"
+},
+{
+"start": 555.04,
+"end": 557.96,
+"text": "to interpret than the raw EEG."
+},
+{
+"start": 557.96,
+"end": 565.16,
+"text": "However, none of these monitors are widely available for depth of anesthesia monitoring."
+},
+{
+"start": 565.16,
+"end": 570.76,
+"text": "How useful is the monitor for lower esophageal contractility?"
+},
+{
+"start": 570.76,
+"end": 576.56,
+"text": "There are two types of smooth muscle contraction that can be detected in the lower esophagus."
+},
+{
+"start": 576.56,
+"end": 582.12,
+"text": "These are spontaneous contractions and provoked contractions."
+},
+{
+"start": 582.12,
+"end": 587.8,
+"text": "Both of these reduce in latency and amplitude during a general anesthetic."
+},
+{
+"start": 587.8,
+"end": 592.68,
+"text": "The provoked contractions result from a sudden distinction of the esophagus which can be"
+},
+{
+"start": 592.68,
+"end": 598.28,
+"text": "achieved by rapidly inflating a balloon catheter placed in the lower esophagus."
+},
+{
+"start": 598.28,
+"end": 604.28,
+"text": "The contraction caused is detected by a more distally placed pressure transducer."
+},
+{
+"start": 604.28,
+"end": 609.6,
+"text": "The evidence for using this as a depth of anesthesia monitor is fairly limited and it"
+},
+{
+"start": 609.6,
+"end": 614.04,
+"text": "is generally thought not to be very reliable."
+},
+{
+"start": 614.04,
+"end": 617.64,
+"text": "What do you know about the isolated forearm technique?"
+},
+{
+"start": 617.64,
+"end": 624.04,
+"text": "This is small print information so don't worry if you are being asked this."
+},
+{
+"start": 624.04,
+"end": 629.56,
+"text": "This is a technique which is mainly historical and of interest for research."
+},
+{
+"start": 629.56,
+"end": 634.44,
+"text": "A tornocay is placed on the patient's upper arm and is inflated above systolic blood"
+},
+{
+"start": 634.44,
+"end": 637.6,
+"text": "pressure prior to giving muscle relaxants."
+},
+{
+"start": 637.6,
+"end": 643.64,
+"text": "Therefore the arm with the tornocay applied theoretically receives no muscle relaxant."
+},
+{
+"start": 643.64,
+"end": 649.52,
+"text": "Prior to induction of anesthesia the patient is informed to move their arm if they are awake."
+},
+{
+"start": 649.6,
+"end": 656.16,
+"text": "However research has shown that movement of the arm may not necessarily indicate explicit awareness."
+},
+{
+"start": 656.16,
+"end": 661.68,
+"text": "I.e. the patient may have no recollection of moving their arm interpretively."
+},
+{
+"start": 661.68,
+"end": 668.0,
+"text": "It could also be argued that a response to command or spontaneous movement during surgery"
+},
+{
+"start": 668.0,
+"end": 673.28,
+"text": "is a late sign when attempting to prevent awareness and therefore this technique is not"
+},
+{
+"start": 673.28,
+"end": 675.72,
+"text": "particularly helpful."
+},
+{
+"start": 675.72,
+"end": 682.28,
+"text": "After 15 to 20 minutes the tornocay has to be let down to prevent limb ischemia and therefore"
+},
+{
+"start": 682.28,
+"end": 684.6,
+"text": "temporary limb paralysis."
+},
+{
+"start": 684.6,
+"end": 689.08,
+"text": "It can be reinflated if further relaxant is required."
+},
+{
+"start": 689.08,
+"end": 694.2,
+"text": "How useful are a vote potentials at estimating depth of anesthesia?"
+},
+{
+"start": 694.2,
+"end": 698.52,
+"text": "Of all the other techniques this is the one to know something about."
+},
+{
+"start": 698.52,
+"end": 703.88,
+"text": "There is renewed research particularly in auditory vote potentials for use as a depth of"
+},
+{
+"start": 703.88,
+"end": 707.56,
+"text": "anesthesia monitor."
+},
+{
+"start": 707.56,
+"end": 713.28,
+"text": "Evoked potential monitors measure electrical activity in certain areas of the brain in response"
+},
+{
+"start": 713.28,
+"end": 717.72,
+"text": "to stimulation of specific sensory pathways."
+},
+{
+"start": 717.72,
+"end": 723.8,
+"text": "A super maximal stimulus is applied to a peripheral nerve whilst a recording scalp electrode"
+},
+{
+"start": 723.8,
+"end": 727.68,
+"text": "is placed over the appropriate sensory area."
+},
+{
+"start": 727.68,
+"end": 733.24,
+"text": "Most anesthetic agents increase the latency and decrease the amplitude of these responses"
+},
+{
+"start": 733.32,
+"end": 736.52,
+"text": "in a dose dependent manner."
+},
+{
+"start": 736.52,
+"end": 741.96,
+"text": "Visual evoked potentials are less reliable than auditory evoked potentials."
+},
+{
+"start": 741.96,
+"end": 748.8,
+"text": "When using auditory evoked potentials a repetitive auditory stimulus at 6 to 10 hertz is played"
+},
+{
+"start": 748.8,
+"end": 751.72,
+"text": "to the patient through headphones."
+},
+{
+"start": 751.72,
+"end": 755.96,
+"text": "A response waveform can then be plotted against time."
+},
+{
+"start": 755.96,
+"end": 762.2,
+"text": "The repeated sampling enables the signal to be identified from the background EEG."
+},
+{
+"start": 762.2,
+"end": 767.16,
+"text": "The waveform formed consists of three waveform peaks."
+},
+{
+"start": 767.16,
+"end": 770.04,
+"text": "Firstly, the brain stem response."
+},
+{
+"start": 770.04,
+"end": 773.16,
+"text": "Secondly, the mid-cautical response."
+},
+{
+"start": 773.16,
+"end": 776.52,
+"text": "And finally, the late-cautical response."
+},
+{
+"start": 776.52,
+"end": 782.76,
+"text": "The brain stem and late-cautical responses do not correspond with depth of anesthesia."
+},
+{
+"start": 782.76,
+"end": 785.88,
+"text": "However, the mid-cautical response does."
+},
+{
+"start": 785.88,
+"end": 792.12,
+"text": "There is a decrease in amplitude and an increase in latency of waves in a dose dependent manner."
+},
+{
+"start": 792.36,
+"end": 798.44,
+"text": "By processing the raw waveform, the auditory evoked potential index can be calculated,"
+},
+{
+"start": 798.44,
+"end": 804.44,
+"text": "which gives a number which might be more meaningful to interpret than the raw waveform."
+},
+{
+"start": 804.44,
+"end": 808.36,
+"text": "A value of greater than 80 would indicate an awake patient,"
+},
+{
+"start": 808.36,
+"end": 813.32,
+"text": "and a value of less than 50 would indicate an anesthetized patient."
+},
+{
+"start": 813.32,
+"end": 821.32,
+"text": "There is a sudden increase in the AEP index when a patient changes from being asleep to being awake."
+},
+{
+"start": 821.32,
+"end": 827.64,
+"text": "Therefore, it can be easier to distinguish between an asleep patient and an awake patient"
+},
+{
+"start": 827.64,
+"end": 830.12,
+"text": "than with other monitors, such as the BIS."
+},
+{
+"start": 831.08,
+"end": 836.6,
+"text": "However, there is interpatient variability for the index value at which this change takes place."
+},
+{
+"start": 837.24,
+"end": 841.96,
+"text": "Therefore, it is difficult to define a sensitive and specific cutoff value,"
+},
+{
+"start": 841.96,
+"end": 847.24,
+"text": "whilst in an individual patient, the pattern is very reproducible with awakening repeatedly"
+},
+{
+"start": 847.24,
+"end": 849.24,
+"text": "occurring at the same index values."
+},
+{
+"start": 849.72,
+"end": 852.68,
+"text": "What do you know about BIS monitoring?"
+},
+{
+"start": 852.68,
+"end": 856.28,
+"text": "Are you aware of any recent studies into the use of BIS?"
+},
+{
+"start": 856.28,
+"end": 863.88,
+"text": "There are two or three reasonably important recent studies that you will probably be expected to have"
+},
+{
+"start": 863.88,
+"end": 866.76,
+"text": "heard of, even if you don't know the details well."
+},
+{
+"start": 869.8,
+"end": 876.04,
+"text": "The BIS monitor displays a real-time EEG trace from the fronto temporal electrodes,"
+},
+{
+"start": 876.04,
+"end": 880.36,
+"text": "which is then processed into a number on a scale of 0 to 100."
+},
+{
+"start": 881.16,
+"end": 888.52,
+"text": "A 100 represents normal cortical activity, 0 represents complete absence of cortical activity,"
+},
+{
+"start": 888.52,
+"end": 893.8,
+"text": "and a value of less than 60 is thought to represent a value below which there is a very low"
+},
+{
+"start": 893.8,
+"end": 896.04,
+"text": "probability of post-operative recall."
+},
+{
+"start": 897.4,
+"end": 899.88,
+"text": "There are several limitations to BIS monitoring."
+},
+{
+"start": 900.68,
+"end": 903.8,
+"text": "Firstly, there is no gold standard to compare BIS 2."
+},
+{
+"start": 904.44,
+"end": 907.48,
+"text": "It is therefore difficult to evaluate its effectiveness."
+},
+{
+"start": 908.44,
+"end": 913.08,
+"text": "The values themselves tend to have significant interpatient variability,"
+},
+{
+"start": 913.08,
+"end": 919.72,
+"text": "whilst one patient is asleep at a BIS value of 75, another may still be awake at a value of 70."
+},
+{
+"start": 920.68,
+"end": 926.6,
+"text": "The BIS values show a continuum from awake to asleep, and therefore there is no clear cut point,"
+},
+{
+"start": 927.24,
+"end": 932.68,
+"text": "unlike auditory evoke potentials, where transition is made from asleep to awake."
+},
+{
+"start": 934.2,
+"end": 940.44,
+"text": "BIS values demonstrate a dose response relationship with inhalational and hypnotic"
+},
+{
+"start": 940.44,
+"end": 945.8,
+"text": "intravenous agents, which is independent of the agent used and correlates with clinical"
+},
+{
+"start": 945.8,
+"end": 951.72,
+"text": "assessments of level of consciousness. The one exception to this is when using ketamine,"
+},
+{
+"start": 951.72,
+"end": 957.08,
+"text": "which causes EEG activation and therefore complicates BIS interpretation."
+},
+{
+"start": 957.48,
+"end": 964.76,
+"text": "Studies have shown that BIS values decrease when muscle relaxation drugs are given,"
+},
+{
+"start": 964.76,
+"end": 970.2,
+"text": "suggesting that the patient is at a deeper level of anesthesia, whilst the values do not change"
+},
+{
+"start": 970.2,
+"end": 975.72,
+"text": "when opiate drugs or nitrous oxide are given, suggesting no change in depth of anesthesia."
+},
+{
+"start": 976.6,
+"end": 981.64,
+"text": "These findings are obviously conflicting with what we know from clinical experience,"
+},
+{
+"start": 981.64,
+"end": 986.68,
+"text": "and should therefore make the anesthetist cautious if delivering an anesthetic to a targeted"
+},
+{
+"start": 986.68,
+"end": 992.76,
+"text": "number. There are two major recent trials assessing the effectiveness of BIS monitoring."
+},
+{
+"start": 993.48,
+"end": 998.92,
+"text": "The first dimension is the B-aware trial, published in the Lancet in 2004."
+},
+{
+"start": 999.64,
+"end": 1004.28,
+"text": "This was a large, prospective, randomized, double-blind, multi-center trial."
+},
+{
+"start": 1005.0,
+"end": 1010.6,
+"text": "The trial group were high-awareness risk patients undergoing a variety of procedures,"
+},
+{
+"start": 1010.6,
+"end": 1016.44,
+"text": "including cardiac, trauma and obstetric surgery. They were randomly assigned to receive"
+},
+{
+"start": 1016.44,
+"end": 1020.84,
+"text": "standard general anesthetics or a general anesthetic with BIS monitoring."
+},
+{
+"start": 1022.12,
+"end": 1027.16,
+"text": "The patients were blinded to the protocol they received, as were the observers who assessed"
+},
+{
+"start": 1027.16,
+"end": 1035.64,
+"text": "them for awareness at two to six hours, 24 to 36 hours, and 30 days. The overall outcome from"
+},
+{
+"start": 1035.64,
+"end": 1041.8,
+"text": "the study suggested that BIS guided anesthesia reduced the incidence of awareness with recall"
+},
+{
+"start": 1042.04,
+"end": 1050.28,
+"text": "approximately 82%. They also incidentally reported that the use of BIS led to a reduction of"
+},
+{
+"start": 1050.28,
+"end": 1059.0,
+"text": "the administration of volatile gases. The group, therefore concluded by recommending the use of BIS"
+},
+{
+"start": 1059.0,
+"end": 1065.72,
+"text": "in high-risk patients. It was estimated that if we were to routinely use awareness monitoring for"
+},
+{
+"start": 1065.72,
+"end": 1071.48,
+"text": "most patients in the United Kingdom, it would cost approximately £30 million annually."
+},
+{
+"start": 1072.12,
+"end": 1077.8,
+"text": "One of the most recent trials published was the B-Unaware trial, which was published in the"
+},
+{
+"start": 1077.8,
+"end": 1084.44,
+"text": "New England Journal of Medicine in 2008. This trial was based in Washington, the United States."
+},
+{
+"start": 1085.16,
+"end": 1090.52,
+"text": "Once again all the patients included were considered to be at high risk of awareness under anesthesia."
+},
+{
+"start": 1091.32,
+"end": 1096.28,
+"text": "There were various inclusion criteria which were based on factors such as previous history of"
+},
+{
+"start": 1096.28,
+"end": 1105.32,
+"text": "awareness, history of difficult intubation, ASA grades 4 or 5, Aortic stenosis or end-stage lung disease."
+},
+{
+"start": 1106.36,
+"end": 1110.76,
+"text": "The patients were due to have a general anesthetic with a volatile agent, with or without"
+},
+{
+"start": 1110.76,
+"end": 1117.96,
+"text": "nitrous oxide. The patients were randomly split into two groups. The first used BIS monitoring"
+},
+{
+"start": 1117.96,
+"end": 1124.52,
+"text": "and target values between 40 and 60. The second group used entied agent monitoring targeting"
+},
+{
+"start": 1124.52,
+"end": 1132.12,
+"text": "max of between 0.7 and 1.3. Alarms were set to alert when values were outside of these ranges."
+},
+{
+"start": 1133.16,
+"end": 1140.52,
+"text": "Awareness was assessed using questionnaires, a well-accepted method, at 24 hours, 72 hours,"
+},
+{
+"start": 1140.52,
+"end": 1146.92,
+"text": "and 30 days. Patients and investigators were unaware of the groups to which they had been assigned."
+},
+{
+"start": 1147.56,
+"end": 1153.08,
+"text": "There were two definite cases of awareness in each group. The trial did not reproduce the"
+},
+{
+"start": 1153.08,
+"end": 1158.6,
+"text": "results of the previous B-aware trial and therefore did not share a reduction in the incidence of"
+},
+{
+"start": 1158.6,
+"end": 1165.08,
+"text": "awareness with BIS monitoring. Also the use of BIS did not result in a reduction in administration"
+},
+{
+"start": 1165.08,
+"end": 1171.72,
+"text": "of volatile anesthetic agents. Therefore findings do not support the use of BIS as part of monitoring"
+},
+{
+"start": 1172.04,
+"end": 1176.929,
+"text": "in standard practice. Can you tell me what entropy is?"
+},
+{
+"start": 1176.929,
+"end": 1180.84,
+"text": "Entropy can be defined as being a quantitative"
+},
+{
+"start": 1180.84,
+"end": 1188.12,
+"text": "measurement of disorder in a system. Entropy monitoring for depth of anesthesia relies on assessing"
+},
+{
+"start": 1188.12,
+"end": 1195.64,
+"text": "the degree of irregularity in the EEG signals. The amount of irregularity decreases with increasing"
+},
+{
+"start": 1195.64,
+"end": 1202.28,
+"text": "brain levels of anesthetic drugs. The monitor itself is similar to a BIS monitor in that it consists"
+},
+{
+"start": 1202.28,
+"end": 1209.32,
+"text": "of EEG electrodes placed on the patient's forehead. The monitor processes the data collected and"
+},
+{
+"start": 1209.32,
+"end": 1217.0,
+"text": "produces two different numbers. These are response entropy, RE, and state entropy, SE."
+},
+{
+"start": 1218.12,
+"end": 1224.04,
+"text": "The difference between these relates to the frequency band pass used. The response"
+},
+{
+"start": 1224.04,
+"end": 1230.28,
+"text": "entropy looks at higher frequency waves and this enables a faster response time from the monitor."
+},
+{
+"start": 1231.08,
+"end": 1235.96,
+"text": "Studies have confirmed that entropy scores do relate to depth of anesthesia."
+},
+{
+"start": 1237.24,
+"end": 1239.8,
+"text": "How does entropy measurement compare with BIS?"
+},
+{
+"start": 1242.44,
+"end": 1247.4,
+"text": "Various studies have been performed trying to compare entropy and b's in measurement of depth"
+},
+{
+"start": 1247.4,
+"end": 1254.2,
+"text": "of anesthesia. Overall it seems that they both perform similarly and that there is concordance"
+},
+{
+"start": 1254.2,
+"end": 1261.48,
+"text": "between both and clinically observed depth of anesthesia. It is notable that both BIS scores and"
+},
+{
+"start": 1261.48,
+"end": 1268.68,
+"text": "entropy scores are unchanged by nitrous oxide use. What did you be doing in your day-to-day practice"
+},
+{
+"start": 1268.68,
+"end": 1273.336,
+"text": "to reduce the risk of awareness in your patients?"
+},
+{
+"start": 1273.336,
+"end": 1276.44,
+"text": "The Royal College of Anesthetists published"
+},
+{
+"start": 1276.44,
+"end": 1284.92,
+"text": "recommendations in January 2006. They stated that close vigilance of all aspects of the patient"
+},
+{
+"start": 1284.92,
+"end": 1291.72,
+"text": "and anesthetic equipment, together with observations of changes to normal physiological variables,"
+},
+{
+"start": 1291.72,
+"end": 1295.08,
+"text": "should remain the principal factors in monitoring of awareness."
+},
+{
+"start": 1296.52,
+"end": 1303.32,
+"text": "Therefore we should strive to give a good anesthetic firstly, checking all equipment thoroughly,"
+},
+{
+"start": 1303.4,
+"end": 1309.56,
+"text": "then select an appropriate anesthetic dose and identify those patients with increased requirements,"
+},
+{
+"start": 1310.28,
+"end": 1316.28,
+"text": "then monitor the Mach of the volatile throughout. We need to have an idea of what the Mach should be"
+},
+{
+"start": 1316.28,
+"end": 1322.68,
+"text": "for that particular patient. It is important to remember that because Mach is a laboratory"
+},
+{
+"start": 1322.68,
+"end": 1329.32,
+"text": "derived average, it is only a guide and one should not strive to follow Mach numbers if clinical"
+},
+{
+"start": 1329.32,
+"end": 1337.08,
+"text": "signs indicate otherwise. It has been suggested that a Mach of greater than 0.8 significantly reduces"
+},
+{
+"start": 1337.08,
+"end": 1344.2,
+"text": "the risk of awareness. The risk of awareness can also be reduced by considering an awake regional"
+},
+{
+"start": 1344.2,
+"end": 1351.24,
+"text": "technique, considering the use of benzodiazepines and avoiding neuromuscular blockade whenever possible."
+}
+]

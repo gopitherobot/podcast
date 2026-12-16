@@ -1,0 +1,932 @@
+[
+{
+"start": 0.0,
+"end": 2.0,
+"text": "Brainstem Death Testing"
+},
+{
+"start": 2.0,
+"end": 7.0,
+"text": "This is a question that I was actually asked in my final F-R-C-A-Vi-Va."
+},
+{
+"start": 7.0,
+"end": 10.0,
+"text": "It was asked as part of the anatomy vi-Va-Va."
+},
+{
+"start": 10.0,
+"end": 15.0,
+"text": "I have tried to make this question as similar to the version I was asked as possible."
+},
+{
+"start": 15.0,
+"end": 18.0,
+"text": "What is brainstem death?"
+},
+{
+"start": 19.0,
+"end": 25.0,
+"text": "Brainstem death was defined formally at the conference of the Royal Colleges in 1976."
+},
+{
+"start": 26.0,
+"end": 31.0,
+"text": "And it is this definition that has since been used in the English law courts."
+},
+{
+"start": 31.0,
+"end": 36.0,
+"text": "It is defined as irreversible loss of the capacity for consciousness,"
+},
+{
+"start": 36.0,
+"end": 40.0,
+"text": "combined with irreversible loss of the capacity to breathe."
+},
+{
+"start": 40.0,
+"end": 44.0,
+"text": "Please keep talking me through the functions of all the cranial nerves"
+},
+{
+"start": 44.0,
+"end": 49.0,
+"text": "and tell me which ones are tested when we perform brainstem death testing."
+},
+{
+"start": 49.0,
+"end": 53.0,
+"text": "The first cranial nerve is the old factory nerve."
+},
+{
+"start": 53.0,
+"end": 59.0,
+"text": "This gives us the sense of smell, which is not tested during brainstem testing."
+},
+{
+"start": 59.0,
+"end": 62.0,
+"text": "The second cranial nerve is the optic nerve."
+},
+{
+"start": 62.0,
+"end": 66.0,
+"text": "This nerve innovates the eye and enables us to see."
+},
+{
+"start": 66.0,
+"end": 70.0,
+"text": "It is involved as the affront limb of the pupillary light reflex."
+},
+{
+"start": 70.0,
+"end": 77.0,
+"text": "This nerve is tested in brainstem testing by shining a bright light directly into the eye."
+},
+{
+"start": 77.0,
+"end": 80.0,
+"text": "A normal response would lead to constriction of the pupil."
+},
+{
+"start": 80.0,
+"end": 85.0,
+"text": "If someone were brainstem dead, there would be no response to light."
+},
+{
+"start": 85.0,
+"end": 89.0,
+"text": "The third cranial nerve is the ocular motor nerve."
+},
+{
+"start": 89.0,
+"end": 93.0,
+"text": "The nerve itself innovates some of the muscles of the eye"
+},
+{
+"start": 93.0,
+"end": 96.0,
+"text": "and is therefore involved in movement of the eye."
+},
+{
+"start": 96.0,
+"end": 102.0,
+"text": "It innovates all the muscles except superior oblique and lateral rectus."
+},
+{
+"start": 102.0,
+"end": 106.0,
+"text": "The movement of the eye itself is not tested in brainstem testing."
+},
+{
+"start": 106.0,
+"end": 112.0,
+"text": "However, the third nerve is indirectly tested as parasympathetic efferent fibers,"
+},
+{
+"start": 112.0,
+"end": 117.0,
+"text": "which control pupillary constriction, which travel with the third nerve"
+},
+{
+"start": 117.0,
+"end": 124.0,
+"text": "and are therefore tested as the efferent limb of the pupillary light reflex."
+},
+{
+"start": 124.0,
+"end": 127.0,
+"text": "The fourth cranial nerve is the trochlear nerve."
+},
+{
+"start": 127.0,
+"end": 131.0,
+"text": "This innovates the superior oblique muscle of the eye,"
+},
+{
+"start": 131.0,
+"end": 134.0,
+"text": "enabling the eye to look medially and down."
+},
+{
+"start": 134.0,
+"end": 139.0,
+"text": "This is not tested during brainstem testing."
+},
+{
+"start": 139.0,
+"end": 143.0,
+"text": "The fifth cranial nerve is the trigeminal nerve."
+},
+{
+"start": 143.0,
+"end": 147.0,
+"text": "This is a large nerve with sensory and motor components."
+},
+{
+"start": 147.0,
+"end": 152.0,
+"text": "It supplies sensation to the face and scalp, including sensation to the cornea"
+},
+{
+"start": 152.0,
+"end": 156.0,
+"text": "and motor supply to the muscles of massdication."
+},
+{
+"start": 156.0,
+"end": 161.0,
+"text": "This therefore supplies an efferent limb for the corneal blink reflex."
+},
+{
+"start": 161.0,
+"end": 169.0,
+"text": "This is tested during brainstem testing by lightly touching a strand of cotton wool onto the cornea."
+},
+{
+"start": 169.0,
+"end": 172.0,
+"text": "A normal response would be to blink."
+},
+{
+"start": 172.0,
+"end": 176.0,
+"text": "This is absent if someone is brainstem dead."
+},
+{
+"start": 176.0,
+"end": 180.0,
+"text": "The sixth cranial nerve is the abducens nerve."
+},
+{
+"start": 180.0,
+"end": 186.0,
+"text": "This innovates the lateral rectus muscle of the eye, enabling lateral movement of the eye."
+},
+{
+"start": 186.0,
+"end": 190.0,
+"text": "This is not tested during brainstem testing."
+},
+{
+"start": 190.0,
+"end": 193.0,
+"text": "The seventh cranial nerve is the facial nerve."
+},
+{
+"start": 193.0,
+"end": 198.0,
+"text": "This is predominantly a motor nerve supplying muscles of facial expression."
+},
+{
+"start": 198.0,
+"end": 204.0,
+"text": "This is the nerve that results in blinking and is therefore the efferent limb of the blink reflex,"
+},
+{
+"start": 204.0,
+"end": 209.0,
+"text": "which is tested in conjunction with the fifth cranial nerve."
+},
+{
+"start": 209.0,
+"end": 213.0,
+"text": "The eighth cranial nerve is the auditory nerve."
+},
+{
+"start": 213.0,
+"end": 220.0,
+"text": "This has two main components, which are the cochlear and vestibular nerves, which lead to hearing and balance."
+},
+{
+"start": 220.0,
+"end": 228.0,
+"text": "Damage to the vestibular nerve therefore causes problems with equilibrium and balance, and so causes vertigo."
+},
+{
+"start": 228.0,
+"end": 233.0,
+"text": "Often the most obvious clinical sign of this is nistagmas of the eyes."
+},
+{
+"start": 233.0,
+"end": 240.0,
+"text": "This nerve is tested in brainstem testing as part of the vestibuloocular or caloric reflex."
+},
+{
+"start": 240.0,
+"end": 247.0,
+"text": "It is important to check the auditory canal for earwax prior to testing, as this would affect the results."
+},
+{
+"start": 247.0,
+"end": 252.0,
+"text": "The test is performed by irrigating ice cold water into the ear canal."
+},
+{
+"start": 252.0,
+"end": 262.0,
+"text": "Normally this would lead to eye deviation towards the side being tested, and an astagmas with the fast phase going away from the side being tested."
+},
+{
+"start": 262.0,
+"end": 267.0,
+"text": "In a brainstem dead patient, there is no response."
+},
+{
+"start": 267.0,
+"end": 279.0,
+"text": "The afferent nerve for this reflex is the vestibular nerve, and the efferent limb tested the third, fourth and sixth cranial nerves, eye movements."
+},
+{
+"start": 279.0,
+"end": 290.0,
+"text": "The ninth cranial nerve is the glossopharyngeal nerve. This is predominantly a sensory nerve and supplies sensation to the posterior third of the tongue and the pharynx."
+},
+{
+"start": 290.0,
+"end": 295.0,
+"text": "This is tested during brainstem testing by performing the gag test."
+},
+{
+"start": 295.0,
+"end": 307.0,
+"text": "The patients who are brainstem dead have no afferent portion to the gag reflex, and therefore do not gag when a spatula is placed at the posterior pharyngeal wall."
+},
+{
+"start": 307.0,
+"end": 324.0,
+"text": "The tenth cranial nerve is the vagus nerve. This is a large nerve supplying parasympathetic motor innovation to many organs in the body, and importantly motor innovation to most of the pharynx and larynx via the recurrent laryngeal and superior laryngeal nerves."
+},
+{
+"start": 324.0,
+"end": 332.0,
+"text": "This is tested during brainstem testing by placing a suction catheter down the endotracheal tube."
+},
+{
+"start": 332.0,
+"end": 339.0,
+"text": "The normal response would be to elicit coughing, but there is no response in a brainstem dead patient."
+},
+{
+"start": 339.0,
+"end": 346.0,
+"text": "The vagus nerve is also involved in the gag test as the efferent limb of the gag reflex."
+},
+{
+"start": 346.0,
+"end": 359.0,
+"text": "The eleventh cranial nerve is the accessory nerve. This leads to innovation of the sternoclide amastoid and trapezius muscles. This is not tested in brainstem testing."
+},
+{
+"start": 359.0,
+"end": 369.0,
+"text": "The twelfth cranial nerve is the hyperglossal nerve. This is the motor supply to the tongue and is not tested during brainstem testing."
+},
+{
+"start": 370.0,
+"end": 378.0,
+"text": "Cranial nerves, one, eleven and twelve, are not tested because they do not have reflex arcs."
+},
+{
+"start": 378.0,
+"end": 383.0,
+"text": "What preconditions are required before performing brainstem death testing?"
+},
+{
+"start": 384.0,
+"end": 397.0,
+"text": "There are certain preconditions that should be met before brainstem testing is performed. Firstly, the patient should have an irrecoverable condition causing brain damage which can lead to brainstem death."
+},
+{
+"start": 397.0,
+"end": 409.0,
+"text": "Conditions would include a severe head injury or a subarachnoid hemorrhage. The patient should also be in an apnea coma requiring ventilation."
+},
+{
+"start": 409.0,
+"end": 416.0,
+"text": "Do you know of any factors that might exclude patients from brainstem death testing?"
+},
+{
+"start": 416.0,
+"end": 423.0,
+"text": "There are several factors that might mean that it is inappropriate to perform brainstem death testing."
+},
+{
+"start": 423.0,
+"end": 440.0,
+"text": "These are all factors that could themselves lead to a change in cerebral function affecting the Glasgow coma score of a patient and therefore could potentially lead to inaccurate testing, suggesting a patient is brainstem dead when they are not."
+},
+{
+"start": 440.0,
+"end": 450.0,
+"text": "To perform the tests, the patient should not be hypothermic. The core temperature should be greater than 35 degrees centigrade."
+},
+{
+"start": 450.0,
+"end": 459.0,
+"text": "There should be no metabolic or endocrine disturbance such as hypoglycemia or hypothyroidism that could lead to a coma."
+},
+{
+"start": 459.0,
+"end": 468.0,
+"text": "However, it is well known that brainstem death itself may lead to diabetes and sypidus causing hypernatremia."
+},
+{
+"start": 468.0,
+"end": 472.0,
+"text": "There should be no evidence of drug intoxication."
+},
+{
+"start": 472.0,
+"end": 485.0,
+"text": "Any sedation that may have been given on intensive care should have been switched off for an appropriate length of time to be certain that there is no chance of any residual effects of sedative medications."
+},
+{
+"start": 485.0,
+"end": 495.0,
+"text": "If any neuromuscular blocking drugs have been used, then a nerve stimulator should be used to demonstrate that there is no residual effect of these drugs."
+},
+{
+"start": 495.0,
+"end": 502.0,
+"text": "Testing cannot be performed on patients with a medical cause of paralysis such as Guillain-Barré syndrome."
+},
+{
+"start": 502.0,
+"end": 507.0,
+"text": "How would you actually perform the tests?"
+},
+{
+"start": 507.0,
+"end": 514.0,
+"text": "When the relevant preconditions and exclusion criteria have been addressed, the tests can be performed."
+},
+{
+"start": 514.0,
+"end": 522.0,
+"text": "They are performed by two doctors, both of whom should have been registered for more than five years and one of whom should be a consultant."
+},
+{
+"start": 522.0,
+"end": 532.0,
+"text": "The tests should be performed twice and there is no stipulation about how far apart the two sets of tests are performed."
+},
+{
+"start": 532.0,
+"end": 543.0,
+"text": "I have already described the nerve roots that are tested. However, in practice, the tests are performed by first testing for the papillary light reflex in both eyes."
+},
+{
+"start": 543.0,
+"end": 547.0,
+"text": "Then test for the corneal reflex in both eyes."
+},
+{
+"start": 547.0,
+"end": 555.0,
+"text": "Next, check that both ear canals are clear and check for vestibular ocular reflexes bilaterally."
+},
+{
+"start": 555.0,
+"end": 561.0,
+"text": "Check that there is no facial movement in response to a central, painful stimulus."
+},
+{
+"start": 561.0,
+"end": 568.0,
+"text": "It is important to note that spinal reflexes may persist, leading to movement of limbs."
+},
+{
+"start": 568.0,
+"end": 575.0,
+"text": "This may be distressing for relatives to see, but does not affect the outcome of brainstem testing."
+},
+{
+"start": 575.0,
+"end": 580.0,
+"text": "Then check there is no gag or cough reflex."
+},
+{
+"start": 580.0,
+"end": 584.0,
+"text": "Finally, the apnea test is performed."
+},
+{
+"start": 584.0,
+"end": 589.0,
+"text": "The patient should be preoxygenated with 100% oxygen for 10 minutes."
+},
+{
+"start": 589.0,
+"end": 593.0,
+"text": "This is often done whilst the earlier tests are performed."
+},
+{
+"start": 593.0,
+"end": 604.0,
+"text": "The ventilation rate should be reduced during this period to allow the PACO2 to rise to five kilopascals prior to disconnecting the ventilator."
+},
+{
+"start": 604.0,
+"end": 610.0,
+"text": "An arterial blood gas sample should be performed at this stage to document this."
+},
+{
+"start": 610.0,
+"end": 622.0,
+"text": "The ventilator is then disconnected, and the patient is oxygenated by insufflating oxygen into the lungs via a suction catheter placed down the endotracheal tube."
+},
+{
+"start": 622.0,
+"end": 633.0,
+"text": "The PACO2 should be allowed to rise above 6.6 kilopascals, and the patient should show no signs of respiratory effort during this time."
+},
+{
+"start": 633.0,
+"end": 639.0,
+"text": "The PACO2 rise should be confirmed by repeating a blood gas sample."
+},
+{
+"start": 639.0,
+"end": 648.0,
+"text": "The PACO2 usually rises by 0.4 to 0.8 kilopascals per minute, depending on metabolic rate."
+},
+{
+"start": 648.0,
+"end": 658.0,
+"text": "Patients with pre-existing lung disease may normally have a raised PACO2, therefore an appropriate rise for this patient should be determined."
+},
+{
+"start": 658.0,
+"end": 664.0,
+"text": "The patient should not be allowed to become hypoxic whilst these tests are being performed."
+},
+{
+"start": 664.0,
+"end": 672.0,
+"text": "Occasionally, apnea testing may have to be abandoned as a result of oxygen desaturation."
+},
+{
+"start": 672.0,
+"end": 674.154,
+"text": "What are dolzai movements?"
+},
+{
+"start": 674.154,
+"end": 679.0,
+"text": "Are these required as part of brainstem death testing?"
+},
+{
+"start": 679.0,
+"end": 684.0,
+"text": "Dolzai movements describe the ocular cifalic reflex."
+},
+{
+"start": 684.0,
+"end": 699.0,
+"text": "In an unconscious patient, if their head is turned to the side, the eyes rotate in the opposite direction, therefore keeping the eyes pointing in the original direction in relation to the surroundings, as is seen in a child's doll."
+},
+{
+"start": 699.0,
+"end": 710.0,
+"text": "This reflex requires an intact brainstem, and therefore in a brainstem dead patient, when the head is turned, the eyes move in the same direction as the head."
+},
+{
+"start": 710.0,
+"end": 718.0,
+"text": "This is not a test that is required in brainstem testing in the United Kingdom, although may be tested in other countries."
+},
+{
+"start": 718.0,
+"end": 724.0,
+"text": "What clinical features may be seen that are associated with brainstem death?"
+},
+{
+"start": 724.0,
+"end": 738.0,
+"text": "An injury to the brain leads to swelling of the brain within the skull, raising intra-cranial pressure, which will lead to a reduction in cerebral perfusion, and therefore a reduction in oxygen supply to the brain."
+},
+{
+"start": 738.0,
+"end": 743.0,
+"text": "All the subsequent clinical features are related to this brain swelling."
+},
+{
+"start": 743.0,
+"end": 750.0,
+"text": "The final result of the swelling, if this continues, is for the brainstem to be forced through the forum and magnum."
+},
+{
+"start": 750.0,
+"end": 754.0,
+"text": "This is known as coning, and leads to brainstem death."
+},
+{
+"start": 754.0,
+"end": 761.0,
+"text": "There are various clinical signs that may be elicited at various stages as a result of the brain swelling."
+},
+{
+"start": 761.0,
+"end": 766.0,
+"text": "A third nerve lesion may be seen as a result of herniation of the ancus."
+},
+{
+"start": 766.0,
+"end": 771.0,
+"text": "A sixth nerve lesion may be seen as swelling stretches the nerve."
+},
+{
+"start": 771.0,
+"end": 777.0,
+"text": "The cushing's reflex occurs as a desperate attempt to improve cerebral perfusion."
+},
+{
+"start": 777.0,
+"end": 786.0,
+"text": "This leads to significant hypertension associated with the bradycardia, which is the result of the baro receptor reflex."
+},
+{
+"start": 786.0,
+"end": 790.0,
+"text": "Various arrhythmias may then subsequently occur."
+},
+{
+"start": 791.0,
+"end": 796.0,
+"text": "There are also several endocrine manifestations of brainstem swelling."
+},
+{
+"start": 796.0,
+"end": 803.0,
+"text": "There is a failure of thyroid hormone synthesis as a result of hypothelamic and pituitary failures."
+},
+{
+"start": 803.0,
+"end": 808.0,
+"text": "This further exacerbates cardiovascular changes and instability."
+},
+{
+"start": 808.0,
+"end": 814.0,
+"text": "There is also a lack of anti-diuretic hormone, which results in neurogenic diabetes and sypidus,"
+},
+{
+"start": 814.0,
+"end": 818.0,
+"text": "leading to large quantities of very dilute urine."
+},
+{
+"start": 819.0,
+"end": 825.0,
+"text": "Finally, there is a loss in thermo-regulation, which usually leads to hypothermia."
+},
+{
+"start": 825.0,
+"end": 830.0,
+"text": "Do you know of any additional tests that may be required in other countries to confirm brainstem death?"
+},
+{
+"start": 830.0,
+"end": 836.0,
+"text": "If you're being asked these questions, you're doing great. Keep going."
+},
+{
+"start": 836.0,
+"end": 844.0,
+"text": "In the United Kingdom, there is no legal requirement to perform any tests in addition to brainstem testing."
+},
+{
+"start": 844.0,
+"end": 856.0,
+"text": "However, in certain situations these may be considered if, for example, pre-existing lung disease makes it impossible to complete the apnea test as a result of oxygen desaturation,"
+},
+{
+"start": 856.0,
+"end": 864.0,
+"text": "or if it is not possible to test some of the cranial nerves as a result of cranio-facial trauma."
+},
+{
+"start": 864.0,
+"end": 871.0,
+"text": "However, in some countries such as the United States, extra tests are commonly performed."
+},
+{
+"start": 871.0,
+"end": 879.0,
+"text": "The tests that may be performed aim to elicit a complete lack of electrical activity and blood flow to the brain."
+},
+{
+"start": 879.0,
+"end": 886.0,
+"text": "The gold standard to demonstrate lack of blood supply to the brain is the four vessel and geography."
+},
+{
+"start": 886.0,
+"end": 894.0,
+"text": "A radio-apake contrast medium can be injected into both internal corroded and both vertebral arteries."
+},
+{
+"start": 894.0,
+"end": 899.0,
+"text": "In brainstem death flow is obstructed due to raised intracranial pressure."
+},
+{
+"start": 899.0,
+"end": 909.0,
+"text": "More recent and less invasive techniques include CT angiogram and MR angiogram, both of which also demonstrate the lack of blood flow."
+},
+{
+"start": 909.0,
+"end": 919.0,
+"text": "Transcranial Doppler ultrasonography is also mentioned where a characteristic change in the velocity waveform of the basal cerebral arteries is seen."
+},
+{
+"start": 919.0,
+"end": 926.0,
+"text": "This is the least invasive test and could be performed at the bedside in intensive care."
+},
+{
+"start": 926.0,
+"end": 931.0,
+"text": "The EEG may be performed to demonstrate a lack of electrical activity."
+},
+{
+"start": 931.0,
+"end": 943.0,
+"text": "There are some controversies regarding the EEG, as it is technically very difficult to perform in the ITU setting due to the large amount of interference from surrounding equipment."
+},
+{
+"start": 943.0,
+"end": 950.0,
+"text": "It is also possible to perform auditory evoked potentials to demonstrate a lack of brain activity."
+},
+{
+"start": 950.0,
+"end": 954.0,
+"text": "What is the legal time of death?"
+},
+{
+"start": 954.0,
+"end": 960.0,
+"text": "The legal time of death is the time at which the first set of tests has been completed."
+},
+{
+"start": 960.0,
+"end": 968.0,
+"text": "However, the patient isn't actually pronounced dead until after the second set of tests have been performed."
+},
+{
+"start": 968.0,
+"end": 973.0,
+"text": "Why do we have a shortage of organ donors in the UK compared with the rest of Europe?"
+},
+{
+"start": 973.0,
+"end": 978.0,
+"text": "This is quite a topical subject that has been in the news a lot over the past couple of years."
+},
+{
+"start": 978.0,
+"end": 987.0,
+"text": "You should be able to say at least something about this as it is something I'm sure there will be many more debates about in the future."
+},
+{
+"start": 987.0,
+"end": 1005.0,
+"text": "The United Kingdom donation rate is one of the lowest in Europe with a recent study from 2006 showing only 12 per million of the population coming forward to donate their organs for transplant compared with 33 per million for the population of Spain."
+},
+{
+"start": 1005.0,
+"end": 1009.0,
+"text": "The rate of donation has actually fallen in the United Kingdom."
+},
+{
+"start": 1009.0,
+"end": 1019.0,
+"text": "It is not known why this is, but it is thought that one of the main reasons is that relatives and family members are reluctant to allow transplantation procedures."
+},
+{
+"start": 1019.0,
+"end": 1034.0,
+"text": "The actual rate of donations from death in hospitals during a two-year study by the UK transplant organisation was 23.2 donations per million of population per year."
+},
+{
+"start": 1034.0,
+"end": 1043.0,
+"text": "Of the 94% of patients whose families were approached for donation, 41% of the families denied consent."
+},
+{
+"start": 1043.0,
+"end": 1054.0,
+"text": "The main reasons for refusal were that they did not want surgery on the body, they were not sure if the patient would have agreed or that the relatives were divided."
+},
+{
+"start": 1054.0,
+"end": 1065.0,
+"text": "The refusal rates were highest amongst families from ethnic minorities, 70%, in comparison to those of white donors, 35%."
+},
+{
+"start": 1065.0,
+"end": 1075.0,
+"text": "It should be noted that organ donation was only discussed in 94% of potential cases, meaning that 6% of cases were missed opportunities."
+},
+{
+"start": 1075.0,
+"end": 1083.0,
+"text": "Therefore, in a small part, the lack of organs is a result of clinicians not discussing donation with the next of kin."
+},
+{
+"start": 1083.0,
+"end": 1091.0,
+"text": "This is a difficult subject to broach and therefore there may be some delay or reluctance on the part of the clinician."
+},
+{
+"start": 1091.0,
+"end": 1097.0,
+"text": "To address this issue, there has been a drive to increase numbers of organ transplant coordinators."
+},
+{
+"start": 1097.0,
+"end": 1112.0,
+"text": "They provide an important service within a hospital as they are specifically trained to broach this subject and are often based within the hospital and can therefore be called upon very quickly to talk to relatives and initiate the procedures required"
+},
+{
+"start": 1112.0,
+"end": 1115.0,
+"text": "leading to organ donation."
+},
+{
+"start": 1115.0,
+"end": 1127.0,
+"text": "There is also the benefit that they can identify inappropriate patients quickly and therefore prevent an unnecessary discussion with the family which avoids causing further distress."
+},
+{
+"start": 1127.0,
+"end": 1134.0,
+"text": "They also have an important role of increasing awareness of organ donation amongst the general population."
+},
+{
+"start": 1135.0,
+"end": 1142.0,
+"text": "The shortage of organs can also be attributed to the state of brainstem death being uncommon in the United Kingdom."
+},
+{
+"start": 1142.0,
+"end": 1152.0,
+"text": "This is partly due to a decrease in deaths from road traffic accidents, improved trauma care and a decrease in cerebrovascular deaths."
+},
+{
+"start": 1152.0,
+"end": 1157.0,
+"text": "How may the shortage in donor organs be addressed?"
+},
+{
+"start": 1157.0,
+"end": 1170.0,
+"text": "Currently in the United Kingdom we have an opt-in system whereby members of the general population can choose to carry an organ donor card or join the official organ donor register."
+},
+{
+"start": 1170.0,
+"end": 1185.0,
+"text": "In 2006 the government set up a task force to identify barriers to organ donation and to make recommendations with the aim of increasing organ donation by 50% by 2013."
+},
+{
+"start": 1186.0,
+"end": 1201.0,
+"text": "Recently a debate was held regarding the proposal to change the current opt-in donation scheme to a presumed consent opt-out scheme which has been so successful in other parts of Europe including Spain."
+},
+{
+"start": 1201.0,
+"end": 1210.0,
+"text": "This has been rejected for the time being, however it seems inevitable that this is a debate that will continue for many years."
+},
+{
+"start": 1211.0,
+"end": 1220.0,
+"text": "It is thought that by having implemented a donor register that can be accessed by all hospitals the rate of organ donation will increase."
+},
+{
+"start": 1220.0,
+"end": 1233.0,
+"text": "Members of the public can choose to join the donor register and therefore if the time comes that organ donation is appropriate this removes the burden of decision making from the legal next of kin."
+},
+{
+"start": 1233.0,
+"end": 1239.0,
+"text": "Many relatives are comforted by the thought that this is what he or she would want."
+},
+{
+"start": 1240.0,
+"end": 1252.0,
+"text": "There has been a suggestion of starting social incentive programs. In this situation an organ donor could opt to donate first to people on the transplant register in their social group."
+},
+{
+"start": 1252.0,
+"end": 1257.0,
+"text": "This may make the concept of organ donation more acceptable to some people."
+},
+{
+"start": 1257.0,
+"end": 1265.0,
+"text": "Finally some have suggested that there should be a financial incentive to induce people to join the transplant register."
+},
+{
+"start": 1265.0,
+"end": 1270.0,
+"text": "This however is not something that has been seriously considered yet in the United Kingdom."
+},
+{
+"start": 1270.0,
+"end": 1277.0,
+"text": "What criteria would suggest to you a brainstem dead patient may be suitable as an organ donor?"
+},
+{
+"start": 1277.0,
+"end": 1292.0,
+"text": "The main criteria that can be applied to organ donation are firstly to prevent transmitting a transmittable disease such as infection or malignancy and secondly to ensure acceptable function of the donor organ."
+},
+{
+"start": 1292.0,
+"end": 1299.0,
+"text": "Various absolute and relative contraindications to transplant have been suggested."
+},
+{
+"start": 1299.0,
+"end": 1309.0,
+"text": "Absolute contraindications would include age over 80 years, active metastatic cancer, DIC and sickle cell anemia."
+},
+{
+"start": 1310.0,
+"end": 1323.0,
+"text": "HIV infection is an absolute contraindication although in some states in America transplants between patients infected with HIV have been allowed in certain circumstances."
+},
+{
+"start": 1323.0,
+"end": 1338.0,
+"text": "Prelonged hypotension or hypothermia is also an absolute contraindication although a brief period of resuscitated cardiac arrest is considered acceptable when putting a patient forward for organ transplant."
+},
+{
+"start": 1338.0,
+"end": 1346.0,
+"text": "Ultimately the transplant team makes the final decision often in theatre of suitability of organs."
+},
+{
+"start": 1347.0,
+"end": 1364.0,
+"text": "Relative contraindications would include malignancy that has been in remission for over five years, hypertension, diabetes mellitus, physiological age greater than 70, hepatitis B or hepatitis C and a history of smoking."
+},
+{
+"start": 1364.0,
+"end": 1373.0,
+"text": "Some heart, lung, liver and renal dysfunction may be acceptable if it was caused in the context of trauma leading to brainstem death."
+},
+{
+"start": 1373.0,
+"end": 1385.0,
+"text": "Brain tumors are not an absolute contraindication although it must be certain that the brain tumor does not represent a metastasis from another primary source."
+}
+]

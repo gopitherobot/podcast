@@ -1,0 +1,432 @@
+[
+{
+"start": 0.0,
+"end": 2.4,
+"text": "thyroid disease and thyroid surgery."
+},
+{
+"start": 4.4,
+"end": 8.56,
+"text": "You were asked to assess a 65-year-old woman for sub-total thyroidectomy."
+},
+{
+"start": 9.2,
+"end": 11.6,
+"text": "Describe your preoperative assessment."
+},
+{
+"start": 11.6,
+"end": 16.88,
+"text": "To answer this question, you should use the same approach as for the preoperative assessment of"
+},
+{
+"start": 16.88,
+"end": 22.88,
+"text": "any patients, namely by taking a full history, examining the patients and obtaining appropriate"
+},
+{
+"start": 22.88,
+"end": 29.12,
+"text": "investigations. Your specific priorities in this case are to elicit evidence of the patient's"
+},
+{
+"start": 29.12,
+"end": 35.12,
+"text": "thyroid status and any evidence of airway compromise as a result of their thyroid disease."
+},
+{
+"start": 37.36,
+"end": 43.76,
+"text": "I would begin by taking a history from the patient. In the history, I would try to elicit symptoms"
+},
+{
+"start": 43.76,
+"end": 53.12,
+"text": "of hypothyroidism such as lethargy and intolerance to cold, or hyperthyroidism such as agitation,"
+},
+{
+"start": 53.12,
+"end": 60.08,
+"text": "intolerance to heat and weight to loss. I would find out the reason for the surgery and any"
+},
+{
+"start": 60.08,
+"end": 67.44,
+"text": "medications prescribed for the thyroid problem. It is vitally important to establish any symptoms"
+},
+{
+"start": 67.44,
+"end": 74.64,
+"text": "of airway compromise resulting from the thyroid pathology. This includes asking about shortness"
+},
+{
+"start": 74.64,
+"end": 78.56,
+"text": "of breath, swallowing difficulties and noisy breathing."
+},
+{
+"start": 79.28,
+"end": 86.88,
+"text": "Exasperation of symptoms of dyspnea or stride or on lying flat is an important indicator of a"
+},
+{
+"start": 86.88,
+"end": 94.48,
+"text": "potentially difficult airway. In addition to these specific points, I would take a full anaesthetic,"
+},
+{
+"start": 94.48,
+"end": 104.16,
+"text": "medical and surgical history. My examination would focus on a listing sign suggestive of hypothyroidism."
+},
+{
+"start": 105.04,
+"end": 112.96,
+"text": "These may include bradacardia, coarse skin and hair and non-pitting edema in hypothyroid patients,"
+},
+{
+"start": 113.6,
+"end": 121.44,
+"text": "and tetacardia, atrial fibrillation, tremor and eye involvement in patients with hyperthyroidism."
+},
+{
+"start": 122.4,
+"end": 128.8,
+"text": "I would perform a careful examination of the airway and neck to assess the size of any thyroid"
+},
+{
+"start": 128.8,
+"end": 135.68,
+"text": "swelling, detect obvious deviation of the trachea and establish any retrasternal extension of the"
+},
+{
+"start": 135.68,
+"end": 143.44,
+"text": "mass. Appropriate investigations in this patient include blood tests, full blood count,"
+},
+{
+"start": 143.44,
+"end": 151.36,
+"text": "urea and electrolytes, thyroid function tests and corrected calcium. A chest x-ray may show"
+},
+{
+"start": 151.36,
+"end": 157.92,
+"text": "deviation of the trachea, and this can be further investigated with a thoracic inlet x-ray or"
+},
+{
+"start": 157.92,
+"end": 164.88,
+"text": "ideally a CT scan. The latter allows the precise localization of tracheal narrowing."
+},
+{
+"start": 166.16,
+"end": 173.84,
+"text": "A preoperative nasal endoscopy is useful for two reasons. It gives some indication of the view"
+},
+{
+"start": 173.84,
+"end": 179.76,
+"text": "of the larynx likely to be obtained during direct larynxoscopy and allows assessment of"
+},
+{
+"start": 179.76,
+"end": 186.32,
+"text": "vocal cord function prior to surgery. This lady has a large goita with evidence of retrasternal"
+},
+{
+"start": 186.32,
+"end": 193.92,
+"text": "extension. She is uncomfortable to breath on lying flat. She is clinically and biochemically"
+},
+{
+"start": 193.92,
+"end": 201.28,
+"text": "euthyroid. A CT scan of her thorax shows a marked deviation and a narrowing of the trachea"
+},
+{
+"start": 201.28,
+"end": 207.28,
+"text": "at the level of the upper sternum. Describe your options for technique of induction of anacesia"
+},
+{
+"start": 207.28,
+"end": 212.72,
+"text": "in this patient. There are no absolute right and wrong answers to a question like this,"
+},
+{
+"start": 212.72,
+"end": 218.08,
+"text": "but your answers should demonstrate that you are aware of the potential problems with the case"
+},
+{
+"start": 218.08,
+"end": 226.0,
+"text": "and have given thought to how to avoid or address them. This lady has clinical and radiological"
+},
+{
+"start": 226.0,
+"end": 233.6,
+"text": "evidence of airway compromise due to her thyroid swelling. I anticipate her airway may be difficult,"
+},
+{
+"start": 233.6,
+"end": 239.6,
+"text": "both in terms of a potentially difficult view at larynxoscopy, and also difficulty passing an"
+},
+{
+"start": 239.6,
+"end": 247.28,
+"text": "endotracheal tube past the narrowing. I would keep the patient in a semi-soupine position"
+},
+{
+"start": 247.28,
+"end": 252.4,
+"text": "to minimize airway obstruction and ensure pre-oxygenation for three minutes."
+},
+{
+"start": 253.68,
+"end": 259.76,
+"text": "Potentially suitable techniques include an inhalational induction or awake fiber optic"
+},
+{
+"start": 259.76,
+"end": 266.72,
+"text": "intubation. An awake tracheostomy, whilst attractive in terms of controlling the airway,"
+},
+{
+"start": 266.72,
+"end": 271.52,
+"text": "can be potentially hazardous with excessive bleeding from the vascular thyroid tissue."
+},
+{
+"start": 273.44,
+"end": 278.72,
+"text": "In view of the fact that insertion of the fiber optic scope into the narrowed airway"
+},
+{
+"start": 278.72,
+"end": 284.48,
+"text": "may produce complete obstruction, I would use an inhalational technique and intubate"
+},
+{
+"start": 284.48,
+"end": 291.52,
+"text": "under deep inhalational anacesia. Topical local anaesthetic applied to the airway helps to"
+},
+{
+"start": 291.52,
+"end": 298.72,
+"text": "reduce airway reflexes. A reinforced endotracheal tube is needed, ensuring that a range of"
+},
+{
+"start": 298.72,
+"end": 305.44,
+"text": "sizes are available to pass beyond the tracheal narrowing. In the event of a failure to secure the"
+},
+{
+"start": 305.44,
+"end": 311.36,
+"text": "airway after inhalational induction, ventilation may be possible via a rigid bronchoscope."
+},
+{
+"start": 312.24,
+"end": 317.76,
+"text": "Aside from the airway, what are the other perioperative concerns with patients having thyroid surgery?"
+},
+{
+"start": 318.64,
+"end": 325.28,
+"text": "Careful eye protection should be used in patients with eye involvement, since it may not be"
+},
+{
+"start": 325.28,
+"end": 331.68,
+"text": "possible to close their eyes fully. There is the potential for significant blood loss and limited"
+},
+{
+"start": 331.68,
+"end": 337.2,
+"text": "access to cannulas in the patient's forearms due to the extended position of the arms under"
+},
+{
+"start": 337.2,
+"end": 343.76,
+"text": "the surgical drapes. A large bore cannula with an extension should be available to allow the"
+},
+{
+"start": 343.76,
+"end": 346.64,
+"text": "rapid administration of fluid in the event of hemorrhage."
+},
+{
+"start": 347.76,
+"end": 350.928,
+"text": "How would you extubate this patient?"
+},
+{
+"start": 350.928,
+"end": 355.68,
+"text": "I would extubate the patient sitting up, fully awake,"
+},
+{
+"start": 355.68,
+"end": 361.6,
+"text": "having insured adequate reversal of neuromuscular blockade. You're called to the ward to see this"
+},
+{
+"start": 361.6,
+"end": 368.16,
+"text": "patient three hours after her surgery. She's acutely distressed with oxygen saturation of 78%."
+},
+{
+"start": 369.04,
+"end": 371.088,
+"text": "How would you proceed?"
+},
+{
+"start": 371.088,
+"end": 376.72,
+"text": "I would approach this problem with an airway breathing and circulation"
+},
+{
+"start": 376.72,
+"end": 384.72,
+"text": "approach. Whilst making an initial rapid assessment of the situation, I would administer 100% oxygen"
+},
+{
+"start": 384.72,
+"end": 391.44,
+"text": "via a non-rebreathing mask. The potential problems I need to consider are bleeding, causing a"
+},
+{
+"start": 391.44,
+"end": 398.72,
+"text": "hematoma around the surgical site, laryngeal edema, and damage to the recurrent laryngeal nerves."
+},
+{
+"start": 399.52,
+"end": 406.16,
+"text": "The most likely cause is a hematoma and an urgent transfer back to theatre should be organized."
+},
+{
+"start": 406.88,
+"end": 412.0,
+"text": "The wound can be opened on the ward to relieve the pressure on the airway in severe cases."
+},
+{
+"start": 413.12,
+"end": 418.56,
+"text": "A further rare cause of post-operative airway compromise in patients with a long-standing"
+},
+{
+"start": 418.56,
+"end": 426.16,
+"text": "goiter is tracheomalacia. These patients should be re-intubated quickly and are likely to require"
+},
+{
+"start": 426.16,
+"end": 431.84,
+"text": "further management with a tracheostomy. What's the consequences of damage to the recurrent laryngeal"
+},
+{
+"start": 431.84,
+"end": 432.474,
+"text": "nerves?"
+},
+{
+"start": 432.474,
+"end": 440.72,
+"text": "The recurrent laryngeal nerves can be affected by compression, ischemia, or direct injury"
+},
+{
+"start": 440.72,
+"end": 447.44,
+"text": "at the time of surgery. The injury can be unilateral or bilateral and partial or complete."
+},
+{
+"start": 448.48,
+"end": 454.4,
+"text": "The recurrent laryngeal nerve supplies all of the intrinsic muscles of the larynx except"
+},
+{
+"start": 454.48,
+"end": 461.84,
+"text": "cryothyroid. Complete transection of the nerve results in the vocal cord on the affected side,"
+},
+{
+"start": 461.84,
+"end": 465.68,
+"text": "adopting a partially abducted or cadavaric position."
+},
+{
+"start": 466.72,
+"end": 471.68,
+"text": "Partial nerve injury is potentially more worrying as the muscles controlling"
+},
+{
+"start": 471.68,
+"end": 478.32,
+"text": "abduction of the cords are affected to a greater extent than the adductors and the cord lies in"
+},
+{
+"start": 478.32,
+"end": 485.76,
+"text": "the midline. Bilateral partial nerve injury can therefore result in the vocal cords overlapping"
+},
+{
+"start": 485.76,
+"end": 492.32,
+"text": "in the midline, producing complete airway obstruction. Name another major post-operative complication"
+},
+{
+"start": 492.32,
+"end": 501.6,
+"text": "of thyroid surgery aside from airway complications. Inadvertent removal of parathyroid tissue at the time"
+},
+{
+"start": 501.6,
+"end": 508.32,
+"text": "of thyroidectomy can produce high muscle twitching, tingling around the mouth and tetanine"
+},
+{
+"start": 508.32,
+"end": 515.52,
+"text": "in extreme cases. Specific clinical signs can be elicited, such as trusose sign, whereby"
+},
+{
+"start": 515.52,
+"end": 522.96,
+"text": "carpapedal spasm is provoked by inflation of a cuff around the limb. Ochoestec sign, where tapping"
+},
+{
+"start": 522.96,
+"end": 527.36,
+"text": "over the course of the facial nerve produces twitching of the facial muscles."
+},
+{
+"start": 527.76,
+"end": 534.4,
+"text": "Corrected calcium levels should be checked routinely 12 to 24 hours after surgery,"
+},
+{
+"start": 534.4,
+"end": 542.16,
+"text": "and earlier if there is clinical suspicion of hypocalcemia. Calcium supplementation can be"
+},
+{
+"start": 542.16,
+"end": 548.32,
+"text": "all in mild cases or intravenous if the corrected calcium is less than 2 millimoles per litre."
+},
+{
+"start": 549.92,
+"end": 557.12,
+"text": "Appropriate intravenous calcium supplementation is 10 ml of 10% calcium gluconate given over"
+},
+{
+"start": 557.12,
+"end": 564.72,
+"text": "3 to 5 minutes."
+}
+]

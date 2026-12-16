@@ -1,0 +1,652 @@
+[
+{
+"start": 0.0,
+"end": 2.4,
+"text": "Anasthesia in early pregnancy"
+},
+{
+"start": 2.4,
+"end": 8.0,
+"text": "You may be asked about anasthesia in early pregnancy within a number of different clinical scenarios."
+},
+{
+"start": 8.0,
+"end": 13.5,
+"text": "The examiner will want to know that you recognise the key differences that occur in pregnant patients"
+},
+{
+"start": 13.5,
+"end": 16.5,
+"text": "compared to the non-pregnant population."
+},
+{
+"start": 16.5,
+"end": 20.0,
+"text": "You are asked on East Ties of 35-year-old, 25-week,"
+},
+{
+"start": 20.0,
+"end": 23.0,
+"text": "a preemigravida woman who has acute appendicitis."
+},
+{
+"start": 23.0,
+"end": 28.0,
+"text": "She is previously fitting well and has not had any complications during the pregnancy so far."
+},
+{
+"start": 28.5,
+"end": 34.0,
+"text": "She is admitted yesterday with abdominal pain, fever and a leachocytosis on her full blood count."
+},
+{
+"start": 34.0,
+"end": 39.0,
+"text": "The surgeons are keen to take her to theatre for an emergency appendicitis to me."
+},
+{
+"start": 39.0,
+"end": 45.0,
+"text": "Can you tell me what would be your differential diagnosis for this woman's abdominal pain?"
+},
+{
+"start": 45.0,
+"end": 50.0,
+"text": "The abdominal pain may be obstetric or non obstetric."
+},
+{
+"start": 50.0,
+"end": 55.0,
+"text": "Obstetric causes would include preeclampsia and liver capsule pain,"
+},
+{
+"start": 55.0,
+"end": 61.0,
+"text": "abruption, intra-uteroine infection and rarely uteroine rupture or torsion."
+},
+{
+"start": 61.0,
+"end": 66.0,
+"text": "Non obstetric causes can be further divided into the systems."
+},
+{
+"start": 66.0,
+"end": 70.0,
+"text": "The gastrointestinal system may be affected by appendicitis,"
+},
+{
+"start": 70.0,
+"end": 76.0,
+"text": "Crohn's disease, diverticulitis, colosistitis or ascending colangitis,"
+},
+{
+"start": 76.0,
+"end": 83.0,
+"text": "hepatitis, pancreatitis, peptic ulcer disease, gastroesophageal reflux disease,"
+},
+{
+"start": 83.0,
+"end": 87.0,
+"text": "intestinal obstruction and perforation."
+},
+{
+"start": 87.0,
+"end": 96.0,
+"text": "Renal conditions such as pylinifritus, urinary tract infections or renal stones may have caused the discomfort."
+},
+{
+"start": 96.0,
+"end": 104.0,
+"text": "Gynecological complications include salpingitis, fibroid torsion, ovarian torsion,"
+},
+{
+"start": 104.0,
+"end": 109.0,
+"text": "cyst, hemorrhage or rupture and even ectopic pregnancy."
+},
+{
+"start": 109.0,
+"end": 115.0,
+"text": "Although the woman should have had an antenatal scan which would have excluded this possibility."
+},
+{
+"start": 115.0,
+"end": 122.0,
+"text": "Respiratory problems such as pulmonary embolism and pneumonia can cause abdominal pain,"
+},
+{
+"start": 122.0,
+"end": 127.0,
+"text": "as can cardiovascular disease such as a myocardial infarction."
+},
+{
+"start": 127.0,
+"end": 134.0,
+"text": "Hematological causes of abdominal pain include sickle cell crisis and finally metabolic conditions"
+},
+{
+"start": 134.0,
+"end": 141.0,
+"text": "such as diabetic ketoacidosis and porphyrya may present with an acute abdomen."
+},
+{
+"start": 141.0,
+"end": 146.0,
+"text": "Can you briefly summarize the main issues to the anesthesiogardinous case?"
+},
+{
+"start": 146.0,
+"end": 151.0,
+"text": "The main issues are that the woman has an acute abdomen requiring urgent surgery"
+},
+{
+"start": 151.0,
+"end": 155.0,
+"text": "and that she is in the second trimester of pregnancy."
+},
+{
+"start": 155.0,
+"end": 160.0,
+"text": "So what further information do you try and obtain at the pre-op visit?"
+},
+{
+"start": 160.0,
+"end": 166.0,
+"text": "I would want to take a full history, examine the patient and review the investigations performed."
+},
+{
+"start": 166.0,
+"end": 172.0,
+"text": "I would be looking to ascertain whether the patient was dehydrated, septic and in shock."
+},
+{
+"start": 172.0,
+"end": 177.0,
+"text": "I would also be looking to confirm the diagnosis."
+},
+{
+"start": 177.0,
+"end": 182.0,
+"text": "In taking the history I would pay particular attention to the presented complaint."
+},
+{
+"start": 182.0,
+"end": 187.0,
+"text": "I would want to know how and when the pain had started, where it was located,"
+},
+{
+"start": 187.0,
+"end": 193.0,
+"text": "whether it radiated, its severity and character, whether there were any exacerbating,"
+},
+{
+"start": 193.0,
+"end": 196.0,
+"text": "relieving or associated factors."
+},
+{
+"start": 196.0,
+"end": 200.0,
+"text": "I would inquire about the patient's ability to eat and drink recently"
+},
+{
+"start": 200.0,
+"end": 204.0,
+"text": "and whether she had had any vomiting or diarrhea."
+},
+{
+"start": 204.0,
+"end": 210.0,
+"text": "I would also ask about fevers and whether the patient had experienced any of these symptoms previously."
+},
+{
+"start": 210.0,
+"end": 215.0,
+"text": "I would inquire about the patient's past and aesthetic and medical history"
+},
+{
+"start": 215.0,
+"end": 218.0,
+"text": "and take a full systems history."
+},
+{
+"start": 218.0,
+"end": 223.0,
+"text": "I would then ask about medications, allergies and dentition."
+},
+{
+"start": 223.0,
+"end": 229.0,
+"text": "Regarding the pregnancy, I would also inquire about any complications so far,"
+},
+{
+"start": 229.0,
+"end": 236.0,
+"text": "such as gestational diabetes, hypertension or coalesistitis of pregnancy."
+},
+{
+"start": 236.0,
+"end": 241.0,
+"text": "What would you look for in your examination of this woman?"
+},
+{
+"start": 241.0,
+"end": 246.0,
+"text": "On examination, I would again be looking to assess the degree of dehydration,"
+},
+{
+"start": 246.0,
+"end": 252.0,
+"text": "confirm the diagnosis and decide whether the patient was septic and or in shock."
+},
+{
+"start": 252.0,
+"end": 258.0,
+"text": "I would therefore look at the observation chart to review the respiratory rate, heart rate,"
+},
+{
+"start": 258.0,
+"end": 263.0,
+"text": "blood pressure, temperature, urine output and pain score."
+},
+{
+"start": 263.0,
+"end": 267.0,
+"text": "I would then examine the cardiac respiratory system and the abdomen."
+},
+{
+"start": 267.0,
+"end": 272.0,
+"text": "While talking to the woman, I would assess her conscious level and pain score."
+},
+{
+"start": 272.0,
+"end": 276.0,
+"text": "I would check whether the obstetricians had performed a vaginal examination"
+},
+{
+"start": 276.0,
+"end": 281.0,
+"text": "and look in the notes to see their examination findings."
+},
+{
+"start": 281.0,
+"end": 286.0,
+"text": "What investigations would you want to review before taking this woman to theatre?"
+},
+{
+"start": 286.0,
+"end": 293.0,
+"text": "I would want to have confirmation of the pregnancy, either by urine or blood test or by ultrasound scan."
+},
+{
+"start": 293.0,
+"end": 298.0,
+"text": "I would check the urinalysis results and review the full blood count,"
+},
+{
+"start": 298.0,
+"end": 303.0,
+"text": "urea and electrolytes, liver enzymes, amylase and glucose level."
+},
+{
+"start": 303.0,
+"end": 308.0,
+"text": "I would also ensure that a blood sample had been sent for group and save."
+},
+{
+"start": 308.0,
+"end": 314.0,
+"text": "Depending upon the clinical picture, an ECG, arterial blood gas and blood cultures"
+},
+{
+"start": 314.0,
+"end": 316.0,
+"text": "might be required."
+},
+{
+"start": 316.0,
+"end": 323.0,
+"text": "What action would you take prior to taking this woman to theatre, assuming that she has acute appendicitis?"
+},
+{
+"start": 323.0,
+"end": 330.0,
+"text": "Prior to taking this woman to theatre, I would want to pre-optimize her condition as much as possible."
+},
+{
+"start": 330.0,
+"end": 338.0,
+"text": "This would require large bore intravenous access followed by fluid resuscitation, antibiotics and analgesia."
+},
+{
+"start": 338.0,
+"end": 344.0,
+"text": "Depending on the severity of her condition, this might need to be done in recovery all the high dependency unit."
+},
+{
+"start": 344.0,
+"end": 351.0,
+"text": "Invasive arterial and central venous pressure monitoring might be required if the patient were in septic shock."
+},
+{
+"start": 351.0,
+"end": 362.0,
+"text": "The duration of time taken to pre-optimize that patient needs to be balanced against the need to take the patient to theatre to remove the source of sepsis."
+},
+{
+"start": 362.0,
+"end": 369.0,
+"text": "I would also want to inform the obstetricians and neonatologists of the patient and her condition,"
+},
+{
+"start": 369.0,
+"end": 376.0,
+"text": "because there is a risk that she might develop premature labour either due to the sepsis or the operation."
+},
+{
+"start": 376.0,
+"end": 383.0,
+"text": "In addition, I would inform the consultant and ecsthetist on call of the patient's condition."
+},
+{
+"start": 383.0,
+"end": 387.0,
+"text": "Pre-medication would be indicated in this case."
+},
+{
+"start": 387.0,
+"end": 404.0,
+"text": "I would administer renitidine 50mg intravenously, metaclopromide 10mg intravenously and sodium citrate 30mg of 0.3 molar solution in order to reduce the volume and acidity of the gastric contents."
+},
+{
+"start": 404.0,
+"end": 413.0,
+"text": "I would ensure that an experienced surgeon was available to perform the procedure since this may be technically challenging."
+},
+{
+"start": 413.0,
+"end": 419.0,
+"text": "I would also ask my assistant to have available the difficult airway, trolley and equipment."
+},
+{
+"start": 419.0,
+"end": 424.0,
+"text": "Why might intubation be more difficult in this patient?"
+},
+{
+"start": 424.0,
+"end": 435.0,
+"text": "Pregnant women have increased breast size, chest wall diameter, nasal engorgement and possibly laryngeal edema, which can all make intubation more challenging."
+},
+{
+"start": 435.0,
+"end": 440.0,
+"text": "They need to be positioned in the left lateral tilt to avoid a auto-caval compression."
+},
+{
+"start": 440.0,
+"end": 449.0,
+"text": "This should be considered by the anesthetic assistant, performing crycord pressure, so that the view at laryngeoscopy is not impaired."
+},
+{
+"start": 449.0,
+"end": 460.0,
+"text": "Furthermore, from six weeks gestation, the increase in oxygen consumption and fall in oxygen reserve leads to a faster onset of hypoxia."
+},
+{
+"start": 460.0,
+"end": 464.0,
+"text": "Why is the oxygen reserve lower?"
+},
+{
+"start": 464.0,
+"end": 471.0,
+"text": "The upwards displacement of the diaphragm causes a reduction in the functional residual capacity."
+},
+{
+"start": 471.0,
+"end": 479.0,
+"text": "Closing capacity can then encroach on functional residual capacity, particularly in the supine position."
+},
+{
+"start": 479.0,
+"end": 485.0,
+"text": "Oxygen reserve is therefore reduced, even after careful denitrogenation."
+},
+{
+"start": 485.0,
+"end": 490.0,
+"text": "What are the effects of progesterone on the respiratory system?"
+},
+{
+"start": 490.0,
+"end": 493.0,
+"text": "Would they affect a general anesthetic?"
+},
+{
+"start": 493.0,
+"end": 502.0,
+"text": "The hormone progesterone mediates tracheal and bronchial smooth muscle relaxation, and so causes an increase in dead space."
+},
+{
+"start": 502.0,
+"end": 510.0,
+"text": "Progesterone also sensitizes the respiratory center to changes in the partial pressure of carbon dioxide."
+},
+{
+"start": 510.0,
+"end": 521.0,
+"text": "This coupled with the increase in carbon dioxide production occurring during pregnancy leads to an increase in the minute volume, mainly by increase in tidal volume."
+},
+{
+"start": 521.0,
+"end": 527.0,
+"text": "The pregnant woman develops a respiratory alkylosis due to the increase in minute volume."
+},
+{
+"start": 527.0,
+"end": 533.0,
+"text": "During an anesthetic, this normal physiological adaptation should be maintained."
+},
+{
+"start": 533.0,
+"end": 537.889,
+"text": "What might be the cardiovascular effects of pregnancy on this woman?"
+},
+{
+"start": 537.889,
+"end": 541.0,
+"text": "How might the effect of general anesthetic?"
+},
+{
+"start": 541.0,
+"end": 553.0,
+"text": "In addition to the effects of a auto-caval compression, the 24-week parturant will have a significantly raised plasma volume and cardiac output."
+},
+{
+"start": 553.0,
+"end": 558.0,
+"text": "Her diastolic blood pressure will be lower than pre-pregnant levels."
+},
+{
+"start": 558.0,
+"end": 568.0,
+"text": "This should be taken into consideration during the operation and resuscitation, since her observation parameters will be different from the non-pregnant population."
+},
+{
+"start": 568.0,
+"end": 574.0,
+"text": "Any fall in blood pressure should be treated aggressively."
+},
+{
+"start": 574.0,
+"end": 582.0,
+"text": "How might the pregnancy effect the effect of the induction agents, volatile agents and succcemethonium?"
+},
+{
+"start": 582.0,
+"end": 589.0,
+"text": "Pregnancy is associated with lower anesthetic requirements. The exact mechanism is unknown."
+},
+{
+"start": 589.0,
+"end": 597.0,
+"text": "The minimum alveolar concentration for the volatile agents is reduced by 30% by 12 weeks gestation."
+},
+{
+"start": 597.0,
+"end": 602.0,
+"text": "The dose of intravenous induction agents is also reduced."
+},
+{
+"start": 602.0,
+"end": 618.0,
+"text": "In contrast, the effects of succcemethonium can be prolonged by the reduced concentration of plasma colonesterase, but in reality, this is offset by the increase in volume of distribution, so minimal change in duration of action is usually observed."
+},
+{
+"start": 618.0,
+"end": 622.0,
+"text": "What might be the effects in the renal system?"
+},
+{
+"start": 622.0,
+"end": 629.0,
+"text": "The increase in glomerular filtration rate leads to lower plasma concentrations of urea and creatinine."
+},
+{
+"start": 629.0,
+"end": 637.0,
+"text": "This should be considered when reviewing the patient's renal function with regards to dehydration and sepsis."
+},
+{
+"start": 637.0,
+"end": 641.0,
+"text": "How do you need to test this woman?"
+},
+{
+"start": 641.0,
+"end": 648.0,
+"text": "I would prepare all my emergency equipment, drugs and check my machine prior to the patient entering the anesthetic room."
+},
+{
+"start": 648.0,
+"end": 655.0,
+"text": "I would ensure that I had suction available and a trained assistant who is able to perform crycord pressure."
+},
+{
+"start": 655.0,
+"end": 663.0,
+"text": "I would then obtain mandatory monitoring as per the association of anesthetists of Great Britain and Ireland's guidelines."
+},
+{
+"start": 663.0,
+"end": 668.0,
+"text": "I would ensure that the woman was placed at a 15 degree leftward tilt."
+},
+{
+"start": 668.0,
+"end": 674.0,
+"text": "I would then pre-oxygenate the woman with a 100% oxygen for three minutes with the tight fitting face mask."
+},
+{
+"start": 674.0,
+"end": 686.0,
+"text": "I would then ask my assistant to put on crycord pressure and induce anesthesia with five pentone, five milligrams per kilogram and succcemaphonium, two milligrams per kilogram."
+},
+{
+"start": 686.0,
+"end": 696.0,
+"text": "After 30 seconds and the cessation of muscle twitches, I would intubate the patient with an appropriately sized cuffed oral tracheal tube."
+},
+{
+"start": 697.0,
+"end": 704.0,
+"text": "I would confirm correct positioning of the tube visually by ascoletation and by capnography."
+},
+{
+"start": 704.0,
+"end": 715.0,
+"text": "I would then maintain anesthesia using sieveau fluorane, oxygen and air, bearing in mind the reduction in minimum alveolar concentration associated with pregnancy."
+},
+{
+"start": 715.0,
+"end": 726.0,
+"text": "I would use a nerve stimulator to monitor neuromuscular function since plasma colonesterase enzyme activity may be impaired and cause prolonged effects of the succcemaphonium."
+},
+{
+"start": 726.0,
+"end": 733.0,
+"text": "With regard to analgesia, I would give IV parasitamol and increments of morphine."
+},
+{
+"start": 733.0,
+"end": 738.0,
+"text": "I would also ask the surgeons to infiltrate the wound with levobupiracane."
+},
+{
+"start": 738.0,
+"end": 750.0,
+"text": "Nonsteroidal anti-inflammatory drugs should be carefully considered due to the risk of premature closure of the ductus arteriosus and so I would avoid their use in this case."
+},
+{
+"start": 750.0,
+"end": 756.0,
+"text": "What would be your post-operative plan for this patient and where would you manage her?"
+},
+{
+"start": 756.0,
+"end": 765.0,
+"text": "I would ensure that the patient was comfortable, conscious and that her observations were stable prior to discharge from the recovery room."
+},
+{
+"start": 765.0,
+"end": 775.0,
+"text": "Depending on the extent of the surgery, a morphine PCA might be required for post-operative analgesia in addition to regular parasitamol."
+},
+{
+"start": 775.0,
+"end": 782.0,
+"text": "I would contact the obstetric team to review the patient and to ensure the well-being of the fetus."
+},
+{
+"start": 782.0,
+"end": 787.0,
+"text": "I would also discuss thrombo-prophylaxis with the surgical team."
+},
+{
+"start": 787.0,
+"end": 796.0,
+"text": "The patient should be managed on the high dependency unit if there are concerns regarding her fluid balance or cardiorespiratory stability."
+},
+{
+"start": 796.0,
+"end": 807.0,
+"text": "If she was stable, she could be nursed on an obstetric ward, provided the nursing staff had some surgical experience or vice versa on the surgical ward."
+},
+{
+"start": 807.0,
+"end": 814.0,
+"text": "She would need to be regularly reviewed by both the obstetric and surgical teams."
+},
+{
+"start": 814.0,
+"end": 820.0,
+"text": "Finally, can you tell me when anaesthetic drugs are most likely to have tarotogenic effects?"
+},
+{
+"start": 820.0,
+"end": 827.0,
+"text": "The 15th to 56th days of gestation are when the fetus is most vulnerable."
+},
+{
+"start": 827.0,
+"end": 833.0,
+"text": "Whenever possible, surgery should be delayed until the second trimester."
+},
+{
+"start": 833.0,
+"end": 838.0,
+"text": "Elective surgery should not be performed at all during pregnancy."
+}
+]

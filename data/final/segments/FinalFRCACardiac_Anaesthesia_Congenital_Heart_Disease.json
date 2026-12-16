@@ -1,0 +1,602 @@
+[
+{
+"start": 0.0,
+"end": 1.6,
+"text": "Congenital heart disease"
+},
+{
+"start": 2.4,
+"end": 7.92,
+"text": "Congenital heart disease is a broad topic which can be categorised in very general terms."
+},
+{
+"start": 8.32,
+"end": 12.88,
+"text": "The number of children with congenital heart disease surviving to adulthood is increasing."
+},
+{
+"start": 13.2,
+"end": 16.72,
+"text": "There are now more adults with congenital heart disease than children."
+},
+{
+"start": 17.36,
+"end": 23.6,
+"text": "It is therefore a topic of increasing interest even to those who do not intend to work in pediatric centres."
+},
+{
+"start": 24.56,
+"end": 27.92,
+"text": "Should your virus start with a general question or instruction,"
+},
+{
+"start": 27.92,
+"end": 33.2,
+"text": "it is important to have a clear structure prepared as it is very easy to become confused"
+},
+{
+"start": 33.2,
+"end": 37.76,
+"text": "while discussing congenital heart disease. The examiner may start with"
+},
+{
+"start": 37.76,
+"end": 39.68,
+"text": "Tell me about congenital heart disease."
+},
+{
+"start": 41.68,
+"end": 48.32,
+"text": "Structural congenital heart disease occurs as a result of failure of normal heart or circulatory"
+},
+{
+"start": 48.32,
+"end": 55.12,
+"text": "development. It occurs in approximately 1% of all-life births and more frequently if one"
+},
+{
+"start": 55.12,
+"end": 60.32,
+"text": "considers rhythm disturbances. It can present in childhood or adulthood."
+},
+{
+"start": 61.12,
+"end": 66.48,
+"text": "The mode of presentation varies depending on the structural abnormality and its severity."
+},
+{
+"start": 67.52,
+"end": 73.2,
+"text": "Congenital heart disease can be an isolated phenomenon or can be associated with syndromes"
+},
+{
+"start": 73.36,
+"end": 79.84,
+"text": "which may be multi-systemic. For instance, Down syndrome is associated with atrial and ventricular"
+},
+{
+"start": 79.84,
+"end": 86.4,
+"text": "septal defects and follows tetralogy while Turner's syndrome is associated with co-actation of the"
+},
+{
+"start": 86.4,
+"end": 93.44,
+"text": "aorta. In most cases, the cause of congenital heart diseases are known, although factors that"
+},
+{
+"start": 93.44,
+"end": 101.12,
+"text": "can contribute include genetics, maternal health during pregnancy, for instance diabetes,"
+},
+{
+"start": 101.12,
+"end": 108.4,
+"text": "systemic lupus erythomatosis and autoimmune disease. Also, drugs taken in pregnancy,"
+},
+{
+"start": 108.4,
+"end": 115.36,
+"text": "such as anti-epileptic medication, recreational drugs or alcohol are known to cause certain heart"
+},
+{
+"start": 115.36,
+"end": 123.12,
+"text": "defects. About half of children born with congenital heart defects will have a minor defect and will"
+},
+{
+"start": 123.12,
+"end": 129.6,
+"text": "not need any intervention, but the rest will need surgical or medical treatment such as diuretics"
+},
+{
+"start": 129.6,
+"end": 135.76,
+"text": "for heart failure or non-steeroidal anti-inflammatories to close a patent ductus arteriosus."
+},
+{
+"start": 137.44,
+"end": 144.16,
+"text": "The surgical management of complicated congenital heart disease can either be curative or palliative."
+},
+{
+"start": 144.88,
+"end": 151.12,
+"text": "Palliative surgical treatment aims to achieve adequate physiological function rather than normal"
+},
+{
+"start": 151.12,
+"end": 158.4,
+"text": "anatomy. The most common heart defects are ventricular septal defects which account for"
+},
+{
+"start": 158.4,
+"end": 166.48,
+"text": "approximately 30% of all congenital heart defects. Patent ductus arteriosus makes up approximately"
+},
+{
+"start": 166.48,
+"end": 173.28,
+"text": "9% of all cases and atrial septal defects make approximately 7.5% of cases."
+},
+{
+"start": 174.16,
+"end": 176.48,
+"text": "How would you classify congenital heart disease?"
+},
+{
+"start": 178.64,
+"end": 184.24,
+"text": "Congenital heart defects can be classified as cyanotic or asionotic."
+},
+{
+"start": 185.12,
+"end": 190.8,
+"text": "Cyanotic heart disease occurs as a result of blood shunting from the right or venous side of the"
+},
+{
+"start": 190.8,
+"end": 199.76,
+"text": "heart to the left or arterial side causing hypoxia and cyanosis. Cyanotic heart conditions include"
+},
+{
+"start": 199.76,
+"end": 207.36,
+"text": "the tetrology of fallow and pulmonary atreasia. Cyanotic heart conditions include the tetrology of"
+},
+{
+"start": 207.36,
+"end": 215.04,
+"text": "fallow and pulmonary atreasia. A cyanotic heart disease occurs where there is abnormal left to"
+},
+{
+"start": 215.04,
+"end": 222.72,
+"text": "right mixing of blood, for instance in atrial septal defects, ventricular septal defects and patent"
+},
+{
+"start": 222.72,
+"end": 228.48,
+"text": "ductus arteriosus. What are the longer term consequences of each of these conditions?"
+},
+{
+"start": 228.8,
+"end": 237.76,
+"text": "The consequences of cyanotic heart disease include polycythemia, heart failure, paradoxical"
+},
+{
+"start": 237.76,
+"end": 245.68,
+"text": "embelly, cerebrovascular accidents, brain abscess, infective endocarditis and impaired growth"
+},
+{
+"start": 245.68,
+"end": 253.04,
+"text": "and development. A cyanotic heart disease causes pulmonary overflow which can then lead to pulmonary"
+},
+{
+"start": 253.04,
+"end": 259.2,
+"text": "edema and pulmonary hypertension. Ultimately this can lead to right heart failure."
+},
+{
+"start": 261.04,
+"end": 266.88,
+"text": "With disease progression in a cyanotic heart disease the pressures in the right side of the heart"
+},
+{
+"start": 266.88,
+"end": 272.64,
+"text": "can increase. When they exceed those of the left side of the heart then the blood flow across a"
+},
+{
+"start": 272.64,
+"end": 280.88,
+"text": "defect can reverse becoming a right to left shunt. This situation is called isonmengas syndrome."
+},
+{
+"start": 280.96,
+"end": 285.04,
+"text": "This condition is cyanotic as venous blood bypasses the lungs."
+},
+{
+"start": 285.92,
+"end": 290.56,
+"text": "This initial classification of congenital heart disease may satisfy the examiner,"
+},
+{
+"start": 290.56,
+"end": 295.36,
+"text": "however if they are keen to press on they may ask for more information about the classification"
+},
+{
+"start": 295.36,
+"end": 300.88,
+"text": "of congenital heart disease. Do you know of any further ways of classifying congenital heart disease?"
+},
+{
+"start": 302.96,
+"end": 309.28,
+"text": "Congenital heart disease can also be classified as duct-dependent or non-duct-dependent"
+},
+{
+"start": 309.28,
+"end": 315.36,
+"text": "circulations. These can then be further classified according to whether they are cyanotic or"
+},
+{
+"start": 315.36,
+"end": 321.029,
+"text": "a-cianotic. What is meant by a duct-dependent circulation?"
+},
+{
+"start": 321.029,
+"end": 325.28,
+"text": "The ductus arteriosus forms a connection"
+},
+{
+"start": 325.28,
+"end": 331.76,
+"text": "between the descending aorta and the left pulmonary artery in utero. Its function is to allow"
+},
+{
+"start": 331.76,
+"end": 338.8,
+"text": "blood to bypass the relatively redundant pulmonary circulation. This duct usually closes during the"
+},
+{
+"start": 338.8,
+"end": 346.64,
+"text": "first few days of life. D duct-dependent circulations require the ductus arteriosus to remain patent"
+},
+{
+"start": 346.64,
+"end": 354.48,
+"text": "postnatally in order for the patient to survive. For instance, a-cianotic duct-dependent lesions"
+},
+{
+"start": 354.48,
+"end": 361.44,
+"text": "rely on the ductus arteriosus for systemic perfusion such as in hypoplastic left heart syndrome"
+},
+{
+"start": 361.52,
+"end": 369.44,
+"text": "or an interrupted aortic arch. Conversely, cyanotic duct-dependent lesions rely on the ductus"
+},
+{
+"start": 369.44,
+"end": 375.84,
+"text": "arteriosus for pulmonary blood flow for instance in pulmonary atreasia or transposition of the"
+},
+{
+"start": 375.84,
+"end": 383.28,
+"text": "great vessels. This is possibly because blood flow across the ductus arteriosus can occur in either"
+},
+{
+"start": 383.28,
+"end": 390.0,
+"text": "direction depending on the pressure gradient placed across it. This last point is very difficult"
+},
+{
+"start": 390.0,
+"end": 395.2,
+"text": "to explain without drawing a basic diagram to show how the blood flowing in either direction"
+},
+{
+"start": 395.2,
+"end": 401.68,
+"text": "along the DA can supply either the pulmonary or systemic circulation. How might a baby with a duct"
+},
+{
+"start": 401.68,
+"end": 403.655,
+"text": "dependent circulation present?"
+},
+{
+"start": 403.655,
+"end": 410.24,
+"text": "Babies in whom a duct-dependent circulation has not been diagnosed"
+},
+{
+"start": 410.24,
+"end": 417.2,
+"text": "antinatially may present in extremists when the ductus arteriosus closes. They may be cold,"
+},
+{
+"start": 417.2,
+"end": 424.0,
+"text": "clammy, peripherally shut down and peria rest. Is there anything you can do to prevent that happening"
+},
+{
+"start": 424.0,
+"end": 425.995,
+"text": "or even reverse it?"
+},
+{
+"start": 425.995,
+"end": 432.48,
+"text": "The duct can be kept open temporarily by the use of prostaglandin E1"
+},
+{
+"start": 432.48,
+"end": 438.48,
+"text": "or radiologically guided stents. This allows time for further management of the child's condition"
+},
+{
+"start": 438.48,
+"end": 444.64,
+"text": "to be instigated. It is unlikely that the examiner will press any further along this line in the"
+},
+{
+"start": 444.64,
+"end": 450.48,
+"text": "management of a baby with CHD. They may however decide to quiz you about the management of an"
+},
+{
+"start": 450.48,
+"end": 455.6,
+"text": "adult with congenital heart disease presenting for surgery. Don't forget that the basis of your"
+},
+{
+"start": 455.6,
+"end": 461.76,
+"text": "answers still involves giving a safe and balanced anesthetic. Previous papers have discussed the"
+},
+{
+"start": 461.76,
+"end": 468.08,
+"text": "anesthetic management of patients with ASTs. The scenario has usually progressed to a patient who"
+},
+{
+"start": 468.08,
+"end": 474.16,
+"text": "becomes cyanotic in spite of a high oxygen delivery. Remember that blood flows across duct"
+},
+{
+"start": 474.16,
+"end": 480.0,
+"text": "or defects along pressure gradients. It is therefore possible for patients with abnormal left"
+},
+{
+"start": 480.0,
+"end": 486.0,
+"text": "to right blood flow to reverse the direction and flow to right to left shunt if the systemic"
+},
+{
+"start": 486.0,
+"end": 492.88,
+"text": "vascular resistance drops or the pulmonary vascular pressure rises. What considerations would you take"
+},
+{
+"start": 492.88,
+"end": 497.36,
+"text": "into account when a needs-tising a patient who is known to have congenital heart disease?"
+},
+{
+"start": 497.44,
+"end": 505.28,
+"text": "The implications for anesthesia in an adult patient with congenital heart disease will depend"
+},
+{
+"start": 505.28,
+"end": 511.76,
+"text": "upon many factors. I would want to know specifically what the nature of the disease is. For instance,"
+},
+{
+"start": 511.76,
+"end": 518.56,
+"text": "do they have an atroceptal defect, a ventriculoseptal defect, or more complicated conditions such as a"
+},
+{
+"start": 518.56,
+"end": 519.289,
+"text": "fontan circulation?"
+},
+{
+"start": 519.289,
+"end": 525.12,
+"text": "If there is a shunt present, I would like to know in which direction the abnormal"
+},
+{
+"start": 525.12,
+"end": 530.88,
+"text": "flow passes. I would like to establish the current anatomy of the patient's circulation,"
+},
+{
+"start": 530.88,
+"end": 535.84,
+"text": "particularly if they have complicated congenital heart disease or have undergone surgery."
+},
+{
+"start": 536.56,
+"end": 541.92,
+"text": "I would also like to know whether the patient has an isolated congenital heart disease problem"
+},
+{
+"start": 541.92,
+"end": 547.04,
+"text": "or whether it is associated with other conditions that might lead to learning difficulties"
+},
+{
+"start": 547.04,
+"end": 554.32,
+"text": "or intellectual impairment. I would then want to know how severe their congenital heart disease is."
+},
+{
+"start": 554.32,
+"end": 559.68,
+"text": "I would gauge this by taking a thorough history, paying particular attention to the patient's"
+},
+{
+"start": 559.68,
+"end": 566.16,
+"text": "exercise tolerance, examination, looking for signs of heart failure, and organising relevant"
+},
+{
+"start": 566.16,
+"end": 573.44,
+"text": "investigations such as echocardiography. I would also establish what is normal for that patient."
+},
+{
+"start": 573.44,
+"end": 580.16,
+"text": "For instance, if they normally have oxygen saturation levels of around 90 to 92%, I would not aim"
+},
+{
+"start": 580.16,
+"end": 586.24,
+"text": "to try and achieve higher levels post-operatively. Why would you worry about which direction the shunt flows?"
+},
+{
+"start": 588.64,
+"end": 594.56,
+"text": "If a shunt persists, the direction of the shunt will dictate the principal risks to the patient."
+},
+{
+"start": 595.12,
+"end": 601.92,
+"text": "For instance, a right to left shunt increases the risks of paradoxical embolus. It also causes"
+},
+{
+"start": 601.92,
+"end": 608.0,
+"text": "polycythemia and low oxygen saturations, which may not be correctable with oxygen therapy."
+},
+{
+"start": 608.72,
+"end": 614.24,
+"text": "If there is a left to right shunt, then there is a significant risk of pulmonary hypertension"
+},
+{
+"start": 614.24,
+"end": 621.2,
+"text": "and right heart failure. I would also bear in mind that a cyanotic heart conditions can become"
+},
+{
+"start": 621.2,
+"end": 627.76,
+"text": "cyanotic if the shunt reverses as may occur if the systemic vascular resistance drops or the"
+},
+{
+"start": 627.76,
+"end": 634.16,
+"text": "pulmonary vascular resistance rises. You mentioned a fontan circulation earlier. What is that?"
+},
+{
+"start": 634.56,
+"end": 642.56,
+"text": "The fontan circulation is a palliative procedure that leads to patients having a univentricular"
+},
+{
+"start": 642.56,
+"end": 650.24,
+"text": "circulation. Blood flows directly from the vena cavi into the pulmonary artery. It only passes into"
+},
+{
+"start": 650.24,
+"end": 656.56,
+"text": "the heart after passing through the lungs. The remaining ventricle then pumps blood around the body."
+},
+{
+"start": 656.56,
+"end": 660.4,
+"text": "Are there any particular problems this poses for an anesthetic?"
+},
+{
+"start": 660.72,
+"end": 669.2,
+"text": "The main considerations are the need for adequate venous return. This is because the preload to"
+},
+{
+"start": 669.2,
+"end": 676.08,
+"text": "the systemic ventricle depends in large parts on the passive return of blood. Therefore, the patient"
+},
+{
+"start": 676.08,
+"end": 682.96,
+"text": "needs to be adequately fluid resuscitated. Secondly, excessive increases in pulmonary vascular"
+},
+{
+"start": 682.96,
+"end": 689.44,
+"text": "resistance should be avoided or at least minimized. This is because blood flow across the lungs"
+},
+{
+"start": 689.44,
+"end": 694.72,
+"text": "depends on a pressure gradient between the blood returning in the vena cavi and to the single"
+},
+{
+"start": 694.72,
+"end": 700.48,
+"text": "atrium for the trans pulmonary gradient. Because there is no right ventricle assisting this"
+},
+{
+"start": 700.48,
+"end": 706.72,
+"text": "gradient, blood flow through the lungs is essentially passive. Therefore, any increase in pulmonary"
+},
+{
+"start": 706.72,
+"end": 714.32,
+"text": "vascular resistance will decrease flow significantly. For a similar reason, positive pressure ventilation"
+},
+{
+"start": 714.56,
+"end": 721.6,
+"text": "should be avoided where possible. Lastly, in a univentricular system, it is useful to work out which"
+},
+{
+"start": 721.6,
+"end": 728.72,
+"text": "ventricle remains, as a morphological right ventricle pumping systemic blood may start to fail early"
+},
+{
+"start": 728.72,
+"end": 735.68,
+"text": "in adulthood posing further problems. Because of these factors, regional anesthesia should be"
+},
+{
+"start": 735.68,
+"end": 740.203,
+"text": "considered when appropriate. What about prophylactic antibiotics?"
+},
+{
+"start": 740.203,
+"end": 744.08,
+"text": "I would follow nice guidelines on"
+},
+{
+"start": 744.08,
+"end": 749.52,
+"text": "this matter and involve the patient or their guardian in any decisions about antibiotic"
+},
+{
+"start": 749.52,
+"end": 756.96,
+"text": "prophylaxists for endocarditis."
+}
+]

@@ -1,0 +1,637 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Pace makers, implantable cardiac devices and anesthesia in surgery."
+},
+{
+"start": 5.0,
+"end": 11.0,
+"text": "This is an important area of anesthetic practice that is becoming increasingly complex."
+},
+{
+"start": 11.0,
+"end": 17.0,
+"text": "The examiners will expect a good understanding of the important principles involved in the safe,"
+},
+{
+"start": 17.0,
+"end": 20.0,
+"text": "perioperative management of these patients."
+},
+{
+"start": 20.0,
+"end": 25.0,
+"text": "Importantly, current guidance from the Medicines and Healthcare Products Regulatory Agency"
+},
+{
+"start": 25.0,
+"end": 30.0,
+"text": "highlights that specialist referral to the cardiology team or pacing physiologist"
+},
+{
+"start": 30.0,
+"end": 33.0,
+"text": "is often appropriate if time allows."
+},
+{
+"start": 33.0,
+"end": 38.0,
+"text": "You are asked to provide a general anesthetic for a patient with a permanent pacemaker."
+},
+{
+"start": 38.0,
+"end": 44.0,
+"text": "Describe the features in the patient's history and clinical examination that are of particular relevance."
+},
+{
+"start": 44.0,
+"end": 51.0,
+"text": "Safe anesthetic practice of all patients should start with careful, preoperative review."
+},
+{
+"start": 51.0,
+"end": 58.0,
+"text": "Patients for all non-emergency surgical procedures should undergo routine pre-admission screening"
+},
+{
+"start": 58.0,
+"end": 63.0,
+"text": "and patients with permanent pacemakers should be identified at this stage."
+},
+{
+"start": 63.0,
+"end": 69.0,
+"text": "Many patients with permanent pacemakers have multiple medical problems."
+},
+{
+"start": 69.0,
+"end": 72.0,
+"text": "These will need to be reviewed in detail."
+},
+{
+"start": 72.0,
+"end": 77.0,
+"text": "In addition, key information regarding the pacemaker should be sought."
+},
+{
+"start": 77.0,
+"end": 84.0,
+"text": "Some of this information may be available on a pacemaker card provided to the patient by the pacing clinic."
+},
+{
+"start": 84.0,
+"end": 92.0,
+"text": "This includes device manufacturer, model number, serial number, date of insertion,"
+},
+{
+"start": 92.0,
+"end": 100.0,
+"text": "indication for permanent pacing, generic pacemaker code, including special emphasis on anti-tackicardia,"
+},
+{
+"start": 100.0,
+"end": 108.0,
+"text": "shocking or rate modulation features, and whether the device is at or approaching replacement phase."
+},
+{
+"start": 108.0,
+"end": 117.0,
+"text": "Symptoms suggesting pacemaker malfunction such as dizziness, lightheadedness or syncopy should be sought."
+},
+{
+"start": 117.0,
+"end": 125.0,
+"text": "A general physical examination should be performed with particular emphasis on the presence of cardiac failure."
+},
+{
+"start": 125.0,
+"end": 129.0,
+"text": "What routine investigations are required?"
+},
+{
+"start": 129.0,
+"end": 134.0,
+"text": "A recent 12-lead electrocardiogram is mandatory."
+},
+{
+"start": 134.0,
+"end": 141.0,
+"text": "The underlying rhythm should be noted, together with any signs of pacemaker discharge and electrical capture."
+},
+{
+"start": 141.0,
+"end": 151.0,
+"text": "Chest X-ray is not mandatory, although it may be helpful to verify lead continuity and look for signs of cardiac failure."
+},
+{
+"start": 151.0,
+"end": 160.0,
+"text": "Serum electrolytes should be measured as electrolyte abnormalities, particularly of potassium, may cause loss of capture."
+},
+{
+"start": 160.0,
+"end": 165.0,
+"text": "These abnormalities, if present, should be corrected preoperatively."
+},
+{
+"start": 165.0,
+"end": 174.0,
+"text": "Pacemaker interrogation by a pacing physiologist may be required, and this will be discussed in detail later."
+},
+{
+"start": 174.0,
+"end": 177.0,
+"text": "Describe the code used to describe pacemakers."
+},
+{
+"start": 177.0,
+"end": 188.0,
+"text": "It is not necessary to provide all of the details given in the following answer in order to pass, but some familiarity with this system is required."
+},
+{
+"start": 188.0,
+"end": 194.0,
+"text": "A generic 5-letter code to describe the functions of pacemakers has been devised."
+},
+{
+"start": 194.0,
+"end": 205.0,
+"text": "The first letter indicates the chamber being paced, A for atrium, V for ventricle and D for dual."
+},
+{
+"start": 205.0,
+"end": 217.0,
+"text": "The second letter indicates the chamber being sensed, A for atrium, V for ventricle, D for dual and O for none."
+},
+{
+"start": 217.0,
+"end": 225.0,
+"text": "The third letter indicates the response to sensing, I is inhibited, T for triggered."
+},
+{
+"start": 225.0,
+"end": 244.0,
+"text": "The fourth letter indicates programmability, O equals none, C equals communicating, P equals simple programmability, M equals multi-programmability, R equals rate modulation."
+},
+{
+"start": 244.0,
+"end": 260.0,
+"text": "The fifth letter indicates anti-tackicaridia functions, O equals none, P is for pacing, S for shocks and D for dual, for example pacing and shocks."
+},
+{
+"start": 260.0,
+"end": 265.0,
+"text": "What are the most common modes of newly inserted pacemakers?"
+},
+{
+"start": 265.0,
+"end": 273.0,
+"text": "Almost 95% of all newly inserted pacemakers can be accounted for by four different modes."
+},
+{
+"start": 273.0,
+"end": 283.0,
+"text": "These are VVI, VVIR, DDD and DDIR."
+},
+{
+"start": 283.0,
+"end": 290.0,
+"text": "What monitoring is required for a patient with a permanent pacemaker, prior to induction of anesthesia?"
+},
+{
+"start": 290.0,
+"end": 299.0,
+"text": "AAGBI minimum monitoring standards, as suggested for all patients undergoing general anesthesia, should be a dear to."
+},
+{
+"start": 299.0,
+"end": 309.0,
+"text": "Importantly, these include continuous ECG monitoring, pulse-oxymetry with plethismography and non-invasive blood pressure monitoring."
+},
+{
+"start": 309.0,
+"end": 325.0,
+"text": "Although beat-to-beat evidence of mechanical capture can be gained by monitoring the patient's pulse or observing the plethismograph trace, consideration should be given to direct arterial pressure monitoring, especially in more complex cases."
+},
+{
+"start": 325.0,
+"end": 340.0,
+"text": "If a central venous catheter is indicated, great care should be taken during insertion, particularly if the pacemaker has been recently inserted, as the pacing electrode may become dislodged, leading to pacemaker failure."
+},
+{
+"start": 340.0,
+"end": 345.0,
+"text": "Alternatively, the femoral venous root may be chosen."
+},
+{
+"start": 345.0,
+"end": 350.0,
+"text": "Although any specific concerns regarding the use of succcemethonium."
+},
+{
+"start": 350.0,
+"end": 355.0,
+"text": "Muscle faciculations occur after the administration of succcemethonium."
+},
+{
+"start": 355.0,
+"end": 360.0,
+"text": "These may be perceived by the pacemaker as intrinsic cardiac impulses."
+},
+{
+"start": 360.0,
+"end": 366.0,
+"text": "Depending on the type of pacemaker, this may cause unwanted inhibition of the pacemaker."
+},
+{
+"start": 366.0,
+"end": 371.0,
+"text": "Succemethonium should therefore, where possible, be avoided."
+},
+{
+"start": 371.0,
+"end": 387.0,
+"text": "If it is required, then the pacemaker may be reprogrammed to asynchronous, VO mode, or a small, defeculating dose of a non-depolarizing muscle accent, may be given a few minutes prior to the succcemethonium."
+},
+{
+"start": 387.0,
+"end": 392.0,
+"text": "What is electromagnetic interference?"
+},
+{
+"start": 392.0,
+"end": 402.0,
+"text": "Electromagnetic interference refers to any electromagnetic radiation with the potential to affect implantable devices."
+},
+{
+"start": 402.0,
+"end": 407.0,
+"text": "What are the principal source of electromagnetic interference than hospitals?"
+},
+{
+"start": 407.0,
+"end": 417.0,
+"text": "The most important source of potentially damaging electromagnetic interference in an operating theatre environment is surgical diaphragm."
+},
+{
+"start": 417.0,
+"end": 429.0,
+"text": "Other hospital sources include magnetic resonance imaging, cardiaversion or cardiac defibrillation, lythotrypsy and transcutaneous nerve stimulation."
+},
+{
+"start": 429.0,
+"end": 437.0,
+"text": "What are the potential adverse effects of electromagnetic interference and patients with permanent pacemakers?"
+},
+{
+"start": 437.0,
+"end": 454.0,
+"text": "Possible responses to external electromagnetic interference include inappropriate inhibition or triggering of impulses, reprogramming the pacemaker to a backup mode, which may be a synchronous or permanent damage to the pacemaker itself."
+},
+{
+"start": 454.0,
+"end": 461.0,
+"text": "Is there any safety advantage of using one type of diaphragm over the other in this situation?"
+},
+{
+"start": 461.0,
+"end": 479.0,
+"text": "Wherever possible, surgical diaphragm should be avoided altogether. However, where surgical diaphragm is deemed essential, the use of bipolar diaphragm is preferred as the chance of interference with pacemaker function is less in this mode."
+},
+{
+"start": 479.0,
+"end": 488.0,
+"text": "In an elective setting, what additional equipment and expertise is required whenever diaphragm is used in a patient with a permanent pacemaker?"
+},
+{
+"start": 488.0,
+"end": 495.0,
+"text": "Clear guidance on this topic has been provided by the Medicines and Healthcare Products Regulatory Agency."
+},
+{
+"start": 495.0,
+"end": 504.0,
+"text": "If surgical diaphragm cannot be avoided, the patient's cardiac follow-up centre should usually be contacted for advice."
+},
+{
+"start": 504.0,
+"end": 515.0,
+"text": "If the surgical procedure is remote from the pacemaker site and the device has been checked within the last three months, then the risk of malfunction is minimal."
+},
+{
+"start": 515.0,
+"end": 522.0,
+"text": "If the procedure will be close to the implant, then the risk of diothermia-induced malfunction is increased."
+},
+{
+"start": 522.0,
+"end": 536.0,
+"text": "In these instances, the patient's follow-up clinic should be asked to advise whether support from a cardiac pacing physiologist will be required before, during and after the surgical procedure."
+},
+{
+"start": 536.0,
+"end": 545.0,
+"text": "Steps taken may include programming a pacemaker to minimise inappropriate inhibition secondary to electromagnetic interference,"
+},
+{
+"start": 545.0,
+"end": 555.0,
+"text": "disabling shock delivery functions and rate response functions that use the minute ventilation or sleep modes of physiological pacing,"
+},
+{
+"start": 555.0,
+"end": 562.0,
+"text": "and reactivation of functions and confirmation of device functioning after surgery."
+},
+{
+"start": 563.0,
+"end": 569.0,
+"text": "Cardiopulmonary resuscitation equipment must be immediately available during these cases."
+},
+{
+"start": 569.0,
+"end": 579.0,
+"text": "This must include a defibrillator and access to alternative pacing methods such as temporary external and transvenous pacing."
+},
+{
+"start": 579.0,
+"end": 584.0,
+"text": "How does advice above differ for emergency procedures?"
+},
+{
+"start": 584.0,
+"end": 590.0,
+"text": "Wherever possible, all of the above steps should also be taken for emergency procedures."
+},
+{
+"start": 591.0,
+"end": 604.0,
+"text": "Where it is not possible for the pacemaker to be checked before surgery, even greater vigilance is required to detect pacemaker failure, and the device should be checked as soon as possible postoperatively."
+},
+{
+"start": 604.0,
+"end": 612.0,
+"text": "If diothermia is necessary, what steps must be taken to minimise the chance of pacemaker malfunction?"
+},
+{
+"start": 613.0,
+"end": 619.0,
+"text": "Bi-poladirethermia should be used in preference to monopolar diothermia whenever possible."
+},
+{
+"start": 619.0,
+"end": 629.0,
+"text": "If monopolar diothermia is unavoidable, then it's use should be limited to short bursts, keeping the energy level as low as possible."
+},
+{
+"start": 629.0,
+"end": 641.0,
+"text": "The return plate should be positioned so that the current pathway between the diothermia electrode and the return plate is as far away as possible from the pacemaker and its leads."
+},
+{
+"start": 642.0,
+"end": 652.0,
+"text": "In operations involving either mono or bipolar diothermia, the cables attached to the diothermia equipment should be kept away from the pacemaker."
+},
+{
+"start": 652.0,
+"end": 655.0,
+"text": "How is pacemaker failure suspected?"
+},
+{
+"start": 656.0,
+"end": 662.0,
+"text": "The consequences of pacemaker failure depend upon the underlying cardiac rhythm."
+},
+{
+"start": 662.0,
+"end": 668.0,
+"text": "This highlights the importance of knowing the original indication for insertion of a pacemaker."
+},
+{
+"start": 668.0,
+"end": 676.0,
+"text": "Clearly, if the original indication was ventricular standstill, then pacemaker failure is potentially lethal."
+},
+{
+"start": 676.0,
+"end": 686.0,
+"text": "Pacemaker failure results from loss of electrical capture, and in the perioperative period is most commonly caused by electromagnetic interference."
+},
+{
+"start": 687.0,
+"end": 704.0,
+"text": "As electromagnetic interference also interferes with ECG recording, recognition of pacemaker failure during electromagnetic interference relies on monitoring the plethysmograph trace, arterial line trace, or patient's pulse."
+},
+{
+"start": 704.0,
+"end": 710.0,
+"text": "If this is not done, then pacemaker failure may initially go unnoticed."
+},
+{
+"start": 710.0,
+"end": 714.0,
+"text": "How should pacemaker failure be treated?"
+},
+{
+"start": 715.0,
+"end": 722.0,
+"text": "If cardiac arrest has occurred, then all sources of electromagnetic interference should be stopped immediately."
+},
+{
+"start": 722.0,
+"end": 730.0,
+"text": "If pacemaker failure was due to oversensing, stopping the electromagnetic interference storm may help."
+},
+{
+"start": 730.0,
+"end": 740.0,
+"text": "If cardiac arrest persists, advanced cardiac life support, including chest compressions, should be commenced immediately."
+},
+{
+"start": 740.0,
+"end": 754.0,
+"text": "External pacing via pads placed either below the right clavicle and over the cardiac apex, or over the left side of the chest in the anterior posterior position should be attempted."
+},
+{
+"start": 754.0,
+"end": 760.0,
+"text": "Capture can often be achieved at currents of about 80 mA."
+},
+{
+"start": 760.0,
+"end": 764.0,
+"text": "Transvenous pacing will take longer to set up."
+},
+{
+"start": 764.0,
+"end": 771.0,
+"text": "As we'll be discussed later, the use of magnets in this setting remains controversial."
+},
+{
+"start": 771.0,
+"end": 780.0,
+"text": "If external defibrillation is required in the patient with a permanent pacemaker, what steps are required to minimize device damage in reprogramming?"
+},
+{
+"start": 780.0,
+"end": 790.0,
+"text": "External defibrillation in patients with a permanent pacemaker is associated with a high risk of damaging or reprogramming the device."
+},
+{
+"start": 790.0,
+"end": 799.0,
+"text": "In order to minimize these effects, the defibrillation pads should be placed a minimum of 10 cm from the pulse generator."
+},
+{
+"start": 799.0,
+"end": 803.0,
+"text": "The anterior posterior position may be used."
+},
+{
+"start": 803.0,
+"end": 810.0,
+"text": "What role do magnets have in the management of patients with permanent pacemakers undergoing general anesthesia?"
+},
+{
+"start": 810.0,
+"end": 812.0,
+"text": "This is an area of controversy."
+},
+{
+"start": 812.0,
+"end": 817.0,
+"text": "The effects of magnets on the programming of modern pacemakers is unpredictable."
+},
+{
+"start": 817.0,
+"end": 823.0,
+"text": "Some pacemakers will switch to a continuous asynchronous mode when a magnet is applied."
+},
+{
+"start": 823.0,
+"end": 830.0,
+"text": "This explains why previously there have been thought to be useful in the event of pacemaker failure."
+},
+{
+"start": 830.0,
+"end": 838.0,
+"text": "However, there is a bewildering array of different responses that pacemakers may display after placement of a magnet."
+},
+{
+"start": 838.0,
+"end": 845.0,
+"text": "Most implantable cardiovascular defibrillators will have their shock delivery function inhibited by a magnet."
+},
+{
+"start": 845.0,
+"end": 854.0,
+"text": "But once again, this is not universal behavior, and inhibition of shock therapy will only be effective during magnet placement."
+},
+{
+"start": 854.0,
+"end": 864.0,
+"text": "Clearly, any subsequent ventricular tachycardia or ventricular fibrillation will need to be treated by external defibrillation."
+},
+{
+"start": 864.0,
+"end": 870.0,
+"text": "What follow up and investigations are required after surgery in a patient with a permanent pacemaker?"
+},
+{
+"start": 870.0,
+"end": 879.0,
+"text": "Pacemaker function should be checked by pacing physiologists following any procedure involving surgical diothermia."
+},
+{
+"start": 879.0,
+"end": 889.0,
+"text": "Rate modulation functions and anti-tachycardia and shock functions will need to be reactivated as soon as possible postoperatively."
+},
+{
+"start": 889.0,
+"end": 897.0,
+"text": "Until this is done, these patients should have continuous ECG monitoring in an appropriate environment."
+},
+{
+"start": 897.0,
+"end": 901.0,
+"text": "What are implantable cardiovascular defibrillators?"
+},
+{
+"start": 901.0,
+"end": 912.0,
+"text": "In addition to defibrillating functions, ICDs may also have bipolar anti-tachycardia pacing and anti-tachycardia pacing."
+},
+{
+"start": 912.0,
+"end": 920.0,
+"text": "The delivery of one shock shortens the normal battery life of five to nine years by one month."
+},
+{
+"start": 920.0,
+"end": 926.0,
+"text": "Describe the anaesthetic management of a patient with an ICD undergoing surgery."
+},
+{
+"start": 926.0,
+"end": 941.0,
+"text": "Detailed pre-anesthetic assessment is required. The center that implanted the ICD should be contacted, the indication for insertion, and details regarding delivery of countershocks should be obtained."
+},
+{
+"start": 941.0,
+"end": 948.0,
+"text": "The device should be interrogated preoperatively and the effect of magnet applications should be recorded."
+},
+{
+"start": 948.0,
+"end": 957.0,
+"text": "Many of these patients will have severe cardiovascular disease, including left ventricular impairment."
+},
+{
+"start": 957.0,
+"end": 970.0,
+"text": "As for patients with pacemakers undergoing anesthesia and surgery, 12 lead ECG, serum electrolytes, and possibly chest x-ray should be performed preoperatively."
+},
+{
+"start": 970.0,
+"end": 980.0,
+"text": "Electrolite abnormalities should be corrected preoperatively and anti-arhythmic and anti-faliomedicines should be continued."
+},
+{
+"start": 980.0,
+"end": 993.0,
+"text": "Defibrillation and anti-tachycardia functions should be disabled if surgical diotherm use is anticipated or the patient is due to undergo lythertripcy or electro-convulsive therapy."
+},
+{
+"start": 993.0,
+"end": 998.0,
+"text": "Transcutaneous nerve stimulation should not be used."
+},
+{
+"start": 998.0,
+"end": 1007.0,
+"text": "An external defibrillator should be available. Ideally, it should be attached to adhesive pads on the patient prior to surgery."
+},
+{
+"start": 1007.0,
+"end": 1017.0,
+"text": "Usual pad placement below the right clavicle and at the cardiac apex will expose the ICD to the minimum induced current."
+},
+{
+"start": 1017.0,
+"end": 1025.0,
+"text": "The same advice regarding minimizing electromagnetic interference in patients with pacemakers should be applied."
+},
+{
+"start": 1025.0,
+"end": 1032.0,
+"text": "Postoperatively, the patient should be managed in either a high dependency or current repair environment."
+},
+{
+"start": 1032.0,
+"end": 1042.0,
+"text": "Continuous ECG monitoring is required until the ICD has been checked after surgery and the device reactivated."
+}
+]

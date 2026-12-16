@@ -1,0 +1,732 @@
+[
+{
+"start": 0.0,
+"end": 10.32,
+"text": "Obesity is a growing problem in the UK and worldwide, with a prevalence of over 20% among adults."
+},
+{
+"start": 10.32,
+"end": 17.28,
+"text": "It presents unique challenges to Anisitists, which you will be expected to be familiar with for the final exam."
+},
+{
+"start": 17.28,
+"end": 23.84,
+"text": "It is a topic well suited to both the SAQ and SOE, and comes up regularly."
+},
+{
+"start": 23.84,
+"end": 29.28,
+"text": "The podcast on obstructive sleep apnea would be a recommended accompaniment to this one,"
+},
+{
+"start": 29.28,
+"end": 35.84,
+"text": "as would the AAGBI guidelines on the perioperative management of the morbidly obese patients"
+},
+{
+"start": 35.84,
+"end": 44.24,
+"text": "published in June 2007. You are asked to see a 45-year-old female having an unbalycal hernia repair"
+},
+{
+"start": 44.24,
+"end": 53.36,
+"text": "preoperatively. She is 150cm tall and weighs 120 kg. She has no other comorbidities,"
+},
+{
+"start": 53.36,
+"end": 59.68,
+"text": "takes no regular medication and has no allergies. What system is used to classify a person's weight?"
+},
+{
+"start": 61.6,
+"end": 67.92,
+"text": "The body mass index is used as a tool to quantify whether a person is the right weight for their height."
+},
+{
+"start": 68.88,
+"end": 73.76,
+"text": "The equation used is weight in kilograms divided by height in meters squared."
+},
+{
+"start": 74.88,
+"end": 80.96,
+"text": "A BMI under 19 is considered under weight. 19 to 25 is optimal."
+},
+{
+"start": 81.92,
+"end": 90.32,
+"text": "Above 25 is classified as overweight and above 30 is obese. The term morbid obesity"
+},
+{
+"start": 90.32,
+"end": 98.56,
+"text": "can be used in a patient with a BMI of over 40 with no significant comorbidities or a BMI over 35"
+},
+{
+"start": 98.56,
+"end": 107.2,
+"text": "with associated comorbidities. Super morbid obesity is a term recently introduced for people with a"
+},
+{
+"start": 107.2,
+"end": 114.32,
+"text": "BMI over 55. The association of anesthetists of Great Britain and Ireland have guidelines which"
+},
+{
+"start": 114.32,
+"end": 120.32,
+"text": "recommend all surgical patients should have their height and weight measured and recorded"
+},
+{
+"start": 120.32,
+"end": 127.12,
+"text": "and the BMI calculated preoperatively. Which category of BMI would this patient fall into?"
+},
+{
+"start": 127.12,
+"end": 131.36,
+"text": "In the long case you will be given all the clinical information beforehand,"
+},
+{
+"start": 131.36,
+"end": 135.84,
+"text": "so make sure you work out the BMI if you are given the patient's height and weight."
+},
+{
+"start": 137.68,
+"end": 144.96,
+"text": "This lady has a BMI of 53 and is therefore almost in the super morbidly obese category."
+},
+{
+"start": 145.92,
+"end": 152.88,
+"text": "Despite having no reported comorbidities morbid obesity is a multi-system disorder and she will"
+},
+{
+"start": 152.88,
+"end": 159.28,
+"text": "be a high-risk patient to anesthetize. What do you know about fat distribution and the relevance"
+},
+{
+"start": 159.28,
+"end": 161.88,
+"text": "of this to morbidity risk?"
+},
+{
+"start": 161.88,
+"end": 166.56,
+"text": "Obesity can be of a gynecoid or android fat"
+},
+{
+"start": 166.56,
+"end": 172.56,
+"text": "distribution. Gynecoid fat distribution is more common in women and involves peripheral fat"
+},
+{
+"start": 172.56,
+"end": 179.76,
+"text": "distribution or a pair like appearance. An android distribution tends to predominate in males,"
+},
+{
+"start": 179.76,
+"end": 186.16,
+"text": "involves a more central or apple-like fat deposition and is associated with a higher morbidity."
+},
+{
+"start": 187.12,
+"end": 194.0,
+"text": "For this reason the waist to hip ratio has been developed to further quantify cardiovascular risk."
+},
+{
+"start": 194.96,
+"end": 203.28,
+"text": "A value of over 0.8 in women and 1.0 in men is typical of an android distribution"
+},
+{
+"start": 203.28,
+"end": 210.56,
+"text": "and signifies a higher risk. The latter results in fat deposition intrapiritoneally"
+},
+{
+"start": 210.56,
+"end": 216.88,
+"text": "and around the neck and airway, hence it presents greater challenges both to the surgeon and the"
+},
+{
+"start": 216.88,
+"end": 221.68,
+"text": "anesthetist. Tell me more about the effects of obesity on the respiratory system."
+},
+{
+"start": 224.0,
+"end": 231.6,
+"text": "Obesity causes a tendency to hypoxemia both at rest which is worsened by the supine position"
+},
+{
+"start": 231.6,
+"end": 238.72,
+"text": "and anesthesia due to the reduction of the functional residual capacity. Functional residual"
+},
+{
+"start": 238.72,
+"end": 246.72,
+"text": "capacity declines progressively with increasing BMI and a patient with a BMI of over 40 will most"
+},
+{
+"start": 246.72,
+"end": 255.28,
+"text": "likely have an FRC of less than 1 liter. Absolute oxygen consumption is increased and obese"
+},
+{
+"start": 255.28,
+"end": 261.92,
+"text": "patients tend to desaturate more rapidly when apneic than non-obes patients. In addition,"
+},
+{
+"start": 261.92,
+"end": 269.84,
+"text": "there is decreased chest wall and lung compliance. The closing volume therefore encroaches on the FRC"
+},
+{
+"start": 269.84,
+"end": 275.84,
+"text": "leading to airway closure and ventilation perfusion mismatch which in term causes an"
+},
+{
+"start": 275.84,
+"end": 283.36,
+"text": "intrapulmonary shunt and hypoxemia. Laproscopic surgery and Trandelenberg positioning further"
+},
+{
+"start": 283.36,
+"end": 290.64,
+"text": "aggravates these altered mechanics of breathing in the obese patient. O-B's patients therefore"
+},
+{
+"start": 290.64,
+"end": 297.76,
+"text": "require a higher fraction of inspired oxygen and higher ventilatory pressures to prevent desaturation."
+},
+{
+"start": 298.08,
+"end": 307.04,
+"text": "Positive end-expiratory pressure is especially useful to increase FRC and prevent airway collapse."
+},
+{
+"start": 308.48,
+"end": 314.56,
+"text": "Added to this, obese patients are at increased risk of obstructive sleep apnea,"
+},
+{
+"start": 314.56,
+"end": 320.64,
+"text": "characterized by episodes of apnea during sleep, snoring and daytime somnolence."
+},
+{
+"start": 321.44,
+"end": 328.4,
+"text": "They also have increased pharyngeal wall compliance resulting in a tendency of the latter to collapse."
+},
+{
+"start": 329.36,
+"end": 335.28,
+"text": "Obstructive sleep apnea ultimately leads to desensitization of the respiratory"
+},
+{
+"start": 335.28,
+"end": 341.92,
+"text": "centers to hyper-capnea. These patients can therefore be dependent on their hypoxic drive."
+},
+{
+"start": 342.48,
+"end": 348.08,
+"text": "They can also develop pulmonary hypertension. Tell me more about the cardiovascular problems"
+},
+{
+"start": 348.08,
+"end": 355.2,
+"text": "encountered in obese patients. To meet the increased metabolic needs of being obese,"
+},
+{
+"start": 355.2,
+"end": 360.24,
+"text": "circulating volume, plasma volume and cardiac output are all increased."
+},
+{
+"start": 361.04,
+"end": 367.6,
+"text": "This increased circulating volume can cause an increase in venous return which can eventually"
+},
+{
+"start": 367.6,
+"end": 375.2,
+"text": "lead to dilatation and hypertrophy of one or both ventricles. Left untreated these changes"
+},
+{
+"start": 375.2,
+"end": 380.96,
+"text": "can progress to systemic and pulmonary hypertension which can ultimately contribute to"
+},
+{
+"start": 380.96,
+"end": 387.6,
+"text": "conary heart disease and cardiac failure. They also have a higher risk of post-operative"
+},
+{
+"start": 387.6,
+"end": 394.72,
+"text": "deep vein thrombosis. In addition, the risk of sudden death is also a feature of obesity."
+},
+{
+"start": 395.52,
+"end": 399.52,
+"text": "What is the effect of obesity on the metabolic and gastrointestinal systems?"
+},
+{
+"start": 399.76,
+"end": 408.16,
+"text": "Obesity is a chronic metabolic disorder characterized predominantly by insulin resistance."
+},
+{
+"start": 408.88,
+"end": 413.6,
+"text": "The latter is associated with diabetes mellitus and hyperliperipidemia."
+},
+{
+"start": 414.48,
+"end": 421.04,
+"text": "Obest patients can also develop a fatty liver, sometimes termed stiato hepatitis."
+},
+{
+"start": 421.92,
+"end": 428.16,
+"text": "This is a reversible condition with weight loss but if untreated can progress to cirrhosis and"
+},
+{
+"start": 428.16,
+"end": 434.96,
+"text": "liver failure. Obes patients also have a higher risk of gastric aspiration due to increased"
+},
+{
+"start": 434.96,
+"end": 439.84,
+"text": "gastroesophageal reflux and an increased incidence of hiatus hernia."
+},
+{
+"start": 440.88,
+"end": 443.68,
+"text": "How would you go about assessing this patient preoperatively?"
+},
+{
+"start": 445.76,
+"end": 449.44,
+"text": "I would want to do a thorough preoperative assessment on this patient."
+},
+{
+"start": 450.16,
+"end": 456.08,
+"text": "In addition to a routine anaesthetic history, I would look specifically for symptoms or signs"
+},
+{
+"start": 456.08,
+"end": 462.64,
+"text": "suggestive of cardiovascular or a spiritory dysfunction as these can be masked by a sedentary"
+},
+{
+"start": 462.64,
+"end": 467.92,
+"text": "lifestyle. I would also ask about symptoms of gastroesophageal reflux."
+},
+{
+"start": 469.04,
+"end": 474.16,
+"text": "I would perform a detailed assessment of the airway. If the patient were male,"
+},
+{
+"start": 474.16,
+"end": 479.52,
+"text": "I would ascertain their collar size as a large collar increases the risk of obstructive sleep"
+},
+{
+"start": 479.68,
+"end": 486.4,
+"text": "apnea and difficult intubation. I would also examine her neck to see whether regional anaesthesia"
+},
+{
+"start": 486.4,
+"end": 493.12,
+"text": "would be feasible and assess veins for venous access. I would also look for previous anaesthetic"
+},
+{
+"start": 493.12,
+"end": 499.6,
+"text": "charts to check for evidence of airway problems. What investigations would you want for this patient?"
+},
+{
+"start": 501.6,
+"end": 508.72,
+"text": "I would want a full blood count, urea creatinine and electrolytes, a glucose level, liver function"
+},
+{
+"start": 508.72,
+"end": 515.6,
+"text": "tests and a C-reactive protein. I would review her electrocardiogram and if the history was"
+},
+{
+"start": 515.6,
+"end": 522.08,
+"text": "suggestive of cardiovascular disease, I would request an echocardiogram and a cardiology review."
+},
+{
+"start": 523.12,
+"end": 529.92,
+"text": "If I suspected respiratory disease, I would request an arterial blood gas analysis, lung function"
+},
+{
+"start": 529.92,
+"end": 535.92,
+"text": "tests and sleep studies, especially if there is ECG evidence of right heart strain."
+},
+{
+"start": 536.4,
+"end": 542.32,
+"text": "What practical consideration should be taken into account when listing an obese patient for surgery?"
+},
+{
+"start": 544.32,
+"end": 548.32,
+"text": "According to the Association of Anesthetists of Great Britain and Ireland,"
+},
+{
+"start": 548.32,
+"end": 554.48,
+"text": "all hospitals should have named consultant anesthetists and theatre nurses responsible for the"
+},
+{
+"start": 554.48,
+"end": 561.04,
+"text": "management of morbidly obese patients. These members of staff are responsible for training all"
+},
+{
+"start": 561.04,
+"end": 566.8,
+"text": "staff to care for these patients and for ensuring availability of specialized equipment."
+},
+{
+"start": 567.84,
+"end": 573.52,
+"text": "All hospitals should also have local guidelines for the management of the morbidly obese patient."
+},
+{
+"start": 575.84,
+"end": 581.68,
+"text": "The patient's BMI should be added to the theatre list so that theatre staff are forewarned."
+},
+{
+"start": 582.56,
+"end": 587.84,
+"text": "The operating table and ward bed should be checked to ensure that the patient's weight"
+},
+{
+"start": 587.92,
+"end": 594.08,
+"text": "is below the maximum allowable. Additional personnel should be present in theatre to help with"
+},
+{
+"start": 594.08,
+"end": 600.8,
+"text": "positioning and to help turn the patient in an emergency. Armed boards should be available"
+},
+{
+"start": 600.8,
+"end": 606.08,
+"text": "for optimum positioning, especially if an extra wide table is not available."
+},
+{
+"start": 608.56,
+"end": 613.44,
+"text": "Manual handling should be kept to a minimum, therefore ideally the patient should be"
+},
+{
+"start": 613.44,
+"end": 620.24,
+"text": "anesthetized in theatre on the operating table and if appropriate they should position themselves"
+},
+{
+"start": 620.24,
+"end": 626.56,
+"text": "ready for surgery. Alternative equipment and monitoring devices should also be available."
+},
+{
+"start": 627.36,
+"end": 632.8,
+"text": "An arterial line may need to be inserted in case the non-invasive blood pressure cuff does not"
+},
+{
+"start": 632.8,
+"end": 639.68,
+"text": "read accurately. Intravenous access can sometimes be difficult, therefore central venous access"
+},
+{
+"start": 639.76,
+"end": 646.64,
+"text": "equipment and an ultrasound machine should be immediately available. As both anesthesia and"
+},
+{
+"start": 646.64,
+"end": 652.72,
+"text": "surgery are more challenging in obese patients, additional time should be allowed for when booking"
+},
+{
+"start": 652.72,
+"end": 658.0,
+"text": "the theatre list. How would you go about anesthetizing this patient for surgery?"
+},
+{
+"start": 660.32,
+"end": 666.32,
+"text": "Patient with a BMI of over 50 should always be anesthetized by an experienced anesthetist."
+},
+{
+"start": 667.04,
+"end": 672.64,
+"text": "I would therefore discuss this case with the duty consultant following my preoperative assessment."
+},
+{
+"start": 673.36,
+"end": 680.32,
+"text": "I would consider acid prophylaxis as she will be at increased risk of gastroesophageal reflux."
+},
+{
+"start": 681.04,
+"end": 687.84,
+"text": "I would also discuss preoperative venothrombombolic prophylaxis with the surgeon if the planned"
+},
+{
+"start": 687.84,
+"end": 695.04,
+"text": "anesthetic does not involve regional anesthesia. My anesthetic technique would depend on the size of"
+},
+{
+"start": 695.2,
+"end": 701.04,
+"text": "the umbilical hernia. If the hernia is small, I would discuss the possibility of carrying out the"
+},
+{
+"start": 701.04,
+"end": 707.92,
+"text": "surgery under local anesthesia with the surgical team. If the hernia was a considerable size,"
+},
+{
+"start": 707.92,
+"end": 713.6,
+"text": "I would opt for general anesthesia and consider an epidural for postoperative pain relief,"
+},
+{
+"start": 713.6,
+"end": 719.76,
+"text": "although I realized that this may be technically difficult. The latter would minimize the need for"
+},
+{
+"start": 719.76,
+"end": 727.44,
+"text": "opiates. I would have a low threshold for prescribing aspiration prophylaxis and if any symptoms"
+},
+{
+"start": 727.44,
+"end": 734.56,
+"text": "were present I would use a rapid sequence induction and intubate the patient. I would have equipment"
+},
+{
+"start": 734.56,
+"end": 740.96,
+"text": "available in case it was a difficult intubation. I would thoroughly preoxygenate the patient,"
+},
+{
+"start": 740.96,
+"end": 747.44,
+"text": "monitoring nitrogen wash out and induce the patient in a head-up position with her arms out."
+},
+{
+"start": 748.32,
+"end": 754.0,
+"text": "I would use pressure-controlled ventilation and apply some positive end-expiratory pressure."
+},
+{
+"start": 754.88,
+"end": 760.08,
+"text": "I would fully monitor the patient in accordance with the association of anesthetists of Great Britain"
+},
+{
+"start": 760.08,
+"end": 768.16,
+"text": "and Ireland's guidelines. In addition, I would use bispectral index analysis and administer a volatile"
+},
+{
+"start": 768.16,
+"end": 775.68,
+"text": "anesthetic in oxygen and air. If I had been unsuccessful with regional anesthesia, I would ask"
+},
+{
+"start": 775.84,
+"end": 782.8,
+"text": "the surgeon to infiltrate the wound with local anesthetic. I would also administer intravenous parasitomal"
+},
+{
+"start": 782.8,
+"end": 789.52,
+"text": "and fluid ensuring the patient was well hydrated. I would ensure intermittent calf compression"
+},
+{
+"start": 789.52,
+"end": 795.52,
+"text": "devices were applied intraoperatively to the patient and discuss starting prophylactic"
+},
+{
+"start": 795.52,
+"end": 802.8,
+"text": "fractionated heparin immediately postoperatively with the surgeon. I would extubate the patient awake"
+},
+{
+"start": 802.8,
+"end": 809.6,
+"text": "and sitting up. If the patient had a CPAP machine for sleep apnea, I would start this"
+},
+{
+"start": 809.6,
+"end": 815.92,
+"text": "immediately in recovery until they were fully awake. What special consideration should the B for"
+},
+{
+"start": 815.92,
+"end": 817.904,
+"text": "a beast patient's postoperatively?"
+},
+{
+"start": 817.904,
+"end": 823.36,
+"text": "Depending on the extent of the hernia, the length of surgery"
+},
+{
+"start": 823.36,
+"end": 828.88,
+"text": "and the patient's conduct during surgery, it may be necessary for them to be nursed on a high"
+},
+{
+"start": 828.96,
+"end": 835.92,
+"text": "dependency or intensive care unit postoperatively. It will be necessary for a multidisciplinary"
+},
+{
+"start": 835.92,
+"end": 842.24,
+"text": "approach to their care with the involvement of physiotherapists, dieticians and occupational"
+},
+{
+"start": 842.24,
+"end": 849.28,
+"text": "therapists if they have had major surgery. Initially, day-case surgery was thought to be unsuitable"
+},
+{
+"start": 849.28,
+"end": 855.84,
+"text": "for a beast patient's, but with careful patient selection, it is becoming more common and can be"
+},
+{
+"start": 855.92,
+"end": 863.12,
+"text": "very successful. The decision should be made on a case-by-case basis and depends on other"
+},
+{
+"start": 863.12,
+"end": 871.2,
+"text": "comorbidities and the type of surgery. Respiratory problems may persist into the postoperative period,"
+},
+{
+"start": 871.2,
+"end": 877.92,
+"text": "therefore supplemental oxygen, breathing exercises, physiotherapy and occasionally non-invasive"
+},
+{
+"start": 877.92,
+"end": 885.6,
+"text": "ventilation may be required to alleviate atelectasis and retain secretions, and thus prevent the"
+},
+{
+"start": 885.6,
+"end": 892.56,
+"text": "development of a postoperative chest infection. If a patient with sleep apnea uses a CPAP"
+},
+{
+"start": 892.56,
+"end": 899.44,
+"text": "machine at home, they should be asked to bring this in. Analgesia should be multimodal,"
+},
+{
+"start": 899.44,
+"end": 906.24,
+"text": "including paracetamol, a non-steroidal anti-inflammatory drugs, which should be used routinely if there"
+},
+{
+"start": 906.24,
+"end": 913.04,
+"text": "are no contraindications. Regional or peripheral nerve blockage should be used if possible and if"
+},
+{
+"start": 913.04,
+"end": 920.0,
+"text": "appropriate. Intramuscular injections are best avoided in obese patients as they are unpredictable."
+},
+{
+"start": 921.28,
+"end": 926.72,
+"text": "Opiates can be used with care although they are best avoided in patients known to have sleep"
+},
+{
+"start": 926.72,
+"end": 934.8,
+"text": "apnea. Many obese patients are diabetic and will require blood glucose monitoring postoperatively."
+},
+{
+"start": 935.68,
+"end": 942.32,
+"text": "In major surgery, a sliding scale with insulin and dextrose to maintain normal glycemia"
+},
+{
+"start": 942.32,
+"end": 948.96,
+"text": "may be required until the patient resumes a normal diet. This may also be necessary in some"
+},
+{
+"start": 948.96,
+"end": 957.6,
+"text": "non-diabetic patients during the catabolic phase post-surgery. Obespecions should be nursed"
+},
+{
+"start": 957.6,
+"end": 964.48,
+"text": "postoperatively on special bariatric beds with pressure relieving mattresses and atropes."
+},
+{
+"start": 964.64,
+"end": 971.28,
+"text": "Early mobilization is essential as is postoperative DVT prophylaxis."
+},
+{
+"start": 972.24,
+"end": 979.04,
+"text": "Well-fitting TED stockings and subcutaneous fractionized heparin should be used routinely"
+},
+{
+"start": 979.04,
+"end": 987.76,
+"text": "even in minor surgery. In major pelvic or orthopedic surgery, continuation of DVT prophylaxis post"
+},
+{
+"start": 987.76,
+"end": 990.0,
+"text": "discharge should be considered."
+}
+]

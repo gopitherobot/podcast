@@ -1,0 +1,1137 @@
+[
+{
+"start": 0.0,
+"end": 3.72,
+"text": "ARDS and ventilation difficulties."
+},
+{
+"start": 3.72,
+"end": 9.74,
+"text": "The management of ARDS is a core topic in intensive care and will also be relevant to all who"
+},
+{
+"start": 9.74,
+"end": 14.36,
+"text": "will have to inestitise high risk and critically ill patients."
+},
+{
+"start": 14.36,
+"end": 20.04,
+"text": "In the vivas, it may be a clinical scenario or follow a discussion of respiratory physiology,"
+},
+{
+"start": 20.04,
+"end": 24.16,
+"text": "for example, the different causes of hypoxia."
+},
+{
+"start": 24.16,
+"end": 26.48,
+"text": "What are the causes of hypoxia?"
+},
+{
+"start": 26.48,
+"end": 30.48,
+"text": "Give me a clinical example of each."
+},
+{
+"start": 30.48,
+"end": 39.04,
+"text": "Hypoxia is an inadequate tissue oxygen supply or use and has four main causes."
+},
+{
+"start": 39.04,
+"end": 45.56,
+"text": "Hypoxic, anemic, ischemic and cytopathic."
+},
+{
+"start": 45.56,
+"end": 54.8,
+"text": "Hypoxic hypoxia is a reduction of oxygen uptake by the lung, for example, after a pneumonia."
+},
+{
+"start": 54.8,
+"end": 62.68,
+"text": "Anemic hypoxia is reduced arterial oxygen content, secondary to loss of hemoglobin,"
+},
+{
+"start": 62.68,
+"end": 72.04,
+"text": "or presence of abnormal hemoglobin, examples are major hemorrhage and carbon monoxide poisoning."
+},
+{
+"start": 72.04,
+"end": 80.12,
+"text": "Ischemic hypoxia is reduced oxygen delivery, secondary to reduced cardiac output or local"
+},
+{
+"start": 80.12,
+"end": 88.24,
+"text": "vascular occlusion, for example, cardiogenic shock or arterial thromboembolism."
+},
+{
+"start": 88.24,
+"end": 96.08,
+"text": "Cytopathic hypoxia results from disrupted cellular metabolism, for example, cyanide poisoning"
+},
+{
+"start": 96.08,
+"end": 100.64,
+"text": "of mitochondrial respiratory chain enzymes."
+},
+{
+"start": 100.64,
+"end": 104.04,
+"text": "Different types may coexist."
+},
+{
+"start": 104.04,
+"end": 106.68,
+"text": "I'm interested in hypoxic hypoxia."
+},
+{
+"start": 106.68,
+"end": 110.04,
+"text": "How does this occur?"
+},
+{
+"start": 110.04,
+"end": 112.44,
+"text": "There are several mechanisms."
+},
+{
+"start": 112.44,
+"end": 117.6,
+"text": "First, the inspired oxygen concentration may be reduced."
+},
+{
+"start": 117.6,
+"end": 122.92,
+"text": "Second, overall, minute ventilation may be reduced."
+},
+{
+"start": 122.92,
+"end": 128.92,
+"text": "Then there are the effects of ventilation perfusion mismatching and of shunt with venous"
+},
+{
+"start": 128.92,
+"end": 130.52,
+"text": "admixture."
+},
+{
+"start": 130.52,
+"end": 139.04,
+"text": "Finally, reduced diffusing capacity may also contribute in some situations."
+},
+{
+"start": 139.04,
+"end": 141.84,
+"text": "Tell me a little more about VQ mismatch and shunt."
+},
+{
+"start": 141.84,
+"end": 145.12,
+"text": "Do you think these are important concepts?"
+},
+{
+"start": 145.12,
+"end": 147.72,
+"text": "Yes, I do."
+},
+{
+"start": 147.72,
+"end": 153.76,
+"text": "The alveolus is the functional unit of gas exchange, and if we make the assumption that"
+},
+{
+"start": 153.76,
+"end": 162.44,
+"text": "if cardiac output and inspired oxygen concentration as stable, then arterial gas tensions are determined"
+},
+{
+"start": 162.44,
+"end": 169.92,
+"text": "by the balance between ventilation and perfusion across all alveoli."
+},
+{
+"start": 169.92,
+"end": 173.44,
+"text": "But what about diffusion?"
+},
+{
+"start": 173.44,
+"end": 180.76,
+"text": "In most pathological conditions, gas exchange is not diffusion limited, since the alveola"
+},
+{
+"start": 180.76,
+"end": 184.48,
+"text": "capillary barrier is so gas permeable."
+},
+{
+"start": 184.48,
+"end": 191.4,
+"text": "In practical terms, extra pulmonary factors, such as cardiac output, mixed venous"
+},
+{
+"start": 191.4,
+"end": 198.48,
+"text": "oxygenation and CO2 production, will have a greater effect on arterial gases than any"
+},
+{
+"start": 198.48,
+"end": 200.92,
+"text": "impairment of diffusion."
+},
+{
+"start": 200.92,
+"end": 203.8,
+"text": "OK, back to VQ."
+},
+{
+"start": 203.8,
+"end": 209.8,
+"text": "Can you explain how hypoxia may arise in terms of VQ mismatching?"
+},
+{
+"start": 209.8,
+"end": 217.68,
+"text": "Full saturation of mixed venous blood requires a sufficiently high alveola P02."
+},
+{
+"start": 217.68,
+"end": 224.12,
+"text": "In poorly ventilated, well-perfused alveoli, there is insufficient oxygen delivered to the"
+},
+{
+"start": 224.12,
+"end": 229.72,
+"text": "alveoli to saturate pulmonary venous blood fully."
+},
+{
+"start": 229.72,
+"end": 238.04,
+"text": "In cases of trusshunt, where there is no ventilation and perfusion is maintained, no oxygen is"
+},
+{
+"start": 238.04,
+"end": 241.32,
+"text": "taken up into the pulmonary venous blood."
+},
+{
+"start": 241.56,
+"end": 249.88,
+"text": "So, as the number of units with a low ventilation to perfusion ratio increases, the total oxygen"
+},
+{
+"start": 249.88,
+"end": 254.16,
+"text": "content of pulmonary venous blood will fall."
+},
+{
+"start": 254.16,
+"end": 263.08,
+"text": "Incidentally, this is also how hypoventilation causes hypoxemia, since alveola oxygen falls"
+},
+{
+"start": 263.08,
+"end": 271.68,
+"text": "and CO2 rises and is also important if dead space volume approaches tidal volume."
+},
+{
+"start": 271.68,
+"end": 273.28,
+"text": "I'm not sure I understand that."
+},
+{
+"start": 273.28,
+"end": 276.68,
+"text": "Can you explain yourself?"
+},
+{
+"start": 276.68,
+"end": 283.56,
+"text": "If the dead space increases, then a greater portion of the tidal volume does not participate"
+},
+{
+"start": 283.56,
+"end": 285.84,
+"text": "in gas exchange."
+},
+{
+"start": 285.84,
+"end": 293.48,
+"text": "The effective alveola minute ventilation is reduced, and this means that alveola CO2"
+},
+{
+"start": 293.48,
+"end": 302.76,
+"text": "rises and also in poorly ventilated alveoli ventilation to perfusion ratio falls."
+},
+{
+"start": 302.76,
+"end": 312.2,
+"text": "Overall, alveola oxygen content falls and therefore so does pulmonary oxygen uptake."
+},
+{
+"start": 312.2,
+"end": 314.4,
+"text": "It's good you've mentioned dead space."
+},
+{
+"start": 314.4,
+"end": 320.48,
+"text": "Are you aware of any clinical conditions in which dead space fractions relate to mortality?"
+},
+{
+"start": 320.48,
+"end": 325.88,
+"text": "As far as I know, there are two where this has been demonstrated."
+},
+{
+"start": 325.88,
+"end": 329.48,
+"text": "Pulmonary embolism and ARDS."
+},
+{
+"start": 329.48,
+"end": 335.44,
+"text": "In both, increased dead space is associated with increased mortality."
+},
+{
+"start": 335.44,
+"end": 336.44,
+"text": "Good."
+},
+{
+"start": 336.44,
+"end": 340.28,
+"text": "Now we're going to talk a little about ARDS."
+},
+{
+"start": 340.28,
+"end": 344.36,
+"text": "What is the generally except definition?"
+},
+{
+"start": 344.36,
+"end": 350.64,
+"text": "The generally accepted definition is that of the American European Consensus Conference"
+},
+{
+"start": 350.64,
+"end": 353.08,
+"text": "in 1994."
+},
+{
+"start": 353.08,
+"end": 362.32,
+"text": "It has four components, an acute onset, bilateral infiltrates on chest x-ray, absence of left"
+},
+{
+"start": 362.32,
+"end": 374.32,
+"text": "atrial hyper tension, and a PF ratio of under 200mm of mercury or 26.7 kilopascals."
+},
+{
+"start": 374.32,
+"end": 378.0,
+"text": "Are there any difficulties with this definition?"
+},
+{
+"start": 378.0,
+"end": 385.44,
+"text": "Firstly, there is an element of subjectivity in assessing infiltrates on chest x-rays."
+},
+{
+"start": 385.44,
+"end": 392.04,
+"text": "Secondly, it can be difficult to exclude left atrial hyper tension clinically and"
+},
+{
+"start": 392.04,
+"end": 399.44,
+"text": "a pulmonary artery occlusion pressure of more than 18 may coexist with ARDS."
+},
+{
+"start": 399.44,
+"end": 407.08,
+"text": "Finally, the PF ratio may be significantly affected by ventilator settings and some argue"
+},
+{
+"start": 407.08,
+"end": 411.84,
+"text": "the definition should specify standard settings."
+},
+{
+"start": 411.84,
+"end": 415.24,
+"text": "What are the causes?"
+},
+{
+"start": 415.24,
+"end": 416.96,
+"text": "There are many."
+},
+{
+"start": 416.96,
+"end": 423.72,
+"text": "Conveniently considered into categories, pulmonary and extra pulmonary."
+},
+{
+"start": 423.72,
+"end": 430.32,
+"text": "Extra pulmonary causes are direct insults to the lung, like pneumonia and aspiration,"
+},
+{
+"start": 430.32,
+"end": 435.72,
+"text": "or more rarely smoke inhalation or pulmonary contusion."
+},
+{
+"start": 435.72,
+"end": 444.52,
+"text": "Extra pulmonary or indirect insults are most commonly sepsis or severe trauma, but also transfusion"
+},
+{
+"start": 444.52,
+"end": 451.16,
+"text": "reactions, burns, pancreatitis or drug reactions."
+},
+{
+"start": 451.16,
+"end": 454.72,
+"text": "There is a classification help."
+},
+{
+"start": 454.72,
+"end": 461.2,
+"text": "There is a lot of debate about whether or not pulmonary and extra pulmonary ARDS are different"
+},
+{
+"start": 461.2,
+"end": 465.8,
+"text": "diseases, and I don't think that this has been resolved."
+},
+{
+"start": 465.8,
+"end": 471.32,
+"text": "For practical purposes, most treat them in the same way."
+},
+{
+"start": 471.32,
+"end": 475.08,
+"text": "What is a pathophysiology?"
+},
+{
+"start": 475.08,
+"end": 479.32,
+"text": "There are two stages that may be distinguished histologically."
+},
+{
+"start": 479.32,
+"end": 484.72,
+"text": "The exudative phase, followed by the fibro-proliferative phase."
+},
+{
+"start": 484.72,
+"end": 492.68,
+"text": "First, there is an acute inflammatory reaction in the lung, and the alveoli fill with neutrophils,"
+},
+{
+"start": 492.68,
+"end": 496.8,
+"text": "blood, and protein-rich pulmonary edema."
+},
+{
+"start": 496.8,
+"end": 503.96,
+"text": "There is associated alveola epithelial and capillary endothelial damage, with loss of alveola"
+},
+{
+"start": 503.96,
+"end": 509.64,
+"text": "cells, and structural integrity and compilary thrombosis."
+},
+{
+"start": 509.64,
+"end": 518.36,
+"text": "Days or weeks later, chronic inflammation, fibrosis, and neovascularization occur."
+},
+{
+"start": 518.36,
+"end": 520.96,
+"text": "So how does ARDS cause hypoxia?"
+},
+{
+"start": 520.96,
+"end": 525.24,
+"text": "Can you relate this to our earlier discussion?"
+},
+{
+"start": 525.24,
+"end": 532.08,
+"text": "There is widespread and profound ventilation perfusion mismatching as a result of the inflammatory"
+},
+{
+"start": 532.08,
+"end": 537.96,
+"text": "reaction, which may be superimposed on a direct lung injury."
+},
+{
+"start": 537.96,
+"end": 546.48,
+"text": "Both shunt and dead space increase, as alveoli and capillaries respectively are occluded."
+},
+{
+"start": 546.48,
+"end": 553.72,
+"text": "If severe, right ventricular failure and low cardiac output contribute further to venous"
+},
+{
+"start": 553.72,
+"end": 556.96,
+"text": "admixture and hypoxia."
+},
+{
+"start": 556.96,
+"end": 560.16,
+"text": "Now I'd like you to consider this scenario."
+},
+{
+"start": 560.16,
+"end": 564.44,
+"text": "You're asked to see a previously fit 25-year-old man who was unwell in recovery after femoral"
+},
+{
+"start": 564.44,
+"end": 567.6,
+"text": "nailing under GA with an LMA."
+},
+{
+"start": 567.6,
+"end": 574.08,
+"text": "His respiratory rate is 30, and saturations 91% on 15 litres with a reservoir mask."
+},
+{
+"start": 574.08,
+"end": 578.28,
+"text": "Apart from obvious distress and attackicardia, examination is unremarkable."
+},
+{
+"start": 578.28,
+"end": 580.6,
+"text": "What could be the problem?"
+},
+{
+"start": 580.6,
+"end": 585.68,
+"text": "Some opening statements might seem too obvious, but they do serve to tell the examiner that"
+},
+{
+"start": 585.68,
+"end": 591.08,
+"text": "you are able to recognise a critically ill patient promptly and appreciate situations"
+},
+{
+"start": 591.08,
+"end": 593.44,
+"text": "calling for urgent action."
+},
+{
+"start": 593.44,
+"end": 601.36,
+"text": "If asked to be a differential in these situations, stick to what is most likely given the history."
+},
+{
+"start": 601.36,
+"end": 607.88,
+"text": "This young man is clearly extremely unwell, given his very high respiratory rate under low"
+},
+{
+"start": 607.88,
+"end": 609.88,
+"text": "saturations."
+},
+{
+"start": 609.88,
+"end": 616.2,
+"text": "It is possible that postoperative respiratory distress could arise from incomplete"
+},
+{
+"start": 616.2,
+"end": 624.36,
+"text": "reversal of neuromuscular blockade, if used, and I would exclude this with a nerve stimulator."
+},
+{
+"start": 624.36,
+"end": 628.52,
+"text": "He was not paralyzed during anesthesia."
+},
+{
+"start": 628.52,
+"end": 634.8,
+"text": "In that case, I would consider other causes of acute respiratory distress."
+},
+{
+"start": 634.8,
+"end": 643.64,
+"text": "When the history, possible causes include aspiration, fatembellism, and if transfused intraoperatively"
+},
+{
+"start": 643.64,
+"end": 647.44,
+"text": "transfusion-related acute lung injury."
+},
+{
+"start": 647.44,
+"end": 653.32,
+"text": "It could also be related to thoracic injuries which might not have been recognised or their"
+},
+{
+"start": 653.32,
+"end": 662.0,
+"text": "severity appreciated initially, or a PE, though these are less likely given the normal examination."
+},
+{
+"start": 662.0,
+"end": 662.76,
+"text": "What would you do?"
+},
+{
+"start": 664.88,
+"end": 670.78,
+"text": "I'm going to need assistance from intensive care, so I will call them and in the meantime"
+},
+{
+"start": 670.78,
+"end": 679.12,
+"text": "arrange a chest x-ray to help with the diagnosis and do an arterial blood gas to assess severity."
+},
+{
+"start": 679.12,
+"end": 685.88,
+"text": "In some centres, non-invasive ventilation might be tried, but in my experience, patients"
+},
+{
+"start": 685.88,
+"end": 690.4,
+"text": "like this require intubation and ventilation."
+},
+{
+"start": 690.4,
+"end": 692.64,
+"text": "How are you going to set up the ventilator?"
+},
+{
+"start": 692.64,
+"end": 697.52,
+"text": "If you are going to quote any trials to support what you say, then you must have a clear"
+},
+{
+"start": 697.52,
+"end": 701.6,
+"text": "idea of what the trial shared and any major criticisms."
+},
+{
+"start": 701.6,
+"end": 706.88,
+"text": "There a full critical appraisal is not required."
+},
+{
+"start": 706.88,
+"end": 711.8,
+"text": "Working on the assumption that this patient has an acute lung injury, I would be guided"
+},
+{
+"start": 711.8,
+"end": 719.96,
+"text": "by the ventilation strategy used in the art net trial from 2000 of low tidal volumes."
+},
+{
+"start": 719.96,
+"end": 726.48,
+"text": "I would use pressure control ventilation to aim for a tidal volume of 6 ml per kilo"
+},
+{
+"start": 726.48,
+"end": 733.76,
+"text": "of ideal body weight, providing plateau pressures are under 30 cm of water."
+},
+{
+"start": 733.76,
+"end": 741.6,
+"text": "I would set a positive end-expiratory pressure at 10 to 12 cm of water and titrate the fraction"
+},
+{
+"start": 741.6,
+"end": 747.64,
+"text": "of inspired oxygen to a PA-02 of 8 kPa."
+},
+{
+"start": 747.64,
+"end": 756.04,
+"text": "If the PA-02 increased, I would increase respiratory rate but would not aim for a normal CO2."
+},
+{
+"start": 756.04,
+"end": 757.04,
+"text": "Indeed."
+},
+{
+"start": 757.04,
+"end": 762.0,
+"text": "Well, there's a lot we could discuss there, but I'm sure glad to hear we don't have time."
+},
+{
+"start": 762.0,
+"end": 767.52,
+"text": "Moving on, what are the principles of management of ARDS in ICU?"
+},
+{
+"start": 767.52,
+"end": 772.2,
+"text": "There is specific and supportive care."
+},
+{
+"start": 772.2,
+"end": 779.0,
+"text": "Public care includes treating the cause of ARDS and preventing further lung damage with"
+},
+{
+"start": 779.0,
+"end": 782.88,
+"text": "a lung protective ventilator strategy."
+},
+{
+"start": 782.88,
+"end": 791.16,
+"text": "Fluid balance is important as the art net fluids and catheter study of 2006 suggests that"
+},
+{
+"start": 791.16,
+"end": 797.16,
+"text": "keeping the lung dry is associated with better outcomes."
+},
+{
+"start": 797.16,
+"end": 805.04,
+"text": "Active care includes deep vein thrombosis and ulcer prophylaxis, control of blood glucose"
+},
+{
+"start": 805.04,
+"end": 808.52,
+"text": "and elevation of the head of the bed."
+},
+{
+"start": 808.52,
+"end": 811.0,
+"text": "Are the specific treatments for ARDS itself?"
+},
+{
+"start": 811.0,
+"end": 814.44,
+"text": "What about fish oil?"
+},
+{
+"start": 814.44,
+"end": 819.24,
+"text": "As yet there is no proven therapy for established ARDS."
+},
+{
+"start": 819.24,
+"end": 826.88,
+"text": "There are two small studies of entral omega-3 fatty acids showing reduced mortality, but"
+},
+{
+"start": 826.88,
+"end": 829.44,
+"text": "other conflicting evidence."
+},
+{
+"start": 829.44,
+"end": 836.88,
+"text": "Other therapies under investigation include beta agonists to help clear alveolar edema,"
+},
+{
+"start": 836.88,
+"end": 844.44,
+"text": "exogenous-suffactant to replace the endogenous deficit and fibrenelitics or activated protein"
+},
+{
+"start": 844.44,
+"end": 849.08,
+"text": "C to reduce alveolar and capillary thrombosis."
+},
+{
+"start": 849.08,
+"end": 850.68,
+"text": "Anything else?"
+},
+{
+"start": 850.68,
+"end": 854.68,
+"text": "I'm sure I remember giving steroids in my ICU days."
+},
+{
+"start": 855.68,
+"end": 861.76,
+"text": "Again, there is conflicting evidence and considerable controversy regarding steroids"
+},
+{
+"start": 861.76,
+"end": 864.16,
+"text": "in ARDS."
+},
+{
+"start": 864.16,
+"end": 870.84,
+"text": "If given at moderate doses within the first week or ten days and tapered slowly, there"
+},
+{
+"start": 870.84,
+"end": 876.88,
+"text": "appear to be benefits in gas exchange and reduced time on the ventilator."
+},
+{
+"start": 876.88,
+"end": 882.92,
+"text": "Given later, any benefit is outweighed by more neuromuscular problems and increased"
+},
+{
+"start": 882.92,
+"end": 885.24,
+"text": "mortality."
+},
+{
+"start": 885.24,
+"end": 889.4,
+"text": "What is lung protective ventilation?"
+},
+{
+"start": 889.4,
+"end": 895.2,
+"text": "It is a ventilation strategy that is based on the premise that ventilation causes injury"
+},
+{
+"start": 895.2,
+"end": 898.72,
+"text": "to the sick lung in a number of ways."
+},
+{
+"start": 898.72,
+"end": 908.28,
+"text": "The major causes of injury are volutroma, barotroma, atelectotroma and biotroma."
+},
+{
+"start": 908.28,
+"end": 912.04,
+"text": "What do these terms mean?"
+},
+{
+"start": 912.04,
+"end": 918.52,
+"text": "In ARDS, not all of the lung is equally involved in the pathological process."
+},
+{
+"start": 918.52,
+"end": 926.72,
+"text": "Essentially, excessive tidal volume and inflation pressure over-distant healthy alveoli, hence"
+},
+{
+"start": 926.72,
+"end": 934.36,
+"text": "volume and barotroma, and affected lung is subjected to cyclical opening and closing,"
+},
+{
+"start": 934.36,
+"end": 937.08,
+"text": "hence a tolectotroma."
+},
+{
+"start": 937.08,
+"end": 943.6,
+"text": "The damage to the alveola capillary unit leads to increased permeability, release of"
+},
+{
+"start": 943.6,
+"end": 950.28,
+"text": "inflammatory mediators and translocation of pathogens, hence biotroma."
+},
+{
+"start": 950.28,
+"end": 954.92,
+"text": "So what can you do to avoid this?"
+},
+{
+"start": 954.92,
+"end": 961.08,
+"text": "The general principle is to open the lung and keep it open while avoiding excessively"
+},
+{
+"start": 961.08,
+"end": 964.4,
+"text": "high tidal volumes and pressures."
+},
+{
+"start": 964.4,
+"end": 972.16,
+"text": "The landmark trial is the ARDS net trial of 2000, which used targets of 6 mil per kilo"
+},
+{
+"start": 972.16,
+"end": 981.04,
+"text": "ideal body weight for tidal volume and plateau pressures of less than 30 centimetres of water."
+},
+{
+"start": 981.04,
+"end": 987.4,
+"text": "The exact role of positive end-expiratory pressure and recruitment maneuvers are more"
+},
+{
+"start": 987.4,
+"end": 993.92,
+"text": "open for discussion, but most would set people at 10 to 15 centimetres of water to begin"
+},
+{
+"start": 993.92,
+"end": 998.28,
+"text": "with, depending on the degree of hypoxia."
+},
+{
+"start": 998.28,
+"end": 1001.88,
+"text": "Despite your best efforts, this gas exchange continues to deteriorate."
+},
+{
+"start": 1001.88,
+"end": 1005.16,
+"text": "What are your options?"
+},
+{
+"start": 1005.16,
+"end": 1011.08,
+"text": "In the first instance, I would reconsider the diagnosis and look for complications such"
+},
+{
+"start": 1011.08,
+"end": 1015.52,
+"text": "as pneumothorax, pneumonia or heart failure."
+},
+{
+"start": 1015.52,
+"end": 1022.36,
+"text": "I would also accept a lower target PA02 in an otherwise healthy individual and review"
+},
+{
+"start": 1022.36,
+"end": 1026.48,
+"text": "the ventilator settings with a senior colleague."
+},
+{
+"start": 1026.48,
+"end": 1029.96,
+"text": "All commendable, but unfortunately ineffective in this case."
+},
+{
+"start": 1029.96,
+"end": 1031.44,
+"text": "What next?"
+},
+{
+"start": 1031.44,
+"end": 1037.96,
+"text": "Well, my first line rescue strategy is prone ventilation."
+},
+{
+"start": 1037.96,
+"end": 1043.84,
+"text": "Although there is little evidence of an effect on mortality, a significant number of patients"
+},
+{
+"start": 1043.84,
+"end": 1050.84,
+"text": "will respond to pruning, especially if done early and maintained for long periods up"
+},
+{
+"start": 1050.84,
+"end": 1053.96,
+"text": "to 18 to 20 hours at a time."
+},
+{
+"start": 1053.96,
+"end": 1054.96,
+"text": "Good."
+},
+{
+"start": 1054.96,
+"end": 1058.8,
+"text": "Have you come across any problems with prone ventilation?"
+},
+{
+"start": 1058.8,
+"end": 1063.4,
+"text": "If asked about your personal experience, talk about your personal experience."
+},
+{
+"start": 1063.4,
+"end": 1069.48,
+"text": "It is easy to tell if someone is talking from a book or making it up."
+},
+{
+"start": 1069.48,
+"end": 1076.68,
+"text": "The main problems I have seen are facial edema and with nursing and practical procedures."
+},
+{
+"start": 1076.68,
+"end": 1083.12,
+"text": "With staff who are familiar with the process, dislodgement of tubes and lines is fortunately"
+},
+{
+"start": 1083.12,
+"end": 1084.12,
+"text": "rare."
+},
+{
+"start": 1084.12,
+"end": 1088.44,
+"text": "Is there anything else you could try?"
+},
+{
+"start": 1088.44,
+"end": 1095.08,
+"text": "As with pruning, other rescue therapies are largely unsupported by evidence with respect"
+},
+{
+"start": 1095.08,
+"end": 1102.12,
+"text": "to overall mortality or suitability for specific patients or situations."
+},
+{
+"start": 1102.12,
+"end": 1109.44,
+"text": "They include steroids, as mentioned earlier, inhaled nitric oxide or prostaciclin, high"
+},
+{
+"start": 1109.44,
+"end": 1117.68,
+"text": "frequency oscillation ventilation, the interventional lung assist device, or full ECMO."
+},
+{
+"start": 1117.68,
+"end": 1123.42,
+"text": "There is recent evidence to suggest centres seeing high numbers of ventilated patients"
+},
+{
+"start": 1123.42,
+"end": 1130.42,
+"text": "have a better outcome, although regional referral centres do not exist in the UK."
+},
+{
+"start": 1130.42,
+"end": 1135.02,
+"text": "What is the mortality associated with ARDS?"
+},
+{
+"start": 1135.02,
+"end": 1142.5,
+"text": "In recent randomized control trials, the mortality has been around 25 to 30%, but community"
+},
+{
+"start": 1142.5,
+"end": 1147.66,
+"text": "surveys show mortality of about 35 to 40%."
+},
+{
+"start": 1147.66,
+"end": 1155.26,
+"text": "This may reflect the difficulty of translating research findings into clinical practice."
+},
+{
+"start": 1155.26,
+"end": 1158.5,
+"text": "What are the predictors of outcome?"
+},
+{
+"start": 1158.5,
+"end": 1165.78,
+"text": "The age of the patient and the number of non-pulmonary organ failures are the best predictors."
+},
+{
+"start": 1165.78,
+"end": 1171.82,
+"text": "Elderly patients with shock do badly, as do those with hepatic failure."
+},
+{
+"start": 1171.82,
+"end": 1179.94,
+"text": "Surprisingly, the initial PF ratio is not predictive unless it is under 50 or fails to improve"
+},
+{
+"start": 1179.94,
+"end": 1182.54,
+"text": "during the first week."
+},
+{
+"start": 1182.54,
+"end": 1185.58,
+"text": "What is the mode of death in ARDS?"
+},
+{
+"start": 1185.58,
+"end": 1190.9,
+"text": "Well, it is rarely intractable severe hypoxia."
+},
+{
+"start": 1190.9,
+"end": 1195.62,
+"text": "Death is usually due to other organ failures and sepsis."
+},
+{
+"start": 1195.62,
+"end": 1200.1,
+"text": "What is function like in survivors of ARDS?"
+},
+{
+"start": 1200.1,
+"end": 1203.62,
+"text": "There are persistent problems in many survivors."
+},
+{
+"start": 1203.62,
+"end": 1208.9,
+"text": "Lung function deficits are present in most, although this is rarely a problem in day-to-day"
+},
+{
+"start": 1208.9,
+"end": 1214.34,
+"text": "life and returned to nearly normal within the first year."
+},
+{
+"start": 1214.34,
+"end": 1219.98,
+"text": "Cognitive and neuromuscular complications can be frequent and severe and are more likely"
+},
+{
+"start": 1219.98,
+"end": 1225.66,
+"text": "to prevent return to work or precipitate loss of independence."
+},
+{
+"start": 1225.66,
+"end": 1229.9,
+"text": "Doctors do have a reduced health-related quality of life."
+},
+{
+"start": 1229.9,
+"end": 1230.9,
+"text": "Thank you."
+},
+{
+"start": 1230.9,
+"end": 1231.18,
+"text": "We'll finish there."
+}
+]

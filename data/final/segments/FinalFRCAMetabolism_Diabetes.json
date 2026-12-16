@@ -1,0 +1,522 @@
+[
+{
+"start": 0.0,
+"end": 7.0,
+"text": "Diabetes. An elderly patient with IDDM is scheduled for an exylo femoral bypass graft."
+},
+{
+"start": 7.0,
+"end": 10.0,
+"text": "Or be your anaesthetic management for this patient."
+},
+{
+"start": 10.0,
+"end": 16.0,
+"text": "Try and classify this answer, dividing into preoperatively, perioperatively and postoperatively."
+},
+{
+"start": 16.0,
+"end": 19.0,
+"text": "Works well here."
+},
+{
+"start": 19.0,
+"end": 25.0,
+"text": "I will discuss this patient's management by thinking about preoperative assessment,"
+},
+{
+"start": 25.0,
+"end": 30.0,
+"text": "perioperative management and postoperative instructions."
+},
+{
+"start": 30.0,
+"end": 33.0,
+"text": "I would start with my preoperative assessment."
+},
+{
+"start": 33.0,
+"end": 40.0,
+"text": "In addition to my standard preoperative assessment, there are two further areas I would concentrate on."
+},
+{
+"start": 40.0,
+"end": 48.0,
+"text": "The first is glycemic control, and the second is assessment of diabetic complications."
+},
+{
+"start": 48.0,
+"end": 57.0,
+"text": "Starting with glycemic control, I would ask about the patient's recent diabetic control at home and in hospital"
+},
+{
+"start": 57.0,
+"end": 61.0,
+"text": "and reviewing any relevant charts at the patient's bedside."
+},
+{
+"start": 61.0,
+"end": 68.0,
+"text": "I would also make an assessment of hydration and acid-based balance by clinical examination,"
+},
+{
+"start": 68.0,
+"end": 75.0,
+"text": "review of fluid balance charts and by checking an arterial blood gas if appropriate."
+},
+{
+"start": 76.0,
+"end": 86.0,
+"text": "Current hypoglycemic agents should be reviewed, including insulin regimes and any oral hypoglycemic agents."
+},
+{
+"start": 86.0,
+"end": 93.0,
+"text": "In the acute setting, poorly controlled sugars can cause symptomatic hypoglycemic episodes,"
+},
+{
+"start": 93.0,
+"end": 101.0,
+"text": "or severe dehydration with an acidosis caused by either lactate or by keto acids."
+},
+{
+"start": 102.0,
+"end": 112.0,
+"text": "High blood sugars perioperatively are linked with an increase in wound infection rate and in cardiac surgery with poor neurological outcome."
+},
+{
+"start": 112.0,
+"end": 120.0,
+"text": "In patients with poor diabetic control, the surgery should be postponed unless it's immediately life-saving."
+},
+{
+"start": 120.0,
+"end": 128.0,
+"text": "In the long term, poor glycemic control is associated with more micro-vascular complications of the disease."
+},
+{
+"start": 129.0,
+"end": 131.0,
+"text": "What diabetic complications would you look for?"
+},
+{
+"start": 131.0,
+"end": 134.0,
+"text": "Try and discuss these in order of relevance."
+},
+{
+"start": 136.0,
+"end": 146.0,
+"text": "Firstly, I would assess the patient for coronary artery disease as it is four to five times more common and may be asymptomatic."
+},
+{
+"start": 146.0,
+"end": 151.0,
+"text": "The second complication I would assess is autonomic neuropathy."
+},
+{
+"start": 151.0,
+"end": 157.0,
+"text": "There are two major manifestations of this, which are of particular concern to the anesthetist."
+},
+{
+"start": 157.0,
+"end": 164.0,
+"text": "The first is disordered cardiovascular responses and orthostatic hypotension."
+},
+{
+"start": 164.0,
+"end": 171.0,
+"text": "They may have unexpected tachy arrhythmias or hypotension unresponsive to effedrin."
+},
+{
+"start": 171.0,
+"end": 181.0,
+"text": "Hypotension tends to be poorly tolerated in these patients, particularly if there is underlying cardiovascular or cerebral vascular pathology."
+},
+{
+"start": 181.0,
+"end": 184.0,
+"text": "Gastro-Paresis is another concern."
+},
+{
+"start": 184.0,
+"end": 193.0,
+"text": "Despite fasting, gastric volumes can be quite large, thus increasing the risk of reflux and aspiration on induction."
+},
+{
+"start": 193.0,
+"end": 198.0,
+"text": "How would you assess for the presence of autonomic neuropathy?"
+},
+{
+"start": 198.0,
+"end": 205.0,
+"text": "You can assess for autonomic neuropathy by asking the patient to perform a valsalva maneuver."
+},
+{
+"start": 205.0,
+"end": 219.0,
+"text": "In the presence of autonomic neuropathy, the blood pressure will drop and because the ability to compensate is lost, the blood pressure will stay low until the intra-therasic pressure is released."
+},
+{
+"start": 219.0,
+"end": 223.0,
+"text": "What other diabetic complications would you ask about?"
+},
+{
+"start": 223.0,
+"end": 229.0,
+"text": "The third complication I would ask about is diabetic nephropathy."
+},
+{
+"start": 229.0,
+"end": 238.0,
+"text": "If there is any evidence of this, for example, microalbuminuria, then the risk of postoperative renal failure is greatly increased."
+},
+{
+"start": 238.0,
+"end": 246.0,
+"text": "I would ensure that appropriate hemodynamic monitoring was in place and that fluid balance is maintained."
+},
+{
+"start": 246.0,
+"end": 250.0,
+"text": "Next, I would assess the respiratory system."
+},
+{
+"start": 250.0,
+"end": 256.0,
+"text": "Diabetes is associated with a reduced FEV1 and FEC."
+},
+{
+"start": 256.0,
+"end": 266.0,
+"text": "There is also a higher incidence of chest infections postoperatively and in the obese patients, COPD is more prevalent."
+},
+{
+"start": 266.0,
+"end": 274.0,
+"text": "I would then ask about stiff joints as 30 to 40% of patients will have some limited joint mobility."
+},
+{
+"start": 274.0,
+"end": 280.0,
+"text": "This may lead to difficulties with larynxoscopy and tracheal intubation."
+},
+{
+"start": 280.0,
+"end": 292.0,
+"text": "I would ask the patients about eye complications as patients with retinopathy are at high risk of developing vitreous hemorrhage during hypotensive episodes."
+},
+{
+"start": 292.0,
+"end": 301.0,
+"text": "I would then ascertain if there were any associated endocrine disorders such as hypodrenalism or thyroid disease."
+},
+{
+"start": 301.0,
+"end": 306.0,
+"text": "How would you manage this man's glucose control intraoperatively?"
+},
+{
+"start": 306.0,
+"end": 321.0,
+"text": "To manage his glucose control perioperatively, I would ask him to omit his long-acting insulin and run an insulin, glucose and potassium infusion for the period of starvation starting on the ward."
+},
+{
+"start": 321.0,
+"end": 324.0,
+"text": "He should be the first patient on the morning list."
+},
+{
+"start": 324.0,
+"end": 335.0,
+"text": "His blood glucose levels should be monitored regularly throughout the perioperative period, aiming for sugars of between 7 and 10 in order to avoid hypoglycemia."
+},
+{
+"start": 336.0,
+"end": 338.0,
+"text": "How would you necessitate this man?"
+},
+{
+"start": 338.0,
+"end": 344.0,
+"text": "Think of any diabetic patient you have necessitated for a major operation here."
+},
+{
+"start": 344.0,
+"end": 355.0,
+"text": "This is a major operation in an elderly diabetic gentleman who is likely to have other comorbidities as well as complications of his diabetes."
+},
+{
+"start": 355.0,
+"end": 368.0,
+"text": "Prior to induction, I would insert an arterial line for optimal control of his blood pressure and would insert a central line under urinary catheter for accurate fluid balance."
+},
+{
+"start": 368.0,
+"end": 378.0,
+"text": "He will need a general amacetic and if there is any suggestion of autonomic instability and gastric parisis, he will need a rapid sequence induction."
+},
+{
+"start": 378.0,
+"end": 389.0,
+"text": "A high dose opiate technique would help to minimise the sympathetic and hormonal response to the surgery and will help to maintain hemodynamic stability."
+},
+{
+"start": 389.0,
+"end": 401.0,
+"text": "His blood sugars should be checked hourly throughout the procedure and the insulin infusion rate adjusted to maintain blood glucose levels of less than 10."
+},
+{
+"start": 401.0,
+"end": 406.0,
+"text": "What instructions would he give to their recovery staff regarding his glucose control?"
+},
+{
+"start": 407.0,
+"end": 421.0,
+"text": "I would ask the recovery staff to continue checking his blood sugars hourly and adjusting his insulin glucose and potassium infusions according to an appropriately prescribed insulin sliding scale."
+},
+{
+"start": 421.0,
+"end": 435.0,
+"text": "I would ask that they hand over to the ward staff that the insulin glucose and potassium infusions should continue until he is eating and drinking and able to take his insulin as per normal."
+},
+{
+"start": 435.0,
+"end": 439.0,
+"text": "How would you define diabetic ketoacidosis?"
+},
+{
+"start": 439.0,
+"end": 452.0,
+"text": "Diabetic ketoacidosis is a state of insulin insufficiency that results in high blood sugar levels and the accumulation of organic acids in the blood."
+},
+{
+"start": 452.0,
+"end": 465.0,
+"text": "It is a serious, often life-threatening complication of diabetes and is characterized by the triad of hyperglycemia, metabolic acidosis and ketonemia."
+},
+{
+"start": 465.0,
+"end": 469.0,
+"text": "What is the mechanism for ketone production and diabetes?"
+},
+{
+"start": 469.0,
+"end": 480.0,
+"text": "This is testing knowledge of some of the steps in intermediary metabolism. You need at least be able to explain the final steps which lead to metabolic acidosis."
+},
+{
+"start": 481.0,
+"end": 486.0,
+"text": "Ketones are produced from acetile CoA in the liver mitochondria."
+},
+{
+"start": 486.0,
+"end": 497.0,
+"text": "Acetyl CoA is the end product of beta oxidation of fatty acids and the product of condensation of two pyruvate molecules."
+},
+{
+"start": 497.0,
+"end": 507.0,
+"text": "Acetyl CoA can be combined with oxaloacetate and then enter into the citric acid cycle of aerobic metabolism."
+},
+{
+"start": 508.0,
+"end": 522.0,
+"text": "In states of excess fatty acid breakdown such as diabetic ketoacidosis and starvation, then there is not enough oxaloacetate to combine with all of the astile CoA molecules."
+},
+{
+"start": 522.0,
+"end": 529.0,
+"text": "The excess acetile CoA molecules are diverted into ketone production."
+},
+{
+"start": 529.0,
+"end": 540.0,
+"text": "The accumulation of the ketoacids, beta hydroxybutyrate and acetate are what result in the development of a metabolic acidosis."
+},
+{
+"start": 540.0,
+"end": 544.0,
+"text": "How might a patient with diabetic ketoacidosis present?"
+},
+{
+"start": 544.0,
+"end": 548.0,
+"text": "Think history, then findings on examination."
+},
+{
+"start": 549.0,
+"end": 563.0,
+"text": "A patient with diabetic ketoacidosis will present with symptoms and signs of uncontrolled diabetes, namely polyurea, polydipsia, weight loss and dehydration."
+},
+{
+"start": 563.0,
+"end": 569.0,
+"text": "They may complain of abdominal pain, diarrhea, nausea and vomiting."
+},
+{
+"start": 569.0,
+"end": 575.0,
+"text": "On examination they will appear dehydrated with dry skin and a dry mouth."
+},
+{
+"start": 575.0,
+"end": 585.0,
+"text": "Their conscious level may be impaired. They will be hyperventilating due to the metabolic acidosis and this is known as cusmol breathing."
+},
+{
+"start": 585.0,
+"end": 594.0,
+"text": "There may be the distinct odor of ketones noted on the breath. They will be tachycardic and may be hypotensive."
+},
+{
+"start": 594.0,
+"end": 596.0,
+"text": "How would you manage this patient?"
+},
+{
+"start": 597.0,
+"end": 604.0,
+"text": "Break this down into history, examination, investigations, monitoring and specific treatment."
+},
+{
+"start": 604.0,
+"end": 611.0,
+"text": "I would take a history and examine the patient looking for the signs and symptoms already mentioned."
+},
+{
+"start": 611.0,
+"end": 619.0,
+"text": "The investigations I would request would be as follows. I would check an arterial blood gas for acid-based balance."
+},
+{
+"start": 620.0,
+"end": 630.0,
+"text": "I would check the urea and electrolytes and check for sodium levels which may be low as an osmolar compensation for the high glucose level."
+},
+{
+"start": 630.0,
+"end": 641.0,
+"text": "I would check the potassium level which may be high on presentation, although total body potassium will be low due to the absence of insulin."
+},
+{
+"start": 641.0,
+"end": 649.0,
+"text": "I would assess the anion gap, expecting it to be high due to the unmeasured ketones causing an acidosis."
+},
+{
+"start": 649.0,
+"end": 656.0,
+"text": "I would assess the urea and creatinine for signs of renal impairment or renal failure."
+},
+{
+"start": 656.0,
+"end": 670.0,
+"text": "I would check the urine for ketones. I would also request a full blood count, blood, urine and disputum cultures, a chest x-ray and a 12 lead ECG in order to determine the cause."
+},
+{
+"start": 671.0,
+"end": 680.0,
+"text": "I would want to institute some monitoring for this patient, namely ECG, blood pressure, pulse oxymetry and temperature."
+},
+{
+"start": 680.0,
+"end": 687.0,
+"text": "I would place a urinary catheter to measure urine output and check blood sugars regularly."
+},
+{
+"start": 687.0,
+"end": 695.0,
+"text": "I would inform the high dependency unit of the presence of a sick patient with diabetic ketonesidosis and request transfer."
+},
+{
+"start": 696.0,
+"end": 700.0,
+"text": "Which specific treatment would you institute?"
+},
+{
+"start": 700.0,
+"end": 713.0,
+"text": "The fluid loss should be replaced with normal saline, starting with 1 to 2 litres in the first hour and reducing to 300 to 500 ml per hour thereafter, titrated against response."
+},
+{
+"start": 713.0,
+"end": 717.0,
+"text": "A central line may be necessary to guide treatment."
+},
+{
+"start": 718.0,
+"end": 727.0,
+"text": "An insulin bolus of .1 units per kilo should be given, followed by an infusion of .1 units per kilo per hour."
+},
+{
+"start": 727.0,
+"end": 734.0,
+"text": "The blood sugar levels should be checked hourly thereafter and the insulin infusion adjusted accordingly."
+},
+{
+"start": 734.0,
+"end": 742.0,
+"text": "Potassium should be added to the replacement fluid when the serum level reaches 4.5 ml per litre."
+},
+{
+"start": 742.0,
+"end": 749.0,
+"text": "When the blood sugar level falls below 14 ml per litre, a glucose infusion should be started."
+},
+{
+"start": 749.0,
+"end": 752.0,
+"text": "Would you give the patient by carbonate?"
+},
+{
+"start": 752.0,
+"end": 755.0,
+"text": "This is a contentious issue."
+},
+{
+"start": 755.0,
+"end": 766.0,
+"text": "By carbonate has been used in the treatment of diabetic ketonesidosis if the pH is less than 7, but it has several inherent problems."
+},
+{
+"start": 766.0,
+"end": 771.0,
+"text": "The formulations that are currently available deliver a large sodium load."
+},
+{
+"start": 771.0,
+"end": 777.0,
+"text": "Also, giving by carbonate will increase carbon dioxide production."
+},
+{
+"start": 777.0,
+"end": 784.0,
+"text": "By carbonate does not cross the blood-brain barrier, so will worsen cerebral intracellular acidosis."
+},
+{
+"start": 784.0,
+"end": 791.0,
+"text": "By carbonate will also worsen hypocholemia, which might provoke cardiac arrhythmias."
+},
+{
+"start": 791.0,
+"end": 797.0,
+"text": "As the keto acids disappear, a metabolic alkylosis may develop."
+},
+{
+"start": 797.0,
+"end": 803.0,
+"text": "By carbonate also causes a left shift of the oxyhemoglobin disassociation curve."
+},
+{
+"start": 803.0,
+"end": 813.0,
+"text": "There is no evidence of any outcome benefit to using by carbonate if the patient's pH is greater than 6.8."
+}
+]

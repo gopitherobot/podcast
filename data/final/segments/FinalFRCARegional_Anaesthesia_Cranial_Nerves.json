@@ -1,0 +1,707 @@
+[
+{
+"start": 0.0,
+"end": 8.0,
+"text": "The Anatomy of the Cranial Nerves is rather dry and cumbersome to remember."
+},
+{
+"start": 8.0,
+"end": 12.0,
+"text": "The following podcasts aim to give a concise description."
+},
+{
+"start": 12.0,
+"end": 17.0,
+"text": "Describe the Anatomy of the Optic Nerve."
+},
+{
+"start": 17.0,
+"end": 22.0,
+"text": "The Optic Nerve is the second cranial nerve and mediates vision."
+},
+{
+"start": 22.0,
+"end": 29.0,
+"text": "It is a nerve mainly consisting of afferent fibers which originate from the innermost layer"
+},
+{
+"start": 29.0,
+"end": 32.0,
+"text": "retina called the stratum opticum."
+},
+{
+"start": 32.0,
+"end": 39.0,
+"text": "The fibers are axons of the cells in the retina which eventually receive myelin sheaths"
+},
+{
+"start": 39.0,
+"end": 41.0,
+"text": "and form the optic nerve."
+},
+{
+"start": 41.0,
+"end": 49.0,
+"text": "The optic nerve runs through the optic canal, enters the cranial cavity and joins the optic"
+},
+{
+"start": 49.0,
+"end": 50.0,
+"text": "chiasma."
+},
+{
+"start": 50.0,
+"end": 57.0,
+"text": "The optic chiasma is a flattened bundle of nerve fibers situated near the floor of the"
+},
+{
+"start": 57.0,
+"end": 58.0,
+"text": "third ventricle."
+},
+{
+"start": 58.0,
+"end": 65.0,
+"text": "In the optic chiasma, the fibers from the nasal half of the retina cross the median plane"
+},
+{
+"start": 65.0,
+"end": 69.0,
+"text": "and enter the optic tract of the opposite side."
+},
+{
+"start": 69.0,
+"end": 77.0,
+"text": "However, the temporal fibers remain on the same side and enter the optic tract on the same"
+},
+{
+"start": 77.0,
+"end": 78.0,
+"text": "side."
+},
+{
+"start": 78.0,
+"end": 84.0,
+"text": "The tract continues backwards and terminates in the lateral geniculate body."
+},
+{
+"start": 84.0,
+"end": 91.0,
+"text": "A small proportion of nerve fibers pass further on to terminate in the pre-tectal nucleus,"
+},
+{
+"start": 91.0,
+"end": 96.0,
+"text": "superior caliculus and the hypothalamus."
+},
+{
+"start": 96.0,
+"end": 102.0,
+"text": "Briefly describe the anatomy of the third, fourth and sixth cranial nerves."
+},
+{
+"start": 102.0,
+"end": 108.0,
+"text": "The third cranial nerve is the ocular motor nerve and it is the motor supply to all of the"
+},
+{
+"start": 108.0,
+"end": 115.0,
+"text": "extraocular muscles except the superior oblique and the lateral rectus."
+},
+{
+"start": 115.0,
+"end": 122.0,
+"text": "In addition, it also carries parasympathetic supply to the sphincter pupilli and the silery"
+},
+{
+"start": 122.0,
+"end": 123.0,
+"text": "muscles."
+},
+{
+"start": 123.0,
+"end": 131.0,
+"text": "In the posterior fossa, the nerve passes from the upper midbrain between the cerebral peduncles"
+},
+{
+"start": 131.0,
+"end": 135.0,
+"text": "and lies close to the edge of the tentarium cerebelli."
+},
+{
+"start": 135.0,
+"end": 142.0,
+"text": "An acute rise in intracranial pressure compresses the nerve against the tentarium leading to"
+},
+{
+"start": 142.0,
+"end": 145.0,
+"text": "Ipsilateral pupillary dilatation."
+},
+{
+"start": 145.0,
+"end": 152.0,
+"text": "The nerve leaves the skull via the superior orbital fissure and divides into the superior"
+},
+{
+"start": 152.0,
+"end": 155.0,
+"text": "and inferior branches."
+},
+{
+"start": 155.0,
+"end": 162.0,
+"text": "The trochlear nerve supplies the superior oblique muscle and the abducins nerve supplies the"
+},
+{
+"start": 162.0,
+"end": 164.0,
+"text": "lateral rectus muscle."
+},
+{
+"start": 164.0,
+"end": 169.0,
+"text": "Describe the anatomy of the trideminal nerve."
+},
+{
+"start": 169.0,
+"end": 175.5,
+"text": "The trideminal nerve is the fifth cranial nerve and provides sensory and motor innovation"
+},
+{
+"start": 175.5,
+"end": 177.0,
+"text": "to the face."
+},
+{
+"start": 177.0,
+"end": 181.0,
+"text": "It has three sensory and one motor nucleus."
+},
+{
+"start": 181.0,
+"end": 188.0,
+"text": "The first sensory nucleus lies lateral to the motor nucleus in the upper ponds and"
+},
+{
+"start": 188.0,
+"end": 192.0,
+"text": "receives fibers transmitting touch sensation."
+},
+{
+"start": 192.0,
+"end": 200.0,
+"text": "The second nucleus receives proprioceptive fibers and lies in the midbrain."
+},
+{
+"start": 200.0,
+"end": 206.0,
+"text": "Pain and temperature are perceived via the spinal tract of the trideminal nerve."
+},
+{
+"start": 206.0,
+"end": 211.0,
+"text": "The motor nucleus is situated in the upper part of the ponds."
+},
+{
+"start": 211.0,
+"end": 219.0,
+"text": "The trideminal ganglion, also called the semilunaganglion due to its shape, lies near the apex"
+},
+{
+"start": 219.0,
+"end": 222.0,
+"text": "of the petrous temporal bone."
+},
+{
+"start": 222.0,
+"end": 229.0,
+"text": "The sensory fibers pass through the ganglion whereas the motor fibers pass below the ganglion."
+},
+{
+"start": 229.0,
+"end": 236.0,
+"text": "The three main divisions of the nerve arising from the trideminal ganglion are the ophthalmic"
+},
+{
+"start": 236.0,
+"end": 245.0,
+"text": "division, V1, the maxillary division, V2, and the mandibular division, V3."
+},
+{
+"start": 245.0,
+"end": 252.0,
+"text": "The ophthalmic division of the trideminal nerve divides into the lacrimal, nasosylary"
+},
+{
+"start": 252.0,
+"end": 258.0,
+"text": "and frontal branches just before the superior orbital fissure."
+},
+{
+"start": 258.0,
+"end": 266.0,
+"text": "The frontal nerve further divides into the supraorbital and supratrochlear nerves."
+},
+{
+"start": 266.0,
+"end": 272.0,
+"text": "The ophthalmic division also transmits some sympathetic and parasympathetic fibers."
+},
+{
+"start": 272.0,
+"end": 283.0,
+"text": "In summary, the ophthalmic division supplies the skin of the nose, the forehead, eyelids, scalp, conjunctiver,"
+},
+{
+"start": 283.0,
+"end": 286.0,
+"text": "lacrimal apparatus, and the globe."
+},
+{
+"start": 286.0,
+"end": 293.0,
+"text": "The maxillary division runs below the ophthalmic and leaves the base of the skull of either"
+},
+{
+"start": 293.0,
+"end": 294.0,
+"text": "ferramin rotundum."
+},
+{
+"start": 294.0,
+"end": 301.0,
+"text": "It gives the superior dental nerve, zygomatic and sphenopalatine branches."
+},
+{
+"start": 301.0,
+"end": 308.0,
+"text": "Eventually, it leaves the infraorbital ferramin as the infraorbital nerve."
+},
+{
+"start": 308.0,
+"end": 316.0,
+"text": "The maxillary branch provides sensory supply to the skin over the temples, lower eyelids,"
+},
+{
+"start": 316.0,
+"end": 319.0,
+"text": "part of the cheek, and the upper lips."
+},
+{
+"start": 319.0,
+"end": 324.0,
+"text": "The mandibular division has both sensory and motor routes."
+},
+{
+"start": 324.0,
+"end": 331.0,
+"text": "The sensory division leaves the skull of either ferramin ovale and gives the lingula,"
+},
+{
+"start": 331.0,
+"end": 336.0,
+"text": "ariculotemporal, buckle, and mental nerves."
+},
+{
+"start": 336.0,
+"end": 343.0,
+"text": "The motor route supplies the muscles of massacation, namely the masseter and the lateral"
+},
+{
+"start": 343.0,
+"end": 345.0,
+"text": "terrogides."
+},
+{
+"start": 345.0,
+"end": 349.0,
+"text": "Describe the anatomy of the facial nerve."
+},
+{
+"start": 349.0,
+"end": 356.0,
+"text": "The facial nerve is the seventh cranial nerve and has both sensory and motor routes."
+},
+{
+"start": 356.0,
+"end": 363.0,
+"text": "The motor nucleus lies in the deep part of the ponds and is ventrometial to the spinal"
+},
+{
+"start": 363.0,
+"end": 368.0,
+"text": "tract of the trigeminal nerve and it is the origin of the motor route."
+},
+{
+"start": 368.0,
+"end": 375.0,
+"text": "The motor route lies close to the abducine's nucleus and eventually emerges at the cordal"
+},
+{
+"start": 375.0,
+"end": 383.0,
+"text": "border of the ponds between the olive and cerebellipaduncles at the cerebellopontine angle."
+},
+{
+"start": 383.0,
+"end": 390.0,
+"text": "The sensory nucleus is the upper part of the tractors solitarius of the medulla oblongata."
+},
+{
+"start": 390.0,
+"end": 394.0,
+"text": "It receives fibers from the sensory route."
+},
+{
+"start": 394.0,
+"end": 400.0,
+"text": "The routes of the facial nerve pass literally and forward towards the internal auditory"
+},
+{
+"start": 400.0,
+"end": 401.0,
+"text": "meetus."
+},
+{
+"start": 401.0,
+"end": 408.0,
+"text": "In the internal auditory meetus, the motor route lies in a groove on the upper anterior"
+},
+{
+"start": 408.0,
+"end": 411.0,
+"text": "surface of the vestibulococlear nerve."
+},
+{
+"start": 411.0,
+"end": 414.0,
+"text": "The sensory route lies between them."
+},
+{
+"start": 414.0,
+"end": 421.0,
+"text": "The facial nerve then enters the facial canal and descends to the stylo-mastoid foramen."
+},
+{
+"start": 421.0,
+"end": 427.6,
+"text": "The geniculate ganglion is situated at the point where the nerve bends sharply before it"
+},
+{
+"start": 427.6,
+"end": 434.0,
+"text": "emerges from the stylo-mastoid foramen and runs forward into the parotid gland."
+},
+{
+"start": 434.0,
+"end": 439.0,
+"text": "At the neck of the mandible, it divides into its five branches."
+},
+{
+"start": 439.0,
+"end": 445.0,
+"text": "The greater patrosal nerve, consisting of taste fibers, arises from the genicula ganglion"
+},
+{
+"start": 445.0,
+"end": 452.0,
+"text": "and also contains pre-ganglionic parasympathetic fibers which are travelling to the terrogopalatine"
+},
+{
+"start": 452.0,
+"end": 453.0,
+"text": "ganglion."
+},
+{
+"start": 453.0,
+"end": 459.0,
+"text": "The branches of the facial nerve in the facial canal are the nerve to the stupedius and the"
+},
+{
+"start": 459.0,
+"end": 461.0,
+"text": "cordotimpony."
+},
+{
+"start": 461.0,
+"end": 468.0,
+"text": "As the nerve leaves the stylo-mastoid foramen, it gives the posterior aricular, digastric and"
+},
+{
+"start": 468.0,
+"end": 471.0,
+"text": "stylohyoid branches."
+},
+{
+"start": 471.0,
+"end": 481.0,
+"text": "On the face it gives the temporal, zygomatic, buckle, marginal mandibular and cervical branches."
+},
+{
+"start": 481.0,
+"end": 485.0,
+"text": "Describe the anatomy of the vagus nerve."
+},
+{
+"start": 485.0,
+"end": 491.0,
+"text": "The vagus nerve has the most extensive course of distribution compared to any other cranial"
+},
+{
+"start": 491.0,
+"end": 492.0,
+"text": "nerve."
+},
+{
+"start": 492.0,
+"end": 496.0,
+"text": "It consists of motor and sensory fibers."
+},
+{
+"start": 496.0,
+"end": 501.0,
+"text": "They are connected to four nuclei in the medulla oblongata."
+},
+{
+"start": 501.0,
+"end": 508.68,
+"text": "These four nuclei are the dorsal nucleus of the vagus, nucleus ambiguous, nucleus of the"
+},
+{
+"start": 508.68,
+"end": 514.8,
+"text": "tractus solitarius, and the spinal nucleus of the trigeminal nerve."
+},
+{
+"start": 514.8,
+"end": 520.8,
+"text": "The roots derived from these ganglion unite to form the large cord of the vagus nerve and"
+},
+{
+"start": 520.8,
+"end": 524.8,
+"text": "it exits the skull via the jugular foramen."
+},
+{
+"start": 524.8,
+"end": 531.28,
+"text": "Before it exits the foramen, it forms the superior ganglion and on its exit forms another"
+},
+{
+"start": 531.28,
+"end": 534.64,
+"text": "swelling called the inferior ganglion."
+},
+{
+"start": 534.64,
+"end": 540.56,
+"text": "The vagus nerve also gets some twigs from the accessory nerve and its fibers are distributed"
+},
+{
+"start": 540.56,
+"end": 546.2,
+"text": "via the farongial and recurrent larongial branches of the vagus nerve."
+},
+{
+"start": 546.2,
+"end": 552.12,
+"text": "The vagus nerve passes vertically down the neck, invested in the corroded sheath and"
+},
+{
+"start": 552.12,
+"end": 558.2,
+"text": "lying between the internal jugular vein and internal corroded artery."
+},
+{
+"start": 558.2,
+"end": 564.12,
+"text": "At the upper border of the thyroid cartilage it lies between the internal jugular vein"
+},
+{
+"start": 564.12,
+"end": 567.04,
+"text": "and the common corroded artery."
+},
+{
+"start": 567.04,
+"end": 573.24,
+"text": "On the right side the vagus nerve lies posterior to the internal jugular vein and crosses"
+},
+{
+"start": 573.24,
+"end": 576.8,
+"text": "the first part of the subclavian artery."
+},
+{
+"start": 576.8,
+"end": 582.28,
+"text": "It enters the thorax and lies to the right of the trachea and posterior medial to the"
+},
+{
+"start": 582.28,
+"end": 587.04,
+"text": "brachiocafalic vein and the superior venocaver."
+},
+{
+"start": 587.04,
+"end": 591.96,
+"text": "The right pluror and right lung are lateral to the nerve."
+},
+{
+"start": 591.96,
+"end": 597.8,
+"text": "It then passes behind the right main broncus to reach the posterior aspect of the root"
+},
+{
+"start": 597.8,
+"end": 599.72,
+"text": "of the right lung."
+},
+{
+"start": 599.72,
+"end": 608.08,
+"text": "Eventually it forms the right posterior pulmonary plexus and the posterior esophageal plexus."
+},
+{
+"start": 608.08,
+"end": 614.28,
+"text": "Continuing further down the posterior esophageal plexus receives branches from the left vagus"
+},
+{
+"start": 614.28,
+"end": 621.0,
+"text": "nerve and descends into the abdomen via the diaphragm and is now called the posterior vagal"
+},
+{
+"start": 621.0,
+"end": 622.52,
+"text": "trunk."
+},
+{
+"start": 622.52,
+"end": 628.4,
+"text": "It then divides into the small gastric and a large celiac branch."
+},
+{
+"start": 628.4,
+"end": 634.52,
+"text": "The gastric branch supplies most of the stomach and the celiac branch gives off branches"
+},
+{
+"start": 634.52,
+"end": 638.44,
+"text": "to the various abdominal plexi."
+},
+{
+"start": 638.44,
+"end": 645.08,
+"text": "On the left side the vagus nerve enters the thorax between the left common corroded artery"
+},
+{
+"start": 645.08,
+"end": 647.88,
+"text": "and left subclavian arteries."
+},
+{
+"start": 647.88,
+"end": 653.88,
+"text": "It descends into the thorax and crosses the left side of the archiveaorta."
+},
+{
+"start": 653.88,
+"end": 659.2,
+"text": "At this point it lies posterior to the left frenic nerve."
+},
+{
+"start": 659.2,
+"end": 665.04,
+"text": "It then passes behind the root of the left lung and forms the left posterior pulmonary"
+},
+{
+"start": 665.04,
+"end": 667.08,
+"text": "plexus."
+},
+{
+"start": 667.08,
+"end": 673.36,
+"text": "From this plexus two branches descend to the anterior of the esophagus and with a twig"
+},
+{
+"start": 673.36,
+"end": 680.28,
+"text": "from the right posterior pulmonary plexus form the anterior esophageal plexus."
+},
+{
+"start": 680.28,
+"end": 686.88,
+"text": "Some branches continue further down and enter the abdomen as the anterior vagal trunk,"
+},
+{
+"start": 686.88,
+"end": 693.56,
+"text": "which supplies the cardiac anterum and divides to form the left and right groups of branches"
+},
+{
+"start": 693.56,
+"end": 700.08,
+"text": "which supply parts of the lesser curvature, pylorus and duodenum."
+},
+{
+"start": 700.08,
+"end": 706.36,
+"text": "Briefly describe the anatomy of the 9th, 11th and 12th cranial nerves."
+},
+{
+"start": 706.36,
+"end": 711.72,
+"text": "The glossopharyngeal nerve passes from the medulla through the jugular foramen and"
+},
+{
+"start": 711.72,
+"end": 717.32,
+"text": "between the internal and external corroded arteries into the pharynx."
+},
+{
+"start": 717.32,
+"end": 723.6,
+"text": "It conveys sensation from the pharynx, back of the tongue, middle ear, corroded body"
+},
+{
+"start": 723.6,
+"end": 729.2,
+"text": "and sinus and parasympathetic fibers to the parotid gland."
+},
+{
+"start": 729.2,
+"end": 735.88,
+"text": "The accessory nerve arises from the upper five cervical segments of the spinal cord."
+},
+{
+"start": 735.88,
+"end": 739.56,
+"text": "It passes upwards through the pharynmin magnum."
+},
+{
+"start": 739.56,
+"end": 745.64,
+"text": "In the cranial cavity it is joined by the small cranial root and leaves the skull by the"
+},
+{
+"start": 745.64,
+"end": 752.16,
+"text": "jugular foramen to provide the motor supply to the sternoclider mastoid and trapezius."
+},
+{
+"start": 752.16,
+"end": 758.04,
+"text": "The hypoglosal nerve supplies the motor supply to all of the tongue muscles except the"
+},
+{
+"start": 758.04,
+"end": 759.36,
+"text": "palato glossus."
+}
+]

@@ -1,0 +1,587 @@
+[
+{
+"start": 0.0,
+"end": 8.0,
+"text": "Head injury. A 24-year-old motorcyclist is brought into the emergency room. You attend the trauma call."
+},
+{
+"start": 8.0,
+"end": 13.0,
+"text": "There is profuse bleeding from the nose and ear and his breathing is noisy."
+},
+{
+"start": 13.0,
+"end": 19.0,
+"text": "On painful stimulation, his best responders to open his eyes, moan and flex his arms."
+},
+{
+"start": 19.0,
+"end": 23.0,
+"text": "What are the important points in the immediate management of this patient?"
+},
+{
+"start": 23.0,
+"end": 27.0,
+"text": "Think of your management of any major trauma patient."
+},
+{
+"start": 28.0,
+"end": 34.0,
+"text": "The airway and demobilization of the cervical spine are my first concern."
+},
+{
+"start": 34.0,
+"end": 40.2,
+"text": "The bleeding nose, noisy breathing and reduced Glasgow Comascore means he will need"
+},
+{
+"start": 40.2,
+"end": 46.7,
+"text": "tracheal intubation to secure his airway. This is complicated by the fact that he is at"
+},
+{
+"start": 46.7,
+"end": 55.7,
+"text": "risk of cervical spine injury and will therefore need to be intubated with manual inline stabilization."
+},
+{
+"start": 55.7,
+"end": 62.2,
+"text": "I would ensure that the cervical spine is immobilized and perform a careful jaw thrust and"
+},
+{
+"start": 62.2,
+"end": 68.9,
+"text": "insert a gadell airway if tolerated. I'd give high-flow oxygen. I'd like a senior"
+},
+{
+"start": 68.9,
+"end": 73.7,
+"text": "in these statistics and an anaesthetic assistant to be called."
+},
+{
+"start": 73.7,
+"end": 79.2,
+"text": "In assessing his ventilation, I would examine the chest, particularly for signs of possible"
+},
+{
+"start": 79.2,
+"end": 85.0,
+"text": "hemothorax or an pneumothorax that would need decompressing before positive pressure"
+},
+{
+"start": 85.0,
+"end": 91.8,
+"text": "ventilation was attempted. I'd then assess circulation by feeling the pulse, checking"
+},
+{
+"start": 91.8,
+"end": 98.3,
+"text": "the capillary refill, asking for monitoring to be attached and quickly considering potential"
+},
+{
+"start": 98.3,
+"end": 104.8,
+"text": "sources of hemorrhage. I would ask for blood to be taken for full"
+},
+{
+"start": 104.8,
+"end": 110.3,
+"text": "blood count, group and save, biochemistry and glucose."
+},
+{
+"start": 110.3,
+"end": 117.1,
+"text": "Next, I'd make an assessment of neurological function using the Glasgow Comascore, which"
+},
+{
+"start": 117.1,
+"end": 126.5,
+"text": "in this case is 2 for eyes, 2 for verbal and 4 for motor. That's 8 out of 15 in total."
+},
+{
+"start": 126.5,
+"end": 131.94,
+"text": "I'd ask that the head end of the bed be raised to 30 degrees if possible, though this"
+},
+{
+"start": 131.94,
+"end": 138.7,
+"text": "may be difficult to achieve if we are concerned about the thoracic spine. To complete this"
+},
+{
+"start": 138.7,
+"end": 145.24,
+"text": "A, B, C, D, E approach, the patient should then be exposed and examined."
+},
+{
+"start": 145.24,
+"end": 147.355,
+"text": "How do categorized head injuries severity?"
+},
+{
+"start": 147.355,
+"end": 150.88,
+"text": "You may know more than one way, but this categorization"
+},
+{
+"start": 150.88,
+"end": 158.96,
+"text": "is widely used. There are a number of scoring systems, but the most widely used involves"
+},
+{
+"start": 158.96,
+"end": 165.32,
+"text": "the Glasgow Comascore. The Glasgow Comascore comprises three tests,"
+},
+{
+"start": 165.32,
+"end": 174.44,
+"text": "motor, verbal and eye responses. The motor test is scored from 1 to 6. A score of 1 represents"
+},
+{
+"start": 174.44,
+"end": 182.96,
+"text": "no motor response. 2 is extension to pain, 3 corresponds to abnormal flexion to pain,"
+},
+{
+"start": 182.96,
+"end": 191.74,
+"text": "4 is withdrawal from pain, 5 localises to pain, and a score of 6 represents a patient"
+},
+{
+"start": 191.74,
+"end": 198.68,
+"text": "who is obeying commands. The verbal component has a maximum score of 5."
+},
+{
+"start": 198.68,
+"end": 207.1,
+"text": "1 correlates to no verbal response. 2 is incomprehensible sounds, a score of 3 is given"
+},
+{
+"start": 207.1,
+"end": 215.72,
+"text": "if inappropriate words are used, 4 if the patient is confused, and 5 represents an orientated"
+},
+{
+"start": 215.72,
+"end": 223.32,
+"text": "patient. The eye responses are scored from 1 to 4. A score of 1 is awarded if there is"
+},
+{
+"start": 223.32,
+"end": 232.08,
+"text": "no eye opening, 2 for eye opening to pain, 3 for eye opening to voice, and 4 for spontaneous"
+},
+{
+"start": 232.08,
+"end": 242.0,
+"text": "eye opening. A GCS of 13 to 15 out of 15 on arrival at hospital indicates mild injury,"
+},
+{
+"start": 242.0,
+"end": 248.5,
+"text": "9 to 12 indicates moderate and 8 or below severe injury."
+},
+{
+"start": 248.5,
+"end": 252.64,
+"text": "What features of a patient with a traumatic brain injury would make you consider inter-bation"
+},
+{
+"start": 252.64,
+"end": 257.08,
+"text": "of the track here in ventilation?"
+},
+{
+"start": 257.08,
+"end": 260.78,
+"text": "Remember nice and A-A-GBI guidelines."
+},
+{
+"start": 260.78,
+"end": 266.14,
+"text": "Those patients whose airway and ventilation is compromised are the most worrying, so"
+},
+{
+"start": 266.14,
+"end": 272.46,
+"text": "I would consider inter-bation in any with a loss of protective airway reflexes, those"
+},
+{
+"start": 272.46,
+"end": 279.54,
+"text": "with a GCS of 8 or less, and those whose GCS is significantly deteriorating, particularly"
+},
+{
+"start": 279.54,
+"end": 286.76,
+"text": "if the motor score has fallen by 2 points or more. In addition, any hypoxic or hypercarbic"
+},
+{
+"start": 286.76,
+"end": 294.16,
+"text": "patient and also those who are hyperventilating, especially if their PACO2 is less than 4,"
+},
+{
+"start": 294.16,
+"end": 300.5,
+"text": "should be mechanically ventilated. Other conditions that indicate the need for inter-bation are"
+},
+{
+"start": 300.5,
+"end": 308.24,
+"text": "bilateral fractured mandible, oral or farangial bleeding, and seizures. When ventilating,"
+},
+{
+"start": 308.24,
+"end": 318.52,
+"text": "I would try to achieve a PACO2 of more than 13 and a PACO2 of 4.5 to 5 kilopascals."
+},
+{
+"start": 318.52,
+"end": 321.484,
+"text": "What is secondary brain injury?"
+},
+{
+"start": 321.484,
+"end": 325.04,
+"text": "Secondary brain injury is the additional"
+},
+{
+"start": 325.04,
+"end": 331.16,
+"text": "neurological damage that happens after the primary injury. It occurs due to localized or"
+},
+{
+"start": 331.16,
+"end": 339.36,
+"text": "generalized physiological upset, particularly hypoxia and hypotension, but also hypercapnea,"
+},
+{
+"start": 339.36,
+"end": 346.68,
+"text": "intracranial hypertension, and cerebral artery spasm. These problems result in a scheme"
+},
+{
+"start": 346.68,
+"end": 352.44,
+"text": "here, disruption of the blood-brain barrier, and loss of the auto-regulation of cerebral"
+},
+{
+"start": 352.44,
+"end": 359.08,
+"text": "blood flow. At a cellular level, it is thought that the generation of free radicals are probably"
+},
+{
+"start": 359.08,
+"end": 365.92,
+"text": "responsible for cell death. This may be due to what is called excitotoxicity, a process"
+},
+{
+"start": 365.92,
+"end": 372.4,
+"text": "in which the excessive release of excitatory neurotransmitters, for example glutamate, cause"
+},
+{
+"start": 372.4,
+"end": 380.36,
+"text": "overstimulation of receptors leading to rising intracellular calcium. The calcium influx activates"
+},
+{
+"start": 380.36,
+"end": 388.8,
+"text": "a number of enzymes, including proteases, phospholipases, and endonucleases. These enzymes"
+},
+{
+"start": 388.8,
+"end": 394.96,
+"text": "then go on to damage cell structures, such as the cytoskeleton and DNA."
+},
+{
+"start": 394.96,
+"end": 397.682,
+"text": "What can be done to prevent it?"
+},
+{
+"start": 397.682,
+"end": 401.96,
+"text": "Think about how to avoid the causes you have just mentioned."
+},
+{
+"start": 401.96,
+"end": 408.0,
+"text": "In order to prevent secondary brain injury, it is important to maintain adequate ventilation"
+},
+{
+"start": 408.0,
+"end": 416.28,
+"text": "to ensure oxygenation, a PAO2 of more than 13 kilopascals, and normal capnea, a PAO2"
+},
+{
+"start": 416.28,
+"end": 424.56,
+"text": "of 4.5 to 5 kilopascals, and to avoid high intracranial pressure whilst maintaining sufficient"
+},
+{
+"start": 424.56,
+"end": 431.84,
+"text": "cerebral perfusion pressure at least 60mm of mercury. Intracranial pressure should be"
+},
+{
+"start": 431.84,
+"end": 438.84,
+"text": "measured in all patients with severe brain injury who have an abnormal CT. Ideally, these"
+},
+{
+"start": 438.84,
+"end": 444.6,
+"text": "patients should be managed at a specialist neurosurgical centre. If the intracranial"
+},
+{
+"start": 444.6,
+"end": 451.0,
+"text": "pressures are known, I would try to keep the mean arterial pressure at 80 to 90mm of"
+},
+{
+"start": 451.0,
+"end": 457.8,
+"text": "mercury. Also, it is important to normalize other physiological parameters, such as glucose"
+},
+{
+"start": 457.8,
+"end": 466.16,
+"text": "levels and temperature. Some units use mild hypothermia. Even if hypothermia is not used,"
+},
+{
+"start": 466.16,
+"end": 473.32,
+"text": "hypothermia must be avoided. The avoidance of seizures is also very important. There"
+},
+{
+"start": 473.32,
+"end": 479.64,
+"text": "is currently ongoing research into therapeutic agents to attenuate the damage at a cellular"
+},
+{
+"start": 479.64,
+"end": 486.4,
+"text": "level for use in the future. Tell me about the Monrokelyhypothesis."
+},
+{
+"start": 486.4,
+"end": 492.48,
+"text": "The Monrokelyhypothesis is an explanation of the pressure volume relationship within the"
+},
+{
+"start": 492.48,
+"end": 499.72,
+"text": "skull. The cranium is basically a rigid box that contains blood, brain tissue, and"
+},
+{
+"start": 499.72,
+"end": 506.28,
+"text": "cerebral spinal fluid. So that an increase in the amount of any of these must be compensated"
+},
+{
+"start": 506.28,
+"end": 512.92,
+"text": "for by the reduction in another or else the intracranial pressure will rise. Compensation"
+},
+{
+"start": 512.92,
+"end": 518.84,
+"text": "usually occurs by the reduction in the amount of venous blood by compression of the veins"
+},
+{
+"start": 518.84,
+"end": 524.6,
+"text": "and by the shifting of cerebral spinal fluid downwards out of the cranium into the spinal"
+},
+{
+"start": 524.6,
+"end": 530.16,
+"text": "canal. This means that there is a period of tolerance during which the pressure rises"
+},
+{
+"start": 530.16,
+"end": 537.68,
+"text": "very little in response to the new volume. Above a certain volume, the compensatory mechanisms"
+},
+{
+"start": 537.68,
+"end": 544.44,
+"text": "are ineffective at which point the pressure begins to rise sharply. This corresponds to"
+},
+{
+"start": 544.44,
+"end": 548.12,
+"text": "the inflection point on the elastance curve."
+},
+{
+"start": 548.12,
+"end": 553.44,
+"text": "This patient has surgery to relieve an intracranial hemorrhage. Postoperatively in the intensive"
+},
+{
+"start": 553.44,
+"end": 558.28,
+"text": "care unit, his intracranial pressure starts to rise."
+},
+{
+"start": 558.28,
+"end": 563.28,
+"text": "Briefly tell me of the options available to you for controlling his intracranial hypertension."
+},
+{
+"start": 563.28,
+"end": 566.64,
+"text": "You and the surgeons."
+},
+{
+"start": 566.64,
+"end": 571.52,
+"text": "I'd first address the possibility that there may be further intracranial hemorrhage, and"
+},
+{
+"start": 571.52,
+"end": 577.2,
+"text": "in discussion with the neurosurgical team, consider imaging to check for this. Assuming"
+},
+{
+"start": 577.2,
+"end": 582.48,
+"text": "this had been looked at, I'd try to control the intracranial pressure to keep it below"
+},
+{
+"start": 582.48,
+"end": 589.84,
+"text": "20mm of mercury. I could use measures that decrease brain volume, decrease cerebral blood"
+},
+{
+"start": 589.84,
+"end": 597.4,
+"text": "volume, or decrease cerebral spinal fluid production, or cerebral spinal fluid volume."
+},
+{
+"start": 597.4,
+"end": 599.96,
+"text": "So how could you decrease blood volume?"
+},
+{
+"start": 599.96,
+"end": 604.28,
+"text": "Think how you reduce obstruction to veins and how you reduce oxygen and therefore blood"
+},
+{
+"start": 604.28,
+"end": 607.4,
+"text": "flow demand."
+},
+{
+"start": 607.4,
+"end": 613.64,
+"text": "To decrease cerebral blood volume, I would optimize venous drainage by sitting the patient"
+},
+{
+"start": 613.64,
+"end": 620.8,
+"text": "up at 30 degrees and ensure that jugular venous flow restriction was minimized."
+},
+{
+"start": 620.8,
+"end": 626.32,
+"text": "Arterial blood volume can be reduced by causing vasoconstriction with the use of moderate"
+},
+{
+"start": 626.32,
+"end": 635.28,
+"text": "hyperventilation. A reduction in cerebral metabolic requirement will also reduce local vasodilitation"
+},
+{
+"start": 635.36,
+"end": 643.04,
+"text": "and can be achieved using drugs such as thio pentone, medazolam, propifol, or more controversially"
+},
+{
+"start": 643.04,
+"end": 650.6,
+"text": "by cooling the patient. Also, it's important to prevent rises in cerebral metabolic demand"
+},
+{
+"start": 650.6,
+"end": 657.52,
+"text": "due to seizures or pirexia, so these must be treated urgently if they occur."
+},
+{
+"start": 657.52,
+"end": 663.04,
+"text": "Blood in the form of a hematoma may need surgical intervention."
+},
+{
+"start": 663.04,
+"end": 667.04,
+"text": "And how can you reduce brain volume?"
+},
+{
+"start": 667.04,
+"end": 674.4,
+"text": "A decrease in the brain volume is commonly attained with 20% manatol, 0.5 milliliters per"
+},
+{
+"start": 674.4,
+"end": 681.2,
+"text": "kilogram, and repeated as required to achieve the desired effect or to get the plasma osmolarity"
+},
+{
+"start": 681.2,
+"end": 691.36,
+"text": "to around 310 to 320 milliosmos. Loop diuretics are thought to produce further benefit perhaps"
+},
+{
+"start": 691.36,
+"end": 698.36,
+"text": "by working synergistically with manatol. Hypertonics' saline is increasingly used in"
+},
+{
+"start": 698.36,
+"end": 704.64,
+"text": "place of manatol and has mounting evidence of its benefits. It's important to avoid the"
+},
+{
+"start": 704.64,
+"end": 710.32,
+"text": "use of hypotonic solutions in the resuscitation of these patients."
+},
+{
+"start": 710.32,
+"end": 713.84,
+"text": "And CSF production?"
+},
+{
+"start": 713.84,
+"end": 719.12,
+"text": "To decrease cerebral spinal fluid production, there's little that can be done, but it's"
+},
+{
+"start": 719.12,
+"end": 725.24,
+"text": "thought that manatol's effectiveness in reducing intracranial pressure is partly due to its"
+},
+{
+"start": 725.24,
+"end": 732.66,
+"text": "ability to reduce generation of CSF. To reduce the volume of CSF, it is generally surgical"
+},
+{
+"start": 732.66,
+"end": 738.76,
+"text": "intervention that is likely to be the most effective if not already done. An external"
+},
+{
+"start": 738.76,
+"end": 742.8,
+"text": "ventricular drain or lumber drain may be appropriate."
+}
+]

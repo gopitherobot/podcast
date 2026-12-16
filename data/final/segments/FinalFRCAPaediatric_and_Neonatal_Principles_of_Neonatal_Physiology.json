@@ -1,0 +1,432 @@
+[
+{
+"start": 0.0,
+"end": 3.0,
+"text": "Principles of neonatal physiology"
+},
+{
+"start": 4.0,
+"end": 8.0,
+"text": "How does neonatal physiology differ from that of the adult?"
+},
+{
+"start": 9.0,
+"end": 14.0,
+"text": "A neonate is defined as a child within 28 days of birth."
+},
+{
+"start": 15.0,
+"end": 21.0,
+"text": "There are many important physiological differences between neonates and older patients,"
+},
+{
+"start": 21.0,
+"end": 24.0,
+"text": "which have a significant impact on anaesthetic practice."
+},
+{
+"start": 25.0,
+"end": 28.0,
+"text": "These will be dealt with by a system's based approach."
+},
+{
+"start": 29.0,
+"end": 35.0,
+"text": "Neonates have a higher heart rate and lower blood pressure in comparison to adults."
+},
+{
+"start": 35.0,
+"end": 41.0,
+"text": "An average heart rate of 120 to 180 beats per minute,"
+},
+{
+"start": 41.0,
+"end": 46.0,
+"text": "and average systolic blood pressure of 50 to 90 millimetres of mercury,"
+},
+{
+"start": 46.0,
+"end": 49.0,
+"text": "would be expected in a healthy neonate."
+},
+{
+"start": 50.0,
+"end": 55.0,
+"text": "The neonatal cardiovascular system is subject to increased demand"
+},
+{
+"start": 55.0,
+"end": 60.0,
+"text": "and has a limited ability to respond to change as compared to an adult."
+},
+{
+"start": 61.0,
+"end": 67.0,
+"text": "The increased demand is a consequence of the neonates need to maintain a stable body temperature"
+},
+{
+"start": 67.0,
+"end": 70.0,
+"text": "via production of heat energy."
+},
+{
+"start": 72.0,
+"end": 77.0,
+"text": "This results in an oxygen consumption of 7 mills per kilo per minute,"
+},
+{
+"start": 77.0,
+"end": 80.0,
+"text": "which is twice that of an adult."
+},
+{
+"start": 81.0,
+"end": 87.0,
+"text": "Cardiovascular compensation is limited by the neonates relatively fixed stroke volume."
+},
+{
+"start": 88.0,
+"end": 94.0,
+"text": "An increase in cardiac output is brought about largely by an increase in heart rate."
+},
+{
+"start": 95.0,
+"end": 99.0,
+"text": "Parasympathetic tone predominates, and Bradicardia is common,"
+},
+{
+"start": 99.0,
+"end": 103.0,
+"text": "most importantly as a reflex response to hypoxia,"
+},
+{
+"start": 103.0,
+"end": 107.0,
+"text": "as well as vagal stimulation, such as tracheal suction."
+},
+{
+"start": 108.0,
+"end": 113.0,
+"text": "What is the circulating volume in a neonate, and what is the significance of this?"
+},
+{
+"start": 114.0,
+"end": 125.0,
+"text": "A circulating volume at birth of 90 mills per kilo corresponds to a total blood volume of 300 to 400 mills in an average neonate."
+},
+{
+"start": 126.0,
+"end": 134.0,
+"text": "Interoperative bleeding of apparently small volumes can rapidly lead to a loss of a significant proportion of this total volume."
+},
+{
+"start": 135.0,
+"end": 139.0,
+"text": "What is a transitional circulation?"
+},
+{
+"start": 140.0,
+"end": 145.0,
+"text": "At birth, massive cardiovascular changes take place."
+},
+{
+"start": 145.0,
+"end": 151.0,
+"text": "There are rapid changes in both systemic and pulmonary vascular resistance."
+},
+{
+"start": 151.0,
+"end": 160.0,
+"text": "During fetal life, systemic vascular resistance is low due to the presence of the low resistance fetoplasental unit."
+},
+{
+"start": 160.0,
+"end": 166.0,
+"text": "Following clamping of the umbilical cord, systemic vascular resistance increases markedly."
+},
+{
+"start": 166.0,
+"end": 175.0,
+"text": "In contrast, pulmonary vascular resistance is very high in the fetus, and falls as the first breaths are taken."
+},
+{
+"start": 175.0,
+"end": 186.0,
+"text": "The Phrymenovale closes under the influence of the pressure effect of increased venous return to the left atrium from the pulmonary circulation."
+},
+{
+"start": 187.0,
+"end": 196.0,
+"text": "The ductus arteriosus closes under the influence of the increased partial pressure of oxygen in the blood in the pulmonary artery."
+},
+{
+"start": 196.0,
+"end": 203.0,
+"text": "Closure of both ducts is initially functional only and is potentially reversible."
+},
+{
+"start": 203.0,
+"end": 212.0,
+"text": "It is possible for a normal neonate to revert to a fetal pattern circulation in certain pathological circumstances."
+},
+{
+"start": 213.0,
+"end": 223.0,
+"text": "Hypocsia, hypercarbia, and acidosis can cause constriction of the pulmonary vascular, raising pulmonary vascular resistance."
+},
+{
+"start": 223.0,
+"end": 231.0,
+"text": "This can result in opening of the Phrymenovale and ductus arteriosus with right to left shunting."
+},
+{
+"start": 231.0,
+"end": 239.0,
+"text": "This can lead to a self-perpetuating cycle of worsening hypoxia and worsening shunt."
+},
+{
+"start": 239.0,
+"end": 246.0,
+"text": "This is known as a transitional circulation or persistent fetal circulation."
+},
+{
+"start": 246.0,
+"end": 251.0,
+"text": "What are the important factors to be considered in the respiratory system?"
+},
+{
+"start": 251.0,
+"end": 263.0,
+"text": "In the neonatal respiratory system, there is incomplete development of the alveoli, fatigable intercostal and accessory muscles, and a compliant chest wall."
+},
+{
+"start": 263.0,
+"end": 272.0,
+"text": "The functional residual capacity is small because the compliant chest wall is pulled inwards by the elastic recoil of the lungs."
+},
+{
+"start": 272.0,
+"end": 283.0,
+"text": "Tidal volume lies close to or within the closing range and airway collapse readily occurs, producing intrappomanary shunt and hypoxemia."
+},
+{
+"start": 283.0,
+"end": 288.0,
+"text": "This can be reduced with the application of continuous positive airway pressure."
+},
+{
+"start": 289.0,
+"end": 299.0,
+"text": "The horizontal alignment of the ribs in the neonate means that they are unable to generate the bucket handle movement seen in inspiration in adults."
+},
+{
+"start": 299.0,
+"end": 310.0,
+"text": "Breathing is predominantly diaphragmatic, and the diaphragm is prone to fatigue given the reduced number of type 1 fatigue resistant muscle fibers."
+},
+{
+"start": 310.0,
+"end": 317.0,
+"text": "Raised abdominal pressures can splint the diaphragm and precipitate respiratory failure."
+},
+{
+"start": 317.0,
+"end": 324.0,
+"text": "Resting respiratory rate is high, and increases further if respiratory compensation is required."
+},
+{
+"start": 324.0,
+"end": 329.0,
+"text": "The capacity for an increase in tidal volume is limited."
+},
+{
+"start": 329.0,
+"end": 335.0,
+"text": "The ventilatory response to hyper-capnia is poorly developed and not well sustained."
+},
+{
+"start": 335.0,
+"end": 343.0,
+"text": "Neonates are obligate to nose breathers, therefore nasal obstruction of any cause can precipitate respiratory failure."
+},
+{
+"start": 343.0,
+"end": 358.0,
+"text": "This is seen in the congenital condition, coainer atreasia, where there is membranous or bony obstruction of the posterior nasal cavity, or in respiratory tract infections where the nasal passages are blocked with secretions."
+},
+{
+"start": 358.0,
+"end": 363.0,
+"text": "How does the central nervous system of a neonate differ?"
+},
+{
+"start": 364.0,
+"end": 369.0,
+"text": "In the central nervous system, development is incomplete at birth."
+},
+{
+"start": 369.0,
+"end": 376.0,
+"text": "Myelination begins prior to full gestation and continues throughout the first year of life."
+},
+{
+"start": 376.0,
+"end": 383.0,
+"text": "Normal intracranial pressure is lower than that of adults at 2-4mm of mercury."
+},
+{
+"start": 383.0,
+"end": 390.0,
+"text": "The skull is less rigid than that of an adult due to the presence of unfused sutures and fontanelles."
+},
+{
+"start": 390.0,
+"end": 400.0,
+"text": "An increase in intracranial pressure can be compensated for to an extent by expansion of sutures and bulging of fontanelles."
+},
+{
+"start": 400.0,
+"end": 408.0,
+"text": "Seribral blood flow in neonates is higher than that in adults, with auto-regulation occurring at lower mean arterial pressure."
+},
+{
+"start": 408.0,
+"end": 416.0,
+"text": "In premature neonates, auto-regulation is absent, and seribral perfusion is pressure dependent."
+},
+{
+"start": 416.0,
+"end": 428.0,
+"text": "The blood-brain barrier is more permeable, leading to increased sensitivity to sedative drugs such as opiates, barbiturates and benzodiazepines."
+},
+{
+"start": 428.0,
+"end": 438.0,
+"text": "It was previously thought that the relative immaturity of the nervous system meant that neonates did not experience the sensation of pain."
+},
+{
+"start": 438.0,
+"end": 449.0,
+"text": "This has now been demonstrated to be incorrect, with characteristic behavioural and physiological responses recognised in neonatal patients experiencing pain."
+},
+{
+"start": 449.0,
+"end": 457.0,
+"text": "These include tachycardia, hypertension, grimacing, crying and restlessness."
+},
+{
+"start": 457.0,
+"end": 462.0,
+"text": "How is temperature regulation achieved in the neonate?"
+},
+{
+"start": 462.0,
+"end": 475.0,
+"text": "Neonates have very different mechanisms for maintenance of a stable body temperature. They lose heat readily due to a high surface area to weight ratio and are unable to shiver."
+},
+{
+"start": 475.0,
+"end": 483.0,
+"text": "Heat is produced by the metabolism of brown fat in a process known as non-shivering thermogenesis."
+},
+{
+"start": 483.0,
+"end": 494.0,
+"text": "Brown fat constitutes 5 to 6% of the body weight of a neonate and is located around the scapulae, kidneys and medius dynum."
+},
+{
+"start": 494.0,
+"end": 506.0,
+"text": "The metabolism of brown fat is sympathetically mediated and is a significant contributor to the high oxygen demand placed on the neonatal cardiorespiratory system."
+},
+{
+"start": 506.0,
+"end": 512.0,
+"text": "Thermogenesis by this mechanism is ablated by beta blockade."
+},
+{
+"start": 512.0,
+"end": 517.0,
+"text": "Can you think of any issues of relevance to the renal system?"
+},
+{
+"start": 517.0,
+"end": 524.0,
+"text": "In common with the lungs and central nervous system, the kidneys continue to develop after birth."
+},
+{
+"start": 524.0,
+"end": 537.0,
+"text": "In the neonatal period, there is a reduced glomerular filtration rate, reduced capacity to concentrate urine and reduced tubular function compared to adults."
+},
+{
+"start": 537.0,
+"end": 548.0,
+"text": "This results in a limited ability to either conserve water in the event of dehydration or to cope with excessive solute or solvent administration."
+},
+{
+"start": 548.0,
+"end": 559.0,
+"text": "Fluid balance must be carefully calculated based on weight, insensible and observed fluid losses and maintenance requirements."
+},
+{
+"start": 559.0,
+"end": 574.0,
+"text": "The afferent arterial in a neonate is sensitive to prostaglandins, therefore non-steroidal anti-inflammatory drugs are avoided as they produce phasoconstriction and decreased renal blood flow."
+},
+{
+"start": 574.0,
+"end": 580.0,
+"text": "Are you aware of any adaptations required to drug doses in neonatal patients?"
+},
+{
+"start": 580.0,
+"end": 587.0,
+"text": "Total body water is proportionally increased in neonates compared to adults."
+},
+{
+"start": 587.0,
+"end": 597.0,
+"text": "Water soluble drugs have a greater volume of distribution and higher doses may be needed to achieve the same clinical effect."
+},
+{
+"start": 597.0,
+"end": 607.0,
+"text": "An example of this is succcemethonium, which has a dose of 2 mg per kilogram in neonates compared to 1 mg per kilogram in adults."
+},
+{
+"start": 608.0,
+"end": 619.0,
+"text": "Succcemethonium can have an effect on the muscarinic astyle-colyne receptors at the Sinowatrial node, producing profound bradycardia and even acistually."
+},
+{
+"start": 619.0,
+"end": 625.0,
+"text": "This can be opposed by giving intravenous atropine before the succcemethonium."
+},
+{
+"start": 625.0,
+"end": 638.0,
+"text": "Enzyme pathways in the liver are not fully developed, and this combined with renal immaturity can lead to delayed metabolism and excretion of drugs."
+},
+{
+"start": 638.0,
+"end": 650.0,
+"text": "This is reflected in a considerable prolongation of the half-life of morphine due to a reduced ability to produce glucuronide conjugates."
+},
+{
+"start": 650.0,
+"end": 664.0,
+"text": "Circulating levels of plasma proteins such as albumin and alpha-acid glycoprotein are reduced, leading to a higher free fraction of some drugs such as local anaesthetics."
+},
+{
+"start": 664.0,
+"end": 676.0,
+"text": "The neuromuscular junction in neonates is more susceptible to the effects of non-depolarizing blocking agents, suggesting that reduced doses may be needed."
+},
+{
+"start": 676.0,
+"end": 687.0,
+"text": "However, the large extracellular volume increases the volume of distribution of these agents, and the required dose is unchanged."
+}
+]

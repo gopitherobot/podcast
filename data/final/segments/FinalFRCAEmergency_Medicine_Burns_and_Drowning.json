@@ -1,0 +1,642 @@
+[
+{
+"start": 0.0,
+"end": 2.0,
+"text": "Burns and drowning."
+},
+{
+"start": 2.0,
+"end": 9.0,
+"text": "These are potentially life-threatening situations, the initial management of which you will be expected to be confident of,"
+},
+{
+"start": 9.0,
+"end": 17.0,
+"text": "apply an airway, breathing circulation approach, and add the details specific to the particular scenario you are given."
+},
+{
+"start": 17.0,
+"end": 21.0,
+"text": "A 25-year-old male is brought into A&E following a house fire."
+},
+{
+"start": 21.0,
+"end": 24.0,
+"text": "Describe your initial assessment."
+},
+{
+"start": 25.0,
+"end": 32.0,
+"text": "I would make an initial assessment of the patient according to an airway, breathing, and circulation approach,"
+},
+{
+"start": 32.0,
+"end": 39.0,
+"text": "aiming to identify potentially life-threatening problems and make an estimation of the extent of the burn."
+},
+{
+"start": 39.0,
+"end": 45.0,
+"text": "I would simultaneously take a brief history, including the timing and circumstances of the injury,"
+},
+{
+"start": 45.0,
+"end": 51.0,
+"text": "consumption of alcohol or recreational drugs, and relevant past medical history."
+},
+{
+"start": 51.0,
+"end": 60.0,
+"text": "I would firstly assess the patency of the airway, listening for any added sound such as stride or, which may indicate airway compromise."
+},
+{
+"start": 60.0,
+"end": 65.0,
+"text": "Sovaco's spine control must be maintained if there is any history of trauma."
+},
+{
+"start": 65.0,
+"end": 72.0,
+"text": "High flow, humidified oxygen should be given via a non-rebreathing bag and face mask."
+},
+{
+"start": 72.0,
+"end": 80.0,
+"text": "I would make an assessment of the respiratory system by observation of the chest for respiratory movements and involvement in the burn,"
+},
+{
+"start": 80.0,
+"end": 87.0,
+"text": "determination of respiratory rate, consultation of the chest, and measurement of oxygen saturations."
+},
+{
+"start": 87.0,
+"end": 97.0,
+"text": "Circulation would be assessed by feeling the warmth of the peripheries and measuring central capillary refill time, heart rate, and blood pressure."
+},
+{
+"start": 98.0,
+"end": 105.0,
+"text": "I would obtain intravenous access with two large bore cannuli and commence fluid resuscitation."
+},
+{
+"start": 105.0,
+"end": 115.0,
+"text": "Assessment of the neurological system would consist of determination of Glasgow coma scale score or AVPOO score and assessment of the pupils."
+},
+{
+"start": 115.0,
+"end": 122.0,
+"text": "I would titrate intravenous morphine to the patient's pain provided there were no contraindications."
+},
+{
+"start": 122.0,
+"end": 128.0,
+"text": "The patient should then be exposed to allow the extent of the burn to be estimated."
+},
+{
+"start": 128.0,
+"end": 132.0,
+"text": "How is the severity of a burn graded?"
+},
+{
+"start": 132.0,
+"end": 139.0,
+"text": "Burns can be graded both on the depth of the injury and the percentage surface area that is affected."
+},
+{
+"start": 139.0,
+"end": 144.0,
+"text": "The depth of a burn can be subdivided into superficial or deep."
+},
+{
+"start": 144.0,
+"end": 147.0,
+"text": "Superficial burns affect the epidermis only."
+},
+{
+"start": 147.0,
+"end": 151.0,
+"text": "Their peer-read can blister and are painful."
+},
+{
+"start": 151.0,
+"end": 156.0,
+"text": "Deep burns cause damage to the dermis and have a white appearance."
+},
+{
+"start": 156.0,
+"end": 162.0,
+"text": "There is loss of pinprick sensation due to destruction of the nerve endings."
+},
+{
+"start": 162.0,
+"end": 173.0,
+"text": "Percentage surface area can be estimated using the rule of 9s, whereby areas of the body are assigned a surface area based on multiples of 9."
+},
+{
+"start": 173.0,
+"end": 179.0,
+"text": "This rule is not applicable to children as they have small limbs in comparison to their head and trunk."
+},
+{
+"start": 179.0,
+"end": 188.0,
+"text": "Alternatively, the area of the patient's own palm can be used to represent 1% of their total surface area."
+},
+{
+"start": 188.0,
+"end": 193.0,
+"text": "What further investigations are appropriate for this patient?"
+},
+{
+"start": 193.0,
+"end": 198.0,
+"text": "Blood tests should be performed including full blood count and urea and electrolytes."
+},
+{
+"start": 198.0,
+"end": 204.0,
+"text": "Alcohol levels under drug toxicology may be indicated depending on the history."
+},
+{
+"start": 204.0,
+"end": 207.0,
+"text": "Arterial blood gases should be obtained."
+},
+{
+"start": 207.0,
+"end": 212.0,
+"text": "Cooxymetry allows accurate to determination of carboxyhemoglobin levels."
+},
+{
+"start": 212.0,
+"end": 216.0,
+"text": "A chest x-ray should be performed at this stage."
+},
+{
+"start": 216.0,
+"end": 222.0,
+"text": "What would alert you to the possibility that this patient may have suffered an inhalation injury?"
+},
+{
+"start": 222.0,
+"end": 229.0,
+"text": "Features from the history and clinical examination would raise the possibility of an inhalational injury."
+},
+{
+"start": 229.0,
+"end": 239.0,
+"text": "In the history, evidence of prolonged exposure to smoke such as entrapment in a burning building or loss of consciousness at the scene are worrying features."
+},
+{
+"start": 239.0,
+"end": 255.0,
+"text": "Evidence on examination of sut around the nostrils or inside the mouth, facial burns, respiratory distress, stride or sut staining of the sputum or aurofarongiolidema are markers of possible inhalational injury."
+},
+{
+"start": 255.0,
+"end": 261.0,
+"text": "What is the appropriate course of action if inhalational injury is expected?"
+},
+{
+"start": 261.0,
+"end": 266.0,
+"text": "The airway should be secured by endotracheal intubation immediately."
+},
+{
+"start": 266.0,
+"end": 273.0,
+"text": "The reason for this is that swelling of the airway can progress rapidly leading to complete obstruction."
+},
+{
+"start": 273.0,
+"end": 281.0,
+"text": "A range of endotracheal tube sizes should be immediately to hand as the edema may be advanced by the time of presentation hospital."
+},
+{
+"start": 281.0,
+"end": 287.0,
+"text": "A full length endotracheal tube should be used to allow for the development of facial edema."
+},
+{
+"start": 287.0,
+"end": 293.0,
+"text": "A nasogastric tube may be inserted at the same time to permit early-enteral feeding."
+},
+{
+"start": 293.0,
+"end": 298.0,
+"text": "How is the fluid requirement of this patient calculated?"
+},
+{
+"start": 298.0,
+"end": 306.0,
+"text": "There are several different equations available for estimating the fluid requirement for a cessitation following a major burn."
+},
+{
+"start": 306.0,
+"end": 309.0,
+"text": "One of these is the Parkland formula."
+},
+{
+"start": 309.0,
+"end": 319.0,
+"text": "The information needed to make the calculation is the patient's weight, the percentage area of the burn and the approximate time of the injury."
+},
+{
+"start": 319.0,
+"end": 330.0,
+"text": "Over the first 24 hours after the injury, the patient should receive 4 milliliters of crystalloid solution per kilogram per percentage area of the burn."
+},
+{
+"start": 330.0,
+"end": 338.0,
+"text": "Half of this total volume should be administered in the first 8 hours after the burn and the remainder in the following 16 hours."
+},
+{
+"start": 338.0,
+"end": 345.0,
+"text": "This formula only provides guidance for fluid administration and additional fluid may be required."
+},
+{
+"start": 345.0,
+"end": 352.0,
+"text": "What specific monitoring and investigations are indicated in the first 24 hours of admission?"
+},
+{
+"start": 352.0,
+"end": 356.0,
+"text": "The patient should be managed in a critical care environment."
+},
+{
+"start": 356.0,
+"end": 361.0,
+"text": "The airway is maintained by endotracheal intubation with adequate sedation."
+},
+{
+"start": 361.0,
+"end": 368.0,
+"text": "Invasive monitoring is indicated to assess the adequacy of ventilation and the response to fluid resuscitation."
+},
+{
+"start": 368.0,
+"end": 374.0,
+"text": "A urine output of .5 to 1 mills per kilo per hour should be ensured."
+},
+{
+"start": 374.0,
+"end": 382.0,
+"text": "Himatocrit, urinary osmolality and serial plasma electrolytes can be used to guide fluid replacement."
+},
+{
+"start": 382.0,
+"end": 388.0,
+"text": "A full secondary survey is performed to detail the full extent of the burn and any other injuries."
+},
+{
+"start": 388.0,
+"end": 395.0,
+"text": "Circumferential burns which compromise ventilation or distal perfusion require escherotomy."
+},
+{
+"start": 395.0,
+"end": 402.0,
+"text": "Strict attention should be paid to analgesia, gastric ulcer-prosylaxis and nutrition."
+},
+{
+"start": 402.0,
+"end": 408.0,
+"text": "What's the criteria for transfer of this patient to a regional burns unit?"
+},
+{
+"start": 408.0,
+"end": 415.0,
+"text": "Transfer should be organised if this patient has a burn surface of more than 10% of total body surface area."
+},
+{
+"start": 415.0,
+"end": 428.0,
+"text": "Has sustained burns to specific parts of the body including face, hands, feet, genitalia, perineum or major joints or there is an inhalational injury."
+},
+{
+"start": 428.0,
+"end": 437.0,
+"text": "Other criteria for transfer are greater than 5% surface area burns in children, electrical and chemical burns,"
+},
+{
+"start": 437.0,
+"end": 447.0,
+"text": "circumferential burns to the limbs or chest and burns in patients with pre-existing medical conditions or at the extremes of age."
+},
+{
+"start": 447.0,
+"end": 451.0,
+"text": "The patient has been transferred to a regional burns unit."
+},
+{
+"start": 451.0,
+"end": 458.0,
+"text": "He has a total burn surface area of approximately 20%, affecting his right arm, flank and thigh."
+},
+{
+"start": 458.0,
+"end": 462.0,
+"text": "He does not have a significant inhalational injury."
+},
+{
+"start": 462.0,
+"end": 468.0,
+"text": "Outline your perioperative management of this patient for the bridesmaid and split skin grafting of his burn."
+},
+{
+"start": 468.0,
+"end": 477.0,
+"text": "Answer this one in a structured way, beginning with aspects of your preoperative assessment followed by intraoperative and postoperative issues."
+},
+{
+"start": 477.0,
+"end": 489.0,
+"text": "It is vitally important to mention an awareness of the possibility of massive blood loss, maintenance of the patient's temperature and provision of adequate analgesia."
+},
+{
+"start": 489.0,
+"end": 497.0,
+"text": "In my preoperative assessment of this patient I would look at events since his admission to the burns unit to establish how stable he has been."
+},
+{
+"start": 497.0,
+"end": 507.0,
+"text": "In addition to this I would gather available information regarding past medical and anaesthetic history, medication and allergies."
+},
+{
+"start": 507.0,
+"end": 519.0,
+"text": "Appropriate preparation for this case include warming the theatre to 28-32 degrees and ensuring there are at least six units of cross-matched blood available."
+},
+{
+"start": 519.0,
+"end": 524.0,
+"text": "I would intubate the patient ensuring that succcemathonium was not used."
+},
+{
+"start": 524.0,
+"end": 534.0,
+"text": "This is because succcemathonium can precipitate a marked increase in plasma potassium levels due to a proliferation of the extrajunctional astyle-coline receptors."
+},
+{
+"start": 534.0,
+"end": 543.0,
+"text": "It is commonly considered to be unsafe to use succcemathonium from 24 hours after the burn for a period of up to one year."
+},
+{
+"start": 543.0,
+"end": 549.0,
+"text": "If not already in use, invasive arterial monitoring is appropriate for this case."
+},
+{
+"start": 549.0,
+"end": 556.0,
+"text": "An arterial line allows beaked to beat monitoring of blood pressure and regular sampling of blood gases."
+},
+{
+"start": 557.0,
+"end": 564.0,
+"text": "One of the potential problems I would anticipate in theatre is massive blood loss and cardiovascular instability."
+},
+{
+"start": 564.0,
+"end": 572.0,
+"text": "The brided tissue bleeds significantly and it can be difficult to keep an accurate track of how much blood has been lost."
+},
+{
+"start": 572.0,
+"end": 577.0,
+"text": "Arterial blood gases at regular intervals will show a trend in hemoglobin."
+},
+{
+"start": 577.0,
+"end": 584.0,
+"text": "Pact cells should be transfused as indicated by the clinical findings and hemoglobin."
+},
+{
+"start": 584.0,
+"end": 593.0,
+"text": "Some units use techniques such as a soft-gill Doppler and arterial waveform analysis to optimise fluid administration."
+},
+{
+"start": 593.0,
+"end": 598.0,
+"text": "The patient should be actively warmed with a forced air device and fluid warmer."
+},
+{
+"start": 598.0,
+"end": 603.0,
+"text": "The temperature of the theatre should also be increased to above 25 degrees."
+},
+{
+"start": 603.0,
+"end": 612.0,
+"text": "The post-doctorative care of the patient will take place on a specialized burns intensive care unit or general ITU."
+},
+{
+"start": 612.0,
+"end": 620.0,
+"text": "Strict attention should be paid to fluid balance, analgesia, prevention of infection and nutrition."
+},
+{
+"start": 620.0,
+"end": 626.0,
+"text": "The patient will need regular dressing changes for which they may require sedation and analgesia."
+},
+{
+"start": 626.0,
+"end": 632.0,
+"text": "A 16-year-old male is brought into A&E having fallen into a river on outdoor pursuit's course."
+},
+{
+"start": 632.0,
+"end": 638.0,
+"text": "He is unconscious with no obvious external injuries and has a weekly palpable carotid pulse."
+},
+{
+"start": 638.0,
+"end": 641.0,
+"text": "His rectal temperature is 28 degrees."
+},
+{
+"start": 641.0,
+"end": 649.0,
+"text": "This is an uncommon scenario but can be simplified by using advanced life support guidelines as the mainstay of your answer."
+},
+{
+"start": 649.0,
+"end": 656.0,
+"text": "Always remember and make clear in your answer that other injuries can coexist in this type of patient."
+},
+{
+"start": 656.0,
+"end": 660.0,
+"text": "Appropriate precautions must be taken, for example, cease-fire protection."
+},
+{
+"start": 660.0,
+"end": 664.0,
+"text": "How do you define drowning and near-drowning?"
+},
+{
+"start": 665.0,
+"end": 672.0,
+"text": "Drowning is defined as death following a sphiksia due to partial or complete submersion in water."
+},
+{
+"start": 672.0,
+"end": 678.0,
+"text": "Near-drowning is a term which has been used to describe evidence of recovery following submersion."
+},
+{
+"start": 678.0,
+"end": 682.0,
+"text": "What is the initial management of this patient?"
+},
+{
+"start": 682.0,
+"end": 692.0,
+"text": "After a brief assessment of airway, breathing and circulation, the first step is to intubate the patient with cervical spine control."
+},
+{
+"start": 692.0,
+"end": 695.0,
+"text": "He should be ventilated with 100% oxygen."
+},
+{
+"start": 695.0,
+"end": 700.0,
+"text": "His cardiovascular system should be assessed for evidence of a spontaneous circulation."
+},
+{
+"start": 700.0,
+"end": 708.0,
+"text": "If this is absent, cardiopulmonary resuscitation, according to the advanced life support guidelines, must be commenced."
+},
+{
+"start": 708.0,
+"end": 714.0,
+"text": "Intravenous access should be secured and administration of intravenous fluids commenced."
+},
+{
+"start": 714.0,
+"end": 717.0,
+"text": "Active re-warming measures should be taken."
+},
+{
+"start": 718.0,
+"end": 729.0,
+"text": "These include warmed inspired gases, forced air-warming blankets, warming of intravenous fluids, and irrigation of the bladder or stomach with warm fluid."
+},
+{
+"start": 729.0,
+"end": 736.0,
+"text": "More invasive methods include peritoneal lavage with warm fluid and the use of extra corporeal warming."
+},
+{
+"start": 736.0,
+"end": 741.0,
+"text": "What is the significance of hypothermia following this type of injury?"
+},
+{
+"start": 742.0,
+"end": 751.0,
+"text": "Hypothermia in this setting may provide a degree of protection from the harmful effects of hypoxia on the central nervous system."
+},
+{
+"start": 751.0,
+"end": 758.0,
+"text": "Resuscitation should not be discontinued until the patient's temperature is above 32 degrees."
+},
+{
+"start": 758.0,
+"end": 762.0,
+"text": "What is the appearance of the ECG in hypothermia?"
+},
+{
+"start": 762.0,
+"end": 770.0,
+"text": "The ECG in hypothermia can show bradycardia, various stages of heart block progressing to complete heart block."
+},
+{
+"start": 770.0,
+"end": 776.0,
+"text": "There may be J-waves visible, which appear as positive deflections after the QRS complex."
+},
+{
+"start": 776.0,
+"end": 786.0,
+"text": "There is a significant risk of arrhythmias, particularly atrial fibrillation and ventricular fibrillation, which may be refractory to defibrillation."
+},
+{
+"start": 786.0,
+"end": 791.0,
+"text": "Can you list any predictors of patient outcome following a near drowning?"
+},
+{
+"start": 791.0,
+"end": 798.0,
+"text": "There are a number of factors which are poor prognostic indicators in this type of presentation."
+},
+{
+"start": 798.0,
+"end": 806.0,
+"text": "These include a prolonged immersion time of greater than 5 to 10 minutes, cardiac arrest at the scene,"
+},
+{
+"start": 806.0,
+"end": 816.0,
+"text": "dilated, unreactive pupils, or pH less than 7 on arrival to hospital and a lack of purposeful motor response at 24 hours."
+},
+{
+"start": 816.0,
+"end": 821.0,
+"text": "What other issues may be important in the treatment of this patient?"
+},
+{
+"start": 821.0,
+"end": 827.0,
+"text": "The clinical picture may be complicated by intoxication with alcohol or recreational drugs,"
+},
+{
+"start": 827.0,
+"end": 832.0,
+"text": "or coexisting acute medical conditions such as epilepsy."
+},
+{
+"start": 832.0,
+"end": 838.0,
+"text": "A distinction was commonly made between fresh water and salt water near drowning."
+},
+{
+"start": 838.0,
+"end": 845.0,
+"text": "Absorption of fresh water from the lungs into the systemic circulation can provoke hemolysis and electrolyte disturbances."
+},
+{
+"start": 845.0,
+"end": 852.0,
+"text": "Both types of water produce a similar clinical picture of pulmonary edema and hypoxemic respiratory failure,"
+},
+{
+"start": 852.0,
+"end": 856.0,
+"text": "and the distinction is of limited clinical value."
+},
+{
+"start": 856.0,
+"end": 863.0,
+"text": "In the longer term, near drowning victims are at risk of developing an acute lung injury and or sepsis."
+},
+{
+"start": 863.0,
+"end": 869.0,
+"text": "The latter is a particular issue if the injury took place in contaminated water."
+}
+]

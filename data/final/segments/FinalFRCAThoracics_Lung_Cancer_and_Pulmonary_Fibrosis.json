@@ -1,0 +1,682 @@
+[
+{
+"start": 0.0,
+"end": 2.0,
+"text": "lung cancer and fibrosis."
+},
+{
+"start": 2.0,
+"end": 5.44,
+"text": "This topic would be well suited to the clinical sciences'"
+},
+{
+"start": 5.44,
+"end": 9.0,
+"text": "viber, but may feature in the physiological viber."
+},
+{
+"start": 9.0,
+"end": 12.8,
+"text": "Although it is a topic you may not have studied since medical school,"
+},
+{
+"start": 12.8,
+"end": 16.0,
+"text": "it does have important implications for anesthetists,"
+},
+{
+"start": 16.0,
+"end": 18.8,
+"text": "not only from a respiratory mechanics perspective,"
+},
+{
+"start": 18.8,
+"end": 22.0,
+"text": "but also from an endocrinology point of view."
+},
+{
+"start": 22.0,
+"end": 24.6,
+"text": "What are the different types of lung cancer?"
+},
+{
+"start": 24.6,
+"end": 28.0,
+"text": "Although not a topic that you may be very familiar with,"
+},
+{
+"start": 28.0,
+"end": 32.8,
+"text": "the final examiners will often find topics that lay on the boundary of knowledge"
+},
+{
+"start": 32.8,
+"end": 36.0,
+"text": "and apply them to the practice of anesthesia."
+},
+{
+"start": 37.0,
+"end": 43.0,
+"text": "Lung cancer can be divided into small cell and non-small cell types."
+},
+{
+"start": 43.0,
+"end": 48.0,
+"text": "Small cell lung cancer is most closely associated with smoking"
+},
+{
+"start": 48.0,
+"end": 52.0,
+"text": "and is often metastasized on presentation."
+},
+{
+"start": 52.0,
+"end": 55.0,
+"text": "Although termed small cell cancer,"
+},
+{
+"start": 55.0,
+"end": 60.0,
+"text": "these tumors can grow very large and obstruct early generations of bronchi,"
+},
+{
+"start": 60.0,
+"end": 66.0,
+"text": "resulting in functional unit collapse, VQ mismatch and secondary infection."
+},
+{
+"start": 66.0,
+"end": 71.0,
+"text": "It is the cells that are small, not necessarily the tumors."
+},
+{
+"start": 71.0,
+"end": 76.0,
+"text": "Although more sensitive to chemotherapy than non-small cell cancer,"
+},
+{
+"start": 76.0,
+"end": 81.0,
+"text": "overall their prognosis is worse and is associated with different types"
+},
+{
+"start": 81.0,
+"end": 84.0,
+"text": "of para-neoplastics syndromes."
+},
+{
+"start": 84.0,
+"end": 87.0,
+"text": "Non-small cell cancers, on the other hand,"
+},
+{
+"start": 87.0,
+"end": 93.0,
+"text": "are further subdivided into squamous cell cancer and adenocasinoma."
+},
+{
+"start": 93.0,
+"end": 98.0,
+"text": "Adenocasinoma is sometimes seen in patients with no history of smoking,"
+},
+{
+"start": 98.0,
+"end": 102.0,
+"text": "whilst squamous cell cancers often cavitate."
+},
+{
+"start": 102.0,
+"end": 107.0,
+"text": "How do you decide whether a patient would be suitable for tumour resection?"
+},
+{
+"start": 107.0,
+"end": 112.0,
+"text": "The two main considerations here are those related to the tumour"
+},
+{
+"start": 112.0,
+"end": 115.0,
+"text": "and those related to the patient."
+},
+{
+"start": 115.0,
+"end": 118.0,
+"text": "The tumour should be a non-small cell cancer type"
+},
+{
+"start": 118.0,
+"end": 124.0,
+"text": "with an absence of significant mediusdinal spread or distant metastases."
+},
+{
+"start": 124.0,
+"end": 129.0,
+"text": "This is because a landmark paper by the Medical Research Council"
+},
+{
+"start": 129.0,
+"end": 133.0,
+"text": "showed that patient outcome after surgery was significantly worse"
+},
+{
+"start": 133.0,
+"end": 137.0,
+"text": "than after radiotherapy for small cell tumor types."
+},
+{
+"start": 137.0,
+"end": 140.0,
+"text": "Depending upon the location of the tumour,"
+},
+{
+"start": 140.0,
+"end": 145.0,
+"text": "surgical resection may not be possible if central airways are involved."
+},
+{
+"start": 145.0,
+"end": 149.0,
+"text": "Although these factors are important, as an East the Tists,"
+},
+{
+"start": 149.0,
+"end": 153.0,
+"text": "we tend to focus on those considerations related to the patient"
+},
+{
+"start": 153.0,
+"end": 157.0,
+"text": "and their fitness to undergo surgery."
+},
+{
+"start": 157.0,
+"end": 162.0,
+"text": "In this instance, the British Thoracic Society has published clear guidelines"
+},
+{
+"start": 162.0,
+"end": 166.0,
+"text": "outlining the main strategy for patient's assessment."
+},
+{
+"start": 166.0,
+"end": 171.0,
+"text": "These guidelines include assessing a patient's nutritional and performance status,"
+},
+{
+"start": 171.0,
+"end": 176.0,
+"text": "their cardiovascular function and their respiratory function."
+},
+{
+"start": 176.0,
+"end": 180.0,
+"text": "Weight loss is often used as a surrogate for nutritional status"
+},
+{
+"start": 180.0,
+"end": 185.0,
+"text": "and the American Heart Association classification of cardiovascular disease"
+},
+{
+"start": 185.0,
+"end": 189.0,
+"text": "used to assess cardiovascular status."
+},
+{
+"start": 189.0,
+"end": 193.0,
+"text": "If we concentrate on assessment of respiratory function,"
+},
+{
+"start": 193.0,
+"end": 198.0,
+"text": "the main important factors include interpretation of arterial blood gases,"
+},
+{
+"start": 198.0,
+"end": 203.0,
+"text": "spirometry values and exercise capacity indices,"
+},
+{
+"start": 203.0,
+"end": 207.0,
+"text": "such as those gained from CEPX testing."
+},
+{
+"start": 207.0,
+"end": 211.0,
+"text": "Generally, patients can safely undergo a humanectomy"
+},
+{
+"start": 211.0,
+"end": 216.0,
+"text": "if they are shown to have an FEV1 greater than two liters."
+},
+{
+"start": 216.0,
+"end": 221.0,
+"text": "Patients with values less than this should proceed to have predicted"
+},
+{
+"start": 221.0,
+"end": 228.0,
+"text": "post-operative values quantified and in some centres, CEPX testing."
+},
+{
+"start": 228.0,
+"end": 234.0,
+"text": "In this case, a VO2 max of above 15 mils per kilogram per minute"
+},
+{
+"start": 234.0,
+"end": 240.0,
+"text": "would suggest that surgery can be performed all be it with caution."
+},
+{
+"start": 240.0,
+"end": 244.0,
+"text": "What are the systemic effects of lung malignancy?"
+},
+{
+"start": 244.0,
+"end": 250.0,
+"text": "The most notable effects of systemic malignancy include weight loss and cakexia."
+},
+{
+"start": 250.0,
+"end": 254.0,
+"text": "Although the mechanism for these problems is poorly understood,"
+},
+{
+"start": 254.0,
+"end": 259.0,
+"text": "it most likely results from a combination of poor nutritional intake"
+},
+{
+"start": 259.0,
+"end": 265.0,
+"text": "and increased energy expenditure as a result of pro-inflammatory cytokines,"
+},
+{
+"start": 265.0,
+"end": 270.0,
+"text": "including TNF, alpha and interleukin-6."
+},
+{
+"start": 270.0,
+"end": 277.0,
+"text": "Small cell lung cancer is also notable in producing a range of paronyoplastic syndromes."
+},
+{
+"start": 277.0,
+"end": 284.0,
+"text": "These include hypercalcemia resulting from parathyroid-related peptide release,"
+},
+{
+"start": 284.0,
+"end": 292.0,
+"text": "Cushing syndrome from ectopic ACTH release, muscle weakness from Lambert Eaton syndrome,"
+},
+{
+"start": 292.0,
+"end": 297.0,
+"text": "and hyponatremia from SIADH."
+},
+{
+"start": 297.0,
+"end": 304.0,
+"text": "Finally, localized metastases and compression can result in superior venocaver compression,"
+},
+{
+"start": 304.0,
+"end": 309.0,
+"text": "leading to headache, facial swelling and shortness of breath."
+},
+{
+"start": 309.0,
+"end": 312.0,
+"text": "What is the pathophysiology of Lambert Eaton syndrome?"
+},
+{
+"start": 312.0,
+"end": 316.0,
+"text": "And how does it differ from other disease of the neuromuscular junction?"
+},
+{
+"start": 316.0,
+"end": 320.0,
+"text": "This demonstrates that one should not mention topics in the answers to questions"
+},
+{
+"start": 320.0,
+"end": 323.0,
+"text": "unless you can subsequently discuss them."
+},
+{
+"start": 323.0,
+"end": 328.0,
+"text": "In this case, the mention of Lambert Eaton syndrome in the previous answer"
+},
+{
+"start": 328.0,
+"end": 333.0,
+"text": "had prompted the examiner to ask for further clarification."
+},
+{
+"start": 333.0,
+"end": 339.0,
+"text": "Lambert Eaton syndrome is an example of a paronyoplastic syndrome most commonly seen"
+},
+{
+"start": 339.0,
+"end": 341.0,
+"text": "with small cell lung cancer."
+},
+{
+"start": 341.0,
+"end": 347.0,
+"text": "It is an autoimmune disease affecting the presynaptic voltage-gate calcium channels"
+},
+{
+"start": 347.0,
+"end": 352.0,
+"text": "at both the neuromuscular junctions and autonomic ganglia."
+},
+{
+"start": 352.0,
+"end": 357.0,
+"text": "Preventing opening of these channels results in reduced acetylcholine release"
+},
+{
+"start": 357.0,
+"end": 360.0,
+"text": "and ultimately muscle weakness."
+},
+{
+"start": 360.0,
+"end": 365.0,
+"text": "Unlike myasthenia gravis, weakness in Lambert Eaton syndrome"
+},
+{
+"start": 365.0,
+"end": 369.0,
+"text": "tends not to affect the face or respiratory muscles"
+},
+{
+"start": 369.0,
+"end": 374.0,
+"text": "but rather proximal muscle groups such as the hip extensors."
+},
+{
+"start": 374.0,
+"end": 381.0,
+"text": "In contrast to myasthenia gravis, improved muscle strength after repeated effort is characteristic"
+},
+{
+"start": 381.0,
+"end": 385.0,
+"text": "and therefore fade is not a feature."
+},
+{
+"start": 385.0,
+"end": 389.0,
+"text": "Although treatment should initially focus on treating the underlying malignancy"
+},
+{
+"start": 389.0,
+"end": 397.0,
+"text": "other management strategies include the use of steroids, immunoglobulins or plasma exchange."
+},
+{
+"start": 397.0,
+"end": 405.0,
+"text": "How would you approach pain management in patients with advanced lung cancer, local erosion and bone metastases?"
+},
+{
+"start": 405.0,
+"end": 413.0,
+"text": "I would start by assessing the patient's pain, concentrating especially on whether there were any neuropathic features."
+},
+{
+"start": 414.0,
+"end": 420.0,
+"text": "By pharmacological management would follow a stepwise progression through the analgesic ladder,"
+},
+{
+"start": 420.0,
+"end": 428.0,
+"text": "starting with simple analgesics such as paracetamol and adjuncts including non-steroidal anti-inflammatory drugs."
+},
+{
+"start": 428.0,
+"end": 435.0,
+"text": "Most patients in this scenario will need strong opioids as part of their analgesic regime."
+},
+{
+"start": 435.0,
+"end": 442.0,
+"text": "Here we have a choice of using slow release oral opioids such as morphine sulfate modified release"
+},
+{
+"start": 442.0,
+"end": 452.0,
+"text": "such as MST or oxycodone modified with short acting oral opioids such as oramorph to control breakthrough pain."
+},
+{
+"start": 452.0,
+"end": 461.0,
+"text": "Alternatively, lipophilic opioid patches such as fentanyl can now be used to provide consistent background analgesia."
+},
+{
+"start": 461.0,
+"end": 470.0,
+"text": "If there are elements of neuropathic pain, drugs such as the end-type voltage gated calcium channel antagonist GABA PENTIN"
+},
+{
+"start": 470.0,
+"end": 476.0,
+"text": "and the anti-epileptic carbamazepine have been shown to help."
+},
+{
+"start": 476.0,
+"end": 488.0,
+"text": "Furthermore, evidence is now emerging that steroid such as DEXA methasone and BISFOSFANATES can be of benefit in treating patients with symptomatic bone metastases."
+},
+{
+"start": 488.0,
+"end": 497.0,
+"text": "Finally, if pain from local erosion is not adequately controlled, regional techniques can be used for short or longer term therapy."
+},
+{
+"start": 498.0,
+"end": 511.0,
+"text": "Here, both thoracic epidural and paraverterable blocks may help alleviate distressing levels of pain and whilst such interventions would carry risks higher than those seen in the elective situation,"
+},
+{
+"start": 511.0,
+"end": 516.0,
+"text": "these risks may be outweighed by the benefits from a palliative perspective."
+},
+{
+"start": 516.0,
+"end": 524.0,
+"text": "What patterns of abnormality would be seen on lung function testing in a patient with amiodironin-duce lung disease?"
+},
+{
+"start": 525.0,
+"end": 533.0,
+"text": "Amiodiron is a class III anti-arithmic and prolongs phase III of the cardiac action potential."
+},
+{
+"start": 533.0,
+"end": 539.0,
+"text": "Although a very useful drug, it has a range of common and occasionally serious side effects."
+},
+{
+"start": 539.0,
+"end": 544.0,
+"text": "Amiodiron initially can cause a mild pneumonitis after starting treatment."
+},
+{
+"start": 544.0,
+"end": 551.0,
+"text": "However, in those patients with coexisting lung disease, the elderly and people who are undergo prolonged treatment,"
+},
+{
+"start": 551.0,
+"end": 555.0,
+"text": "interstitial fibiotic lung disease can develop."
+},
+{
+"start": 555.0,
+"end": 565.0,
+"text": "Fibiotic lung disease, in general, shows a pattern of abnormalities on pulmonary function testing quite different from obstructive processes."
+},
+{
+"start": 565.0,
+"end": 578.0,
+"text": "Although the ratio of FEV1 to FVC may be normal or even increased due to changes in lung architecture and compliance, the absolute volumes will be reduced."
+},
+{
+"start": 579.0,
+"end": 589.0,
+"text": "In addition, if fibrosis occurs at the alveolar capillary membrane, as is the case in amiodiron-induced pulmonary fibrosis,"
+},
+{
+"start": 589.0,
+"end": 599.0,
+"text": "this will result in a decrease in both the carbon monoxide diffusing capacity and the volume corrected carbon monoxide diffusion capacity."
+},
+{
+"start": 599.0,
+"end": 609.0,
+"text": "If we look at flow volume loops for these patients, due to the low lung volumes in fibiotic disease, flow appears to be decreased if measured alone."
+},
+{
+"start": 609.0,
+"end": 620.0,
+"text": "However, when measured against lung volumes, flow is actually higher than normal because of the increased elastic recoil characteristic of fibiotic lungs."
+},
+{
+"start": 620.0,
+"end": 625.0,
+"text": "What are the other causes of fibiotic lung disease?"
+},
+{
+"start": 626.0,
+"end": 633.0,
+"text": "We can divide these causes into three main groups, Iatrogenic, Occupational and Medical."
+},
+{
+"start": 633.0,
+"end": 642.0,
+"text": "Patients will often have a degree of Iatrogenic restrictive lung disease following long courses of radiotherapy, focusing on lung tissue."
+},
+{
+"start": 642.0,
+"end": 654.0,
+"text": "This may impact not only on their lung function and lung mechanics, but also on the external tissues of the head and neck, and hence make positioning and intubation difficult."
+},
+{
+"start": 654.0,
+"end": 666.0,
+"text": "Occupational causes are concerned primarily with the so-called dust diseases, including pneumoconiosis, silicosis and berylosis."
+},
+{
+"start": 666.0,
+"end": 680.0,
+"text": "A careful occupational history will reveal those patients most at risk and examination of the chest radiograph in cases of pneumoconiosis may show evidence of plural plaques and plural thickening,"
+},
+{
+"start": 680.0,
+"end": 688.0,
+"text": "as well as the characteristic appearance of interstitial honeycombing common to fibiotic lung disease."
+},
+{
+"start": 688.0,
+"end": 700.0,
+"text": "Finally, medical causes include extrinsic fibrosing alveolitis, which is an autoimmune disease process and idiopathic fibrosying alveolitis."
+},
+{
+"start": 700.0,
+"end": 709.0,
+"text": "In addition, fibrosis can develop as part of a generalized autoimmune process seen in patients with rheumatoid arthritis."
+},
+{
+"start": 709.0,
+"end": 722.0,
+"text": "As discussed previously, certain drug groups, including methotrexate, amyodrone and gold, can also produce a drug-induced restrictive lung pattern of abnormality."
+},
+{
+"start": 722.0,
+"end": 729.0,
+"text": "What are the physiological implications of fibiotic lung disease and how should you necessitate these patients?"
+},
+{
+"start": 729.0,
+"end": 738.0,
+"text": "Most of these patients will be hypoxic at rest due to a combination of poor diffusion capacity and VQ mismatch."
+},
+{
+"start": 738.0,
+"end": 743.0,
+"text": "This is worsened by an increase in physiological dead space."
+},
+{
+"start": 743.0,
+"end": 750.0,
+"text": "The changes in compliance will result in a downwards and right-woods shift in the pressure volume curve."
+},
+{
+"start": 751.0,
+"end": 760.0,
+"text": "Although respiratory failure is commonly a feature, many patients will decompensate and ultimately die from right heart failure."
+},
+{
+"start": 760.0,
+"end": 765.0,
+"text": "Therefore, this should be actively searched for and treated appropriately."
+},
+{
+"start": 765.0,
+"end": 779.0,
+"text": "Before embarking on a general anaesthetic, lung function tests, resting arterial blood gases, a plain chest radiograph and ideally a trans-theraic echocardiogram should be available."
+},
+{
+"start": 780.0,
+"end": 787.0,
+"text": "When conducting anaesthesia, one should consider steroid cover if long-term steroids are being used."
+},
+{
+"start": 787.0,
+"end": 802.0,
+"text": "Due to the VQ mismatch and diffusion capacity changes, a high-inspired oxygen concentration should be used and an arterial line placed so that regular blood gas analysis can be undertaken."
+},
+{
+"start": 803.0,
+"end": 808.0,
+"text": "There has been controversy over whether high FIO2 worsens fibrosis."
+},
+{
+"start": 808.0,
+"end": 825.0,
+"text": "Therefore, it is best to treat inspired oxygen to PAO2 with frequent blood gas samples, thus avoiding 100% oxygen which can cause absorption atelectasis and a fall in the FRC."
+},
+{
+"start": 826.0,
+"end": 835.0,
+"text": "To match their respiratory mechanics, small tidal volumes with a rapid respiratory rate is often used with minimum peak pressures."
+},
+{
+"start": 835.0,
+"end": 848.0,
+"text": "The use of pressure-controlled ventilation may also improve the distribution of ventilation by directing it to lung units with differing time constants, as well as decreasing the peak pressures used."
+},
+{
+"start": 848.0,
+"end": 860.0,
+"text": "In the presence of right heart failure, measures including minimizing peak and avoiding alpha agonists will help prevent large rises in pulmonary vascular resistance."
+}
+]

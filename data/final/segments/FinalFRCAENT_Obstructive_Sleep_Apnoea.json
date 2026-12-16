@@ -1,0 +1,447 @@
+[
+{
+"start": 0.0,
+"end": 2.0,
+"text": "Sleep apnea."
+},
+{
+"start": 2.0,
+"end": 7.0,
+"text": "Sleep apnea is a topic that comes up frequently in the clinical viber."
+},
+{
+"start": 7.0,
+"end": 14.0,
+"text": "You need to be confident with the definition, the clinical presentation and anesthetic management of the disease."
+},
+{
+"start": 14.0,
+"end": 19.0,
+"text": "You are presented with a 56 year old obese smoker for an elective large inguinal hernia repair."
+},
+{
+"start": 19.0,
+"end": 25.0,
+"text": "He also says to yourself as an obstructive sleep apnea, which was diagnosed two years ago."
+},
+{
+"start": 25.0,
+"end": 29.0,
+"text": "He currently used the CPA machine overnight."
+},
+{
+"start": 30.0,
+"end": 34.0,
+"text": "How common is sleep apnea?"
+},
+{
+"start": 34.0,
+"end": 44.0,
+"text": "About 3% of middle aged adults have clinically significant sleep apnea, with the male to female ratio of 2 to 1."
+},
+{
+"start": 44.0,
+"end": 46.0,
+"text": "What are the causes of sleep apnea?"
+},
+{
+"start": 46.0,
+"end": 55.0,
+"text": "Try and classify your answer since the examiner has not yet said obstructive sleep apnea."
+},
+{
+"start": 55.0,
+"end": 60.0,
+"text": "Sleep apnea can be caused by either central or obstructive factors."
+},
+{
+"start": 60.0,
+"end": 71.0,
+"text": "Obstructive sleep apnea is characterized by persistent effort without airflow whilst in central apnea effort is absent."
+},
+{
+"start": 71.0,
+"end": 83.0,
+"text": "Central sleep apnea is due to inadequate breathing because of reduced or absent respiratory effort due to disorders of ventilatory control or neuromuscular function."
+},
+{
+"start": 83.0,
+"end": 96.0,
+"text": "Patients have reduced ventilatory capacity that is sufficient when awake, but insufficient when asleep, as the ventilatory drive decreases and compensatory mechanisms fail."
+},
+{
+"start": 96.0,
+"end": 109.0,
+"text": "Causes of central sleep apnea include neuromuscular diseases such as polio or muscular dystrophy, central nervous system problems such as stroke, surgery and head injury,"
+},
+{
+"start": 109.0,
+"end": 115.0,
+"text": "and excessive respiratory load such as chyphoscaliosis."
+},
+{
+"start": 115.0,
+"end": 122.0,
+"text": "Obstructive sleep apnea is due to pharyngeal collapse that occurs during sleep."
+},
+{
+"start": 122.0,
+"end": 131.0,
+"text": "Vibration of the flaccid structures causes snoring which persists until sleep is interrupted and muscle tone restored."
+},
+{
+"start": 131.0,
+"end": 141.0,
+"text": "Obstructive sleep apnea is associated with obesity, pharyngeal abnormalities and conditions such as hypothyroidism."
+},
+{
+"start": 141.0,
+"end": 145.0,
+"text": "Sedative drugs and alcohol can precipitate the condition."
+},
+{
+"start": 145.0,
+"end": 148.0,
+"text": "What are the symptoms of sleep apnea?"
+},
+{
+"start": 148.0,
+"end": 154.0,
+"text": "Try not to focus your answers solely on the respiratory symptoms."
+},
+{
+"start": 154.0,
+"end": 162.0,
+"text": "The symptoms of sleep apnea are heavy snoring with occasional waking and excessive daytime somnolence."
+},
+{
+"start": 162.0,
+"end": 167.0,
+"text": "Poor memory, mood changes and headaches may be described."
+},
+{
+"start": 167.0,
+"end": 176.0,
+"text": "Gastroosophageal reflux disease, impotence and nocturnal epilepsy are also associated with sleep apnea."
+},
+{
+"start": 176.0,
+"end": 182.0,
+"text": "The patient's partner may describe witnessing apneas and sudden awakenings with choking."
+},
+{
+"start": 182.0,
+"end": 189.0,
+"text": "Children with sleep apnea may have behavioral problems and frequent colds."
+},
+{
+"start": 189.0,
+"end": 193.0,
+"text": "What are the signs of sleep apnea?"
+},
+{
+"start": 193.0,
+"end": 202.0,
+"text": "The clinical signs of sleep apnea may be divided into airway, respiratory, cardiac and other systems."
+},
+{
+"start": 202.0,
+"end": 214.0,
+"text": "The airway signs include maxillary hypoplasia, retronatia, nasal obstruction, increased nexocumference greater than 44 cm,"
+},
+{
+"start": 214.0,
+"end": 222.0,
+"text": "changes to the soft tissues of the palate and decreased oropharangial dimensions."
+},
+{
+"start": 222.0,
+"end": 234.0,
+"text": "The respiratory signs include cyanosis, hypoxia, CO2 tremor, bony and muscular chest wall abnormalities."
+},
+{
+"start": 234.0,
+"end": 247.0,
+"text": "The cardiac signs include hypertension, arrhythmias and right-sided heart failure, raised JVP, pulsatile liver and peripheral edema."
+},
+{
+"start": 247.0,
+"end": 262.0,
+"text": "Other systems that might indicate diseases associated with sleep apnea are the neurological and endocrine systems with diseases such as stroke, hypothyroidism or acromegally possibly being present."
+},
+{
+"start": 262.0,
+"end": 265.0,
+"text": "And what are the potential consequences of sleep apnea?"
+},
+{
+"start": 265.0,
+"end": 271.0,
+"text": "As usual, folks, try and classify your answer here."
+},
+{
+"start": 271.0,
+"end": 283.0,
+"text": "The sequelia of sleep apnea can be divided into neurological, cardiovascular, pulmonary, hematological, endocrine and gastrointestinal."
+},
+{
+"start": 283.0,
+"end": 294.0,
+"text": "Neurological consequences include reduced memory and cognition, headaches, anxiety and depression and intracranial hypertension."
+},
+{
+"start": 294.0,
+"end": 304.0,
+"text": "Cardiovascular include hypertension, ischemic heart disease, cerebral vascular disease and right heart failure."
+},
+{
+"start": 304.0,
+"end": 312.0,
+"text": "Respiratory problems include hypoxemia, hypercapnia and pulmonary hypertension."
+},
+{
+"start": 313.0,
+"end": 324.0,
+"text": "Long-term sleep apnea leads to desensitization of respiratory centers with increased reliance on hypoxic drive and eventually type 2 respiratory failure."
+},
+{
+"start": 324.0,
+"end": 329.0,
+"text": "The hematological changes include polycythemia."
+},
+{
+"start": 329.0,
+"end": 338.0,
+"text": "The endocrine changes include reductions in growth hormone and testosterone levels and predisposition to diabetes."
+},
+{
+"start": 338.0,
+"end": 346.0,
+"text": "With regards to the gastrointestinal tract, the patient is at risk of developing gastroesophageal reflux disease."
+},
+{
+"start": 346.0,
+"end": 351.0,
+"text": "Finally, sleep apnea is associated with poor wound healing."
+},
+{
+"start": 351.0,
+"end": 356.0,
+"text": "How is obstructive sleep apnea diagnosed?"
+},
+{
+"start": 356.0,
+"end": 364.0,
+"text": "The diagnosis of obstructive sleep apnea is made after taking a full history and examining the patient."
+},
+{
+"start": 364.0,
+"end": 369.0,
+"text": "The gold standard of investigation is overnight polysomnography."
+},
+{
+"start": 369.0,
+"end": 388.0,
+"text": "This involves videoing a patient sleeping and recording measurements such as the EEG to stage the sleep cycle, ECG, pulse oximetry, mouth and nasal airflow, chest and abdominal movement, snoring level and apneas."
+},
+{
+"start": 389.0,
+"end": 401.0,
+"text": "Apnea capposodes are described as 10 seconds or more of total cessation of airflow despite continuation of respiratory effort against a closed glottis."
+},
+{
+"start": 401.0,
+"end": 408.0,
+"text": "More than five of these in an hour or 30 during a night are considered clinically significant."
+},
+{
+"start": 408.0,
+"end": 412.0,
+"text": "It's possible that you might be sharing a set of sleep studies."
+},
+{
+"start": 412.0,
+"end": 421.0,
+"text": "Stick to the basics, describe what you see. There may be a number of different variables as described above, so try and link them together."
+},
+{
+"start": 421.0,
+"end": 426.0,
+"text": "What are the treatment options for obstructive sleep apnea?"
+},
+{
+"start": 426.0,
+"end": 433.0,
+"text": "Treatment options are dependent on the severity of the condition and the preference of the patient."
+},
+{
+"start": 433.0,
+"end": 441.0,
+"text": "Initial measures include weight loss, reduction of alcohol or sedative consumption and cessation of smoking."
+},
+{
+"start": 441.0,
+"end": 447.0,
+"text": "CPAP is the treatment of choice for patients with moderate to severe sleep apnea."
+},
+{
+"start": 447.0,
+"end": 455.0,
+"text": "It acts by splinting open the upper airway, reduces secondary complications and improves mortality rates."
+},
+{
+"start": 455.0,
+"end": 460.0,
+"text": "More severe cases may require by-pap devices."
+},
+{
+"start": 460.0,
+"end": 469.0,
+"text": "Some cases of obstructive sleep apnea may require upper airway imaging to guide whether surgical intervention will be of benefit."
+},
+{
+"start": 469.0,
+"end": 478.0,
+"text": "Correction of nasal obstruction, tonselectomy and even tracheostomy has all been performed for sleep apnea patients."
+},
+{
+"start": 478.0,
+"end": 483.0,
+"text": "What would be the general anesthetic considerations for this man?"
+},
+{
+"start": 483.0,
+"end": 488.0,
+"text": "Sleep apnea poses a number of challenges to the anesthetist."
+},
+{
+"start": 488.0,
+"end": 496.0,
+"text": "Firstly, the altered respiratory drive, secondly, the potential difficult ventilation and intubation,"
+},
+{
+"start": 496.0,
+"end": 500.0,
+"text": "and thirdly, the multi-system effect of the sleep apnea."
+},
+{
+"start": 500.0,
+"end": 504.0,
+"text": "How would you assess the patient?"
+},
+{
+"start": 504.0,
+"end": 515.0,
+"text": "I would take a full history from the patient and his partner, paying particular attention to the sleep apnea and any systemic effects that may have occurred."
+},
+{
+"start": 515.0,
+"end": 521.0,
+"text": "I would also want to discuss the inguinal hernia and the indications for the operation."
+},
+{
+"start": 521.0,
+"end": 528.0,
+"text": "My examination would focus on assessing the patient's airway, respiratory and cardiovascular systems."
+},
+{
+"start": 528.0,
+"end": 540.0,
+"text": "I would also want to see a recent full blood count and use an ease to assess for polycythemia and possible effects of anti-hypertensive treatment on renal function."
+},
+{
+"start": 540.0,
+"end": 547.0,
+"text": "I would require an ECG looking for evidence of right heart failure and ischemic heart disease."
+},
+{
+"start": 547.0,
+"end": 554.0,
+"text": "An echocardiogram and sleep studies might be indicated depending upon the severity of the patient's condition."
+},
+{
+"start": 554.0,
+"end": 557.0,
+"text": "How would you need to test this man?"
+},
+{
+"start": 557.0,
+"end": 564.0,
+"text": "Try and picture yourself actually seeing and anesthetizing this patient."
+},
+{
+"start": 564.0,
+"end": 569.0,
+"text": "I would avoid sedative premedication but would use an antacid."
+},
+{
+"start": 569.0,
+"end": 583.0,
+"text": "If the inguinal hernia is large, it is likely that the surgeons will require muscle relaxation and given the increased risk of gastroesophageal reflux disease, I would plan to intubate the patient."
+},
+{
+"start": 583.0,
+"end": 588.0,
+"text": "How I induced anesthesia would depend on my findings at the preoperative visit."
+},
+{
+"start": 588.0,
+"end": 595.0,
+"text": "If the airway appeared difficult, I would consent the patient for an awake fiber optic intubation."
+},
+{
+"start": 595.0,
+"end": 603.0,
+"text": "Otherwise, I would consider performing a rapid sequence induction due to the risks of gastroesophageal reflux disease."
+},
+{
+"start": 603.0,
+"end": 610.0,
+"text": "Patients with sleep apnea can become harder to mask ventilate once the muscle relaxant has been administered."
+},
+{
+"start": 610.0,
+"end": 616.0,
+"text": "Have a higher incidence of difficult intubation and airway complications such as luringus basm."
+},
+{
+"start": 616.0,
+"end": 622.0,
+"text": "I would therefore request senior anaesthetic assistance for this case."
+},
+{
+"start": 623.0,
+"end": 634.0,
+"text": "Considerations during maintenance of anesthesia would include judicious use of opiates and any sedative medication since this might lead to post-operative respiratory failure."
+},
+{
+"start": 634.0,
+"end": 649.0,
+"text": "Wherever possible, I would use a regional or local anaesthetic technique to provide analgesia, and so either an epidural performed when the patient was awake or an ilio-inguinal nerve block would be options for this case."
+},
+{
+"start": 649.0,
+"end": 658.0,
+"text": "I would aim to maintain normothermia, normocatnea, adequate oxygenation and hydration throughout the procedure."
+},
+{
+"start": 658.0,
+"end": 663.0,
+"text": "What are your concerns for this patient in the post-operative period?"
+},
+{
+"start": 663.0,
+"end": 671.0,
+"text": "The patient will require his CPAP in the post-operative period. A high dependency bed should be available."
+},
+{
+"start": 671.0,
+"end": 682.0,
+"text": "The patient should be nursed sitting and not in the supine position, and care should be taken to monitors oxygen saturation, respiratory rate and conscious level."
+},
+{
+"start": 682.0,
+"end": 695.0,
+"text": "Patients with sleep apnea are at higher risk of developing deep vein thrombosis, and so I would consider starting clexane early with dead stockings and pneumatic foot pumps."
+}
+]

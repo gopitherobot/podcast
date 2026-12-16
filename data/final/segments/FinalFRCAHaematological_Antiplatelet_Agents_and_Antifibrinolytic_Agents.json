@@ -1,0 +1,567 @@
+[
+{
+"start": 0.0,
+"end": 3.6,
+"text": "Anti-plate let an anti-fibrinolytic agents."
+},
+{
+"start": 3.6,
+"end": 7.0,
+"text": "Can you classify anti-coagulants?"
+},
+{
+"start": 7.0,
+"end": 12.84,
+"text": "Remember, as with everything, you should classify the drugs if possible, as you will be less"
+},
+{
+"start": 12.84,
+"end": 16.0,
+"text": "likely to forget any."
+},
+{
+"start": 16.0,
+"end": 21.48,
+"text": "Anti-coagulant drugs can be classified into those that inhibit platelet function, those"
+},
+{
+"start": 21.48,
+"end": 26.48,
+"text": "that affect the clotting cascade, and those that lead to the breakdown of a clot once"
+},
+{
+"start": 26.48,
+"end": 27.48,
+"text": "it is formed."
+},
+{
+"start": 27.96,
+"end": 32.04,
+"text": "Let's start by talking about anti-platelet agents."
+},
+{
+"start": 32.04,
+"end": 37.36,
+"text": "Can you tell me about all the drugs you know of that inhibit platelet function?"
+},
+{
+"start": 37.36,
+"end": 42.44,
+"text": "There are several drugs that affect platelet function, all of which work in slightly different"
+},
+{
+"start": 42.44,
+"end": 43.44,
+"text": "ways."
+},
+{
+"start": 43.44,
+"end": 48.12,
+"text": "It's helpful to have an understanding of platelet function to understand how these drugs"
+},
+{
+"start": 48.12,
+"end": 50.04,
+"text": "work."
+},
+{
+"start": 50.04,
+"end": 55.16,
+"text": "Platelets are activated when they are exposed to the subendothelial matrix when a vessel"
+},
+{
+"start": 55.16,
+"end": 57.96,
+"text": "wall is damaged."
+},
+{
+"start": 57.96,
+"end": 64.24,
+"text": "Activation leads to degranulation of the platelets, and then a process of aggregation where platelets"
+},
+{
+"start": 64.24,
+"end": 68.16,
+"text": "stick to each other and clot formation."
+},
+{
+"start": 68.16,
+"end": 74.32,
+"text": "Von Willibrand factor, a component of factor 8, is essential for the initial phase of platelets"
+},
+{
+"start": 74.32,
+"end": 76.64,
+"text": "sticking to the vessel wall."
+},
+{
+"start": 76.64,
+"end": 82.92,
+"text": "The degranulation process leads to release of thromboxane A2, which increases platelet"
+},
+{
+"start": 82.92,
+"end": 89.0,
+"text": "aggregation, and also causes localized vasoconstriction of the vessel."
+},
+{
+"start": 89.0,
+"end": 94.6,
+"text": "More distant vessel walls release prostocycline, which has the opposite effect to thromboxane"
+},
+{
+"start": 94.6,
+"end": 100.48,
+"text": "A2, preventing platelet aggregation and leading to vasodilitation."
+},
+{
+"start": 100.48,
+"end": 104.32,
+"text": "This aims to localize the clotting process."
+},
+{
+"start": 104.32,
+"end": 109.76,
+"text": "Thrombin, produced as part of the clotting cascade, increases the activity of platelets"
+},
+{
+"start": 109.84,
+"end": 116.12,
+"text": "by increasing the production of glycoprotein 2B and 3A receptors."
+},
+{
+"start": 116.12,
+"end": 122.2,
+"text": "These receptors are required for binding of fibrinogen to platelets, leading to cross-linking"
+},
+{
+"start": 122.2,
+"end": 126.84,
+"text": "of platelets, and strengthening the clot formed."
+},
+{
+"start": 126.84,
+"end": 134.56,
+"text": "Adenosine diphosphate, ADP, is also released from the platelets in the degranulation process."
+},
+{
+"start": 134.56,
+"end": 140.28,
+"text": "This has a positive feedback effect on the platelets by binding to an ADP receptor on"
+},
+{
+"start": 140.28,
+"end": 142.4,
+"text": "the platelet surface."
+},
+{
+"start": 142.4,
+"end": 149.88,
+"text": "This increases platelet activity by enabling the glycoprotein 2B3A receptor to transform"
+},
+{
+"start": 149.88,
+"end": 156.88,
+"text": "into its active form and therefore facilitate binding of fibrinogen to the platelets."
+},
+{
+"start": 156.88,
+"end": 162.36,
+"text": "Drugs that affect the platelet function include non-steeroidal anti-inflammatory drugs, such"
+},
+{
+"start": 162.36,
+"end": 164.12,
+"text": "as aspirin."
+},
+{
+"start": 164.12,
+"end": 170.76,
+"text": "These work by inhibiting cyclooxygenase enzymes, therefore reducing production of thromboxane"
+},
+{
+"start": 170.76,
+"end": 178.56,
+"text": "A2 from a racodonic acid, thus inhibiting platelet aggregation and preventing localized vasoconstriction"
+},
+{
+"start": 178.56,
+"end": 180.72,
+"text": "of the vessel."
+},
+{
+"start": 180.72,
+"end": 187.96,
+"text": "Clopidogrel, this works by irreversibly preventing ADP from binding to its receptor and thus"
+},
+{
+"start": 187.96,
+"end": 195.6,
+"text": "reducing platelet activity and inhibiting the glycoprotein 2B3A receptor."
+},
+{
+"start": 195.6,
+"end": 204.92,
+"text": "Diperidomol, this inhibits platelet phosphodiesterase, reducing platelet adhesion to vessel walls."
+},
+{
+"start": 204.92,
+"end": 211.76,
+"text": "Prostocyclin, as previously mentioned, this is a Prosteglandin produced endovascularly,"
+},
+{
+"start": 211.76,
+"end": 217.4,
+"text": "which leads to localized vasodilitation and inhibition of platelet aggregation."
+},
+{
+"start": 217.4,
+"end": 223.28,
+"text": "There can be given as a continuous infusion to anti-cigulate a hemofiltration circuit"
+},
+{
+"start": 223.28,
+"end": 226.76,
+"text": "in a patient unable to receive heprin."
+},
+{
+"start": 226.76,
+"end": 232.48,
+"text": "It may also be used for its vasodilating properties, such as in patients with renoids"
+},
+{
+"start": 232.48,
+"end": 234.36,
+"text": "disease."
+},
+{
+"start": 234.36,
+"end": 240.96,
+"text": "Dextrans, these are large chain carbohydrate molecules produced as fluids, which may be"
+},
+{
+"start": 240.96,
+"end": 243.8,
+"text": "given for fluid resuscitation."
+},
+{
+"start": 243.8,
+"end": 249.62,
+"text": "They have an inhibitory effect on Von Willibrand factor and therefore have an anti-curiculatory"
+},
+{
+"start": 249.62,
+"end": 251.46,
+"text": "effect."
+},
+{
+"start": 251.46,
+"end": 255.8,
+"text": "Can you describe with the help of a diagram if you wish exactly how anti-inflammatory"
+},
+{
+"start": 255.8,
+"end": 258.84,
+"text": "drugs work to inhibit platelet function?"
+},
+{
+"start": 258.84,
+"end": 263.76,
+"text": "Always worth drawing a quick diagram if you can, but make sure you make it a big, clear"
+},
+{
+"start": 263.76,
+"end": 266.72,
+"text": "diagram."
+},
+{
+"start": 266.72,
+"end": 272.96,
+"text": "Membrane phospholipids are broken down to a racodonic acid by phospholipase A. This is"
+},
+{
+"start": 272.96,
+"end": 279.88,
+"text": "then converted to cyclic endoperoxidases by cyclooxygenase enzymes."
+},
+{
+"start": 279.88,
+"end": 287.48,
+"text": "These are then converted to thromboxane A2 in platelets, prostocycline PGI2 in the vascular"
+},
+{
+"start": 287.48,
+"end": 298.6,
+"text": "endothelium and various prostocyclins PGE2, PGF2 alpha, PGD2 at other sites."
+},
+{
+"start": 298.6,
+"end": 305.56,
+"text": "There is an alternative pathway where a racodonic acid is converted to lucotrains by lipooxygenase"
+},
+{
+"start": 305.56,
+"end": 307.2,
+"text": "enzymes."
+},
+{
+"start": 307.2,
+"end": 311.2,
+"text": "This is not affected by non-steroidal anti-inflammatory drugs."
+},
+{
+"start": 311.2,
+"end": 317.44,
+"text": "It is thought that a relative excess of lucotrains, due to an inhibition of cyclooxygenase,"
+},
+{
+"start": 317.44,
+"end": 323.96,
+"text": "may be the cause for the wheeze precipitated by non-steroidal anti-inflammatory drugs."
+},
+{
+"start": 323.96,
+"end": 328.92,
+"text": "What is the difference between aspirin and other NSAIDs with regards to duration of"
+},
+{
+"start": 328.92,
+"end": 332.04,
+"text": "action?"
+},
+{
+"start": 332.04,
+"end": 337.0,
+"text": "Aspirin leads to an irreversible inhibition of the cyclooxygenase enzyme whilst other"
+},
+{
+"start": 337.0,
+"end": 342.68,
+"text": "non-steroidal anti-inflammatory drugs lead to reversible inhibition."
+},
+{
+"start": 342.68,
+"end": 348.32,
+"text": "This therefore means that the effect of aspirin lasts for the lifetime of the platelet, whilst"
+},
+{
+"start": 348.32,
+"end": 353.68,
+"text": "the other non-steroidal anti-inflammatory drugs only have an effect whilst the drug is"
+},
+{
+"start": 353.68,
+"end": 356.72,
+"text": "in the system in its active form."
+},
+{
+"start": 356.72,
+"end": 363.44,
+"text": "When given in a low dose, aspirin specifically has an effect on platelet cyclooxygenases,"
+},
+{
+"start": 363.44,
+"end": 366.8,
+"text": "but not on vessel wall cyclooxygenase."
+},
+{
+"start": 366.8,
+"end": 372.2,
+"text": "Therefore, having an anti-ciglin effect on platelets whilst preserving the production"
+},
+{
+"start": 372.2,
+"end": 375.12,
+"text": "of vessel wall prostocyclin."
+},
+{
+"start": 375.12,
+"end": 380.2,
+"text": "Which groups of patients have routinely started on aspirin and clopidigrill or other anti-platelet"
+},
+{
+"start": 380.2,
+"end": 381.2,
+"text": "agents?"
+},
+{
+"start": 381.2,
+"end": 388.56,
+"text": "A review article of coronary artery stents and non-cardiac surgery by G. Howard Alp et al,"
+},
+{
+"start": 388.56,
+"end": 394.12,
+"text": "published in the BJA in 2007, gives a good summary of the problems of anesthetizing patients"
+},
+{
+"start": 394.12,
+"end": 398.24,
+"text": "on aspirin and clopidigrill."
+},
+{
+"start": 398.24,
+"end": 402.88,
+"text": "Aspirin and clopidigrill are most commonly used for their anti-platelet effect in patients"
+},
+{
+"start": 402.88,
+"end": 408.76,
+"text": "who are at risk of myocardial infarction or cerebrovascular accidents."
+},
+{
+"start": 408.76,
+"end": 413.48,
+"text": "Both these drugs are routinely started in patients who have had percutaneous coronary"
+},
+{
+"start": 413.48,
+"end": 417.8,
+"text": "intervention with insertion of a coronary stent."
+},
+{
+"start": 417.8,
+"end": 425.36,
+"text": "There are two types of stent that are commonly used, drug eluting stents and bare metal stents."
+},
+{
+"start": 425.36,
+"end": 431.48,
+"text": "Both types lead, in the initial stage, to bare metal being exposed in the coronary vessel,"
+},
+{
+"start": 431.48,
+"end": 436.96,
+"text": "which is highly thrombogenic and prone to instant thrombosis."
+},
+{
+"start": 436.96,
+"end": 440.24,
+"text": "Prevention of this is therefore extremely important."
+},
+{
+"start": 440.24,
+"end": 445.96,
+"text": "Drug eluting stents have the effect of reducing intimal proliferation and are therefore used"
+},
+{
+"start": 445.96,
+"end": 450.4,
+"text": "to reduce the rates of instant re stenosis."
+},
+{
+"start": 450.4,
+"end": 455.76,
+"text": "The drug that is released has the effect of prolonging the time that bare metal is exposed,"
+},
+{
+"start": 455.76,
+"end": 461.24,
+"text": "therefore increasing the risk of instant thrombosis for a longer period."
+},
+{
+"start": 461.24,
+"end": 465.92,
+"text": "It has been suggested that dual anti-platelet therapy should be continued for at least"
+},
+{
+"start": 465.92,
+"end": 469.2,
+"text": "a year in patients with drug eluting stents."
+},
+{
+"start": 469.2,
+"end": 474.48,
+"text": "A study has shown that premature cessation of anti-platelet therapy is the strongest"
+},
+{
+"start": 474.48,
+"end": 478.0,
+"text": "predictor of subsequent stent thrombosis."
+},
+{
+"start": 478.0,
+"end": 484.0,
+"text": "The overall recommendations are that if non-cardiac surgery is known to be necessary within a year"
+},
+{
+"start": 484.0,
+"end": 489.72,
+"text": "of stent insertion, then a bare metal stent should be used in preference to a drug eluting"
+},
+{
+"start": 489.72,
+"end": 491.2,
+"text": "stent."
+},
+{
+"start": 491.2,
+"end": 496.84,
+"text": "After a patient who has recently had a stent inserted, elective non-cardiac surgery should"
+},
+{
+"start": 496.84,
+"end": 501.36,
+"text": "be avoided until clopidogrel can be safely stopped."
+},
+{
+"start": 501.36,
+"end": 506.36,
+"text": "Finally, can you tell me about the Fibreinolithic agents?"
+},
+{
+"start": 506.36,
+"end": 511.44,
+"text": "The Fibreinolithic agents are Plasminogen activators."
+},
+{
+"start": 511.44,
+"end": 516.8,
+"text": "During the process of clot breakdown, inactive Plasminogen has to be converted to the active"
+},
+{
+"start": 516.8,
+"end": 522.96,
+"text": "Plasmin, which can then break Fibrein down to Fibrein degradation products, thus dissolving"
+},
+{
+"start": 522.96,
+"end": 524.84,
+"text": "the clot."
+},
+{
+"start": 524.84,
+"end": 531.04,
+"text": "Fibreinolithic agents initially form a Fibreinolithic Plasminogen activator complex."
+},
+{
+"start": 531.04,
+"end": 536.88,
+"text": "This then goes on to convert further Plasminogen molecules to active Plasmin."
+},
+{
+"start": 536.88,
+"end": 543.64,
+"text": "There are many examples of Fibreinolithic including streptokynaes and outer plays."
+},
+{
+"start": 543.64,
+"end": 548.64,
+"text": "They are generally given to dissolve clot in a life-threatening situation, such as a"
+},
+{
+"start": 548.64,
+"end": 552.56,
+"text": "myocardial infarction or pulmonary embolus."
+},
+{
+"start": 552.56,
+"end": 557.12,
+"text": "They carry with them the risk of serious bleeding, and so there are situations when the"
+},
+{
+"start": 557.12,
+"end": 561.4,
+"text": "risk of administration outweighs any potential benefit of treatment."
+}
+]

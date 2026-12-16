@@ -1,0 +1,652 @@
+[
+{
+"start": 0.0,
+"end": 2.8,
+"text": "Day-K selection."
+},
+{
+"start": 2.8,
+"end": 7.12,
+"text": "What are the advantages of day-K surgery?"
+},
+{
+"start": 7.12,
+"end": 13.24,
+"text": "There are many advantages of day-K surgery, which is one of the reasons why the NHS plan"
+},
+{
+"start": 13.24,
+"end": 21.16,
+"text": "has set a target of 75% of all elective surgeries being performed on a day-case basis."
+},
+{
+"start": 21.16,
+"end": 28.0,
+"text": "There are advantages for patients as most prefer day-case rather than overnight stay."
+},
+{
+"start": 28.0,
+"end": 34.36,
+"text": "In the elderly population, it has been shown to decrease post-operative cognitive dysfunction."
+},
+{
+"start": 34.36,
+"end": 38.24,
+"text": "It is ideal for children and elderly patients."
+},
+{
+"start": 38.24,
+"end": 43.48,
+"text": "There are also other patient benefits, not just psychological ones."
+},
+{
+"start": 43.48,
+"end": 49.64,
+"text": "These include less cross-infection and early mobilisation, reducing the risk of deep vein"
+},
+{
+"start": 49.64,
+"end": 51.64,
+"text": "thrombosis."
+},
+{
+"start": 51.64,
+"end": 57.48,
+"text": "Staff are easier to obtain due to social hours, and there are increased economic benefits"
+},
+{
+"start": 57.48,
+"end": 64.36,
+"text": "to the trust as there can be an increased efficiency in a well-run day-case service reducing waiting"
+},
+{
+"start": 64.36,
+"end": 66.56,
+"text": "lists."
+},
+{
+"start": 66.56,
+"end": 71.04,
+"text": "Are there any disadvantages that you can think of?"
+},
+{
+"start": 71.04,
+"end": 76.84,
+"text": "It is important to assess and have robust guidelines for the selection of patients for"
+},
+{
+"start": 76.84,
+"end": 78.8,
+"text": "day-case surgery."
+},
+{
+"start": 78.8,
+"end": 85.12,
+"text": "There is also inherently a limitation of some anesthetic techniques such as epidural or"
+},
+{
+"start": 85.12,
+"end": 89.72,
+"text": "indwelling catheter techniques for analgesia postoperatively."
+},
+{
+"start": 89.72,
+"end": 95.6,
+"text": "There also has to be facility for admission of a proportion of patients due to intra and"
+},
+{
+"start": 95.6,
+"end": 99.0,
+"text": "postoperative complications."
+},
+{
+"start": 99.0,
+"end": 105.48,
+"text": "What surgery can be performed as day-case and what are the important considerations?"
+},
+{
+"start": 105.48,
+"end": 111.44,
+"text": "There has to be consideration as to which surgery is appropriate to be performed as day-case."
+},
+{
+"start": 111.44,
+"end": 117.68,
+"text": "It is important to make sure that any surgery can be done safely as a day-case without compromising"
+},
+{
+"start": 117.68,
+"end": 119.52,
+"text": "patient care."
+},
+{
+"start": 119.52,
+"end": 124.28,
+"text": "The complication rate should be low with minimal blood loss."
+},
+{
+"start": 124.28,
+"end": 129.96,
+"text": "There must be adequate control of pain, nausea and vomiting, and the patients must be able"
+},
+{
+"start": 129.96,
+"end": 137.24,
+"text": "to eat and drink and mobilize within a reasonable time frame after the surgery is complete."
+},
+{
+"start": 137.24,
+"end": 142.04,
+"text": "So how are you going to select patients to have day-case surgery?"
+},
+{
+"start": 142.04,
+"end": 147.8,
+"text": "There are social and medical factors that affect whether a patient can have day-case surgery"
+},
+{
+"start": 147.8,
+"end": 149.92,
+"text": "or not."
+},
+{
+"start": 149.92,
+"end": 157.04,
+"text": "Social factors include willingness on the patient's behalf, easy access to a phone and transport"
+},
+{
+"start": 157.04,
+"end": 158.96,
+"text": "back to the hospital."
+},
+{
+"start": 158.96,
+"end": 163.84,
+"text": "There should be a responsible adult who can stay with the patient for at least the first"
+},
+{
+"start": 163.84,
+"end": 170.04,
+"text": "24 hours postoperatively and the conditions at home should be compatible with postoperative"
+},
+{
+"start": 170.04,
+"end": 174.48,
+"text": "care, with adequate toilet and bathroom facilities."
+},
+{
+"start": 174.48,
+"end": 179.88,
+"text": "There should be no more than a 60 minute travelling time back to the hospital should complications"
+},
+{
+"start": 179.88,
+"end": 181.88,
+"text": "occur."
+},
+{
+"start": 181.88,
+"end": 187.36,
+"text": "Patients should have a telephone number to contact in case of emergencies and be discharged"
+},
+{
+"start": 187.36,
+"end": 192.88,
+"text": "with an advice sheet explaining what to do in case of complications."
+},
+{
+"start": 192.88,
+"end": 198.56,
+"text": "Social factors are more difficult to quantify and in many circumstances clinical judgment"
+},
+{
+"start": 198.56,
+"end": 201.2,
+"text": "needs to be employed."
+},
+{
+"start": 201.2,
+"end": 209.6,
+"text": "In general, patients should be relatively fit and well, mobile and not morbidly obese."
+},
+{
+"start": 209.6,
+"end": 215.36,
+"text": "Patients should be selected according to their physiological status and not their chronological"
+},
+{
+"start": 215.36,
+"end": 217.36,
+"text": "age."
+},
+{
+"start": 217.36,
+"end": 223.08,
+"text": "Some patients who fall outside guidelines may particularly benefit and should be discussed"
+},
+{
+"start": 223.08,
+"end": 229.08,
+"text": "on a case-by-case basis, for example, people with stable diabetes."
+},
+{
+"start": 229.08,
+"end": 234.88,
+"text": "Obesity is not an absolute contraindication for day-case surgery, but there are problems"
+},
+{
+"start": 234.88,
+"end": 237.32,
+"text": "with this population."
+},
+{
+"start": 237.32,
+"end": 242.84,
+"text": "What are the problems of treating obese patients in the day-case setting?"
+},
+{
+"start": 242.84,
+"end": 247.8,
+"text": "There needs to be appropriate resources and facilities for the management of obese"
+},
+{
+"start": 247.8,
+"end": 253.52,
+"text": "patients, and specialist equipment and staff may not be available."
+},
+{
+"start": 253.52,
+"end": 258.76,
+"text": "There is an increased risk of respiratory compromise in the obese population, and late"
+},
+{
+"start": 258.76,
+"end": 264.72,
+"text": "complications may develop more frequently, and therefore a longer hospital stay may be"
+},
+{
+"start": 264.72,
+"end": 268.16,
+"text": "appropriate in some circumstances."
+},
+{
+"start": 268.16,
+"end": 275.48,
+"text": "Obidly obese patients may also provide increased technical challenge to surgeons."
+},
+{
+"start": 275.48,
+"end": 281.88,
+"text": "Body Mass Index, though not the ideal tool for assessing these patients, does give pre-assessment"
+},
+{
+"start": 281.88,
+"end": 283.8,
+"text": "nurses a guide."
+},
+{
+"start": 283.8,
+"end": 291.24,
+"text": "Our day-case unit has a body Mass Index cutoff of 35 for all procedures, as there is not"
+},
+{
+"start": 291.24,
+"end": 293.64,
+"text": "the appropriate facility available."
+},
+{
+"start": 293.96,
+"end": 300.08,
+"text": "However, in many units there is no specific limit set, and cases can be assessed on an"
+},
+{
+"start": 300.08,
+"end": 303.0,
+"text": "individual basis."
+},
+{
+"start": 303.0,
+"end": 307.2,
+"text": "How else can you select patients?"
+},
+{
+"start": 307.2,
+"end": 313.96,
+"text": "Other general factors to consider include no previous problems with surgery or anesthesia,"
+},
+{
+"start": 313.96,
+"end": 319.0,
+"text": "and no significant family history of anesthetic complications."
+},
+{
+"start": 319.0,
+"end": 323.96,
+"text": "The type of surgery needs to be taken into account, and the likelihood of significant"
+},
+{
+"start": 323.96,
+"end": 328.24,
+"text": "bleeding, and or prolonged and difficult surgery."
+},
+{
+"start": 328.24,
+"end": 334.44,
+"text": "Newer techniques, such as total intravenous anesthesia, and the use of desflurrain, mean"
+},
+{
+"start": 334.44,
+"end": 339.56,
+"text": "that surgery does not have to be time limited to be performed as a day-case."
+},
+{
+"start": 339.56,
+"end": 345.0,
+"text": "If there are specialist services needed, such as radiological intervention, then there may"
+},
+{
+"start": 345.0,
+"end": 350.16,
+"text": "be logistical reasons why day-case surgery may not be appropriate."
+},
+{
+"start": 350.16,
+"end": 355.4,
+"text": "In these cases, surgery should be planned as an inpatient."
+},
+{
+"start": 355.4,
+"end": 358.36,
+"text": "You have mentioned general and surgical factors."
+},
+{
+"start": 358.36,
+"end": 362.04,
+"text": "What other factors are there that need to be considered when selecting patients for day-case"
+},
+{
+"start": 362.04,
+"end": 365.04,
+"text": "surgery?"
+},
+{
+"start": 365.04,
+"end": 370.96,
+"text": "Cardiovascular history should be explored, with particular attention being paid to exercise"
+},
+{
+"start": 370.96,
+"end": 373.48,
+"text": "tolerance and reserve."
+},
+{
+"start": 373.48,
+"end": 379.44,
+"text": "If there are signs of heart failure, such as ankle edema and disnear, then these patients"
+},
+{
+"start": 379.44,
+"end": 382.32,
+"text": "are not appropriate for day-case surgery."
+},
+{
+"start": 382.32,
+"end": 390.72,
+"text": "Also, uncontrolled angina or myocardial infarction in the last six months should be an exclusion."
+},
+{
+"start": 390.72,
+"end": 396.56,
+"text": "Vovular heart disease with symptoms should be excluded for further investigation and"
+},
+{
+"start": 396.56,
+"end": 398.56,
+"text": "quantification."
+},
+{
+"start": 398.56,
+"end": 403.88,
+"text": "Type attention is controversial and should be controlled preoperatively in a day-case"
+},
+{
+"start": 403.88,
+"end": 407.52,
+"text": "surgery setting for an elective procedure."
+},
+{
+"start": 407.52,
+"end": 413.6,
+"text": "A general practitioner should be able to re-refer the patient directly to the clinic for treatment"
+},
+{
+"start": 413.6,
+"end": 417.08,
+"text": "once this is controlled."
+},
+{
+"start": 417.08,
+"end": 423.8,
+"text": "Significant respiratory disease should be searched for and optimised prior to day-case surgery."
+},
+{
+"start": 423.8,
+"end": 429.56,
+"text": "A history of corticosteroid use or intensive care admission recently would make day-case"
+},
+{
+"start": 429.56,
+"end": 433.24,
+"text": "surgery less appropriate."
+},
+{
+"start": 433.24,
+"end": 438.92,
+"text": "Diabetics can generally be done if performed first on the list, allowing time for eating"
+},
+{
+"start": 438.92,
+"end": 442.48,
+"text": "and drinking to be established post-procedure."
+},
+{
+"start": 442.48,
+"end": 450.0,
+"text": "A sliding scale should be able to be performed if needed in the day-surgery unit."
+},
+{
+"start": 450.0,
+"end": 461.72,
+"text": "Epilepsy is not an absolute contraindication unless there is poor control."
+},
+{
+"start": 461.72,
+"end": 468.4,
+"text": "Recent transient ischemic attacks or so re-brovascular events in the past six months may exclude"
+},
+{
+"start": 468.4,
+"end": 470.56,
+"text": "day-case surgery."
+},
+{
+"start": 470.56,
+"end": 476.2,
+"text": "This population group is also more likely to be anti-coagulated and every case should"
+},
+{
+"start": 476.2,
+"end": 479.92,
+"text": "be assessed to see if this could be stopped for surgery."
+},
+{
+"start": 479.92,
+"end": 485.32,
+"text": "If unable to stop, the patient should be done as an inpatient, allowing for transfer"
+},
+{
+"start": 485.32,
+"end": 488.16,
+"text": "to heparin infusion."
+},
+{
+"start": 488.16,
+"end": 494.32,
+"text": "Other drugs which would make day-surgery more difficult include monoam in oxidase inhibitors"
+},
+{
+"start": 494.32,
+"end": 497.12,
+"text": "and corticosteroids."
+},
+{
+"start": 497.12,
+"end": 501.68,
+"text": "Excessive alcohol or drug abuse may also exclude day-surgery."
+},
+{
+"start": 501.68,
+"end": 506.08,
+"text": "Every case should be assessed individually."
+},
+{
+"start": 506.08,
+"end": 511.76,
+"text": "What are the important principles of anaesthetic management for day-case surgery?"
+},
+{
+"start": 511.76,
+"end": 519.64,
+"text": "It is important to perform safe and effective anaesthesia with rapid recovery and few complications."
+},
+{
+"start": 519.64,
+"end": 525.52,
+"text": "The patients need to recover rapidly, have no cardiovascular or respiratory effects, and"
+},
+{
+"start": 525.52,
+"end": 528.0,
+"text": "be awakened or orientated."
+},
+{
+"start": 528.0,
+"end": 533.16,
+"text": "They should not have nausea or vomiting and be able to drink fluids."
+},
+{
+"start": 533.16,
+"end": 539.56,
+"text": "Anti-emetics and the avoidance of nitrous oxide or volatile anaesthetic agents may be vital"
+},
+{
+"start": 539.56,
+"end": 542.08,
+"text": "in certain circumstances."
+},
+{
+"start": 542.08,
+"end": 547.96,
+"text": "Adequat analgesia is vital and opiate sparing techniques are important."
+},
+{
+"start": 547.96,
+"end": 555.36,
+"text": "Local anaesthetic techniques and non-steroidal anti-inflammatory drugs should be used if appropriate."
+},
+{
+"start": 555.36,
+"end": 560.68,
+"text": "When should patients be discharged and what criteria should they meet?"
+},
+{
+"start": 560.68,
+"end": 565.76,
+"text": "As mentioned before, patients should be cardiovascular stable."
+},
+{
+"start": 565.76,
+"end": 568.68,
+"text": "There should not be excessive blood loss."
+},
+{
+"start": 568.68,
+"end": 575.16,
+"text": "There should be adequate respiratory parameters with saturations maintained on room air."
+},
+{
+"start": 575.16,
+"end": 579.0,
+"text": "Pain and nausea and vomiting should be controlled."
+},
+{
+"start": 579.0,
+"end": 584.16,
+"text": "Any motorblock from a regional technique should have worn off and there should be no impairment"
+},
+{
+"start": 584.16,
+"end": 586.52,
+"text": "of bladder function."
+},
+{
+"start": 586.52,
+"end": 592.04,
+"text": "Models should be able to mobilize and have adequate social care at home, including access"
+},
+{
+"start": 592.04,
+"end": 599.4,
+"text": "to a phone, bathroom and a responsible adults are care for them for 24 hours."
+},
+{
+"start": 599.4,
+"end": 603.96,
+"text": "Information should be given on discharge with a telephone number and advice as to what"
+},
+{
+"start": 603.96,
+"end": 607.48,
+"text": "to do if complications arise."
+},
+{
+"start": 607.48,
+"end": 613.36,
+"text": "Why do patients get admitted overnight following day case surgery?"
+},
+{
+"start": 613.44,
+"end": 618.28,
+"text": "There are many reasons why patients get admitted following day surgery."
+},
+{
+"start": 618.28,
+"end": 624.48,
+"text": "There are surgical reasons such as bleeding or more extensive procedure being performed."
+},
+{
+"start": 624.48,
+"end": 630.44,
+"text": "There are anaesthetic reasons such as pain, cardiovascular or respiratory instability"
+},
+{
+"start": 630.44,
+"end": 632.96,
+"text": "and nausea and vomiting."
+},
+{
+"start": 632.96,
+"end": 638.84,
+"text": "If any of the discharge criteria are not achieved, such as being unable to pass urine, then"
+},
+{
+"start": 638.84,
+"end": 641.8,
+"text": "the patient should also be admitted."
+},
+{
+"start": 641.8,
+"end": 647.24,
+"text": "The commonest reasons for admission are inadequate pain relief and nausea and vomiting."
+}
+]

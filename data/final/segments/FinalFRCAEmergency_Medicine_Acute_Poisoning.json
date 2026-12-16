@@ -1,0 +1,652 @@
+[
+{
+"start": 0.0,
+"end": 6.96,
+"text": "Acute poisoning. You accorde to the emergency department to review a 29-year-old woman with a reduced"
+},
+{
+"start": 6.96,
+"end": 12.08,
+"text": "consciousness level who is suspected to have taken an overdose of tricyclic antitipressants,"
+},
+{
+"start": 12.08,
+"end": 17.28,
+"text": "benzodiazepine and paracetamol. Describe your initial management of this patient."
+},
+{
+"start": 19.28,
+"end": 25.2,
+"text": "As with any patient I am asked to assess, who may be critically ill, I would first assess this"
+},
+{
+"start": 25.2,
+"end": 31.76,
+"text": "patient's airway, breathing and circulation before making an assessment of their conscious level"
+},
+{
+"start": 31.76,
+"end": 37.12,
+"text": "using the Glasgow coma score. The patient is maintaining her airway, has a respiratory"
+},
+{
+"start": 37.12,
+"end": 43.36,
+"text": "rate of 20 breaths per minute and saturations of 99% on 150 litres of oxygen via non-rebreed"
+},
+{
+"start": 43.36,
+"end": 51.52,
+"text": "the mask. Her pulse is 46 and her blood pressure is 90 over 60. She is opening her eyes to painful"
+},
+{
+"start": 51.52,
+"end": 58.0,
+"text": "stimulation, localising to pain and talking in muddled sentences. What is her GCS?"
+},
+{
+"start": 60.0,
+"end": 68.64,
+"text": "Her GCS is 11, 2 for eyes, 5 for movement and 4 for verbal. What would your next steps be in"
+},
+{
+"start": 68.64,
+"end": 70.286,
+"text": "this patient's management?"
+},
+{
+"start": 70.286,
+"end": 76.32,
+"text": "Now that I have ensured her basic vital functions are maintained"
+},
+{
+"start": 76.4,
+"end": 82.24,
+"text": "and she is conscious enough to protect her own airway, I would try to ascertain a more precise"
+},
+{
+"start": 82.24,
+"end": 88.4,
+"text": "history of what types and quantities of drugs were taken, as well as finding out if alcohol"
+},
+{
+"start": 88.4,
+"end": 93.52,
+"text": "ingestion was also involved and what time the suspected overdose was taken."
+},
+{
+"start": 94.64,
+"end": 98.24,
+"text": "Her mother has brought in several empty bottles of medication found at the scene."
+},
+{
+"start": 99.44,
+"end": 102.8,
+"text": "It is estimate that she has taken approximately 12 grams of paracetamol,"
+},
+{
+"start": 103.36,
+"end": 110.32,
+"text": "100 milligrams of tamasapam, 1.5 grams of amy-triptoline and half a litre of vodka about 5 hours prior"
+},
+{
+"start": 110.32,
+"end": 115.76,
+"text": "to arrive in the ED. What tests would you like to order now knowing what she suggested?"
+},
+{
+"start": 117.84,
+"end": 123.28,
+"text": "I would order a full blood count, use an ease, liver function tests,"
+},
+{
+"start": 123.28,
+"end": 129.92,
+"text": "coagulation screen, paracetamol and solicit levels, an ECG and a chest x-ray."
+},
+{
+"start": 130.72,
+"end": 136.8,
+"text": "An arterial blood gas may also be of use, both to assess acid-based status and to get a"
+},
+{
+"start": 136.8,
+"end": 142.24,
+"text": "quicker measurement of electrolytes. They might have ordered ECG in a chest x-ray."
+},
+{
+"start": 144.4,
+"end": 150.16,
+"text": "The patient has taken a significant amount of a tricyclic antidepressant. More than one"
+},
+{
+"start": 150.16,
+"end": 157.92,
+"text": "gram in a 70 kilo adult can cause severe toxicity, which often manifests as ECG abnormalities,"
+},
+{
+"start": 158.0,
+"end": 164.8,
+"text": "such as an increased QR esteration, a long QT interval, an increased PR interval,"
+},
+{
+"start": 164.8,
+"end": 170.8,
+"text": "and AV block as well as ventricular arrhythmias. The chest x-ray may help to determine"
+},
+{
+"start": 170.8,
+"end": 176.48,
+"text": "whether any aspiration has occurred. Other any other systems which can be affected by tricyclics?"
+},
+{
+"start": 179.04,
+"end": 184.08,
+"text": "Yes, the central nervous system can also be involved with blurred vision,"
+},
+{
+"start": 184.08,
+"end": 188.16,
+"text": "urinary retention, seizures and even coma evolving."
+},
+{
+"start": 189.12,
+"end": 191.856,
+"text": "What can be done to treat the tricyclic overdose?"
+},
+{
+"start": 191.856,
+"end": 193.68,
+"text": "Would activated charcoal be of use?"
+},
+{
+"start": 195.84,
+"end": 202.48,
+"text": "No, activated charcoal should only be used if less than an hour has elapsed since the tablets were"
+},
+{
+"start": 202.48,
+"end": 210.0,
+"text": "ingested. Treatment is mainly supportive and instigating cardiac monitoring. Giving the patient"
+},
+{
+"start": 210.0,
+"end": 216.4,
+"text": "by carbonate will increase the pH of the blood and reduce the free fraction of tricyclic antidepressant."
+},
+{
+"start": 217.12,
+"end": 221.12,
+"text": "Magnesium can also be used for its anti-aridmic properties."
+},
+{
+"start": 222.4,
+"end": 226.16,
+"text": "What concerns about the amount of 12 grams of paracetamol that she has ingested?"
+},
+{
+"start": 228.32,
+"end": 234.32,
+"text": "A toxic dose after a single ingestion is 150 milligrams per kilogram,"
+},
+{
+"start": 234.4,
+"end": 241.04,
+"text": "so 12 grams of paracetamol is a very toxic dose and this patient is at significant risk"
+},
+{
+"start": 241.04,
+"end": 244.88,
+"text": "of suffering severe liver damage if it is not effectively treated."
+},
+{
+"start": 246.24,
+"end": 250.32,
+"text": "If you were told this woman has a history of elevated alcohol intake, would it affect your"
+},
+{
+"start": 250.32,
+"end": 250.9,
+"text": "management?"
+},
+{
+"start": 250.9,
+"end": 257.28,
+"text": "Chronic alcohol ingestion causes a depletion of glutathione in the liver."
+},
+{
+"start": 258.08,
+"end": 265.2,
+"text": "In paracetamol overdose, normal pathways become saturated and this happens more quickly if less"
+},
+{
+"start": 265.2,
+"end": 272.56,
+"text": "glutathione is present. The paracetamol is then instead metabolised by cytochrome P450,"
+},
+{
+"start": 272.56,
+"end": 278.88,
+"text": "which results in production of toxic metabolites, which cause hipatocelular damage and even death."
+},
+{
+"start": 279.68,
+"end": 284.32,
+"text": "Therefore if this woman had a chronic alcohol history, you would have a lower threshold"
+},
+{
+"start": 284.32,
+"end": 289.44,
+"text": "for treating her with N-Astylcystine. How does NAC work?"
+},
+{
+"start": 291.84,
+"end": 298.32,
+"text": "N-Astylcystine increases glutathione stores and enhances conjugation of paracetamol."
+},
+{
+"start": 299.04,
+"end": 304.48,
+"text": "It is most effective when administered within eight hours of ingestion and is usually"
+},
+{
+"start": 304.48,
+"end": 310.32,
+"text": "commenced following measurements of serum paracetamol levels and comparing them to the Rumac-Math-U"
+},
+{
+"start": 310.32,
+"end": 315.44,
+"text": "Norma gram. What is the dose of NAC?"
+},
+{
+"start": 315.44,
+"end": 318.0,
+"text": "150 milligrams per kilogram"
+},
+{
+"start": 318.0,
+"end": 325.6,
+"text": "intravenously as a loading dose over 15 minutes, then 50 milligrams per kilogram over four hours,"
+},
+{
+"start": 325.6,
+"end": 333.04,
+"text": "and then 100 milligrams per kilogram over 16 hours. This is continued for 36 hours or longer"
+},
+{
+"start": 333.12,
+"end": 338.72,
+"text": "until the INR is in normal limits. Does NAC have any side effects?"
+},
+{
+"start": 340.96,
+"end": 348.16,
+"text": "Yes, it commonly causes nausea and vomiting, as well as urticaria, fever and bronchospasm."
+},
+{
+"start": 349.44,
+"end": 351.6,
+"text": "Where would you arrange for this patient to be cared for?"
+},
+{
+"start": 353.76,
+"end": 358.72,
+"text": "If she had just taken the paracetamol overdose, then she could potentially be cared for"
+},
+{
+"start": 359.2,
+"end": 365.2,
+"text": "on a medical ward, but given the amatryptaline overdose associated with ECG changes and to the"
+},
+{
+"start": 365.2,
+"end": 369.52,
+"text": "reduced conscious level, she should be cared for in a high dependency area."
+},
+{
+"start": 370.64,
+"end": 374.88,
+"text": "Consider a second patient who is attempted to commit suicide by breathing in car fumes in a"
+},
+{
+"start": 374.88,
+"end": 379.92,
+"text": "confined space. Paramedics pulled him from his fume-filled car and brought him straight to"
+},
+{
+"start": 379.92,
+"end": 384.4,
+"text": "the emergency department. Describe your initial management of such a patient."
+},
+{
+"start": 385.36,
+"end": 392.08,
+"text": "I would assess the patency of the airway and then the adequacy of the breathing and the status of"
+},
+{
+"start": 392.08,
+"end": 397.92,
+"text": "the circulation. If I was happy that the vital functions were stable, I would then move on to"
+},
+{
+"start": 397.92,
+"end": 403.36,
+"text": "assess the conscious level of the patient. The patient is making grunting respiratory"
+},
+{
+"start": 403.36,
+"end": 407.76,
+"text": "efforts with sea-sawing of his chest and abdomen. What are your next actions?"
+},
+{
+"start": 408.0,
+"end": 415.76,
+"text": "Then I would perform maneuvers to open the airway, which may include head tilt and chin lift,"
+},
+{
+"start": 415.76,
+"end": 421.28,
+"text": "if I were happy that we were not suspecting a cervical spine injury or a jaw thrust if we were"
+},
+{
+"start": 421.28,
+"end": 427.2,
+"text": "unsure. I may also require adjuncts such as a good del or nasal farongial airway."
+},
+{
+"start": 427.76,
+"end": 432.96,
+"text": "I would also give the patient 15 litres of oxygen via non-rebrea-the-mask."
+},
+{
+"start": 434.72,
+"end": 436.48,
+"text": "This improves this respiratory pattern."
+},
+{
+"start": 437.76,
+"end": 442.96,
+"text": "His oxygen saturation is 100% on 15 litres of oxygen via non-rebrea-the-mask."
+},
+{
+"start": 444.24,
+"end": 448.16,
+"text": "His blood pressure is 70 over 40 and his pulse 50 beats per minute."
+},
+{
+"start": 449.28,
+"end": 454.24,
+"text": "He appears to be deeply unconscious and as your assistant inserts an intravenous cannula,"
+},
+{
+"start": 454.24,
+"end": 460.48,
+"text": "the patient does not react. You commence intravenous resuscitation. What are your next actions?"
+},
+{
+"start": 460.8,
+"end": 468.24,
+"text": "Given the history of entrapment in a fume-filled car and his reduced blood pressure,"
+},
+{
+"start": 468.24,
+"end": 474.56,
+"text": "pulse rate and conscious level, I am suspicious that he may be suffering from severe carbon monoxide"
+},
+{
+"start": 474.56,
+"end": 481.84,
+"text": "poisoning. I would send routine blood tests but would specifically want to send arterial blood"
+},
+{
+"start": 481.84,
+"end": 488.96,
+"text": "for gas analysis and measurement of carbon monoxide levels. I would also want an ECG and a chest"
+},
+{
+"start": 489.12,
+"end": 495.12,
+"text": "x-ray. What degree of carbon monoxide were being keeping with his patient's clinical presentation?"
+},
+{
+"start": 497.36,
+"end": 505.12,
+"text": "Mild poisoning often presents with headache, nausea and visual disturbance. Moderate poisoning"
+},
+{
+"start": 505.12,
+"end": 512.48,
+"text": "presents with confusion, attack it near, tachycardia and to syncopy. This patient is suffering from"
+},
+{
+"start": 512.48,
+"end": 520.48,
+"text": "severe toxicity, which manifests with seizures, coma, hypotension, cardiac dysrhythmias,"
+},
+{
+"start": 520.48,
+"end": 524.32,
+"text": "pulmonary edema and even with cardiac respiratory arrest."
+},
+{
+"start": 525.68,
+"end": 528.72,
+"text": "What is the initial treatment for severe carbon monoxide poisoning?"
+},
+{
+"start": 530.8,
+"end": 537.36,
+"text": "The initial treatment is supplemental high-flow oxygen at as higher concentration as is possible."
+},
+{
+"start": 538.16,
+"end": 544.8,
+"text": "Carbon monoxide's affinity for hemoglobin is 250 times greater than that of oxygen,"
+},
+{
+"start": 544.8,
+"end": 550.56,
+"text": "so oxygen is displaced and this results in cellular hypoxia and acidosis."
+},
+{
+"start": 551.84,
+"end": 560.8,
+"text": "Administering 100% oxygen reduces the half-life of carbon monoxide from 4 to 6 hours to 60 to 90 minutes."
+},
+{
+"start": 562.24,
+"end": 567.2,
+"text": "Would you leave this patient breathing 100% oxygen spontaneously with a greedle airway in situ?"
+},
+{
+"start": 567.36,
+"end": 576.0,
+"text": "No, his GCS is 3, so he is not protecting his own airway. I would perform a rapid sequence"
+},
+{
+"start": 576.0,
+"end": 583.36,
+"text": "induction, intubate his trachea and ventilate him with 100% oxygen. He may also require"
+},
+{
+"start": 583.36,
+"end": 588.72,
+"text": "vasoactive drugs, if his hypotension remains refractory to fluid resuscitation."
+},
+{
+"start": 588.88,
+"end": 591.76,
+"text": "Are there any other treatment options?"
+},
+{
+"start": 593.28,
+"end": 599.92,
+"text": "Hyperbaric oxygen provides a theoretical advantage as it enables a greater amount of oxygen to be"
+},
+{
+"start": 599.92,
+"end": 606.32,
+"text": "delivered and a few limited case reports have suggested that hyperbaric oxygen therapy"
+},
+{
+"start": 606.32,
+"end": 612.64,
+"text": "helps to prevent permanent neurological damage. However, there are not many hyperbaric chambers"
+},
+{
+"start": 612.72,
+"end": 615.6,
+"text": "within close reach to most intensive care units."
+},
+{
+"start": 617.12,
+"end": 620.8,
+"text": "In what situations do you think hyperbaric oxygen therapy should be considered?"
+},
+{
+"start": 622.32,
+"end": 627.36,
+"text": "If the patient had an altered mental state, focal neurological deficits,"
+},
+{
+"start": 628.0,
+"end": 634.32,
+"text": "seizures, unconsciousness or a history of loss of consciousness or if a pregnant patient has"
+},
+{
+"start": 634.32,
+"end": 640.48,
+"text": "carbon monoxide levels greater than 15%, the hyperbaric oxygen therapy should be considered."
+},
+{
+"start": 640.64,
+"end": 646.08,
+"text": "Do you know of any other gases which are toxic when inhaled which may affect patients involved in fires?"
+},
+{
+"start": 648.4,
+"end": 656.08,
+"text": "Yes, cyanide is a deadly poison which also causes tissue hypoxia. It is formed when materials"
+},
+{
+"start": 656.08,
+"end": 663.04,
+"text": "such as wool, silicon, plastic, undergo combustion, so as common in-household and industrial fires."
+},
+{
+"start": 664.4,
+"end": 667.52,
+"text": "How might a patient present to a suffering with cyanide poisoning?"
+},
+{
+"start": 667.76,
+"end": 676.72,
+"text": "Mild toxicity can cause dizziness, headache, drowsiness and dyspnea with progression to"
+},
+{
+"start": 676.72,
+"end": 684.16,
+"text": "confusion and agitation and even seizures, coma, respiratory arrest or cardiovascular collapse."
+},
+{
+"start": 684.16,
+"end": 688.88,
+"text": "How would you manage a patient who presented with cyanide toxicity?"
+},
+{
+"start": 690.88,
+"end": 695.2,
+"text": "The main stage of treatment is supportive and oxygen therapy."
+},
+{
+"start": 695.84,
+"end": 701.68,
+"text": "I would administer high-flow oxygen to the patient and intubate them if they were unconscious"
+},
+{
+"start": 701.68,
+"end": 706.88,
+"text": "or unable to protect their own airway. I would fluid resuscitate the patient if they were"
+},
+{
+"start": 706.88,
+"end": 714.08,
+"text": "hypotensive and commence vasoactive therapy where the hypotension was refractory to fluid resuscitation."
+},
+{
+"start": 715.2,
+"end": 722.08,
+"text": "I would send off both cyanide and carbon monoxide levels as well as routine blood tests and I would"
+},
+{
+"start": 722.08,
+"end": 728.64,
+"text": "order an ECG and a chest x-ray. Do you know of any treatments given in a hospital environment"
+},
+{
+"start": 728.64,
+"end": 732.222,
+"text": "which can actually cause cyanide toxicity?"
+},
+{
+"start": 732.222,
+"end": 736.4,
+"text": "Yes, rapid or prolonged administration of sodium"
+},
+{
+"start": 736.4,
+"end": 742.24,
+"text": "nitroprocide can cause toxicity significant enough to cause a metabolic acidosis."
+},
+{
+"start": 742.96,
+"end": 748.56,
+"text": "Cyanide can also be ingested or absorbed through the skin, although one would hope that this"
+},
+{
+"start": 748.56,
+"end": 755.2,
+"text": "would not occur in a hospital environment. Apart from supportive therapy, are there any antidotes"
+},
+{
+"start": 755.2,
+"end": 757.5,
+"text": "available to treat cyanide poisoning?"
+},
+{
+"start": 757.5,
+"end": 762.56,
+"text": "In particularly severe cases of poisoning, there are a number of"
+},
+{
+"start": 762.56,
+"end": 769.12,
+"text": "antidotes available which vary depending on which country you are working in. In some countries,"
+},
+{
+"start": 769.12,
+"end": 777.12,
+"text": "a cyanide antidote package exists which consists of sodium and amyl nitrates and sodium thiosulfate."
+},
+{
+"start": 777.92,
+"end": 784.8,
+"text": "The nitrite oxidizes hemoglobin to methemoglobin which has a high affinity for cyanide"
+},
+{
+"start": 784.8,
+"end": 792.32,
+"text": "and forms cyanomethemoglobin which the liver then metabolizes. A more commonly used and less"
+},
+{
+"start": 792.32,
+"end": 801.2,
+"text": "complicated antidote is hydroxycobalamin. Hydroxycobalamin displaces cyanide from the cytochrome oxidase"
+},
+{
+"start": 801.2,
+"end": 804.56,
+"text": "and forms cyanocobalamin which is then excreted."
+}
+]

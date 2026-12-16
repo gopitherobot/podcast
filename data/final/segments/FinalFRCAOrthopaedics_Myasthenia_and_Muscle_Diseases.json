@@ -1,0 +1,727 @@
+[
+{
+"start": 0.0,
+"end": 3.42,
+"text": "Myisthenia and muscle diseases."
+},
+{
+"start": 3.42,
+"end": 9.92,
+"text": "You are scheduled to anithetize a 37-year-old lady with myisthenia gravis for a thymectomy."
+},
+{
+"start": 9.92,
+"end": 13.36,
+"text": "What are the anesthetic implications of this condition?"
+},
+{
+"start": 13.36,
+"end": 18.76,
+"text": "Although relatively uncommon in routine practice, myisthenia gravis is one of a group of muscle"
+},
+{
+"start": 18.76,
+"end": 22.04,
+"text": "diseases which are a beloved exam topic."
+},
+{
+"start": 22.04,
+"end": 27.0,
+"text": "This is because for each there are a number of specific perioperative issues."
+},
+{
+"start": 27.0,
+"end": 30.04,
+"text": "Your knowledge is explored through discussion of these issues."
+},
+{
+"start": 30.04,
+"end": 35.2,
+"text": "A useful way to introduce your answer is with an opening statement explaining the basis"
+},
+{
+"start": 35.2,
+"end": 41.08,
+"text": "of the disorder and the main clinical features."
+},
+{
+"start": 41.08,
+"end": 46.48,
+"text": "Myisthenia gravis is an autoimmune disease affecting the neuromuscular junction."
+},
+{
+"start": 46.48,
+"end": 53.44,
+"text": "The patient produces IgG antibodies against their own astyle-colean receptors."
+},
+{
+"start": 53.44,
+"end": 59.04,
+"text": "There is a reduction in the number of active receptors at the neuromuscular junction."
+},
+{
+"start": 59.04,
+"end": 64.88,
+"text": "The clinical picture is of weakness of the ocular, bulber and proximal limb muscles, which"
+},
+{
+"start": 64.88,
+"end": 68.4,
+"text": "is exacerbated by exercise."
+},
+{
+"start": 68.4,
+"end": 73.12,
+"text": "Women are affected more commonly than men, and there is an association with other autoimmune"
+},
+{
+"start": 73.12,
+"end": 76.76,
+"text": "conditions and abnormalities of the thymus."
+},
+{
+"start": 76.76,
+"end": 82.04,
+"text": "Describe your preoperative assessment of this patient."
+},
+{
+"start": 82.04,
+"end": 87.16,
+"text": "In my preoperative assessment, I wish to gain the information needed for a routine anesthetic"
+},
+{
+"start": 87.16,
+"end": 93.48,
+"text": "assessment, in addition to specific details regarding the patient's condition."
+},
+{
+"start": 93.48,
+"end": 99.0,
+"text": "With respect to the myisthenia, my aims are to establish the duration and severity of"
+},
+{
+"start": 99.0,
+"end": 104.52,
+"text": "the patient's symptoms, and the regime of medication required to produce symptomatic"
+},
+{
+"start": 104.52,
+"end": 107.08,
+"text": "improvement."
+},
+{
+"start": 107.08,
+"end": 112.36,
+"text": "It is vital to establish the degree of bulber involvement, as this has implications on"
+},
+{
+"start": 112.36,
+"end": 115.48,
+"text": "the risk of reflux during general anesthesia."
+},
+{
+"start": 115.48,
+"end": 121.24,
+"text": "The presence of significant respiratory involvement is also important, as these patients are"
+},
+{
+"start": 121.24,
+"end": 127.16,
+"text": "more likely to require ventilatory support postoperatively."
+},
+{
+"start": 127.16,
+"end": 131.72,
+"text": "Respiratory function tests may be appropriate to quantify the degree of respiratory muscle"
+},
+{
+"start": 131.72,
+"end": 133.56,
+"text": "impairment."
+},
+{
+"start": 133.64,
+"end": 138.2,
+"text": "How would you optimize the patient?"
+},
+{
+"start": 138.2,
+"end": 143.08,
+"text": "Those with poorly controlled symptoms should have their pharmacological treatment optimized"
+},
+{
+"start": 143.08,
+"end": 144.76,
+"text": "before surgery."
+},
+{
+"start": 144.76,
+"end": 151.4,
+"text": "This includes anticolonesterases, steroids and other immunosuppressant agents."
+},
+{
+"start": 151.4,
+"end": 157.28,
+"text": "Very rarely a severely affected patient will require preoperative plasma ferrisis."
+},
+{
+"start": 157.28,
+"end": 163.28,
+"text": "The patient's normal anticolonesterase dose should be continued up until the time of surgery."
+},
+{
+"start": 163.68,
+"end": 168.88,
+"text": "Sedative premedication should be avoided if possible, as it can worsen respiratory failure."
+},
+{
+"start": 169.68,
+"end": 175.6,
+"text": "However, the due vicious use of benzodiazepines is appropriate in anxious patients."
+},
+{
+"start": 175.6,
+"end": 180.64,
+"text": "Patients with significant respiratory involvement are likely to have a poor cough"
+},
+{
+"start": 180.64,
+"end": 184.24,
+"text": "and will benefit from preoperative physiotherapy."
+},
+{
+"start": 184.24,
+"end": 190.64,
+"text": "A critical care bed should be available postoperatively for patients with severe or unstable disease."
+},
+{
+"start": 190.64,
+"end": 193.52,
+"text": "Describe the conduct of your anesthetic."
+},
+{
+"start": 195.2,
+"end": 200.72,
+"text": "Thymectomy is carried out either via a median stenotomy or a minimally invasive"
+},
+{
+"start": 200.72,
+"end": 207.68,
+"text": "thoracoscopic technique. In either case, general anesthesia with endotracheal intubation is required."
+},
+{
+"start": 208.96,
+"end": 214.96,
+"text": "Total intravenous anesthesia or an inhalational technique at induction can be employed to avoid"
+},
+{
+"start": 214.96,
+"end": 220.48,
+"text": "the need for muscle relaxants. This is important because as a consequence of the destruction"
+},
+{
+"start": 220.48,
+"end": 226.48,
+"text": "of astylecoline receptors, these patients are very sensitive to the effects of non-depolarising"
+},
+{
+"start": 226.48,
+"end": 233.2,
+"text": "neuromuscular blocking drugs. These are ideally avoided if possible or used at a much reduced"
+},
+{
+"start": 233.2,
+"end": 237.44,
+"text": "dose, for example, one-tenth of the normal intubating dose."
+},
+{
+"start": 239.52,
+"end": 243.68,
+"text": "Drugs such as atrocurium, which are rapidly metabolised are preferable."
+},
+{
+"start": 244.56,
+"end": 250.4,
+"text": "The use of local anesthesia applied topically to the airway may help in the avoidance of neuromuscular"
+},
+{
+"start": 250.4,
+"end": 257.76,
+"text": "blockade. A rapid sequence induction can be performed if indicated by patient factors such as a"
+},
+{
+"start": 257.76,
+"end": 263.76,
+"text": "full stomach or predicted a difficult airway. However, it must be remembered that these patients are"
+},
+{
+"start": 263.76,
+"end": 269.52,
+"text": "relatively resistant to the effects of succcemethanium. This is because reduced numbers of active"
+},
+{
+"start": 269.52,
+"end": 277.28,
+"text": "receptors leads to a resistance to depolarisation. There is evidence to suggest that a dose of 1.5"
+},
+{
+"start": 277.28,
+"end": 284.24,
+"text": "to 2 milligrams per kilogram produces reliable intubating conditions. The return of full neuromuscular"
+},
+{
+"start": 284.24,
+"end": 290.0,
+"text": "function in the form of a train of four without fade should be confirmed after succcemethanium"
+},
+{
+"start": 290.0,
+"end": 293.6,
+"text": "if a non-depolarising agent is to be administered subsequently."
+},
+{
+"start": 294.96,
+"end": 299.76,
+"text": "Maintenance of anesthesia with volatile or a total intravenous technique is appropriate."
+},
+{
+"start": 300.4,
+"end": 305.6,
+"text": "It is mandatory to confirm full recovery of neuromuscular function prior to emergence."
+},
+{
+"start": 306.32,
+"end": 312.88,
+"text": "If possible, the use of reversal should be avoided. Giving reversal effectively gives the patient"
+},
+{
+"start": 312.88,
+"end": 318.4,
+"text": "an additional dose of anticholinesis, which can theoretically provoke a cholinergic crisis."
+},
+{
+"start": 319.76,
+"end": 325.04,
+"text": "The approach used for the surgery will be important in planning a post-operative analgesic regime."
+},
+{
+"start": 325.76,
+"end": 331.2,
+"text": "As in the pre-optive period, any drugs which can produce respiratory depression should be used"
+},
+{
+"start": 331.2,
+"end": 336.4,
+"text": "cautiously. What factors can be used to predict the likelihood of this patient requiring post-operative"
+},
+{
+"start": 336.4,
+"end": 337.606,
+"text": "respiratory support?"
+},
+{
+"start": 337.606,
+"end": 344.24,
+"text": "There are several factors associated with an increased incidence of respiratory"
+},
+{
+"start": 344.24,
+"end": 351.2,
+"text": "failure post-operatively. These include disease duration of more than six years, a daily period"
+},
+{
+"start": 351.2,
+"end": 359.12,
+"text": "of stigmin dose of more than 750 milligrams, coexisting chronic lung disease, a pre-operative"
+},
+{
+"start": 359.12,
+"end": 364.88,
+"text": "vital capacity of less than 2.9 litres and major body cavity surgery."
+},
+{
+"start": 365.68,
+"end": 367.84,
+"text": "What are the other post-operative concerns?"
+},
+{
+"start": 370.32,
+"end": 376.8,
+"text": "These patients need effective analgesia, chest physiotherapy and the early reestablishment of"
+},
+{
+"start": 376.8,
+"end": 382.8,
+"text": "their normal medication. What do you understand by the terms myithenic and colonineurgic crisis?"
+},
+{
+"start": 382.96,
+"end": 384.72,
+"text": "How would you differentiate between the two?"
+},
+{
+"start": 387.2,
+"end": 394.88,
+"text": "A myithenic crisis results from a relative lack of anticholinesis. It may be precipitated by missed"
+},
+{
+"start": 394.88,
+"end": 402.64,
+"text": "doses of medication, surgery or intercurrent illness. It is characterized by sudden, rapidly worsening"
+},
+{
+"start": 402.64,
+"end": 409.28,
+"text": "weakness. A cholinergic crisis is provoked by administration of an anticholinesis."
+},
+{
+"start": 410.0,
+"end": 416.0,
+"text": "Astyl-coline levels in the plasma are increased, leading to weakness with prominent miscarinic"
+},
+{
+"start": 416.0,
+"end": 422.96,
+"text": "effects. These include bradycardia, increased salivation and sweating, pupillary constriction,"
+},
+{
+"start": 422.96,
+"end": 429.68,
+"text": "abdominal pain and diarrhea. A dose of short-acting anticholinesis,"
+},
+{
+"start": 429.68,
+"end": 436.0,
+"text": "such as edraphonium, will improve the features of a myithenic crisis, but exacerbate a colonergic"
+},
+{
+"start": 436.96,
+"end": 439.493,
+"text": "crisis. What is myithenic syndrome?"
+},
+{
+"start": 439.493,
+"end": 443.04,
+"text": "These two similarly named but unrelated conditions"
+},
+{
+"start": 443.04,
+"end": 448.56,
+"text": "are commonly asked about together. Often the question will ask you to compare and contrast them."
+},
+{
+"start": 451.52,
+"end": 458.32,
+"text": "Myithenic syndrome is also known as etenlambat syndrome and is a perineoplastic condition."
+},
+{
+"start": 459.6,
+"end": 465.68,
+"text": "It is most often associated with small cell carcinoma of the lung. It is characterized"
+},
+{
+"start": 465.68,
+"end": 471.36,
+"text": "by proximal muscle weakness, more commonly affecting the lower limbs. This weakness is seen"
+},
+{
+"start": 471.36,
+"end": 478.64,
+"text": "to improve with activity in contrast to that seen in myithenia gravis. There can also be autonomic"
+},
+{
+"start": 478.64,
+"end": 487.04,
+"text": "effects in the form of hypotension, urinary hesitancy and constipation. The syndrome is thought to"
+},
+{
+"start": 487.04,
+"end": 492.8,
+"text": "result from antibodies which are directed against the calcium channels in the presynaptic membrane"
+},
+{
+"start": 493.2,
+"end": 499.84,
+"text": "neuromuscular junction. The inactivation of these channels leads to a decreased presynaptic release"
+},
+{
+"start": 499.84,
+"end": 507.12,
+"text": "of astylcholine in response to an action potential. Anticholinesis raises do not improve the"
+},
+{
+"start": 507.12,
+"end": 514.56,
+"text": "clinical features of the syndrome. Individuals with myithenic syndrome are sensitive to both"
+},
+{
+"start": 514.56,
+"end": 521.04,
+"text": "depolarizing and non-depolarizing neuromuscular blocking agents. A 40-year-old male presents"
+},
+{
+"start": 521.04,
+"end": 526.0,
+"text": "frothroscopy of the knee. He has a diagnosis of dystrophium myotoneca."
+},
+{
+"start": 527.68,
+"end": 530.88,
+"text": "What is myotoneca and what do you understand about this disorder?"
+},
+{
+"start": 533.68,
+"end": 539.04,
+"text": "Myotoneca is a term to describe the failure of muscle to relax following contraction."
+},
+{
+"start": 540.0,
+"end": 545.84,
+"text": "In dystrophium myotonica there is an abnormality of sodium conductance within the muscle fiber"
+},
+{
+"start": 545.92,
+"end": 548.907,
+"text": "leading to prolonged contraction. What's the clinical features?"
+},
+{
+"start": 548.907,
+"end": 551.52,
+"text": "Most books have a long list of"
+},
+{
+"start": 551.52,
+"end": 557.68,
+"text": "clinical features aimed at organising your answer by systems concentrating on those that have"
+},
+{
+"start": 557.68,
+"end": 565.76,
+"text": "potential anaesthetic implications. There are a characteristic group of clinical features."
+},
+{
+"start": 566.48,
+"end": 573.2,
+"text": "These include general features, frontal bulding, cataracts and muscle wasting affecting the"
+},
+{
+"start": 573.2,
+"end": 580.48,
+"text": "sternoclider mastoid and proximal limb muscles. There can be bulber involvement with poor swallow,"
+},
+{
+"start": 580.48,
+"end": 587.76,
+"text": "slurred speech and recurrent aspiration. Weakness of respiratory muscles can lead to poor"
+},
+{
+"start": 587.76,
+"end": 595.04,
+"text": "clearance of secretions and a restrictive lung deficit. Longstanding hypoventilation can"
+},
+{
+"start": 595.04,
+"end": 602.32,
+"text": "result in obstructive sleep apnea and core pulmonale. In the cardiovascular system, the patient"
+},
+{
+"start": 602.32,
+"end": 609.28,
+"text": "may have cardiomyopathy and conduction defects. It's off a geomotility and gastric emptying may be"
+},
+{
+"start": 609.28,
+"end": 616.0,
+"text": "affected. There is an association with diabetes and hypothyroidism. What are the potential issues"
+},
+{
+"start": 616.0,
+"end": 619.323,
+"text": "relating to anaesthesia in this patient?"
+},
+{
+"start": 619.323,
+"end": 623.2,
+"text": "The concerns relate to the patient's underlying"
+},
+{
+"start": 623.2,
+"end": 630.08,
+"text": "cardiac and respiratory disease, their sensitivity to anaesthetic drugs and the risk of precipitating"
+},
+{
+"start": 630.16,
+"end": 639.2,
+"text": "myotonia in the periopptive period. Appropriate investigations such as ECG, echocardiogram, arterial"
+},
+{
+"start": 639.2,
+"end": 644.96,
+"text": "blood gases and lung function tests should be used preoperatively if there is a suspicion of"
+},
+{
+"start": 644.96,
+"end": 652.24,
+"text": "cardiac respiratory problems. Patients are acutely sensitive to sedative and hypnotic agents such"
+},
+{
+"start": 652.24,
+"end": 659.44,
+"text": "that pre-medication should be avoided and induction agents used cautiously. Local or regional"
+},
+{
+"start": 659.52,
+"end": 667.6,
+"text": "techniques should be used wherever possible. If general anaesthesia is used, untacid pre-medication"
+},
+{
+"start": 667.6,
+"end": 672.64,
+"text": "is recommended and intubation is likely to be required due to the risk of aspiration."
+},
+{
+"start": 673.68,
+"end": 678.8,
+"text": "De-polarising muscle relaxants are avoided due to a risk of precipitating myotonia."
+},
+{
+"start": 679.68,
+"end": 685.68,
+"text": "Invasive monitoring is used in cases with significant cardiomyopathy. Intraoperatively,"
+},
+{
+"start": 685.68,
+"end": 691.2,
+"text": "maintenance of normal thermia is important as cold and shivering are recognised triggers for"
+},
+{
+"start": 691.2,
+"end": 697.2,
+"text": "myotonia. Postoperatively, a period of observation in a critical care setting is appropriate."
+},
+{
+"start": 701.92,
+"end": 707.76,
+"text": "The muscular discharfies are a group of inherited muscle diseases. They are characterized by"
+},
+{
+"start": 707.76,
+"end": 714.72,
+"text": "gradual destruction of skeletal muscle. Importantly, there is also commonly involvement of cardiac muscle."
+},
+{
+"start": 716.0,
+"end": 721.52,
+"text": "There is a spectrum of severity depending on the genetic mutation and the degree of muscle involvement."
+},
+{
+"start": 722.4,
+"end": 727.84,
+"text": "The classification of these disorders is based on the pattern of inheritance which can be sex"
+},
+{
+"start": 727.84,
+"end": 734.72,
+"text": "linked, autosomal dominant or autosomal recessive. The most common form of muscular dystrophy"
+},
+{
+"start": 734.72,
+"end": 741.04,
+"text": "is Duchens, which has a sex linked recessive inheritance and therefore mainly affects boys."
+},
+{
+"start": 741.6,
+"end": 747.6,
+"text": "It is the most severe form of the disease and presents with the onset of muscle weakness"
+},
+{
+"start": 747.6,
+"end": 754.48,
+"text": "between the ages of 3-5 years. This weakness is progressive and most patients are confined"
+},
+{
+"start": 754.48,
+"end": 762.32,
+"text": "to a wheelchair by their early teens. Life expectancy is approximately 25 years, with death resulting"
+},
+{
+"start": 762.32,
+"end": 768.8,
+"text": "from cardiac or respiratory failure. Becker's muscular dystrophy has a similar inheritance pattern"
+},
+{
+"start": 768.8,
+"end": 775.28,
+"text": "but a milder clinical picture. Autosomally inherited forms of the disease include fasciose"
+},
+{
+"start": 775.28,
+"end": 781.36,
+"text": "scapular humoral dystrophy which shows a dominant pattern and limb girdle dystrophy which is"
+},
+{
+"start": 781.36,
+"end": 786.88,
+"text": "recessive. Although these syndromes are infrequently encountered in routine practice,"
+},
+{
+"start": 786.88,
+"end": 792.8,
+"text": "the type of surgery these patients present for includes scoliosis correction and treatment of"
+},
+{
+"start": 792.88,
+"end": 796.447,
+"text": "contractures. What's the clinical features?"
+},
+{
+"start": 796.447,
+"end": 801.44,
+"text": "There can be severe respiratory muscle weakness"
+},
+{
+"start": 801.44,
+"end": 806.16,
+"text": "which may be exacerbated by a restrictive deficit due to chyphoscholiosis."
+},
+{
+"start": 807.36,
+"end": 813.76,
+"text": "Impaired clearance of secretions and recurrent chest infections are common. Cardiomyopathy is"
+},
+{
+"start": 813.76,
+"end": 821.2,
+"text": "a common finding and there is a significant risk of periopptivarithmias. Exposure to succumbethanium"
+},
+{
+"start": 821.2,
+"end": 827.52,
+"text": "can provoke rabdomylicis and to significant hyperkalemia due to potassium efflux from cells."
+},
+{
+"start": 828.72,
+"end": 835.36,
+"text": "Sucymethanium should therefore be avoided. There are concerns regarding a possible association"
+},
+{
+"start": 835.36,
+"end": 841.12,
+"text": "between muscular dystrophy and a reaction similar to malignant hyperpirexia on exposure"
+},
+{
+"start": 841.12,
+"end": 848.72,
+"text": "to succumbethanium or volatile agents. This is based on case reports and has so far not been"
+},
+{
+"start": 848.8,
+"end": 856.56,
+"text": "substantiated by prospective studies. Volatile agents are advocated by some for short cases"
+},
+{
+"start": 856.56,
+"end": 860.08,
+"text": "but are generally avoided for lengthy procedures."
+}
+]

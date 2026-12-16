@@ -1,0 +1,723 @@
+[
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Anaesthesia_for_Cardiac_Surgery",
+  "audio": "FinalFRCACardiac_Anaesthesia_Anaesthesia_for_Cardiac_Surgery.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Anaesthesia for Cardiac Surgery"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Anaesthesia_of_Cardiac_Patient_for_Non-cardiac_Surgery",
+  "audio": "FinalFRCACardiac_Anaesthesia_Anaesthesia_of_Cardiac_Patient_for_Non-cardiac_Surgery.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Anaesthesia of Cardiac Patient for Non-cardiac Surgery"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Arrhythmias",
+  "audio": "FinalFRCACardiac_Anaesthesia_Arrhythmias.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Arrhythmias"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Cardiomyopathy",
+  "audio": "FinalFRCACardiac_Anaesthesia_Cardiomyopathy.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Cardiomyopathy"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Congenital_Heart_Disease",
+  "audio": "FinalFRCACardiac_Anaesthesia_Congenital_Heart_Disease.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Congenital Heart Disease"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Hypertension",
+  "audio": "FinalFRCACardiac_Anaesthesia_Hypertension.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Hypertension"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Ischaemic_Heart_Disease_and_Congestive_Cardiac_Failure",
+  "audio": "FinalFRCACardiac_Anaesthesia_Ischaemic_Heart_Disease_and_Congestive_Cardiac_Failure.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Ischaemic Heart Disease and Congestive Cardiac Failure"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Pacemakers",
+  "audio": "FinalFRCACardiac_Anaesthesia_Pacemakers.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Pacemakers"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Post-operative_Management_of_MI",
+  "audio": "FinalFRCACardiac_Anaesthesia_Post-operative_Management_of_MI.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Post-operative Management of MI"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Postoperative_Management_of_Cardiac_Surgery_Patients",
+  "audio": "FinalFRCACardiac_Anaesthesia_Postoperative_Management_of_Cardiac_Surgery_Patients.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Postoperative Management of Cardiac Surgery Patients"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Preoperative_Assessment_of_Patients_with_Cardiac_Disease",
+  "audio": "FinalFRCACardiac_Anaesthesia_Preoperative_Assessment_of_Patients_with_Cardiac_Disease.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Preoperative Assessment of Patients with Cardiac Disease"
+ },
+ {
+  "slug": "FinalFRCACardiac_Anaesthesia_Valvular_Defects",
+  "audio": "FinalFRCACardiac_Anaesthesia_Valvular_Defects.mp3",
+  "category": "Cardiac Anaesthesia",
+  "color": "#ef4444",
+  "title": "Valvular Defects"
+ },
+ {
+  "slug": "FinalFRCADay_Stay_Day_Case_Selection_Criteria",
+  "audio": "FinalFRCADay_Stay_Day_Case_Selection_Criteria.mp3",
+  "category": "Day Stay",
+  "color": "#6b7280",
+  "title": "Day Case Selection Criteria"
+ },
+ {
+  "slug": "FinalFRCAENT_Bleeding_Tonsil_and_Foreign_Body",
+  "audio": "FinalFRCAENT_Bleeding_Tonsil_and_Foreign_Body.mp3",
+  "category": "ENT",
+  "color": "#f59e0b",
+  "title": "Bleeding Tonsil and Foreign Body"
+ },
+ {
+  "slug": "FinalFRCAENT_Difficult_Intubation",
+  "audio": "FinalFRCAENT_Difficult_Intubation.mp3",
+  "category": "ENT",
+  "color": "#f59e0b",
+  "title": "Difficult Intubation"
+ },
+ {
+  "slug": "FinalFRCAENT_Obstructive_Sleep_Apnoea",
+  "audio": "FinalFRCAENT_Obstructive_Sleep_Apnoea.mp3",
+  "category": "ENT",
+  "color": "#f59e0b",
+  "title": "Obstructive Sleep Apnoea"
+ },
+ {
+  "slug": "FinalFRCAENT_Performing_a_Tracheostomy",
+  "audio": "FinalFRCAENT_Performing_a_Tracheostomy.mp3",
+  "category": "ENT",
+  "color": "#f59e0b",
+  "title": "Performing a Tracheostomy"
+ },
+ {
+  "slug": "FinalFRCAENT_Upper_Airway_Infections",
+  "audio": "FinalFRCAENT_Upper_Airway_Infections.mp3",
+  "category": "ENT",
+  "color": "#f59e0b",
+  "title": "Upper Airway Infections"
+ },
+ {
+  "slug": "FinalFRCAEmergency_Medicine_Acute_Poisoning",
+  "audio": "FinalFRCAEmergency_Medicine_Acute_Poisoning.mp3",
+  "category": "Emergency Medicine",
+  "color": "#dc2626",
+  "title": "Acute Poisoning"
+ },
+ {
+  "slug": "FinalFRCAEmergency_Medicine_Burns_and_Drowning",
+  "audio": "FinalFRCAEmergency_Medicine_Burns_and_Drowning.mp3",
+  "category": "Emergency Medicine",
+  "color": "#dc2626",
+  "title": "Burns and Drowning"
+ },
+ {
+  "slug": "FinalFRCAEndocrinology_Endocrine_Disease",
+  "audio": "FinalFRCAEndocrinology_Endocrine_Disease.mp3",
+  "category": "Endocrinology",
+  "color": "#8b5cf6",
+  "title": "Endocrine Disease"
+ },
+ {
+  "slug": "FinalFRCAEndocrinology_Phaeochromocytoma",
+  "audio": "FinalFRCAEndocrinology_Phaeochromocytoma.mp3",
+  "category": "Endocrinology",
+  "color": "#8b5cf6",
+  "title": "Phaeochromocytoma"
+ },
+ {
+  "slug": "FinalFRCAEndocrinology_Thyroid_Disease_and_Thyroid_Surgery",
+  "audio": "FinalFRCAEndocrinology_Thyroid_Disease_and_Thyroid_Surgery.mp3",
+  "category": "Endocrinology",
+  "color": "#8b5cf6",
+  "title": "Thyroid Disease and Thyroid Surgery"
+ },
+ {
+  "slug": "FinalFRCAGastrointestinal_Tract_Feeding",
+  "audio": "FinalFRCAGastrointestinal_Tract_Feeding.mp3",
+  "category": "Gastrointestinal Tract",
+  "color": "#f97316",
+  "title": "Feeding"
+ },
+ {
+  "slug": "FinalFRCAGastrointestinal_Tract_Nausea_and_Vomiting",
+  "audio": "FinalFRCAGastrointestinal_Tract_Nausea_and_Vomiting.mp3",
+  "category": "Gastrointestinal Tract",
+  "color": "#f97316",
+  "title": "Nausea and Vomiting"
+ },
+ {
+  "slug": "FinalFRCAGastrointestinal_Tract_Nutrition_Requirements_and_Malnutrition",
+  "audio": "FinalFRCAGastrointestinal_Tract_Nutrition_Requirements_and_Malnutrition.mp3",
+  "category": "Gastrointestinal Tract",
+  "color": "#f97316",
+  "title": "Nutrition Requirements and Malnutrition"
+ },
+ {
+  "slug": "FinalFRCAGastrointestinal_Tract_Oesophageal_Reflux",
+  "audio": "FinalFRCAGastrointestinal_Tract_Oesophageal_Reflux.mp3",
+  "category": "Gastrointestinal Tract",
+  "color": "#f97316",
+  "title": "Oesophageal Reflux"
+ },
+ {
+  "slug": "FinalFRCAGastrointestinal_Tract_Pancreatitis",
+  "audio": "FinalFRCAGastrointestinal_Tract_Pancreatitis.mp3",
+  "category": "Gastrointestinal Tract",
+  "color": "#f97316",
+  "title": "Pancreatitis"
+ },
+ {
+  "slug": "FinalFRCAHaematological_Abnormalities_of_Coagulation_and_Haemostasis",
+  "audio": "FinalFRCAHaematological_Abnormalities_of_Coagulation_and_Haemostasis.mp3",
+  "category": "Haematological",
+  "color": "#ec4899",
+  "title": "Abnormalities of Coagulation and Haemostasis"
+ },
+ {
+  "slug": "FinalFRCAHaematological_Anaemia_and_Abnormal_Haemoglobins",
+  "audio": "FinalFRCAHaematological_Anaemia_and_Abnormal_Haemoglobins.mp3",
+  "category": "Haematological",
+  "color": "#ec4899",
+  "title": "Anaemia and Abnormal Haemoglobins"
+ },
+ {
+  "slug": "FinalFRCAHaematological_Anticoagulant_Agents",
+  "audio": "FinalFRCAHaematological_Anticoagulant_Agents.mp3",
+  "category": "Haematological",
+  "color": "#ec4899",
+  "title": "Anticoagulant Agents"
+ },
+ {
+  "slug": "FinalFRCAHaematological_Antiplatelet_Agents_and_Antifibrinolytic_Agents",
+  "audio": "FinalFRCAHaematological_Antiplatelet_Agents_and_Antifibrinolytic_Agents.mp3",
+  "category": "Haematological",
+  "color": "#ec4899",
+  "title": "Antiplatelet Agents and Antifibrinolytic Agents"
+ },
+ {
+  "slug": "FinalFRCAHaematological_Blood_Groups",
+  "audio": "FinalFRCAHaematological_Blood_Groups.mp3",
+  "category": "Haematological",
+  "color": "#ec4899",
+  "title": "Blood Groups"
+ },
+ {
+  "slug": "FinalFRCAHepatology_Hepatic_Failure",
+  "audio": "FinalFRCAHepatology_Hepatic_Failure.mp3",
+  "category": "Hepatology",
+  "color": "#b45309",
+  "title": "Hepatic Failure"
+ },
+ {
+  "slug": "FinalFRCAHepatology_Jaundice",
+  "audio": "FinalFRCAHepatology_Jaundice.mp3",
+  "category": "Hepatology",
+  "color": "#b45309",
+  "title": "Jaundice"
+ },
+ {
+  "slug": "FinalFRCAIntensive_Care_Medicine_ARDS_and_Ventilation_Difficulties",
+  "audio": "FinalFRCAIntensive_Care_Medicine_ARDS_and_Ventilation_Difficulties.mp3",
+  "category": "Intensive Care Medicine",
+  "color": "#0ea5e9",
+  "title": "ARDS and Ventilation Difficulties"
+ },
+ {
+  "slug": "FinalFRCAIntensive_Care_Medicine_High_Risk_Surgical_Patient",
+  "audio": "FinalFRCAIntensive_Care_Medicine_High_Risk_Surgical_Patient.mp3",
+  "category": "Intensive Care Medicine",
+  "color": "#0ea5e9",
+  "title": "High Risk Surgical Patient"
+ },
+ {
+  "slug": "FinalFRCAIntensive_Care_Medicine_Management_of_Multi_Organ_Failure",
+  "audio": "FinalFRCAIntensive_Care_Medicine_Management_of_Multi_Organ_Failure.mp3",
+  "category": "Intensive Care Medicine",
+  "color": "#0ea5e9",
+  "title": "Management of Multi Organ Failure"
+ },
+ {
+  "slug": "FinalFRCAIntensive_Care_Medicine_Management_of_Severe_Sepsis",
+  "audio": "FinalFRCAIntensive_Care_Medicine_Management_of_Severe_Sepsis.mp3",
+  "category": "Intensive Care Medicine",
+  "color": "#0ea5e9",
+  "title": "Management of Severe Sepsis"
+ },
+ {
+  "slug": "FinalFRCAMetabolism_Diabetes",
+  "audio": "FinalFRCAMetabolism_Diabetes.mp3",
+  "category": "Metabolism",
+  "color": "#10b981",
+  "title": "Diabetes"
+ },
+ {
+  "slug": "FinalFRCAMetabolism_Hormonal_and_Metabolic_Response_to_Trauma",
+  "audio": "FinalFRCAMetabolism_Hormonal_and_Metabolic_Response_to_Trauma.mp3",
+  "category": "Metabolism",
+  "color": "#10b981",
+  "title": "Hormonal and Metabolic Response to Trauma"
+ },
+ {
+  "slug": "FinalFRCAMetabolism_Hyperthermia",
+  "audio": "FinalFRCAMetabolism_Hyperthermia.mp3",
+  "category": "Metabolism",
+  "color": "#10b981",
+  "title": "Hyperthermia"
+ },
+ {
+  "slug": "FinalFRCAMetabolism_Hypothermia",
+  "audio": "FinalFRCAMetabolism_Hypothermia.mp3",
+  "category": "Metabolism",
+  "color": "#10b981",
+  "title": "Hypothermia"
+ },
+ {
+  "slug": "FinalFRCAMetabolism_Obesity",
+  "audio": "FinalFRCAMetabolism_Obesity.mp3",
+  "category": "Metabolism",
+  "color": "#10b981",
+  "title": "Obesity"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Anaesthesia_for_an_MRI_Scan",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Anaesthesia_for_an_MRI_Scan.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Anaesthesia for an MRI Scan"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Brainstem_Death",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Brainstem_Death.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Brainstem Death"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Depth_of_Anaesthesia_Monitoring",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Depth_of_Anaesthesia_Monitoring.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Depth of Anaesthesia Monitoring"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_ECT_and_Anti-Psychotics",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_ECT_and_Anti-Psychotics.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "ECT and Anti-Psychotics"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Epilepsy",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Epilepsy.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Epilepsy"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Head_Injuries_and_Control_of_ICP",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Head_Injuries_and_Control_of_ICP.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Head Injuries and Control of ICP"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Late_Management_of_Spinal_Cord_Injury",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Late_Management_of_Spinal_Cord_Injury.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Late Management of Spinal Cord Injury"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Management_of_Acute_Spinal_Cord_Injury",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Management_of_Acute_Spinal_Cord_Injury.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Management of Acute Spinal Cord Injury"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Principles_for_Craniotomy",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Principles_for_Craniotomy.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Principles for Craniotomy"
+ },
+ {
+  "slug": "FinalFRCANeurosurgical_Anaesthesia_Subarachnnoid_Haemorrhage",
+  "audio": "FinalFRCANeurosurgical_Anaesthesia_Subarachnnoid_Haemorrhage.mp3",
+  "category": "Neurosurgical Anaesthesia",
+  "color": "#6366f1",
+  "title": "Subarachnnoid Haemorrhage"
+ },
+ {
+  "slug": "FinalFRCAObstetrics_Anaesthesia_in_Early_Pregnancy",
+  "audio": "FinalFRCAObstetrics_Anaesthesia_in_Early_Pregnancy.mp3",
+  "category": "Obstetrics",
+  "color": "#db2777",
+  "title": "Anaesthesia in Early Pregnancy"
+ },
+ {
+  "slug": "FinalFRCAObstetrics_Medical_Diseases_Complicating_Pregnancy_1",
+  "audio": "FinalFRCAObstetrics_Medical_Diseases_Complicating_Pregnancy_1.mp3",
+  "category": "Obstetrics",
+  "color": "#db2777",
+  "title": "Medical Diseases Complicating Pregnancy 1"
+ },
+ {
+  "slug": "FinalFRCAObstetrics_Medical_Diseases_Complicating_Pregnancy_2",
+  "audio": "FinalFRCAObstetrics_Medical_Diseases_Complicating_Pregnancy_2.mp3",
+  "category": "Obstetrics",
+  "color": "#db2777",
+  "title": "Medical Diseases Complicating Pregnancy 2"
+ },
+ {
+  "slug": "FinalFRCAObstetrics_Physiological_and_Anatomical_Changes_of_Pregnancy",
+  "audio": "FinalFRCAObstetrics_Physiological_and_Anatomical_Changes_of_Pregnancy.mp3",
+  "category": "Obstetrics",
+  "color": "#db2777",
+  "title": "Physiological and Anatomical Changes of Pregnancy"
+ },
+ {
+  "slug": "FinalFRCAObstetrics_Pre-eclampsia",
+  "audio": "FinalFRCAObstetrics_Pre-eclampsia.mp3",
+  "category": "Obstetrics",
+  "color": "#db2777",
+  "title": "Pre-eclampsia"
+ },
+ {
+  "slug": "FinalFRCAOphthalmic_Cataract_and_Detached_Retina",
+  "audio": "FinalFRCAOphthalmic_Cataract_and_Detached_Retina.mp3",
+  "category": "Ophthalmic",
+  "color": "#059669",
+  "title": "Cataract and Detached Retina"
+ },
+ {
+  "slug": "FinalFRCAOphthalmic_Control_of_Intraocular_Pressure",
+  "audio": "FinalFRCAOphthalmic_Control_of_Intraocular_Pressure.mp3",
+  "category": "Ophthalmic",
+  "color": "#059669",
+  "title": "Control of Intraocular Pressure"
+ },
+ {
+  "slug": "FinalFRCAOphthalmic_Orbital_Anatomy",
+  "audio": "FinalFRCAOphthalmic_Orbital_Anatomy.mp3",
+  "category": "Ophthalmic",
+  "color": "#059669",
+  "title": "Orbital Anatomy"
+ },
+ {
+  "slug": "FinalFRCAOphthalmic_Penetrating_Eye_Injury",
+  "audio": "FinalFRCAOphthalmic_Penetrating_Eye_Injury.mp3",
+  "category": "Ophthalmic",
+  "color": "#059669",
+  "title": "Penetrating Eye Injury"
+ },
+ {
+  "slug": "FinalFRCAOphthalmic_Strabismum",
+  "audio": "FinalFRCAOphthalmic_Strabismum.mp3",
+  "category": "Ophthalmic",
+  "color": "#059669",
+  "title": "Strabismum"
+ },
+ {
+  "slug": "FinalFRCAOrthopaedics_Embolic_Disease",
+  "audio": "FinalFRCAOrthopaedics_Embolic_Disease.mp3",
+  "category": "Orthopaedics",
+  "color": "#64748b",
+  "title": "Embolic Disease"
+ },
+ {
+  "slug": "FinalFRCAOrthopaedics_Myasthenia_and_Muscle_Diseases",
+  "audio": "FinalFRCAOrthopaedics_Myasthenia_and_Muscle_Diseases.mp3",
+  "category": "Orthopaedics",
+  "color": "#64748b",
+  "title": "Myasthenia and Muscle Diseases"
+ },
+ {
+  "slug": "FinalFRCAOrthopaedics_Procedures_under_Tourniquet",
+  "audio": "FinalFRCAOrthopaedics_Procedures_under_Tourniquet.mp3",
+  "category": "Orthopaedics",
+  "color": "#64748b",
+  "title": "Procedures under Tourniquet"
+ },
+ {
+  "slug": "FinalFRCAOrthopaedics_Rheumatoid_Arthritis",
+  "audio": "FinalFRCAOrthopaedics_Rheumatoid_Arthritis.mp3",
+  "category": "Orthopaedics",
+  "color": "#64748b",
+  "title": "Rheumatoid Arthritis"
+ },
+ {
+  "slug": "FinalFRCAPaediatric_and_Neonatal_Development_in_infancy_and_childhood",
+  "audio": "FinalFRCAPaediatric_and_Neonatal_Development_in_infancy_and_childhood.mp3",
+  "category": "Paediatric & Neonatal",
+  "color": "#fbbf24",
+  "title": "Development in infancy and childhood"
+ },
+ {
+  "slug": "FinalFRCAPaediatric_and_Neonatal_Intussuception",
+  "audio": "FinalFRCAPaediatric_and_Neonatal_Intussuception.mp3",
+  "category": "Paediatric & Neonatal",
+  "color": "#fbbf24",
+  "title": "Intussuception"
+ },
+ {
+  "slug": "FinalFRCAPaediatric_and_Neonatal_Neonatal_Resuscitation_and_Effects_of_Prematurity",
+  "audio": "FinalFRCAPaediatric_and_Neonatal_Neonatal_Resuscitation_and_Effects_of_Prematurity.mp3",
+  "category": "Paediatric & Neonatal",
+  "color": "#fbbf24",
+  "title": "Neonatal Resuscitation and Effects of Prematurity"
+ },
+ {
+  "slug": "FinalFRCAPaediatric_and_Neonatal_Oesophageal_atresia_Diaphragmatic_Hernia_and_Exomphalos",
+  "audio": "FinalFRCAPaediatric_and_Neonatal_Oesophageal_atresia_Diaphragmatic_Hernia_and_Exomphalos.mp3",
+  "category": "Paediatric & Neonatal",
+  "color": "#fbbf24",
+  "title": "Oesophageal atresia Diaphragmatic Hernia and Exomphalos"
+ },
+ {
+  "slug": "FinalFRCAPaediatric_and_Neonatal_Principles_of_Neonatal_Physiology",
+  "audio": "FinalFRCAPaediatric_and_Neonatal_Principles_of_Neonatal_Physiology.mp3",
+  "category": "Paediatric & Neonatal",
+  "color": "#fbbf24",
+  "title": "Principles of Neonatal Physiology"
+ },
+ {
+  "slug": "FinalFRCAPaediatric_and_Neonatal_Pyloric_Stenosis",
+  "audio": "FinalFRCAPaediatric_and_Neonatal_Pyloric_Stenosis.mp3",
+  "category": "Paediatric & Neonatal",
+  "color": "#fbbf24",
+  "title": "Pyloric Stenosis"
+ },
+ {
+  "slug": "FinalFRCAPain_Assessment_of_Acute_and_Chronic_Pain",
+  "audio": "FinalFRCAPain_Assessment_of_Acute_and_Chronic_Pain.mp3",
+  "category": "Pain",
+  "color": "#a855f7",
+  "title": "Assessment of Acute and Chronic Pain"
+ },
+ {
+  "slug": "FinalFRCAPain_Back_Pain",
+  "audio": "FinalFRCAPain_Back_Pain.mp3",
+  "category": "Pain",
+  "color": "#a855f7",
+  "title": "Back Pain"
+ },
+ {
+  "slug": "FinalFRCAPain_Neuropathic_Pain",
+  "audio": "FinalFRCAPain_Neuropathic_Pain.mp3",
+  "category": "Pain",
+  "color": "#a855f7",
+  "title": "Neuropathic Pain"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_ANS_Anatomy",
+  "audio": "FinalFRCARegional_Anaesthesia_ANS_Anatomy.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "ANS Anatomy"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Anatomy_of_Central_Venous_Access",
+  "audio": "FinalFRCARegional_Anaesthesia_Anatomy_of_Central_Venous_Access.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Anatomy of Central Venous Access"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Anatomy_of_Extradural_Space",
+  "audio": "FinalFRCARegional_Anaesthesia_Anatomy_of_Extradural_Space.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Anatomy of Extradural Space"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Anatomy_of_the_Trachea_and_Bronchi",
+  "audio": "FinalFRCARegional_Anaesthesia_Anatomy_of_the_Trachea_and_Bronchi.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Anatomy of the Trachea and Bronchi"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Ankle_and_Knee_Blocks",
+  "audio": "FinalFRCARegional_Anaesthesia_Ankle_and_Knee_Blocks.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Ankle and Knee Blocks"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Brachial_Plexus_Interscalene_and_Axillary_Blocks",
+  "audio": "FinalFRCARegional_Anaesthesia_Brachial_Plexus_Interscalene_and_Axillary_Blocks.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Brachial Plexus Interscalene and Axillary Blocks"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Caudal_Block",
+  "audio": "FinalFRCARegional_Anaesthesia_Caudal_Block.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Caudal Block"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Cranial_Nerves",
+  "audio": "FinalFRCARegional_Anaesthesia_Cranial_Nerves.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Cranial Nerves"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_LA_Toxicity",
+  "audio": "FinalFRCARegional_Anaesthesia_LA_Toxicity.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "LA Toxicity"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Lumbar_Plexus_Femoral_and_Sciatic_Nerve_Blocks",
+  "audio": "FinalFRCARegional_Anaesthesia_Lumbar_Plexus_Femoral_and_Sciatic_Nerve_Blocks.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Lumbar Plexus Femoral and Sciatic Nerve Blocks"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Stellate_Ganglion_and_Celiac_Plexus_Blocks",
+  "audio": "FinalFRCARegional_Anaesthesia_Stellate_Ganglion_and_Celiac_Plexus_Blocks.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Stellate Ganglion and Celiac Plexus Blocks"
+ },
+ {
+  "slug": "FinalFRCARegional_Anaesthesia_Ulnar_Median_and_Radial_Nerve_Blocks",
+  "audio": "FinalFRCARegional_Anaesthesia_Ulnar_Median_and_Radial_Nerve_Blocks.mp3",
+  "category": "Regional Anaesthesia",
+  "color": "#2563eb",
+  "title": "Ulnar Median and Radial Nerve Blocks"
+ },
+ {
+  "slug": "FinalFRCARenal_Calcium_and_Magnesium_Homeostatis",
+  "audio": "FinalFRCARenal_Calcium_and_Magnesium_Homeostatis.mp3",
+  "category": "Renal",
+  "color": "#0891b2",
+  "title": "Calcium and Magnesium Homeostatis"
+ },
+ {
+  "slug": "FinalFRCARenal_Hypokalaemia_and_Hyperkalaemia",
+  "audio": "FinalFRCARenal_Hypokalaemia_and_Hyperkalaemia.mp3",
+  "category": "Renal",
+  "color": "#0891b2",
+  "title": "Hypokalaemia and Hyperkalaemia"
+ },
+ {
+  "slug": "FinalFRCARenal_Hyponatraemia_and_Hypernatraemia",
+  "audio": "FinalFRCARenal_Hyponatraemia_and_Hypernatraemia.mp3",
+  "category": "Renal",
+  "color": "#0891b2",
+  "title": "Hyponatraemia and Hypernatraemia"
+ },
+ {
+  "slug": "FinalFRCARenal_Renal_Failure",
+  "audio": "FinalFRCARenal_Renal_Failure.mp3",
+  "category": "Renal",
+  "color": "#0891b2",
+  "title": "Renal Failure"
+ },
+ {
+  "slug": "FinalFRCARenal_Renal_Replacement_Therapy",
+  "audio": "FinalFRCARenal_Renal_Replacement_Therapy.mp3",
+  "category": "Renal",
+  "color": "#0891b2",
+  "title": "Renal Replacement Therapy"
+ },
+ {
+  "slug": "FinalFRCAThoracics_Anaesthesia_for_Bronchoscopy",
+  "audio": "FinalFRCAThoracics_Anaesthesia_for_Bronchoscopy.mp3",
+  "category": "Thoracics",
+  "color": "#7c3aed",
+  "title": "Anaesthesia for Bronchoscopy"
+ },
+ {
+  "slug": "FinalFRCAThoracics_COPD_and_Asthma",
+  "audio": "FinalFRCAThoracics_COPD_and_Asthma.mp3",
+  "category": "Thoracics",
+  "color": "#7c3aed",
+  "title": "COPD and Asthma"
+ },
+ {
+  "slug": "FinalFRCAThoracics_Lung_Cancer_and_Pulmonary_Fibrosis",
+  "audio": "FinalFRCAThoracics_Lung_Cancer_and_Pulmonary_Fibrosis.mp3",
+  "category": "Thoracics",
+  "color": "#7c3aed",
+  "title": "Lung Cancer and Pulmonary Fibrosis"
+ },
+ {
+  "slug": "FinalFRCAThoracics_One_Lung_Ventilation",
+  "audio": "FinalFRCAThoracics_One_Lung_Ventilation.mp3",
+  "category": "Thoracics",
+  "color": "#7c3aed",
+  "title": "One Lung Ventilation"
+ },
+ {
+  "slug": "FinalFRCAThoracics_Oxygen_Toxicity",
+  "audio": "FinalFRCAThoracics_Oxygen_Toxicity.mp3",
+  "category": "Thoracics",
+  "color": "#7c3aed",
+  "title": "Oxygen Toxicity"
+ },
+ {
+  "slug": "FinalFRCAThoracics_Pneumonia",
+  "audio": "FinalFRCAThoracics_Pneumonia.mp3",
+  "category": "Thoracics",
+  "color": "#7c3aed",
+  "title": "Pneumonia"
+ },
+ {
+  "slug": "FinalFRCAThoracics_Pneumothorax",
+  "audio": "FinalFRCAThoracics_Pneumothorax.mp3",
+  "category": "Thoracics",
+  "color": "#7c3aed",
+  "title": "Pneumothorax"
+ },
+ {
+  "slug": "FinalFRCAVascular_Abdominal_Aortic_Aneurysm",
+  "audio": "FinalFRCAVascular_Abdominal_Aortic_Aneurysm.mp3",
+  "category": "Vascular",
+  "color": "#ea580c",
+  "title": "Abdominal Aortic Aneurysm"
+ },
+ {
+  "slug": "FinalFRCAVascular_Carotid_Endartarectomy",
+  "audio": "FinalFRCAVascular_Carotid_Endartarectomy.mp3",
+  "category": "Vascular",
+  "color": "#ea580c",
+  "title": "Carotid Endartarectomy"
+ }
+]

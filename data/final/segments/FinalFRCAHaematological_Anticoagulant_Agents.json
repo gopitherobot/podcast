@@ -1,0 +1,762 @@
+[
+{
+"start": 0.0,
+"end": 2.16,
+"text": "Anticoagulant agents."
+},
+{
+"start": 2.76,
+"end": 5.2,
+"text": "Can you classify anticoagulants?"
+},
+{
+"start": 5.52,
+"end": 8.04,
+"text": "Remember, as with everything,"
+},
+{
+"start": 8.04,
+"end": 10.44,
+"text": "you should classify the drugs if possible"
+},
+{
+"start": 10.44,
+"end": 12.8,
+"text": "as you'll be less likely to forget any."
+},
+{
+"start": 14.16,
+"end": 16.72,
+"text": "Anticoagulant drugs can be classified"
+},
+{
+"start": 16.72,
+"end": 19.4,
+"text": "into those that inhibit platelet function,"
+},
+{
+"start": 19.4,
+"end": 21.84,
+"text": "those that affect the clotting cascade,"
+},
+{
+"start": 21.84,
+"end": 26.08,
+"text": "and those that lead to the breakdown of a clot once it has formed."
+},
+{
+"start": 26.28,
+"end": 28.48,
+"text": "Can you now tell me about the drug's exerted effect"
+},
+{
+"start": 28.48,
+"end": 32.28,
+"text": "on the clotting cascade that you mentioned in your initial classification?"
+},
+{
+"start": 32.8,
+"end": 35.52,
+"text": "Once again, guys, it's easier to understand"
+},
+{
+"start": 35.52,
+"end": 39.56,
+"text": "how these drugs work by having an understanding of the clotting cascade."
+},
+{
+"start": 39.96,
+"end": 42.16,
+"text": "Try and describe the clotting cascade"
+},
+{
+"start": 42.16,
+"end": 45.96,
+"text": "and then relate the drugs to this when discussing how they work."
+},
+{
+"start": 47.48,
+"end": 50.68,
+"text": "The classical description of the clotting cascade"
+},
+{
+"start": 50.68,
+"end": 53.04,
+"text": "consists of a series of clotting factors"
+},
+{
+"start": 53.04,
+"end": 56.8,
+"text": "that are present within the plasma in an inactive state."
+},
+{
+"start": 57.44,
+"end": 62.4,
+"text": "Activation of one leads to activation of the next in a cascade fashion."
+},
+{
+"start": 63.08,
+"end": 67.24,
+"text": "Various cofactors are required at certain stages of the pathway."
+},
+{
+"start": 67.64,
+"end": 70.92,
+"text": "The purpose of the cascade is to produce thrombin"
+},
+{
+"start": 70.92,
+"end": 75.48,
+"text": "which can convert soluble fibroinogen to insoluble fibrin,"
+},
+{
+"start": 75.48,
+"end": 77.44,
+"text": "leading to clot formation."
+},
+{
+"start": 77.96,
+"end": 82.56,
+"text": "The clotting cascade is classically quoted as having two limbs,"
+},
+{
+"start": 82.56,
+"end": 86.04,
+"text": "the intrinsic pathway and the extrinsic pathway."
+},
+{
+"start": 86.52,
+"end": 89.96,
+"text": "These then converge to form the final common pathway."
+},
+{
+"start": 90.84,
+"end": 96.2,
+"text": "The intrinsic pathway consists of factors 12, 11 and 9"
+},
+{
+"start": 96.48,
+"end": 99.56,
+"text": "and is activated by blood coming into contact"
+},
+{
+"start": 99.8,
+"end": 102.52,
+"text": "with subendothelial connective tissues."
+},
+{
+"start": 103.36,
+"end": 107.52,
+"text": "The extrinsic pathway consists of factors 3 and 7"
+},
+{
+"start": 107.8,
+"end": 112.88,
+"text": "and is activated by tissue damage much more rapidly than the intrinsic pathway."
+},
+{
+"start": 113.52,
+"end": 117.92,
+"text": "Its purpose is to help promote activation of the intrinsic pathway."
+},
+{
+"start": 118.8,
+"end": 123.12,
+"text": "The final common pathway starts by activation of factor 10"
+},
+{
+"start": 123.4,
+"end": 126.72,
+"text": "which occurs as the end result of both pathways."
+},
+{
+"start": 127.36,
+"end": 131.64,
+"text": "Activated factor 10 converts pro thrombin to thrombin"
+},
+{
+"start": 131.88,
+"end": 136.76,
+"text": "which in turn converts fibroinogen to fibrin, as already mentioned."
+},
+{
+"start": 138.08,
+"end": 142.44,
+"text": "Drugs that affect the clotting cascade can be classified into"
+},
+{
+"start": 143.36,
+"end": 150.16,
+"text": "A, vitamin K antagonists which would include warfarin and phenin dion."
+},
+{
+"start": 151.28,
+"end": 157.0,
+"text": "B, factor 10 A inhibitors which can be subdivided into one"
+},
+{
+"start": 157.24,
+"end": 163.8,
+"text": "unfractionated heparin, two low molecular weight heparins such as inoxoparin,"
+},
+{
+"start": 164.68,
+"end": 169.36,
+"text": "three oligosaccharides such as fondreparinux,"
+},
+{
+"start": 169.36,
+"end": 176.24,
+"text": "four heparin oids such as danaperoid sodium."
+},
+{
+"start": 177.92,
+"end": 183.4,
+"text": "C, direct thrombin inhibitors which can be subdivided into one"
+},
+{
+"start": 183.8,
+"end": 193.76,
+"text": "by valent compounds such as lepyrudin, two univalent compounds such as argatraban,"
+},
+{
+"start": 194.76,
+"end": 196.76,
+"text": "D, others."
+},
+{
+"start": 197.28,
+"end": 204.08,
+"text": "For completeness we should also include activated protein C as a drug that may affect the clotting cascade."
+},
+{
+"start": 204.48,
+"end": 208.12,
+"text": "This is a naturally occurring inhibitor of the clotting cascade."
+},
+{
+"start": 208.56,
+"end": 216.56,
+"text": "More recently it has been used in the intensive care setting for its potential role in treating patients with severe sepsis."
+},
+{
+"start": 217.44,
+"end": 219.12,
+"text": "Tell me how warfarin works."
+},
+{
+"start": 219.12,
+"end": 225.08,
+"text": "Warfarin and phenin dion are both cumerin derivatives."
+},
+{
+"start": 225.08,
+"end": 234.08,
+"text": "Cumerin is a naturally occurring compound found in some plants that is toxic and was noted to have antichyagolant properties."
+},
+{
+"start": 236.08,
+"end": 248.16,
+"text": "Warfarin works by inhibiting the reduction of vitamin K. Vitamin K is required in its active reduced form as a cofactor in the carboxylation of glutamic acid residues"
+},
+{
+"start": 248.16,
+"end": 253.72,
+"text": "in the production of factors 2, 7, 9 and 10 in the liver."
+},
+{
+"start": 253.72,
+"end": 260.92,
+"text": "Inhibition of vitamin K reduction therefore leads to an inhibition of clotting factor production."
+},
+{
+"start": 260.92,
+"end": 265.88,
+"text": "Since this process requires the inhibition of synthesis of new factors,"
+},
+{
+"start": 265.88,
+"end": 271.44,
+"text": "warfarin may take up to 72 hours to have a full effect on the clotting cascade."
+},
+{
+"start": 272.4,
+"end": 283.6,
+"text": "The effects of warfarin need to be carefully monitored on a regular basis by checking a patient's pro-thombin time or INR, international normalized ratio."
+},
+{
+"start": 283.6,
+"end": 295.4,
+"text": "It is important to note that since warfarin is metabolized by the liver, factors leading to liver enzyme induction or inhibition will have an effect on the levels of warfarin."
+},
+{
+"start": 295.44,
+"end": 305.84,
+"text": "For example, alcohol and some antibiotics such as erythromycin lead to an inhibition of metabolism and therefore an increase in warfarin levels."
+},
+{
+"start": 305.84,
+"end": 315.12,
+"text": "Conversely drugs as the barbiturates and carbamazepine induce liver enzymes and therefore reduce the levels of warfarin."
+},
+{
+"start": 315.12,
+"end": 317.12,
+"text": "How does heparin work?"
+},
+{
+"start": 317.12,
+"end": 322.52,
+"text": "What is the difference between unfractionate heparin and low molecular weight heparin?"
+},
+{
+"start": 323.52,
+"end": 333.96,
+"text": "Heparin is a naturally occurring sulfated glycosaminoglycan, which has been found in various sizes within mast cells and liver cells."
+},
+{
+"start": 333.96,
+"end": 345.48,
+"text": "Heparin has its effect by increasing the activity of antithrombin-3, a naturally occurring inhibitor of the clotting cascade by up to a thousand times."
+},
+{
+"start": 345.48,
+"end": 360.44,
+"text": "When antithrombin-3 binds to thrombin and inactive complex forms, antithrombin-3 also in activates other factors, including 2, 9, 10, 11 and 12."
+},
+{
+"start": 360.44,
+"end": 371.44,
+"text": "Unfractionated heparin inhibits factor 10a at low concentrations but will also inhibit these other factors as blood concentrations rise."
+},
+{
+"start": 371.92,
+"end": 382.4,
+"text": "It has to be administered as a continuous infusion to achieve therapeutic blood levels and its effects wear off within about 4 hours of stopping the infusion."
+},
+{
+"start": 382.4,
+"end": 391.0,
+"text": "Monitoring of the activated partial thromboplastin time or aptt is required to adjust the infusion rate."
+},
+{
+"start": 391.0,
+"end": 395.88,
+"text": "This is a measure of the intrinsic clotting cascade."
+},
+{
+"start": 396.0,
+"end": 408.84,
+"text": "Low molecular weight heparins such as inoxoparin and tinzoparin are the smaller weight fractions ranging from 2000 to 8000 doltons of the heparin."
+},
+{
+"start": 408.84,
+"end": 417.84,
+"text": "Compared with unfractionated heparin, they are more effective at inhibiting factor 10a and have minimal effect on the other factors."
+},
+{
+"start": 417.84,
+"end": 428.32,
+"text": "For this reason, their effectiveness cannot be measured using the aptt. Levels of factor 10a can be measured, although this is not routinely done."
+},
+{
+"start": 428.32,
+"end": 436.8,
+"text": "They have the benefit over unfractionated heparin of having a longer half-life so they can be given as a once daily injection."
+},
+{
+"start": 436.8,
+"end": 440.8,
+"text": "What can you tell me about heparin-induced thrombocytopenia?"
+},
+{
+"start": 440.8,
+"end": 444.8,
+"text": "If you're asked about this, what are you doing well?"
+},
+{
+"start": 445.04,
+"end": 455.04,
+"text": "There are two causes of thrombocytopenia related to the use of heparin. These can be divided into type 1 and type 2."
+},
+{
+"start": 455.04,
+"end": 462.32,
+"text": "Type 1 is a non-immune mediated thrombocytopenia, which is reasonably common following the use of heparin."
+},
+{
+"start": 462.32,
+"end": 471.28,
+"text": "It does not usually cause any problems and the platelet count usually recovers quickly even when the heparin isn't stopped."
+},
+{
+"start": 471.36,
+"end": 477.44,
+"text": "Type 2, however, is an immune mediated process with much more serious consequences."
+},
+{
+"start": 477.44,
+"end": 486.64,
+"text": "It usually occurs after exposure to unfractionated heparin, although it may also be associated with use of low molecular weight heparin."
+},
+{
+"start": 486.64,
+"end": 495.84,
+"text": "It occurs when heparin complexes with platelet factor 4 forming antigenic material to which antibodies form."
+},
+{
+"start": 495.92,
+"end": 502.48,
+"text": "This leads to platelet activation, generation of thrombus and then a thrombocytopenia."
+},
+{
+"start": 502.48,
+"end": 510.0,
+"text": "This therefore causes a pro-thrombotic state. Patients are therefore at risk of severe thrombotic events,"
+},
+{
+"start": 510.0,
+"end": 516.48,
+"text": "such as stroke, pulmonary embolus, myocardial infarction, and lymischemia."
+},
+{
+"start": 516.48,
+"end": 522.88,
+"text": "The platelet count rarely drops very low and therefore patients are less at risk of bleeding."
+},
+{
+"start": 522.96,
+"end": 530.48,
+"text": "This condition may occur 5 to 15 days after heparin has been given, even if it is no longer being administered."
+},
+{
+"start": 530.48,
+"end": 536.56,
+"text": "It is important to consider the condition in patients with an unexplained thrombocytopenia,"
+},
+{
+"start": 536.56,
+"end": 540.8,
+"text": "in patients with thrombosis associated with thrombocytopenia,"
+},
+{
+"start": 540.8,
+"end": 547.52,
+"text": "and in those with necrotic lesions at the site of previous heparin injections."
+},
+{
+"start": 547.52,
+"end": 553.76,
+"text": "If a patient is suspected of having heparin-induced thrombocytopenia, HIT or HIT,"
+},
+{
+"start": 554.48,
+"end": 561.6,
+"text": "a HIT screen can be sent to look for immune complexes. The result from this can take some days,"
+},
+{
+"start": 561.6,
+"end": 566.8,
+"text": "so in the meantime the patient should have any heparin or low molecular weight heparin stopped."
+},
+{
+"start": 567.6,
+"end": 573.36,
+"text": "An alternative anticoagulant should be started, such as a direct thrombin inhibitor,"
+},
+{
+"start": 573.36,
+"end": 579.36,
+"text": "lepyrudin or argatraban, or an alternative factor 10A inhibitor,"
+},
+{
+"start": 580.0,
+"end": 588.08,
+"text": "danaperoid sodium, or fondaparinux. Once the platelet count has recovered to acceptable levels,"
+},
+{
+"start": 588.64,
+"end": 593.52,
+"text": "warfarin therapy can be considered for long term anticoagulation if required."
+},
+{
+"start": 594.72,
+"end": 596.4,
+"text": "What is danaperoid sodium?"
+},
+{
+"start": 596.72,
+"end": 604.64,
+"text": "Danaperoid sodium is a low molecular weight heparinoid and is effective first line treatment"
+},
+{
+"start": 604.64,
+"end": 611.44,
+"text": "for heparin-induced thrombocytopenia. Unlike low molecular weight heparin,"
+},
+{
+"start": 611.44,
+"end": 617.92,
+"text": "danaperoid has a low cross-reactivity with heparin associated antiplatelet antibodies,"
+},
+{
+"start": 617.92,
+"end": 624.16,
+"text": "and so does not cause the HIT syndrome itself. Like low molecular weight heparin,"
+},
+{
+"start": 624.16,
+"end": 628.64,
+"text": "its activity can be monitored by measuring plasma factor 10A levels."
+},
+{
+"start": 629.6,
+"end": 634.4,
+"text": "What recommendations do you know of regarding patients taking anticoagulant medications"
+},
+{
+"start": 634.4,
+"end": 636.64,
+"text": "and performing a central New York seal blockade?"
+},
+{
+"start": 638.96,
+"end": 644.8,
+"text": "It is relatively common for patients receiving some form of anticoagulation to require a central"
+},
+{
+"start": 644.8,
+"end": 650.8,
+"text": "New York seal blockade for surgery. Clearly a patient that is fully anticoagulated with any"
+},
+{
+"start": 650.8,
+"end": 657.52,
+"text": "form of anticoagulant should not receive a New York seal block as the risk of epidural hematoma"
+},
+{
+"start": 657.52,
+"end": 664.24,
+"text": "formation would be too great. For patients receiving warfarin, it is generally accepted"
+},
+{
+"start": 664.24,
+"end": 668.8,
+"text": "that an epidural can be cited if the INR is less than 1.5."
+},
+{
+"start": 670.4,
+"end": 676.24,
+"text": "For patients receiving unfractionated heparin as an infusion, at least four hours should have"
+},
+{
+"start": 676.24,
+"end": 680.56,
+"text": "elapsed between stopping the infusion and citing an epidural catheter."
+},
+{
+"start": 681.76,
+"end": 687.28,
+"text": "For patients receiving low molecular weight heparin, at least 12 hours should have passed since"
+},
+{
+"start": 687.28,
+"end": 694.24,
+"text": "the last dose before inserting or removing an epidural catheter. Another two hours should pass"
+},
+{
+"start": 694.24,
+"end": 700.4,
+"text": "after inserting or removing an epidural catheter before giving the next dose of low molecular weight"
+},
+{
+"start": 700.56,
+"end": 707.68,
+"text": "heparin. For surgery where large doses of heparin may be given intraoperatively, such as"
+},
+{
+"start": 707.68,
+"end": 714.64,
+"text": "vascular surgery, summoning the tests are cautious about citing an epidural catheter. However large"
+},
+{
+"start": 714.64,
+"end": 720.08,
+"text": "observational studies have shown no increased incidence of epidural hematoma formation."
+},
+{
+"start": 721.36,
+"end": 727.52,
+"text": "Finally, many patients come into hospital taking antiplatelet agents. It is generally accepted"
+},
+{
+"start": 727.52,
+"end": 733.2,
+"text": "that a patient taking low dose aspirin can have an epidural cited without the need to stop"
+},
+{
+"start": 733.2,
+"end": 740.56,
+"text": "taking aspirin. However, there is more concern about the use of clopidagrol. Most anesthetists would"
+},
+{
+"start": 740.56,
+"end": 747.6,
+"text": "agree that ongoing clopidagrol use would contraindicate the citing of an epidural. It should have been"
+},
+{
+"start": 747.6,
+"end": 753.76,
+"text": "stopped for at least seven days before attempting to cite a central niraxial block to minimize the"
+},
+{
+"start": 753.84,
+"end": 761.68,
+"text": "risk of epidural hematoma. In any patient with a degree of anti-cigulation, it is much safer to perform"
+},
+{
+"start": 761.68,
+"end": 768.64,
+"text": "a single shot spinal technique than a technique involving the much larger epidural needle. This should"
+},
+{
+"start": 768.64,
+"end": 773.68,
+"text": "be considered if it is appropriate. Are you aware of any methods available for checking a patient's"
+},
+{
+"start": 773.68,
+"end": 774.64,
+"text": "coagulation status?"
+},
+{
+"start": 774.64,
+"end": 781.36,
+"text": "There are a multitude of tests that can be performed to assess a patient's"
+},
+{
+"start": 781.36,
+"end": 788.4,
+"text": "coagulation status. These can be divided into lab-based tests and near-patient tests."
+},
+{
+"start": 789.28,
+"end": 796.24,
+"text": "The lab-based tests would include one, INR. As already mentioned, this is a measure of the"
+},
+{
+"start": 796.24,
+"end": 803.84,
+"text": "extrinsic pathway and is used predominantly as a measure of warfarin activity. Two, APTR."
+},
+{
+"start": 804.64,
+"end": 810.4,
+"text": "This has also been mentioned earlier and is a measure of the intrinsic pathway. It is used as a"
+},
+{
+"start": 810.4,
+"end": 818.48,
+"text": "measure of heprin activity. Three, thrombin time. This is a measure of the final common pathway."
+},
+{
+"start": 818.48,
+"end": 825.6,
+"text": "It will be affected in patients with abnormal or deficient thrombin. Four, platelet count."
+},
+{
+"start": 826.64,
+"end": 832.8,
+"text": "Coagulation may be deficient if a patient has a low platelet count. Preoperatively, we would"
+},
+{
+"start": 832.8,
+"end": 838.16,
+"text": "generally aim for a platelet count of greater than 100 million per mill of blood."
+},
+{
+"start": 839.52,
+"end": 847.04,
+"text": "Five, platelet function assay. This checks the functioning of the platelets. Patients with a normal"
+},
+{
+"start": 847.04,
+"end": 852.16,
+"text": "platelet count can have abnormal clotting if their platelets are not functioning normally."
+},
+{
+"start": 853.04,
+"end": 859.68,
+"text": "They may be affected by anti-platelet agents, by hereditary diseases affecting platelet function,"
+},
+{
+"start": 859.68,
+"end": 865.12,
+"text": "or by other factors affecting platelet function such as a very high serum urea."
+},
+{
+"start": 867.04,
+"end": 875.04,
+"text": "The near-patient tests would include one, bleeding time. This is performed by making a standardized"
+},
+{
+"start": 875.04,
+"end": 881.36,
+"text": "incision and timing how long it takes for clot formation. This is predominantly an assessment of"
+},
+{
+"start": 881.36,
+"end": 889.84,
+"text": "platelet function. Two, activated clotting time or ACT. This is most commonly measured in"
+},
+{
+"start": 889.84,
+"end": 896.72,
+"text": "vascular and cardiac theatres. It is a quick assay of clotting that measures time for clot formation."
+},
+{
+"start": 897.68,
+"end": 905.6,
+"text": "A normal result would be 100 to 150 seconds. Pralonged values may represent abnormal clotting as"
+},
+{
+"start": 905.6,
+"end": 914.4,
+"text": "a result of heprin given intraoperatively or a chirologypathy. Three, thromboelastogram or TEG."
+},
+{
+"start": 915.36,
+"end": 920.64,
+"text": "This is another quick test that could be performed in theatre or on the intensive care unit"
+},
+{
+"start": 920.64,
+"end": 926.32,
+"text": "if the correct equipment is available. It gives an indication of time to clot activation,"
+},
+{
+"start": 926.72,
+"end": 932.56,
+"text": "which acts as a surrogate measure of clotting factors, strength of clot, which acts as a measure"
+},
+{
+"start": 932.56,
+"end": 939.44,
+"text": "of platelets and breakdown of clot, which may be more rapid than normal in conditions such as DIC."
+},
+{
+"start": 940.48,
+"end": 946.88,
+"text": "This can therefore be used to tailor the chagulation factor replacement to the defect detected."
+},
+{
+"start": 947.84,
+"end": 954.0,
+"text": "There are some newer reagents that are used with the TEG that can enable near-patient"
+},
+{
+"start": 954.0,
+"end": 962.16,
+"text": "assessment of platelet dysfunction as a result of anti-platelet agent use."
+}
+]

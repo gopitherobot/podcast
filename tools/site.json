@@ -1,0 +1,67 @@
+{
+ "name": "Podcast",
+ "subtitle": "Primary & Final FRCA viva podcasts",
+ "key": "podcast",
+ "segments": [
+  {
+   "id": "primary",
+   "name": "Primary FRCA",
+   "audio_base": "https://gopitherobot.github.io/dr-podcast-primary/",
+   "colors": {
+    "Pharmacology": "#8b5cf6",
+    "Physics": "#0ea5e9",
+    "Physiology": "#f43f5e"
+   },
+   "titles": {
+    "PrimFRCAPharmacology_Agonists_and_Antogonists": "Agonists and Antagonists",
+    "PrimFRCAPharmacology_Anti_convulsant_Agents": "Anticonvulsant Agents",
+    "PrimFRCAPharmacology_Anti_emetic_Agents": "Antiemetic Agents",
+    "PrimFRCAPharmacology_Anti_hypertensive_Agents": "Antihypertensive Agents",
+    "PrimFRCAPharmacology_Antiarhthymics_Agents": "Antiarrhythmic Agents",
+    "PrimFRCAPhysics_Defibrilators": "Defibrillators",
+    "PrimFRCAPhysics_Cylinders_and_Gas Supply": "Cylinders and Gas Supply",
+    "PrimFRCAPharmacology_Statistical_Analysis": "Statistical Analysis",
+    "PrimFRCAPharmacology_Statistical_Data": "Statistical Data",
+    "PrimFRCAPharmacology_MAC": "MAC"
+   },
+   "accent": "#8b5cf6"
+  },
+  {
+   "id": "final",
+   "name": "Final FRCA",
+   "audio_base": "https://gopitherobot.github.io/final-frca-player/",
+   "colors": {
+    "Cardiac Anaesthesia": "#ef4444",
+    "Day Stay": "#6b7280",
+    "ENT": "#f59e0b",
+    "Emergency Medicine": "#dc2626",
+    "Endocrinology": "#8b5cf6",
+    "Gastrointestinal Tract": "#f97316",
+    "Haematological": "#ec4899",
+    "Hepatology": "#b45309",
+    "Intensive Care Medicine": "#0ea5e9",
+    "Metabolism": "#10b981",
+    "Neurosurgical Anaesthesia": "#6366f1",
+    "Obstetrics": "#db2777",
+    "Ophthalmic": "#059669",
+    "Orthopaedics": "#84cc16",
+    "Paediatric & Neonatal": "#fbbf24",
+    "Pain": "#a855f7",
+    "Regional Anaesthesia": "#2563eb",
+    "Renal": "#0891b2",
+    "Thoracics": "#7c3aed",
+    "Vascular": "#ea580c"
+   },
+   "titles": {
+    "FinalFRCANeurosurgical_Anaesthesia_Subarachnnoid_Haemorrhage": "Subarachnoid Haemorrhage",
+    "FinalFRCAOphthalmic_Strabismum": "Strabismus",
+    "FinalFRCAPaediatric_and_Neonatal_Intussuception": "Intussusception",
+    "FinalFRCARenal_Calcium_and_Magnesium_Homeostatis": "Calcium and Magnesium Homeostasis",
+    "FinalFRCAVascular_Carotid_Endartarectomy": "Carotid Endarterectomy",
+    "FinalFRCAPaediatric_and_Neonatal_Development_in_infancy_and_childhood": "Development in Infancy and Childhood",
+    "FinalFRCAPaediatric_and_Neonatal_Oesophageal_atresia_Diaphragmatic_Hernia_and_Exomphalos": "Oesophageal Atresia, Diaphragmatic Hernia and Exomphalos"
+   },
+   "accent": "#10b981"
+  }
+ ]
+}

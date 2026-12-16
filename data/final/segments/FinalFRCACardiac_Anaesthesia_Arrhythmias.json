@@ -1,0 +1,397 @@
+[
+{
+"start": 0.0,
+"end": 4.32,
+"text": "Errithmiers. Can you define and classify Errithmiers?"
+},
+{
+"start": 6.56,
+"end": 12.16,
+"text": "Errithmiers is defined as an abnormal heart rhythm. They can be broadly classified as"
+},
+{
+"start": 12.16,
+"end": 18.8,
+"text": "tacky Errithmiers or bratty Errithmiers depending on the rate. An alternative classification"
+},
+{
+"start": 18.8,
+"end": 24.24,
+"text": "is based on the pathophysiology of the Errithmier and is discussed further in the next few minutes."
+},
+{
+"start": 24.24,
+"end": 29.12,
+"text": "Why do Errithmiers occur?"
+},
+{
+"start": 29.12,
+"end": 37.84,
+"text": "Errithmiers can occur due to disorders of impulse formation or auto-maticity, and this explains"
+},
+{
+"start": 37.84,
+"end": 44.48,
+"text": "sinus node arrest, premature beats, atrial fibrillation and sick sinus syndrome."
+},
+{
+"start": 45.6,
+"end": 52.0,
+"text": "Abnamalities of impulse conduction lead to heart blocks and establishment of reentry circuits."
+},
+{
+"start": 52.96,
+"end": 60.0,
+"text": "Reentry is the underlying mechanism for paroxysmal superventricular tachycardia and atrial flutter."
+},
+{
+"start": 60.96,
+"end": 67.12,
+"text": "Triggered activity occurs when abnormal electrical activity persists after repolarisation"
+},
+{
+"start": 67.12,
+"end": 73.76,
+"text": "and reaches a threshold level required to trigger a new depolarisation. This can occur in ventricular"
+},
+{
+"start": 73.76,
+"end": 81.84,
+"text": "tachycardia in the prolonged QT syndrome. Apart from the above mechanisms, there are several predisposing"
+},
+{
+"start": 81.92,
+"end": 89.28,
+"text": "factors that lead to Errithmiers. They are genetic abnormalities, myocardial ischemia, acquired"
+},
+{
+"start": 89.28,
+"end": 97.12,
+"text": "structural heart disease, hypoxia, hypercarbia, electrolyte abnormalities, hormonal imbalance"
+},
+{
+"start": 97.12,
+"end": 104.24,
+"text": "like phyrotoxicosis and drugs which alter conduction, auto-maticity and refractory period."
+},
+{
+"start": 106.32,
+"end": 109.6,
+"text": "Can you classify bradycardia and explain their management?"
+},
+{
+"start": 111.84,
+"end": 118.96,
+"text": "Sinus bradycardia is defined as a heart rate less than 60 beats per minute with normal PQRS"
+},
+{
+"start": 118.96,
+"end": 126.56,
+"text": "and T waves on ECG. This is normal in fit and young people in athletes and during sleep."
+},
+{
+"start": 127.52,
+"end": 134.16,
+"text": "Pathological causes are hypothyroidism raised intracranial pressure and intense"
+},
+{
+"start": 134.16,
+"end": 141.92,
+"text": "vagal stimulation such as stretching the peritoneum. If he modynamically stable, these patients"
+},
+{
+"start": 141.92,
+"end": 148.4,
+"text": "do not require treatment. However, if the rate is less than 40 beats per minute, they should be treated"
+},
+{
+"start": 148.4,
+"end": 156.32,
+"text": "with anti-muscarinic drugs or beta agonists. Heart blocks occur due to atroventricular"
+},
+{
+"start": 156.32,
+"end": 161.92,
+"text": "conduction abnormalities. They can be classified as first degree heart block,"
+},
+{
+"start": 161.92,
+"end": 168.64,
+"text": "diagnosed by a prolonged PR interval of greater than 200 milliseconds. They usually require"
+},
+{
+"start": 168.64,
+"end": 177.12,
+"text": "no treatment. Second degree heart blocks are classified as MOBITS type 1 and MOBITS type 2."
+},
+{
+"start": 178.16,
+"end": 184.08,
+"text": "In MOBITS type 1 block, the PR interval increases with each successive beat"
+},
+{
+"start": 184.08,
+"end": 191.76,
+"text": "until a QRS complex is dropped. When it occurs in young and fit patients with a high vagal tone,"
+},
+{
+"start": 192.08,
+"end": 199.52,
+"text": "it is usually benign. In MOBITS type 2 block, there is an intermittent failure of conduction"
+},
+{
+"start": 199.52,
+"end": 207.28,
+"text": "with a 2 to 1 or 3 to 1 pattern. These patients are at a risk of sudden death and need pacing"
+},
+{
+"start": 207.28,
+"end": 214.24,
+"text": "preoperatively. In third degree heart block, there is complete interruption of atroventricular"
+},
+{
+"start": 214.24,
+"end": 221.76,
+"text": "conduction. The ventricular rate bears no relation to the atrial rate. The P waves are not followed"
+},
+{
+"start": 221.92,
+"end": 229.44,
+"text": "by QRS complexes. In the initial management of patients with bradicaridia, give 100% oxygen,"
+},
+{
+"start": 230.16,
+"end": 237.92,
+"text": "record a 12 lead ECG and look for adverse signs which are a systolic blood pressure less than 90"
+},
+{
+"start": 237.92,
+"end": 245.2,
+"text": "millimeters of mercury, a heart rate less than 40 beats per minute, signs of heart failure,"
+},
+{
+"start": 245.28,
+"end": 252.0,
+"text": "and ventricular arrhythmias. If any of these are present, give a dose of 500 micrograms of"
+},
+{
+"start": 252.0,
+"end": 260.88,
+"text": "atropine intravenously. If there is an unsatisfactory response or there are risk factors of A"
+},
+{
+"start": 260.88,
+"end": 268.0,
+"text": "systole, for example a MOBITS type 2 block, ventricular pauses of greater than 3 seconds,"
+},
+{
+"start": 268.72,
+"end": 276.16,
+"text": "recent ASIS-tally or complete heart block, then further doses of 500 micrograms of atropine"
+},
+{
+"start": 276.16,
+"end": 284.88,
+"text": "can be given up to a maximum of 3 milligrams. In addition, adrenaline 2 to 10 micrograms per minute"
+},
+{
+"start": 284.88,
+"end": 292.32,
+"text": "can be administered and transcutaneous pacing instituted. These are only holding measures and"
+},
+{
+"start": 292.4,
+"end": 297.92,
+"text": "expert help should be sought and transvenous pacing arranged as soon as possible."
+},
+{
+"start": 299.2,
+"end": 304.56,
+"text": "Other drugs that can be tried in the interim are isoprenoline, aminophiline,"
+},
+{
+"start": 305.12,
+"end": 311.84,
+"text": "glycopyralate instead of atropine and glucagon if beta blocker or calcium overdose are suspected."
+},
+{
+"start": 314.24,
+"end": 316.88,
+"text": "What are the indications for preoperative pacing?"
+},
+{
+"start": 317.12,
+"end": 320.8,
+"text": "Symptomatic bradiarythmia,"
+},
+{
+"start": 321.52,
+"end": 326.24,
+"text": "trifocicular block or MOBITS type 2 or complete heart block."
+},
+{
+"start": 328.8,
+"end": 331.68,
+"text": "Can you classify tachyarythmias and explain their management?"
+},
+{
+"start": 333.92,
+"end": 339.28,
+"text": "They can be classified broadly as superventricular and ventricular in origin."
+},
+{
+"start": 340.24,
+"end": 345.76,
+"text": "Sinous tachycardia is defined as a heart rate of greater than 100 beats per minute"
+},
+{
+"start": 345.84,
+"end": 356.48,
+"text": "and it occurs with fever, emotions, exercise, pain, anemia, hyperthyroidism, shock and alcohol abuse."
+},
+{
+"start": 358.08,
+"end": 366.08,
+"text": "Superventricular tachycardias are narrow complex with a QRS duration of less than 120 milliseconds."
+},
+{
+"start": 366.88,
+"end": 373.84,
+"text": "They include atrial fibrillation, atrial flutter, atrial ventricular functional tachycardia,"
+},
+{
+"start": 374.48,
+"end": 380.0,
+"text": "multifocal atrial tachycardia and paroxysmal reentrant tachycardia."
+},
+{
+"start": 380.88,
+"end": 387.6,
+"text": "Initial management includes the administration of 100% oxygen, venous cannulation,"
+},
+{
+"start": 387.6,
+"end": 392.96,
+"text": "continuous heart rate measurement and blood pressure measurement, and the recording of a 12 lead"
+},
+{
+"start": 392.96,
+"end": 400.4,
+"text": "ECG and rhythm strip. Adverse signs include reduced conscious level, a systolic blood pressure"
+},
+{
+"start": 400.4,
+"end": 408.4,
+"text": "less than 90mm of mercury, chest pain and heart failure. In the event of these adverse signs,"
+},
+{
+"start": 408.4,
+"end": 416.32,
+"text": "patients will need to be electrically cardiaverted using a synchronized by-phasic DC shock of 150"
+},
+{
+"start": 416.32,
+"end": 422.8,
+"text": "jewels. Remember, cardiaversion will require sedation or general anesthesia, depending on the"
+},
+{
+"start": 422.8,
+"end": 430.32,
+"text": "fasting status of the patient. If the patient is diagnosed as having new AF, i.e. of onset"
+},
+{
+"start": 430.32,
+"end": 436.56,
+"text": "of less than 48 hours, then 300 mg of amyodeurone as a loading dose can be given,"
+},
+{
+"start": 436.56,
+"end": 440.8,
+"text": "followed by maintenance dose of 900 mg over 24 hours."
+},
+{
+"start": 443.04,
+"end": 448.96,
+"text": "Narrow complex tachycardia, with a regular rhythm, should be treated with vagal maneuvers in the first"
+},
+{
+"start": 448.96,
+"end": 455.44,
+"text": "instance. Failure to return to sinus rhythm should be treated with incremental doses of intravenous"
+},
+{
+"start": 455.6,
+"end": 463.44,
+"text": "adenosine, starting with 6 mg up to a 12 mg bolus. If the patient reverts to sinus rhythm,"
+},
+{
+"start": 463.44,
+"end": 470.64,
+"text": "the probable cause is a paroxysmol-superventricular tachycardia, and a 12 lead ECG should be recorded,"
+},
+{
+"start": 470.64,
+"end": 477.44,
+"text": "and appropriate anti-arhythmic prophylaxis instituted. Failure to return to sinus rhythm may"
+},
+{
+"start": 477.44,
+"end": 483.76,
+"text": "indicate atrial flutter. Give beta blockers, continue to provide supportive treatment,"
+},
+{
+"start": 483.76,
+"end": 490.88,
+"text": "and seek further expert advice. In all of the above situations, look for reversible causes"
+},
+{
+"start": 490.88,
+"end": 497.84,
+"text": "and treat these appropriately. Ventricular tachycardias are broad complex tachycardias."
+},
+{
+"start": 498.48,
+"end": 505.68,
+"text": "If adverse signs are present, treat as per narrow complex tachycardias. If the patient is stable"
+},
+{
+"start": 505.68,
+"end": 511.84,
+"text": "and the heart rate is regular or the rhythm is uncertain, give 300 mg of amyodeurone,"
+},
+{
+"start": 511.84,
+"end": 519.36,
+"text": "followed by 900 mg over 24 hours. If the patient is known to have a superventricular tachycardia"
+},
+{
+"start": 519.36,
+"end": 524.72,
+"text": "with a bundle branch block, give adenosine as per the narrow complex tachycardia protocol."
+},
+{
+"start": 525.52,
+"end": 532.32,
+"text": "Broad complex tachycardia with irregular rhythm is more complicated and expert advice is required."
+},
+{
+"start": 532.96,
+"end": 538.72,
+"text": "The possibilities include atrial fibrillation with a bundle branch block, which should be treated"
+},
+{
+"start": 538.72,
+"end": 544.8,
+"text": "as a narrow complex tachycardia. Other causes are pre-excitation atrial fibrillation"
+},
+{
+"start": 544.8,
+"end": 552.16,
+"text": "and polymorphic ventricular tachycardia or torsade de poire. Polymorphic ventricular tachycardia"
+},
+{
+"start": 552.16,
+"end": 556.56,
+"text": "should be treated with magnesium 2g over 10 minutes."
+}
+]

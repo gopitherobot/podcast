@@ -1,0 +1,377 @@
+[
+{
+"start": 0.0,
+"end": 6.0,
+"text": "Hyperthermia. You're asked to assess a patient in recovery who has just had a right shoulder replacement."
+},
+{
+"start": 6.0,
+"end": 10.0,
+"text": "Their core temperature is 33 degrees centigrade."
+},
+{
+"start": 10.0,
+"end": 14.0,
+"text": "What mechanisms are you aware of by which heat loss may have occurred?"
+},
+{
+"start": 14.0,
+"end": 20.0,
+"text": "This question is testing your knowledge of basic science as well as its clinical application."
+},
+{
+"start": 20.0,
+"end": 29.0,
+"text": "Heat loss may occur through radiation, convection, evaporation and conduction."
+},
+{
+"start": 29.0,
+"end": 35.0,
+"text": "Through respiration and through the influence of anesthesia."
+},
+{
+"start": 35.0,
+"end": 39.0,
+"text": "Can I describe radiation?"
+},
+{
+"start": 39.0,
+"end": 47.0,
+"text": "Radiation is the transfer of energy between two objects that are not necessarily touching."
+},
+{
+"start": 47.0,
+"end": 53.0,
+"text": "A hot object emits radiation with wavelengths in the infrared region."
+},
+{
+"start": 53.0,
+"end": 59.0,
+"text": "The radiation carries energy from the hot object, thus cooling it down."
+},
+{
+"start": 59.0,
+"end": 68.0,
+"text": "The degree of heat loss depends on the difference in temperature between the two objects and the surface area exposed."
+},
+{
+"start": 68.0,
+"end": 75.0,
+"text": "Radiation accounts for 40 to 50% of heat loss during anesthesia."
+},
+{
+"start": 75.0,
+"end": 79.0,
+"text": "Can you describe convection?"
+},
+{
+"start": 79.0,
+"end": 84.0,
+"text": "The air layer closest to the body is warmed up by conduction."
+},
+{
+"start": 84.0,
+"end": 91.0,
+"text": "As the air temperature increases, the air rises and is carried away by convection currents."
+},
+{
+"start": 91.0,
+"end": 103.0,
+"text": "This accounts for about 30% of heat loss, but can be accelerated if the body is exposed to high air flow, for example with laminar flow systems."
+},
+{
+"start": 103.0,
+"end": 107.0,
+"text": "Can you describe evaporation?"
+},
+{
+"start": 107.0,
+"end": 117.0,
+"text": "As the moisture on the body's surface evaporates, it gains the latent heat of vaporization from the body and the body cools down."
+},
+{
+"start": 117.0,
+"end": 122.0,
+"text": "This accounts for 20 to 25% of heat loss."
+},
+{
+"start": 122.0,
+"end": 134.0,
+"text": "The process is accelerated if there is a large moisture area exposed during surgery, for example major abdominal surgery or major orthopedic surgery."
+},
+{
+"start": 134.0,
+"end": 138.0,
+"text": "Can you describe conduction?"
+},
+{
+"start": 138.0,
+"end": 146.0,
+"text": "Conduction is where heat is passed between a hot object, which is in direct contact with a cooler object."
+},
+{
+"start": 146.0,
+"end": 158.0,
+"text": "During anesthesia, this accounts for only 3 to 5% of heat loss, unless the body is touching an efficient heat conductor such as a metal table."
+},
+{
+"start": 158.0,
+"end": 163.0,
+"text": "Can you describe how heat is lost through respiration?"
+},
+{
+"start": 163.0,
+"end": 170.0,
+"text": "During respiration, heat is lost through evaporation and through warming of inspired air."
+},
+{
+"start": 170.0,
+"end": 178.0,
+"text": "This can account for up to 10% of heat loss, but will be minimized by the use of heat and moisture exchanges."
+},
+{
+"start": 178.0,
+"end": 183.0,
+"text": "Can you describe how general anesthesia affects heat loss?"
+},
+{
+"start": 183.0,
+"end": 194.0,
+"text": "During anesthesia, peripheral vasodilitation means that heat is initially redistributed from the warmer core to the cooler peripheries."
+},
+{
+"start": 194.0,
+"end": 201.0,
+"text": "Anesthetic agents can also affect hypotherlamic central heat regulation."
+},
+{
+"start": 201.0,
+"end": 215.0,
+"text": "The hypotherlamic threshold is related to minimum alveolar concentration, so thermoregulate re-responses and not triggered until the temperature has dropped much further than normal."
+},
+{
+"start": 215.0,
+"end": 225.0,
+"text": "During anesthesia, the patient has reduced metabolic heat production as muscle activity and brain metabolism are both decreased."
+},
+{
+"start": 225.0,
+"end": 232.0,
+"text": "There is an additional cooling effect from the use of anesthetic gases and intravenous fluids."
+},
+{
+"start": 232.0,
+"end": 240.0,
+"text": "It is also worth remembering that patients often arrive into the anesthetic room cold from the ward."
+},
+{
+"start": 240.0,
+"end": 244.0,
+"text": "What are the clinical consequences of hypothermia?"
+},
+{
+"start": 244.0,
+"end": 247.0,
+"text": "Try and classify your answer here."
+},
+{
+"start": 247.0,
+"end": 256.0,
+"text": "The clinical effects are cardio-respiratory, metabolic and the effects on surgical outcome."
+},
+{
+"start": 256.0,
+"end": 264.0,
+"text": "The cardio-respiratory effects are an increase in oxygen consumption and a decrease in cardiac output."
+},
+{
+"start": 264.0,
+"end": 269.0,
+"text": "Hypothermia also increases the risk of arrhythmias."
+},
+{
+"start": 269.0,
+"end": 278.0,
+"text": "The Oxygen Hema-Globin Disassociation Curve is shifted to the left, meaning that oxygen delivery is decreased."
+},
+{
+"start": 278.0,
+"end": 285.0,
+"text": "Blood viscosity is increased and therefore the risk of intravascular stasis is higher."
+},
+{
+"start": 285.0,
+"end": 294.0,
+"text": "The metabolic effects are a decrease in metabolic rate of about 6% for every degree fall in core temperature."
+},
+{
+"start": 294.0,
+"end": 303.0,
+"text": "Enzyme reactions and intramedri metabolism are also affected if core temperature is less than 34 degrees C."
+},
+{
+"start": 303.0,
+"end": 307.0,
+"text": "This has an effect on drug actions which may be prolonged."
+},
+{
+"start": 307.0,
+"end": 312.0,
+"text": "This particularly applies to neuromuscular blocking agents."
+},
+{
+"start": 312.0,
+"end": 315.0,
+"text": "Renal and hepatic functions are depressed."
+},
+{
+"start": 315.0,
+"end": 323.0,
+"text": "The patient may have a diuresis due to the failure of active reabsorption of sodium and water."
+},
+{
+"start": 323.0,
+"end": 330.0,
+"text": "As glucose utilization falls, the patient may develop hyperglycemia."
+},
+{
+"start": 330.0,
+"end": 336.0,
+"text": "Hypothermia can also have negative effects on the clotting cascade."
+},
+{
+"start": 336.0,
+"end": 345.0,
+"text": "Hypothermia may affect surgical outcome as immune function is depressed so wound infection rates are increased."
+},
+{
+"start": 345.0,
+"end": 352.0,
+"text": "Wound healing is also compromised and therefore hospital stay may be prolonged."
+},
+{
+"start": 352.0,
+"end": 355.0,
+"text": "How would you manage the patient in recovery?"
+},
+{
+"start": 355.0,
+"end": 360.0,
+"text": "Concentrate here on the management of severe hypothermia."
+},
+{
+"start": 360.0,
+"end": 369.0,
+"text": "Hypothermia of gradual onset is best managed with gradual rewarming at about 1 degrees centigrade per hour."
+},
+{
+"start": 369.0,
+"end": 373.0,
+"text": "Rewarming can be external or internal."
+},
+{
+"start": 373.0,
+"end": 381.0,
+"text": "External rewarming is using forced warm air heating blankets or radiant heaters."
+},
+{
+"start": 381.0,
+"end": 394.0,
+"text": "Internal rewarming can be via the use of warm intravenous, intra gastric or intraperator needle fluids or by bladder irrigation via a urinary catheter."
+},
+{
+"start": 394.0,
+"end": 403.0,
+"text": "The most efficient way of rewarming but by far the most invasive is to put the patient on cardiac bypass."
+},
+{
+"start": 403.0,
+"end": 406.0,
+"text": "Where have you seen hypothermia being used in a theatre setting?"
+},
+{
+"start": 406.0,
+"end": 413.0,
+"text": "The examiner is looking to see that you have had exposure to a wide range of anesthetic specialties."
+},
+{
+"start": 413.0,
+"end": 420.0,
+"text": "Hypothermia is used in cardiac surgery when the patient is put on to cardiac pulmonary bypass."
+},
+{
+"start": 420.0,
+"end": 429.0,
+"text": "If hypothermia is used, the patient is typically called to a temperature of 28 to 32 degrees."
+},
+{
+"start": 429.0,
+"end": 437.0,
+"text": "In more complex cardiac surgery, for example surgery on the aortic root, deep hypothermia is induced,"
+},
+{
+"start": 437.0,
+"end": 447.0,
+"text": "where the patient is called to a temperature of 15 to 22 degrees, which allows periods of low blood flow or circulatory arrest."
+},
+{
+"start": 447.0,
+"end": 451.0,
+"text": "Do you know of any clinical applications of induced hypothermia?"
+},
+{
+"start": 451.0,
+"end": 457.0,
+"text": "This is asking for any trials you may be aware of in the recent literature."
+},
+{
+"start": 457.0,
+"end": 465.0,
+"text": "Induced hypothermia has been proven to be beneficial for out-of-hospital cardiac arrest survivors."
+},
+{
+"start": 465.0,
+"end": 479.0,
+"text": "In patients with a return of spontaneous circulation, induced hypothermia has been shown to result in a remarkably more favourable neurological outcome than in patients given standard treatment."
+},
+{
+"start": 480.0,
+"end": 494.0,
+"text": "As a result, the International Liaison Committee on Resuscitation has recommended that all patients with a return of spontaneous circulation following an out-of-hospital cardiac arrest,"
+},
+{
+"start": 494.0,
+"end": 506.0,
+"text": "where the initial rhythm was ventricular fibrillation, should be treated with induced hypothermia of 32 to 34 degrees centigrade for 12 to 24 hours."
+},
+{
+"start": 507.0,
+"end": 511.0,
+"text": "Are you aware of any other therapeutic use of hypothermia?"
+},
+{
+"start": 511.0,
+"end": 525.0,
+"text": "There have been trials looking at therapeutic hypothermia in traumatic head injury, and although hypothermia is effective in reducing interest or re-broad pressures, there has been no outcome benefits shown."
+},
+{
+"start": 525.0,
+"end": 531.0,
+"text": "This is thought to be due to the increased incidence of infectious complications."
+},
+{
+"start": 532.0,
+"end": 553.0,
+"text": "Hypothermia has also been used in newborn hypoxic ischemic encephalopathy, and although there was no benefit seen in those patients with the most abnormal EEGs, there did seem to be some protective effect in patients with intermediate EEG with no increase in complication rate."
+},
+{
+"start": 553.0,
+"end": 564.0,
+"text": "Other areas where hypothermia has been trialed are in neurosurgery, in-eschemic stroke, and in aortic surgery for spinal protection."
+},
+{
+"start": 564.0,
+"end": 572.0,
+"text": "Although preliminary studies have suggested some positive effects, no conclusive results have been achieved."
+}
+]

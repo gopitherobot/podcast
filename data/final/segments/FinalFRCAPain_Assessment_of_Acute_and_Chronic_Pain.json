@@ -1,0 +1,517 @@
+[
+{
+"start": 0.0,
+"end": 2.4,
+"text": "Assessment of acute and chronic pain."
+},
+{
+"start": 2.4,
+"end": 7.0,
+"text": "This topic can be asked as part of the clinical sciences' viber."
+},
+{
+"start": 7.0,
+"end": 11.6,
+"text": "This is a tricky question, but a structured answer can get you through."
+},
+{
+"start": 11.6,
+"end": 14.8,
+"text": "What can you tell me about pain assessment?"
+},
+{
+"start": 15.8,
+"end": 21.0,
+"text": "The International Association for the Study of Pain Definition of Pain"
+},
+{
+"start": 21.0,
+"end": 25.5,
+"text": "is an unpleasant sensory and emotional experience"
+},
+{
+"start": 25.5,
+"end": 29.6,
+"text": "associated with actual or potential tissue damage"
+},
+{
+"start": 29.6,
+"end": 32.6,
+"text": "and expressed in terms of such damage."
+},
+{
+"start": 33.6,
+"end": 37.6,
+"text": "Pain is whatever the experiencing person says it is."
+},
+{
+"start": 38.6,
+"end": 42.1,
+"text": "Pain is commonly measured by pain measurement scales,"
+},
+{
+"start": 42.1,
+"end": 48.6,
+"text": "which use aspects of a patient report that can yield reproducible data."
+},
+{
+"start": 49.1,
+"end": 55.6,
+"text": "It should be easy to use and interpret over a wide variety of disease states and cultures."
+},
+{
+"start": 56.6,
+"end": 59.1,
+"text": "What are the different methods of measuring pain that you know of?"
+},
+{
+"start": 59.6,
+"end": 65.1,
+"text": "A structured approach is vital to ensure that you do not forget any of the key points."
+},
+{
+"start": 65.1,
+"end": 68.1,
+"text": "It may be worth making a classification."
+},
+{
+"start": 70.1,
+"end": 74.1,
+"text": "Pain is measured mainly using pain measurement scales."
+},
+{
+"start": 74.6,
+"end": 81.1,
+"text": "They can be broadly classified into simple pain scales used to assess acute pain"
+},
+{
+"start": 81.1,
+"end": 86.1,
+"text": "and multi-dimensional pain scales used to assess chronic pain."
+},
+{
+"start": 87.1,
+"end": 90.6,
+"text": "What are simple pain scales and how do you interpret them?"
+},
+{
+"start": 92.1,
+"end": 99.1,
+"text": "Simple pain scales are widely used to measure acute pain intensity due to the ease of use."
+},
+{
+"start": 99.1,
+"end": 108.6,
+"text": "The commonly used scales are verbal rating scale, numerical rating scale, and the visual analog scale."
+},
+{
+"start": 109.6,
+"end": 111.6,
+"text": "What is the verbal rating scale?"
+},
+{
+"start": 112.6,
+"end": 118.1,
+"text": "The verbal rating scale has four points to describe pain."
+},
+{
+"start": 118.1,
+"end": 124.6,
+"text": "These are no pain, mild pain, moderate pain, and severe pain."
+},
+{
+"start": 124.6,
+"end": 132.6,
+"text": "The verbal rating scale is commonly used in post-operative recovery rooms because it is simple to use."
+},
+{
+"start": 132.6,
+"end": 138.1,
+"text": "It is, however, insensitive to small changes in the patient's pain intensity."
+},
+{
+"start": 139.1,
+"end": 142.6,
+"text": "What is the numerical rating scale or NRS?"
+},
+{
+"start": 144.1,
+"end": 152.1,
+"text": "The numeric rating scale takes two extremes of pain, no pain, and to the worst imaginable pain,"
+},
+{
+"start": 152.1,
+"end": 158.1,
+"text": "with numbers across the scale from 0 to 10, making an 11-point scale."
+},
+{
+"start": 158.1,
+"end": 165.1,
+"text": "The patient is asked to translate their pain severity into a number where 0 is no pain,"
+},
+{
+"start": 165.1,
+"end": 168.6,
+"text": "and 10 is the worst pain they can imagine."
+},
+{
+"start": 168.6,
+"end": 175.1,
+"text": "The numeric rating scale is not very sensitive in measuring small changes in pain intensity,"
+},
+{
+"start": 175.1,
+"end": 180.1,
+"text": "but is simple to use and can be translated into different languages."
+},
+{
+"start": 180.1,
+"end": 184.1,
+"text": "What is the visual analog scale of VAS?"
+},
+{
+"start": 185.1,
+"end": 192.1,
+"text": "The visual analog scale is a simple pain scale often used in research."
+},
+{
+"start": 192.1,
+"end": 199.1,
+"text": "The patient is shown a 10-centimeter line with the anchor words no pain written at one end,"
+},
+{
+"start": 199.1,
+"end": 203.1,
+"text": "and worst pain imaginable written at the other end."
+},
+{
+"start": 203.1,
+"end": 209.1,
+"text": "The patient is asked to put a cross on the line that best describes their pain."
+},
+{
+"start": 209.1,
+"end": 215.1,
+"text": "The distance from the no pain end is then measured in centimeters to give the pain score."
+},
+{
+"start": 215.1,
+"end": 221.1,
+"text": "This continuous aspect of the scale differentiates it from discrete scales."
+},
+{
+"start": 221.1,
+"end": 227.1,
+"text": "The visual analog scale is sensitive to small changes in patient's pain."
+},
+{
+"start": 227.1,
+"end": 232.1,
+"text": "What are multi-dimensional pain scales?"
+},
+{
+"start": 232.1,
+"end": 238.1,
+"text": "Simple pain scales do not separate the many factors associated with chronic pain."
+},
+{
+"start": 238.1,
+"end": 246.1,
+"text": "Chronic pain is of longer duration, is difficult to treat, and often of unknown origin."
+},
+{
+"start": 246.1,
+"end": 251.1,
+"text": "Psychosocial factors play a large part in the development of chronic pain,"
+},
+{
+"start": 251.1,
+"end": 259.1,
+"text": "and the patient and their family will show distress and fear about the effects on life, work, and money."
+},
+{
+"start": 259.1,
+"end": 265.1,
+"text": "The multi-dimensional pain scales analyse chronic pain by specific inquiry,"
+},
+{
+"start": 265.1,
+"end": 270.1,
+"text": "and can establish problems that do not just include pain intensity."
+},
+{
+"start": 270.1,
+"end": 279.1,
+"text": "The multi-dimensional pain scales include the McGill Pain Questionnaire, the Brief Pain Inventory,"
+},
+{
+"start": 279.1,
+"end": 286.1,
+"text": "the Neuropathic Pain Scale, and the Leeds Assessment of Neuropathic Symptoms and Signs."
+},
+{
+"start": 286.1,
+"end": 291.1,
+"text": "Can you briefly describe the McGill Pain Questionnaire?"
+},
+{
+"start": 291.1,
+"end": 301.1,
+"text": "The McGill Pain Questionnaire consists of four major classes of word descriptors, sensory, effective, evaluative, and miscellaneous,"
+},
+{
+"start": 301.1,
+"end": 306.1,
+"text": "that are used by patients to specify subjective pain experience."
+},
+{
+"start": 306.1,
+"end": 314.1,
+"text": "It also contains an intensity scale to determine the properties of pain experience."
+},
+{
+"start": 314.1,
+"end": 320.1,
+"text": "The questionnaire was designed to provide quantitative measures of clinical pain."
+},
+{
+"start": 320.1,
+"end": 330.1,
+"text": "The three major measures are the pain rating index based on two types of numerical values that can be assigned to each word descriptor,"
+},
+{
+"start": 330.1,
+"end": 340.1,
+"text": "the number of words chosen, and the present pain intensity based on a one to five intensity scale."
+},
+{
+"start": 340.1,
+"end": 347.1,
+"text": "The McGill Pain Questionnaire provides quantitative information that can be treated statistically"
+},
+{
+"start": 347.1,
+"end": 353.1,
+"text": "and is sufficiently sensitive to detect differences among different methods to relieve pain."
+},
+{
+"start": 353.1,
+"end": 361.1,
+"text": "It also has a shorter version with only 15 words, which is more commonly used nowadays."
+},
+{
+"start": 361.1,
+"end": 365.1,
+"text": "Describe the short form McGill Pain Questionnaire."
+},
+{
+"start": 365.1,
+"end": 377.1,
+"text": "The main component of the SF-MPQ consists of 15 descriptors, 11 of which are sensory and four effective,"
+},
+{
+"start": 377.1,
+"end": 389.1,
+"text": "which are rated on an intensity scale as 0 equals none, 1 equals mild, 2 equals moderate, or 3 equals severe."
+},
+{
+"start": 389.1,
+"end": 400.1,
+"text": "Three pain scores are derived from the sum of the intensity rank values of the words chosen for sensory, effective, and total descriptors."
+},
+{
+"start": 400.1,
+"end": 413.1,
+"text": "The SF-MPQ also includes the present pain intensity index of the standard McGill Pain Questionnaire and a visual analog scale."
+},
+{
+"start": 413.1,
+"end": 417.1,
+"text": "Describe the brief pain inventory."
+},
+{
+"start": 417.1,
+"end": 425.1,
+"text": "The brief pain inventory assesses pain intensity at its best and worst and at the time of the test."
+},
+{
+"start": 425.1,
+"end": 434.1,
+"text": "It also assesses the percentage relief from medications and treatments for pain and the duration of relief."
+},
+{
+"start": 434.1,
+"end": 444.1,
+"text": "There are specific questions about patient's beliefs regarding their pain and questions about how their pain interferes with their daily activities,"
+},
+{
+"start": 444.1,
+"end": 449.1,
+"text": "such as work, relationships, rest, and sleep."
+},
+{
+"start": 449.1,
+"end": 453.1,
+"text": "Describe the neuropathic pain scale."
+},
+{
+"start": 453.1,
+"end": 463.1,
+"text": "The neuropathic pain scale specifically assesses neuropathic pain. It has eight descriptors of pain quality."
+},
+{
+"start": 463.1,
+"end": 475.1,
+"text": "These eight descriptors are sharp, hot, dull, cold, skin sensitivity, itching, surface, and deep pain."
+},
+{
+"start": 475.1,
+"end": 481.1,
+"text": "It also measures the unpleasantness of pain on a scale of 0 to 10."
+},
+{
+"start": 481.1,
+"end": 487.1,
+"text": "What is the lead assessment of neuropathic symptoms and signs or LANSS?"
+},
+{
+"start": 487.1,
+"end": 498.1,
+"text": "The lead assessment of neuropathic symptoms and signs system identifies patients in whom neuropathic pain is the dominating part of their pain."
+},
+{
+"start": 498.1,
+"end": 505.1,
+"text": "It is based on five questions and a simple bedside examination of sensory dysfunction."
+},
+{
+"start": 505.1,
+"end": 509.1,
+"text": "What are the adjunctive measurements of pain?"
+},
+{
+"start": 510.1,
+"end": 517.1,
+"text": "In chronic pain, psychological distress and social function are important assessments."
+},
+{
+"start": 517.1,
+"end": 525.1,
+"text": "These adjunctive measurements can be divided into assessment of mood and quality of life."
+},
+{
+"start": 525.1,
+"end": 535.1,
+"text": "Assessment of mood enables clinicians to tailor treatments for individual patients and evaluative questionnaires are often used."
+},
+{
+"start": 535.1,
+"end": 548.1,
+"text": "The commonly used ones are the Beck anxiety and depression inventories, hospital anxiety and depression score, and Zung self-related depression score."
+},
+{
+"start": 548.1,
+"end": 555.1,
+"text": "Quality of life assessments aim to evaluate the impact of the disease on the patient's life."
+},
+{
+"start": 555.1,
+"end": 560.1,
+"text": "The best known measure is the short Form 36 questionnaire."
+},
+{
+"start": 560.1,
+"end": 564.1,
+"text": "How do you assess pain in children?"
+},
+{
+"start": 564.1,
+"end": 575.1,
+"text": "It is very difficult to assess pain in children. Scales for children must capture their imagination, be fun to use, and must be reproducible."
+},
+{
+"start": 575.1,
+"end": 578.1,
+"text": "Up to three years?"
+},
+{
+"start": 578.1,
+"end": 584.1,
+"text": "Neonates can feel pain, contrary to old beliefs and theories."
+},
+{
+"start": 584.1,
+"end": 596.1,
+"text": "Effective pain scoring systems must rely on behavioral variables such as facial expression and crying or variables like cardiovascular parameters."
+},
+{
+"start": 596.1,
+"end": 603.1,
+"text": "The commonly used scales are the objective pain scale and the clinical scoring system."
+},
+{
+"start": 603.1,
+"end": 606.1,
+"text": "Three to seven years?"
+},
+{
+"start": 606.1,
+"end": 613.1,
+"text": "Most of the children above three can report pain and its intensity effectively."
+},
+{
+"start": 613.1,
+"end": 618.1,
+"text": "Thus a verbal rating scale or a faces scale can be used."
+},
+{
+"start": 618.1,
+"end": 625.1,
+"text": "The faces scale is a series of cartoon faces that range from smiling to crying."
+},
+{
+"start": 625.1,
+"end": 633.1,
+"text": "A more detailed form of this is the outer scale but it needs to be matched to cultural background."
+},
+{
+"start": 633.1,
+"end": 644.1,
+"text": "Visual analog scales can also be used and better results can be obtained by using the color graduation system and making the line vertical."
+},
+{
+"start": 644.1,
+"end": 647.1,
+"text": "Seven years plus."
+},
+{
+"start": 647.1,
+"end": 651.1,
+"text": "Conventional visual analog scales can be used."
+},
+{
+"start": 651.1,
+"end": 656.1,
+"text": "How can pain be assessed and the cognitively impaired?"
+},
+{
+"start": 656.1,
+"end": 661.1,
+"text": "The pain can be assessed using the behavioral pain assessment scale."
+},
+{
+"start": 661.1,
+"end": 674.1,
+"text": "Pain is coded from zero to ten and is based on the face score, restlessness score, muscle tone score, vocalization score, and consolability score."
+},
+{
+"start": 674.1,
+"end": 683.1,
+"text": "Zero equals no evidence of pain, mild pain is a scale of one to three, moderate pain of four to five,"
+},
+{
+"start": 683.1,
+"end": 690.1,
+"text": "and severe uncontrolled pain is a score of greater than six."
+}
+]

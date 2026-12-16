@@ -1,0 +1,427 @@
+[
+{
+"start": 0.0,
+"end": 5.28,
+"text": "Jondis, define Jondis. What are the causes of Jondis?"
+},
+{
+"start": 6.0,
+"end": 10.16,
+"text": "Use a short definition followed by a systematic classification."
+},
+{
+"start": 12.24,
+"end": 17.76,
+"text": "Jondis is a yellowish discoloration of the sclerone and skin due to subcutaneous deposition of"
+},
+{
+"start": 17.76,
+"end": 25.12,
+"text": "bilirubin. Normal bilirubin levels are exceeded and at greater than 60 micromole per liter,"
+},
+{
+"start": 25.12,
+"end": 32.8,
+"text": "the yellowish discoloration becomes apparent. Jondis can be pre-hypatic, hepatic, or post-hypatic."
+},
+{
+"start": 33.68,
+"end": 39.44,
+"text": "The pre-hypatic causes could be because of impaired excretion of bilirubin, for example in"
+},
+{
+"start": 39.44,
+"end": 48.56,
+"text": "dubin Johnson syndrome, defective conjugation due to abnormal enzymes or hemolysis either congenital"
+},
+{
+"start": 48.56,
+"end": 56.16,
+"text": "or acquired. Viral hepatitis, alcohol, drugs, autoimmune hepatitis,"
+},
+{
+"start": 56.72,
+"end": 67.28,
+"text": "hemochromatosis, primary biliracerosis, bacterial sepsis, budkiaris syndrome, malignant infiltration,"
+},
+{
+"start": 67.28,
+"end": 72.56,
+"text": "and leptospirosis are some of the hepatocelular causes of Jondis."
+},
+{
+"start": 73.2,
+"end": 81.12,
+"text": "The post-epatic causes are biliretractstones, extrinsic biliric compression,"
+},
+{
+"start": 82.0,
+"end": 87.44,
+"text": "primary sclerosin colangitis, acute orchronic pancreatitis,"
+},
+{
+"start": 88.24,
+"end": 92.08,
+"text": "colangio-carsanoma, and pancreatic carcinoma."
+},
+{
+"start": 93.28,
+"end": 95.44,
+"text": "How is bilirubin metabolized in the body?"
+},
+{
+"start": 95.76,
+"end": 102.64,
+"text": "Bilirubin is a byproduct of the breakdown of hemoglobin in the tissues."
+},
+{
+"start": 103.52,
+"end": 109.84,
+"text": "It is transported to the liver bound to albumin. It dissociates in the liver and is bound to"
+},
+{
+"start": 109.84,
+"end": 116.08,
+"text": "cytoplasmic proteins. It gets conjugated to form bilirubin di-glucuronoid."
+},
+{
+"start": 117.36,
+"end": 124.24,
+"text": "This water soluble form of bilirubin is then transported via the bile canicule eventually to"
+},
+{
+"start": 124.24,
+"end": 130.96,
+"text": "the bile ducts and secreted into the intestine. Due to the action of colonic bacteria,"
+},
+{
+"start": 131.76,
+"end": 137.68,
+"text": "it is further metabolized to Euro-Biliner Gen and then to Sturco-Bilin."
+},
+{
+"start": 139.2,
+"end": 144.56,
+"text": "Some of the Euro-Biliner Gen is reabsorbed and undergoes entrohapatic resurculation."
+},
+{
+"start": 145.84,
+"end": 151.04,
+"text": "A small amount is absorbed into the general circulation and is excreted in the urine"
+},
+{
+"start": 151.04,
+"end": 158.56,
+"text": "giving it the characteristic straw colour. The Sturco-Bilin gives feces its brown colour."
+},
+{
+"start": 159.76,
+"end": 163.12,
+"text": "What are the pathophysiological changes associated with liver disease?"
+},
+{
+"start": 165.52,
+"end": 171.12,
+"text": "A large number of patients will have acytes leading to spinting of the diaphragm and decrease"
+},
+{
+"start": 171.12,
+"end": 175.92,
+"text": "in functional residual capacity and difficult intraoperative ventilation."
+},
+{
+"start": 176.56,
+"end": 181.12,
+"text": "They may also have plural effusions and intra-pulmonary shunting."
+},
+{
+"start": 181.12,
+"end": 187.04,
+"text": "There is also decreased immunity and susceptibility to infection."
+},
+{
+"start": 187.04,
+"end": 193.76,
+"text": "The development of porto-systemic shunts leads to an increase in cardiac output."
+},
+{
+"start": 193.76,
+"end": 201.44,
+"text": "These patients have an active renein and jittenzin system leading to increase in the extracellular fluid levels."
+},
+{
+"start": 201.92,
+"end": 205.52,
+"text": "There is an increase in intra-abdominal pressure."
+},
+{
+"start": 206.56,
+"end": 212.56,
+"text": "Increased incidence of gastro-softwaju or reflux and acytes which may require paracentesis"
+},
+{
+"start": 212.56,
+"end": 219.12,
+"text": "preoperatively. They often have varices and are prone to upper gastroenterstinal tract bleeding."
+},
+{
+"start": 220.72,
+"end": 225.2,
+"text": "Hypoglycemia can occur due to deranged storage functions of the liver."
+},
+{
+"start": 225.68,
+"end": 232.88,
+"text": "Renalthalia may occur due to pre-renal causes and increase reneavascular resistance,"
+},
+{
+"start": 233.76,
+"end": 237.52,
+"text": "impaired tubular function due to sepsis or nephotoxic drugs."
+},
+{
+"start": 238.72,
+"end": 244.88,
+"text": "Ultimately, hepatorenal syndrome can occur which is associated with a very high mortality rate."
+},
+{
+"start": 246.72,
+"end": 250.48,
+"text": "Plotting is deranged due to inadequate synthetic function of the liver."
+},
+{
+"start": 251.28,
+"end": 257.92,
+"text": "Prodthombin time is prolonged. There is a qualitative and quantitative defect in platelets."
+},
+{
+"start": 259.36,
+"end": 264.48,
+"text": "There is a derangement in the metabolism of amino acids leading to the accumulation of ammonia."
+},
+{
+"start": 265.52,
+"end": 268.8,
+"text": "This leads to cerebral edema causing encephalopathy."
+},
+{
+"start": 269.68,
+"end": 272.24,
+"text": "How does liver failure affect pharmacokinetics?"
+},
+{
+"start": 272.88,
+"end": 280.32,
+"text": "Liver failure is associated with decrease in liver blood flow and this will decrease the first"
+},
+{
+"start": 280.32,
+"end": 288.32,
+"text": "past metabolism of drugs. This is further compounded by hypoalbumemia which increases the"
+},
+{
+"start": 288.32,
+"end": 295.2,
+"text": "amount of free drug present in the plasma. The active renein and jatensen system causes"
+},
+{
+"start": 295.2,
+"end": 300.56,
+"text": "retention of sodium and water. This increases the volume of distribution of drugs."
+},
+{
+"start": 301.68,
+"end": 307.44,
+"text": "In early liver disease enzymes are induced and drugs metabolized more rapidly."
+},
+{
+"start": 308.48,
+"end": 313.6,
+"text": "However, in advanced liver disease enzyme inhibition occurs"
+},
+{
+"start": 313.6,
+"end": 322.72,
+"text": "the effect of drugs thus ensues. Due to pre-existing encephalopathy there is an increased"
+},
+{
+"start": 322.72,
+"end": 330.96,
+"text": "sensitivity to sedative drugs. Many liver failure patients are on diuretics and this may lead to"
+},
+{
+"start": 330.96,
+"end": 337.28,
+"text": "electrolyte imbalances which may cause arrhythmias and potentially neuromuscular placade."
+},
+{
+"start": 338.32,
+"end": 341.2,
+"text": "Describe the preoperative assessment of a patient with jaundice."
+},
+{
+"start": 341.92,
+"end": 347.92,
+"text": "Preoperative assessment should always include history, examination and a review of the investigation."
+},
+{
+"start": 347.92,
+"end": 355.68,
+"text": "A good history is paramount to ascertain the cause of jaundice. Younger patients are likely to have"
+},
+{
+"start": 355.68,
+"end": 363.68,
+"text": "viral, drug or alcohol induced hepatitis. Older patients have mechanical obstruction to the flow of"
+},
+{
+"start": 363.68,
+"end": 371.6,
+"text": "bile either due to gallstones or tumour. Rapid onset associated with nausea and anorexia is likely"
+},
+{
+"start": 371.6,
+"end": 380.64,
+"text": "to be due to viral hepatitis. Slow insidious onset with preritus is usually colostatic."
+},
+{
+"start": 381.84,
+"end": 388.4,
+"text": "Associated symptoms of fever and rygores would suggest colangitis, whereas severe pain"
+},
+{
+"start": 389.44,
+"end": 395.2,
+"text": "could suggest acute pancreatitis either alcohol or gallstone related."
+},
+{
+"start": 396.16,
+"end": 399.52,
+"text": "A history of hemolytic inherited blood disorders,"
+},
+{
+"start": 400.48,
+"end": 405.92,
+"text": "social history including history of alcohol consumption, sexual contacts, drug abuse,"
+},
+{
+"start": 405.92,
+"end": 411.04,
+"text": "history of recent travel and history of chemical or rodent exposure should also be elicited."
+},
+{
+"start": 413.04,
+"end": 419.36,
+"text": "On examination look for signs of chronic liver disease. These are scratch marks, clubbing,"
+},
+{
+"start": 419.36,
+"end": 426.72,
+"text": "purer, bruising, palma erothema, leukonicia, spider-nevi, muscle wasting,"
+},
+{
+"start": 426.72,
+"end": 433.44,
+"text": "dupertrons contractor, loss of pubic and auxiliary hair, adema and testicular atrophy."
+},
+{
+"start": 435.12,
+"end": 443.36,
+"text": "Signs of decompensation are fetal hepaticus, hepatic flap and confusion, which would suggest"
+},
+{
+"start": 443.36,
+"end": 449.76,
+"text": "hepatic encephalopathy. Also look for signs of portal hypertension like acytes,"
+},
+{
+"start": 449.76,
+"end": 457.52,
+"text": "spenomegaly and caput meduzai. The investigations that should be carried out include"
+},
+{
+"start": 457.52,
+"end": 464.0,
+"text": "a full blood count which may show anemia secondary to himolosis. A high leukocyte count"
+},
+{
+"start": 464.0,
+"end": 470.16,
+"text": "with predominantly polymorphs occurs in viral hepatitis, alcoholic hepatitis and colangitis."
+},
+{
+"start": 470.56,
+"end": 476.64,
+"text": "Coagulation is likely to be abnormal with a prolonged pro thrombin time and INR."
+},
+{
+"start": 476.64,
+"end": 482.64,
+"text": "Pro thrombin time is a good indicator of liver synthetic function."
+},
+{
+"start": 482.64,
+"end": 488.88,
+"text": "Eurea and electrolytes will often show low urea due to impaired production"
+},
+{
+"start": 488.88,
+"end": 497.12,
+"text": "and abnormal electrolytes due to diuretics. Glucose levels can be low due to impaired storage"
+},
+{
+"start": 497.28,
+"end": 504.56,
+"text": "and utilization of glucose. Arterial blood gases may show hypoxia secondary to interpulmonary"
+},
+{
+"start": 504.56,
+"end": 512.56,
+"text": "shunting. Billet rubin levels may be high. Alkaline phosphatase is raised to three times the"
+},
+{
+"start": 512.56,
+"end": 518.48,
+"text": "normal level. In the absence of pageants disease, this strongly suggests cholestasis."
+},
+{
+"start": 519.44,
+"end": 528.24,
+"text": "Alonine amino transferase and the spartate amino transferase are non-specific and can be elevated"
+},
+{
+"start": 528.24,
+"end": 536.96,
+"text": "in hepaticellular injury. Gamma glutamyle transpeptidase is non-specific and is elevated in"
+},
+{
+"start": 536.96,
+"end": 545.68,
+"text": "colistasis and hepaticellular jaundice. Albune levels are decreased with a normal or raised"
+},
+{
+"start": 545.68,
+"end": 552.32,
+"text": "globuline level in patients with chronic liver disease. Hepatitis screen, which includes viral"
+},
+{
+"start": 552.32,
+"end": 560.24,
+"text": "markers, serum ferritin levels, serum seruloplasmine levels, autoimmune profile and alpha-feeta"
+},
+{
+"start": 560.24,
+"end": 566.24,
+"text": "proton levels should all be measured. Abdominal ultrasound may be used to distinguish between"
+},
+{
+"start": 566.24,
+"end": 574.96,
+"text": "obstructive and non-obstructive jaundice. Endoscopic retrograde, Kalangio pancreatography"
+},
+{
+"start": 574.96,
+"end": 584.08,
+"text": "is commonly used to investigate obstructive jaundice."
+}
+]

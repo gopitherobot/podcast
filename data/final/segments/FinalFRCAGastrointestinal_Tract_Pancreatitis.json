@@ -1,0 +1,887 @@
+[
+{
+"start": 0.0,
+"end": 7.04,
+"text": "Pancrititis. This is presented as a short-case scenario, but could also be used as a long case"
+},
+{
+"start": 7.04,
+"end": 12.16,
+"text": "with the history and examination findings provided along with the blood results of radiology."
+},
+{
+"start": 12.96,
+"end": 19.2,
+"text": "I'm going to give you a short clinical scenario. The surgical registrar asks you to see a"
+},
+{
+"start": 19.2,
+"end": 24.24,
+"text": "previously well 61-year-old man with a two-day history of epigastric pain and vomiting."
+},
+{
+"start": 24.24,
+"end": 32.88,
+"text": "He has oxygen saturations of 92% on 5 litres per minute of oxygen, a heart rate of 115"
+},
+{
+"start": 32.88,
+"end": 40.16,
+"text": "beats per minute, and a blood pressure of 85 or 50 after 2 litres of saline. He is tender in"
+},
+{
+"start": 40.16,
+"end": 45.2,
+"text": "the epigastrium and right upper quadrant. What is a differential diagnosis?"
+},
+{
+"start": 47.2,
+"end": 54.16,
+"text": "The differential diagnosis of an acute abdomen with shock is wide. In this case, I would consider"
+},
+{
+"start": 54.16,
+"end": 60.8,
+"text": "particularly gastric, deudinial, billary and pancreatic pathology, with the possibility of"
+},
+{
+"start": 60.8,
+"end": 67.68,
+"text": "more remote causes of peritonitis, aortic disease, or even an MI in the back of my mind."
+},
+{
+"start": 69.2,
+"end": 75.12,
+"text": "The amylase is 2,200. What do you think the diagnosis is and how could you confirm this?"
+},
+{
+"start": 76.8,
+"end": 82.08,
+"text": "An amylase of more than three times the upper limit of the hospital's reference range"
+},
+{
+"start": 82.08,
+"end": 89.36,
+"text": "is usually said to be diagnostic of pancreatitis. But as amylase levels fall rapidly over three to"
+},
+{
+"start": 89.36,
+"end": 97.6,
+"text": "four days, this needs to be considered in the light of the duration of symptoms. 2,200 is high"
+},
+{
+"start": 97.6,
+"end": 105.04,
+"text": "nevertheless, and pancreatitis is likely, even given that other pathology, such as a perforated"
+},
+{
+"start": 105.04,
+"end": 112.48,
+"text": "deudinial ulcer, may also increase amylase. It can be confirmed by measurement of liepays if"
+},
+{
+"start": 112.48,
+"end": 119.84,
+"text": "available, as the pancreas is the only source of liepays, and this test has greater overall accuracy."
+},
+{
+"start": 120.96,
+"end": 128.88,
+"text": "Ultrasound or CT of the pancreas may show pancreatic swelling, and contrast enhanced CT is"
+},
+{
+"start": 128.88,
+"end": 136.08,
+"text": "particularly good for confirmation. These tests are also useful to determine the cause of"
+},
+{
+"start": 136.08,
+"end": 145.52,
+"text": "pancreatitis, if gallstones, or to exclude other pathology in uncertain cases. An ECG, cardiac"
+},
+{
+"start": 145.52,
+"end": 152.4,
+"text": "enzymes, and chest X-ray should be done in all cases for the same reason. You've mentioned"
+},
+{
+"start": 152.48,
+"end": 158.034,
+"text": "gallstones. What are the other common causes of pancreatitis?"
+},
+{
+"start": 158.034,
+"end": 161.12,
+"text": "Overall, gallstones account for about"
+},
+{
+"start": 161.12,
+"end": 170.48,
+"text": "50% of cases, and alcohol for another 20 to 25%. Pancreatitis in women is more likely to be"
+},
+{
+"start": 170.48,
+"end": 179.12,
+"text": "gallstone related, and in men it is more frequently due to alcohol. In up to 20% of cases, no causes"
+},
+{
+"start": 179.12,
+"end": 189.2,
+"text": "are found. Other less common causes include drugs, trauma, ERCP, infections particularly viral"
+},
+{
+"start": 189.2,
+"end": 199.44,
+"text": "and including HIV, hypertriglisoridemia, hyperparapharothyroidism, malignancy, and autoimmune diseases."
+},
+{
+"start": 200.48,
+"end": 202.56,
+"text": "What is the underlying pathophysiology?"
+},
+{
+"start": 203.04,
+"end": 211.68,
+"text": "This remains controversial, but is believed to be unregulated activation of tripsin within"
+},
+{
+"start": 211.68,
+"end": 219.6,
+"text": "pancreatic acinacells. Local cell damage and inflammation results with activation of complement"
+},
+{
+"start": 219.6,
+"end": 228.08,
+"text": "and kinin pathways, and stimulation of neutrophils and macrophages. This results in leukocyte migration"
+},
+{
+"start": 228.08,
+"end": 234.08,
+"text": "and release of further pro-inflammatory cytokines and reactive oxygen species,"
+},
+{
+"start": 234.08,
+"end": 242.8,
+"text": "leading to further acinacell injury and necrosis. About 20% of cases are severe in which the local"
+},
+{
+"start": 242.8,
+"end": 252.08,
+"text": "inflammation leads to SIRS and extra pancreatic organ dysfunction. All there is a local complication"
+},
+{
+"start": 252.16,
+"end": 258.24,
+"text": "such as pancreatic pseudocyst, pseudoannurism, necrosis, or abscess."
+},
+{
+"start": 265.68,
+"end": 272.0,
+"text": "There are a number of scoring systems using a variety of clinical laboratory and in some cases"
+},
+{
+"start": 272.0,
+"end": 278.24,
+"text": "radiological factors, perhaps indicating that predicting the course of pancreatitis on admission"
+},
+{
+"start": 278.24,
+"end": 286.0,
+"text": "is difficult. In the United Kingdom, the Glasgow score is often used, whereas score of three or"
+},
+{
+"start": 286.0,
+"end": 292.32,
+"text": "more predicts a severe attack, although strictly speaking this requires 48 hours to complete."
+},
+{
+"start": 294.32,
+"end": 304.48,
+"text": "Other predictors after 48 hours include an Apache 2 score of 8 or more, a CRP of more than 150"
+},
+{
+"start": 304.56,
+"end": 311.6,
+"text": "and unresolving or progressive organ failure. The mortality rate in patients with organ failure"
+},
+{
+"start": 311.6,
+"end": 320.72,
+"text": "persisting for more than 48 hours exceeds 50%. Before 48 hours, prediction is harder, but a plural"
+},
+{
+"start": 320.72,
+"end": 327.52,
+"text": "effusion on chest X-ray, a BMI greater than 30, and a clinical impression of severity all"
+},
+{
+"start": 327.6,
+"end": 336.64,
+"text": "predict severe acute pancreatitis. Finally, the CT severity index, which may be calculated on the"
+},
+{
+"start": 336.64,
+"end": 344.48,
+"text": "day of admission if a CT is done, shows good correlation with complications, sepsis, need for ICU"
+},
+{
+"start": 344.48,
+"end": 348.932,
+"text": "care and mortality. What are the components of the Glasgow score?"
+},
+{
+"start": 348.932,
+"end": 351.36,
+"text": "If you really want to remember"
+},
+{
+"start": 352.08,
+"end": 360.16,
+"text": "try using the naminic pancreas for PO2, age neutrophils, i.e. white cell gans, calcium,"
+},
+{
+"start": 360.88,
+"end": 370.96,
+"text": "renal, i.e. urea, enzymes, LDH or ALT, albumin and sugar, i.e. glucose."
+},
+{
+"start": 372.8,
+"end": 377.84,
+"text": "The Glasgow score uses 8 parameters, partial pressure of oxygen,"
+},
+{
+"start": 378.56,
+"end": 388.4,
+"text": "age, white cell count, calcium, urea, either ALT or LDH, albumin and glucose."
+},
+{
+"start": 389.28,
+"end": 396.4,
+"text": "Each may be scored as 0 or 1. I can't remember the cutoff values to score points,"
+},
+{
+"start": 396.4,
+"end": 402.16,
+"text": "but if 3 or more points are scored within the first 48 hours, the attack is a severe one."
+},
+{
+"start": 402.56,
+"end": 408.8,
+"text": "Practically speaking, the number of failing organs and the severity of failure is a good"
+},
+{
+"start": 408.8,
+"end": 414.96,
+"text": "indicator of the severity of the attack. This man's score predicts severe acute pancreatitis,"
+},
+{
+"start": 414.96,
+"end": 419.52,
+"text": "and ultrasound shows a stone in the common ball duct. Will you admit him to the HDU?"
+},
+{
+"start": 422.0,
+"end": 428.56,
+"text": "Yes, I would admit for three reasons. First, whatever the score predicts, he currently is"
+},
+{
+"start": 428.56,
+"end": 434.64,
+"text": "seriously unwell with evidence of organ failure in that he is hypotensive despite fluid"
+},
+{
+"start": 434.64,
+"end": 442.96,
+"text": "resuscitation and is hypoxic. Second, he is likely to get worse over the next 24 to 48 hours,"
+},
+{
+"start": 442.96,
+"end": 450.0,
+"text": "especially as there is a difficult balance between fluid required for hemodynamic and renal support,"
+},
+{
+"start": 450.0,
+"end": 457.36,
+"text": "and his precarious respiratory function. Finally, as I've said, mortality from severe acute"
+},
+{
+"start": 457.36,
+"end": 464.0,
+"text": "pancreatitis with organ failure is high, and award environment is inappropriate because early"
+},
+{
+"start": 464.0,
+"end": 470.8,
+"text": "resuscitation is likely to reduce the risk of complications. How will he manage him once in your HDU?"
+},
+{
+"start": 473.2,
+"end": 478.8,
+"text": "Management of severe pancreatitis is aimed at the support of organ function and prevention of"
+},
+{
+"start": 478.8,
+"end": 484.32,
+"text": "complications, as there is no therapy for pancreatic inflammation once established."
+},
+{
+"start": 485.28,
+"end": 490.96,
+"text": "Adequate early resuscitation with oxygen and fluid is probably the most effective way"
+},
+{
+"start": 490.96,
+"end": 498.64,
+"text": "of reducing the risk of later organ failure. I would insert arterial, central venous and urinary"
+},
+{
+"start": 498.64,
+"end": 505.68,
+"text": "catheters and anasogastric tube. I would use oxygen and non-invasive ventilation,"
+},
+{
+"start": 506.24,
+"end": 512.8,
+"text": "or intermittent positive pressure ventilation as appropriate, aiming for partial oxygen pressures"
+},
+{
+"start": 512.8,
+"end": 521.68,
+"text": "above 8kPa. I would check central venous saturation and arterial lactate and resuscitate with fluid"
+},
+{
+"start": 521.68,
+"end": 528.88,
+"text": "and noradrenaline with an initial target central venous pressure of greater than 8 and a mean arterial"
+},
+{
+"start": 528.88,
+"end": 538.24,
+"text": "pressure of 65mm of mercury, as in the surviving sepsis guidelines. Annalgesia is important,"
+},
+{
+"start": 538.24,
+"end": 543.44,
+"text": "and this could be provided with either morphine or even an epidural if the benefits were thought"
+},
+{
+"start": 543.44,
+"end": 549.84,
+"text": "to outweigh the risks. Nutrition is vital as this will reduce the incidence of infectious"
+},
+{
+"start": 549.84,
+"end": 556.64,
+"text": "complications, and I would begin enthral feeding as soon as hemodynamic stability was achieved,"
+},
+{
+"start": 556.64,
+"end": 565.2,
+"text": "ideally within the first 12 to 24 hours. Deep vein thrombosis and stress ulcer prophylaxis"
+},
+{
+"start": 565.2,
+"end": 572.16,
+"text": "should be used in the absence of contraindications. Once stable, the cause of the pancreatitis should"
+},
+{
+"start": 572.16,
+"end": 578.96,
+"text": "be addressed. If the cause of pancreatitis is gallstones or another form of billary obstruction,"
+},
+{
+"start": 578.96,
+"end": 585.6,
+"text": "which might also be indicated by raised liver enzymes, then ERCP may be indicated."
+},
+{
+"start": 586.32,
+"end": 592.24,
+"text": "There's a lot bad to talk about. I'll take your last point first. How soon should ERCP be done?"
+},
+{
+"start": 592.96,
+"end": 594.16,
+"text": "It's an easy procedure."
+},
+{
+"start": 595.92,
+"end": 604.16,
+"text": "Ideally, within 72 hours of the onset of pain in severe acute pancreatitis with suspected or proven"
+},
+{
+"start": 604.16,
+"end": 611.28,
+"text": "gallstone etiology. This will allow sphincterotomy with or without stenting to relieve obstruction."
+},
+{
+"start": 612.16,
+"end": 618.96,
+"text": "It should also be done if there are dilated bile ducts, jaundice or colangitis. It requires"
+},
+{
+"start": 618.96,
+"end": 624.88,
+"text": "screening facilities and can be difficult to tolerate and to perform. So in most critically old"
+},
+{
+"start": 624.88,
+"end": 631.04,
+"text": "patients, elective intubation and ventilation will be required. Why go for general anaesthetic when"
+},
+{
+"start": 631.04,
+"end": 634.58,
+"text": "most ERCP is done with sedation?"
+},
+{
+"start": 634.58,
+"end": 640.48,
+"text": "Patients in the HDU with severe acute pancreatitis have compromised"
+},
+{
+"start": 640.48,
+"end": 647.12,
+"text": "respiratory function, large, distended painful abdomens with a significant risk of a full stomach,"
+},
+{
+"start": 647.12,
+"end": 653.68,
+"text": "and are often confused. Sedation would carry risks of loss of the airway, aspiration,"
+},
+{
+"start": 653.68,
+"end": 658.16,
+"text": "further hypoxia and worsening confusion. What about colusostectomy?"
+},
+{
+"start": 660.08,
+"end": 665.6,
+"text": "This should wait until organ failure has resolved, but ideally will be done during the same"
+},
+{
+"start": 665.6,
+"end": 670.88,
+"text": "admission to prevent recurrent pancreatitis. Nutrition is a contentious issue."
+},
+{
+"start": 670.96,
+"end": 680.32,
+"text": "It is true that older strategies emphasised resting the gut and avoiding"
+},
+{
+"start": 680.32,
+"end": 687.04,
+"text": "entral nutrition which was thought to increase pancreatic inflammation. However recently the"
+},
+{
+"start": 687.04,
+"end": 694.4,
+"text": "advantages of entral nutrition have become clearer. In particular, maintenance of gut barrier function,"
+},
+{
+"start": 694.4,
+"end": 701.84,
+"text": "a reduction in septic episodes, fewer surgical interventions and fewer non-infectious complications,"
+},
+{
+"start": 701.84,
+"end": 708.96,
+"text": "though without a difference in mortality. It is also cheaper than TPN, especially when a"
+},
+{
+"start": 708.96,
+"end": 716.88,
+"text": "shorter hospital stay is taken into account. Most evidence is from trials of nasogedunal feeding,"
+},
+{
+"start": 716.88,
+"end": 723.84,
+"text": "although direct comparison of NG and NJ feeding suggest they are equivalent and NG"
+},
+{
+"start": 723.84,
+"end": 731.04,
+"text": "feeding is possible in up to 80% of cases. However gastric outflow obstruction and ilias are"
+},
+{
+"start": 731.04,
+"end": 737.6,
+"text": "common in severe acute pancreatitis, so entral feeding may be difficult to establish and"
+},
+{
+"start": 737.6,
+"end": 746.64,
+"text": "underfeeding is a serious risk, as is regurgitation, vomiting and aspiration. If adequate NG or NJ"
+},
+{
+"start": 746.64,
+"end": 754.56,
+"text": "feeding cannot be established within five days, then parental supplementation or TPN should be"
+},
+{
+"start": 754.56,
+"end": 760.56,
+"text": "used as calories are ultimately more important than the root. Practically speaking, how would you"
+},
+{
+"start": 760.56,
+"end": 762.367,
+"text": "attempt to establish feeding?"
+},
+{
+"start": 762.367,
+"end": 768.24,
+"text": "I would start using the NG root and use prokinetics early and in"
+},
+{
+"start": 768.24,
+"end": 775.28,
+"text": "combination if aspirates are high in the first 24 hours. If there is no improvement in the next 24"
+},
+{
+"start": 775.44,
+"end": 783.6,
+"text": "hours, I would move from NG to NJ feeding. If this is poorly tolerated, for example, if there is"
+},
+{
+"start": 783.6,
+"end": 790.32,
+"text": "abdominal pain or distension or reflux, nor zero vomiting, then I would supplement with parental"
+},
+{
+"start": 790.32,
+"end": 797.36,
+"text": "nutrition, ideally including glutamine. It is important to agree this between all those likely to be"
+},
+{
+"start": 797.36,
+"end": 803.12,
+"text": "involved in the patient's care, especially surgical colleagues. What about probiotics?"
+},
+{
+"start": 803.84,
+"end": 810.88,
+"text": "Well, although the principle of preventing potentially pathological bacterial overgrowth in the"
+},
+{
+"start": 810.88,
+"end": 818.0,
+"text": "gut is intuitively sound, and there is some experimental support, a recent Dutch trial published"
+},
+{
+"start": 818.0,
+"end": 825.44,
+"text": "in the Lancet in 2008 found an increase in mortality in the probiotic group. I would not use them."
+},
+{
+"start": 826.0,
+"end": 831.52,
+"text": "Well, we could discuss a choice of resuscitation fluid, or your use of surviving sepsis targets,"
+},
+{
+"start": 831.52,
+"end": 836.8,
+"text": "or even whether an epidural would ever be indicated in this situation. However time is pressing,"
+},
+{
+"start": 836.8,
+"end": 839.92,
+"text": "so tell me, what are the complications of pancreatitis?"
+},
+{
+"start": 841.84,
+"end": 848.24,
+"text": "These may be divided into local and systemic complications. Systemic complications arise"
+},
+{
+"start": 848.24,
+"end": 855.2,
+"text": "earlier and are essentially extra-pancreatic organ failures. These are responsible for most early deaths."
+},
+{
+"start": 856.16,
+"end": 863.92,
+"text": "ARDS, acute kidney injury and gut failure, and the abdominal compartment syndrome are most common,"
+},
+{
+"start": 863.92,
+"end": 869.84,
+"text": "and as with other causes of the systemic inflammatory response, patients are more susceptible to"
+},
+{
+"start": 869.84,
+"end": 878.0,
+"text": "infections. Of local complications, pancreatic necrosis may also develop early. Other local"
+},
+{
+"start": 878.0,
+"end": 885.12,
+"text": "complications may take a week or two to develop and include pseudocysts, pseudoaneurysm,"
+},
+{
+"start": 885.12,
+"end": 892.16,
+"text": "and pancreatic abscess. There may be a late failure to improve, or deterioration if necrosis"
+},
+{
+"start": 892.16,
+"end": 899.52,
+"text": "becomes infected. There may also be therapy-related complications, particularly from ERCP."
+},
+{
+"start": 900.88,
+"end": 902.8,
+"text": "Tell me more about pancreatic necrosis."
+},
+{
+"start": 903.28,
+"end": 910.56,
+"text": "The extent of pancreatic necrosis seen on the CT is a guide to the severity of the condition."
+},
+{
+"start": 911.52,
+"end": 917.52,
+"text": "However, what is really significant is the fact that the leading cause of morbidity and mortality"
+},
+{
+"start": 917.52,
+"end": 925.12,
+"text": "is infected pancreatic necrosis, and somewhere over 50% of patients with severe pancreatitis"
+},
+{
+"start": 925.12,
+"end": 931.04,
+"text": "will develop infected necrosis by the second or third week of their illness. So there has been"
+},
+{
+"start": 931.04,
+"end": 938.4,
+"text": "a lot of interest in preventing infection. Most infecting organisms are gut-derived gram-negative"
+},
+{
+"start": 938.4,
+"end": 945.6,
+"text": "and anaerobic bacteria, hence the interest in probiotics. This might also be why"
+},
+{
+"start": 945.6,
+"end": 952.0,
+"text": "entral feeding has the beneficial effects it does, as it preserves mucosal barrier function."
+},
+{
+"start": 952.72,
+"end": 956.72,
+"text": "There is also the fawny question of antibiotic prophylaxis."
+},
+{
+"start": 957.2,
+"end": 963.067,
+"text": "Oh yes, I wonder when you'd mention that. Antibiotics are often used. Should they be?"
+},
+{
+"start": 963.067,
+"end": 964.24,
+"text": "What about SDD?"
+},
+{
+"start": 966.24,
+"end": 973.28,
+"text": "Yes, broad spectrum antibiotics are often started in severe acute pancreatitis with the intention"
+},
+{
+"start": 973.28,
+"end": 979.92,
+"text": "of reducing the incidence of infected necrosis and mortality. There is evidence from randomised"
+},
+{
+"start": 979.92,
+"end": 986.48,
+"text": "controlled trials to support the use of antibiotics, and also trials that show no beneficial"
+},
+{
+"start": 986.48,
+"end": 993.76,
+"text": "effects. Many factors might explain this, including the antibiotics used and whether they penetrate"
+},
+{
+"start": 993.76,
+"end": 1000.48,
+"text": "pancreatic tissue adequately, patient selection, outcome measures and the quality of the trials."
+},
+{
+"start": 1001.2,
+"end": 1007.84,
+"text": "Findings from meta-analyses are similarly confusing, probably relating to trial selection,"
+},
+{
+"start": 1007.84,
+"end": 1013.84,
+"text": "whether there is a suggestion that higher quality trials are associated with reduced or no treatment"
+},
+{
+"start": 1013.84,
+"end": 1020.8,
+"text": "effect. Current UK guidelines do not make a definitive recommendation, but there is growing"
+},
+{
+"start": 1020.8,
+"end": 1027.6,
+"text": "recognition of the problems of antibiotic resistance and bacterial and fungal overgrowth associated"
+},
+{
+"start": 1027.6,
+"end": 1033.68,
+"text": "with prolonged prophylaxis courses. Use of antibiotics should be targeted at high risk"
+},
+{
+"start": 1033.68,
+"end": 1041.36,
+"text": "individuals according to the clinical context, pending definitive trials. Patients with multi-organ"
+},
+{
+"start": 1041.44,
+"end": 1048.88,
+"text": "failure would generally be considered high risk. As far as SDD is concerned, there is insufficient"
+},
+{
+"start": 1048.88,
+"end": 1055.68,
+"text": "evidence to recommend routine use, but some units use it in prolonged episodes complicated by"
+},
+{
+"start": 1055.68,
+"end": 1059.68,
+"text": "recurrent infection. So what will you do for this man?"
+},
+{
+"start": 1059.68,
+"end": 1061.28,
+"text": "Will you start antibiotics?"
+},
+{
+"start": 1062.72,
+"end": 1068.88,
+"text": "The list set is day five and he is now ventilated and on noradrenaline, with a creatinine of 350"
+},
+{
+"start": 1068.88,
+"end": 1074.96,
+"text": "and rising, despite successful ERCP on day three. CT shows about one-third of his pancreas is"
+},
+{
+"start": 1074.96,
+"end": 1083.92,
+"text": "necrotic. Infection is unlikely if less than 30% of the pancreas is necrotic. This man has evidence"
+},
+{
+"start": 1083.92,
+"end": 1090.72,
+"text": "of progressive multi-organ failure. In this situation I would start antibiotics after taking blood"
+},
+{
+"start": 1090.72,
+"end": 1098.8,
+"text": "cultures and also a CT guided fine needle aspiration of the necrosis. I'd be guided by microbiological"
+},
+{
+"start": 1099.2,
+"end": 1106.8,
+"text": "advice, but mirror penim would be one appropriate choice and plan a course no longer than 14 days."
+},
+{
+"start": 1107.92,
+"end": 1115.76,
+"text": "If FNA cultures were negative, I would stop the antibiotics. Fungal cover is usually not necessary"
+},
+{
+"start": 1115.76,
+"end": 1122.4,
+"text": "unless there have been previous antibiotics used or other risk factors such as TPN use or surgical"
+},
+{
+"start": 1122.48,
+"end": 1126.427,
+"text": "intervention. What is the role of CT scanning?"
+},
+{
+"start": 1126.427,
+"end": 1131.36,
+"text": "As said before, the CT severity index is a good"
+},
+{
+"start": 1131.36,
+"end": 1136.72,
+"text": "prognostic guide early in the course of the disease, but unless there are other diagnostic"
+},
+{
+"start": 1136.72,
+"end": 1143.84,
+"text": "indications for a CT, it should not be done purely for staging purposes. Necrosis may develop"
+},
+{
+"start": 1143.84,
+"end": 1151.76,
+"text": "throughout the first week so early CT may underestimate the final extent and severity. A CT should"
+},
+{
+"start": 1151.84,
+"end": 1159.12,
+"text": "be done if there are new or persisting symptoms, signs, sepsis or organ failures as local complications"
+},
+{
+"start": 1159.12,
+"end": 1165.76,
+"text": "may have occurred and require intervention. CT is also indicated where infected pancreatic"
+},
+{
+"start": 1165.76,
+"end": 1173.12,
+"text": "necrosis is suspected to get samples for culture before starting antibiotics. So when is surgery"
+},
+{
+"start": 1173.12,
+"end": 1173.731,
+"text": "indicated?"
+},
+{
+"start": 1173.731,
+"end": 1181.68,
+"text": "This is a question best decided by consultation with surgical colleagues. Cases of"
+},
+{
+"start": 1181.68,
+"end": 1188.88,
+"text": "infected necrosis will not resolve without necrosectomy, but it is best to wait as long as possible"
+},
+{
+"start": 1188.88,
+"end": 1196.8,
+"text": "to be sure that necrosis has delineated. Rarely, extensive, apparently sterile necrosis"
+},
+{
+"start": 1196.8,
+"end": 1203.36,
+"text": "may need to be deprived. The surgical technique will depend on local expertise and there appears"
+},
+{
+"start": 1203.36,
+"end": 1209.76,
+"text": "to be no difference in outcome between open and laparoscopic approaches. Some patients need an"
+},
+{
+"start": 1209.76,
+"end": 1218.0,
+"text": "open abdomen, repeat laparotomies or continuous drainage of the pancreatic bed. Other local complications"
+},
+{
+"start": 1218.0,
+"end": 1224.4,
+"text": "such as pseudocysts or pseudoaneurysm may be dealt with surgically or radiologically,"
+},
+{
+"start": 1224.4,
+"end": 1230.08,
+"text": "depending on the precise anatomy and available expertise. Thank you, we'll finish there."
+}
+]

@@ -1,0 +1,302 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Nutritional requirements and malnutrition."
+},
+{
+"start": 5.0,
+"end": 9.0,
+"text": "What is the prevalence of malnutrition?"
+},
+{
+"start": 9.0,
+"end": 13.0,
+"text": "Malnutrition in the developed world is unexpectedly high."
+},
+{
+"start": 13.0,
+"end": 19.0,
+"text": "10% of patients at home with cancer or chronic diseases are malnourished."
+},
+{
+"start": 19.0,
+"end": 25.0,
+"text": "This figure rises to between 30 and 60% for hospital inpatients,"
+},
+{
+"start": 25.0,
+"end": 28.0,
+"text": "wearing up to a quarter of cases it is severe."
+},
+{
+"start": 28.0,
+"end": 33.0,
+"text": "In most cases malnutrition progressively worsens during hospitalisation."
+},
+{
+"start": 33.0,
+"end": 39.0,
+"text": "Medical staff therefore must know how to recognise and treat it promptly."
+},
+{
+"start": 39.0,
+"end": 43.0,
+"text": "Which patients are most at risk of malnutrition?"
+},
+{
+"start": 43.0,
+"end": 51.0,
+"text": "The elderly, patients with respiratory disease, inflammatory bowel disease and malignancy,"
+},
+{
+"start": 51.0,
+"end": 54.0,
+"text": "are at most risk of chronic malnutrition."
+},
+{
+"start": 54.0,
+"end": 63.0,
+"text": "In the critical care setting, trauma patients and patients with sepsis are also at a high risk of malnutrition."
+},
+{
+"start": 63.0,
+"end": 71.0,
+"text": "Various factors can cause malnutrition, a reduced appetite due to generalized malaise or nausea"
+},
+{
+"start": 71.0,
+"end": 76.0,
+"text": "and impaired gut metility, absorption and digestion of food."
+},
+{
+"start": 76.0,
+"end": 83.0,
+"text": "Increased protein losses from wounds, for example from fisturally, may also contribute."
+},
+{
+"start": 83.0,
+"end": 87.0,
+"text": "How can nutritional status be assessed?"
+},
+{
+"start": 87.0,
+"end": 94.0,
+"text": "Nutritional status is a multi-dimensional phenomenon that requires several methods of assessment"
+},
+{
+"start": 94.0,
+"end": 99.0,
+"text": "as there are no tests that have both a high specificity and sensitivity."
+},
+{
+"start": 99.0,
+"end": 108.0,
+"text": "Anthropometric measures are most commonly used as they are non-invasive and easy to obtain in mobile patients."
+},
+{
+"start": 108.0,
+"end": 117.0,
+"text": "Height and weight measurements are used to calculate body mass index, providing an amount in kilograms per meter squared."
+},
+{
+"start": 117.0,
+"end": 126.0,
+"text": "A normal BMI is considered to be between 18.5 and 25 kilograms per meter squared."
+},
+{
+"start": 126.0,
+"end": 137.0,
+"text": "Other anthropometric measures such as mid-arm circumference and thickness of subcutaneous skin folds can also be used to estimate fat and muscle mass."
+},
+{
+"start": 138.0,
+"end": 143.0,
+"text": "The general appearance of the patient can also help in assessing adequate nutrition."
+},
+{
+"start": 143.0,
+"end": 152.0,
+"text": "Muscle function tests such as hand grip, dynomometry and respiratory muscle strength can also be used."
+},
+{
+"start": 152.0,
+"end": 161.0,
+"text": "Anthropometric measurements are rarely useful in critically ill patients as it is difficult to weigh a patient with poor mobility."
+},
+{
+"start": 162.0,
+"end": 170.0,
+"text": "In addition, low protein states are common and lead to a dimmer and water retention causing measurements to be misleading."
+},
+{
+"start": 170.0,
+"end": 178.0,
+"text": "Biochemical markers are often used to assess nutritional status but can also be misleading."
+},
+{
+"start": 178.0,
+"end": 186.0,
+"text": "The most common measure of protein nutritional status in critically ill patients is the serum level of albumin."
+},
+{
+"start": 187.0,
+"end": 200.0,
+"text": "Other biochemical markers linked to nutritional status include pre-albumin, hemoglobin, transferin, complement, serum folate, magnesium and phosphorus."
+},
+{
+"start": 200.0,
+"end": 215.0,
+"text": "Low levels of albumin in critically ill patients are likely to reflect prolonged physiological stress as well as nutritional status and may advocate that albumin should be predominantly considered"
+},
+{
+"start": 215.0,
+"end": 222.0,
+"text": "as an indicator of severity of illness rather than an indicator of protein nutritional status."
+},
+{
+"start": 222.0,
+"end": 229.0,
+"text": "Decreases in the concentration of pre-albumin are mediated by the same mechanism as albumin."
+},
+{
+"start": 229.0,
+"end": 241.0,
+"text": "Pre-albumin has a half-life of five days and is thus a more immediate indicator of physiological stress and nutrition during hospitalization than albumin."
+},
+{
+"start": 241.0,
+"end": 246.0,
+"text": "There may therefore be a role for routine monitoring of pre-albumin."
+},
+{
+"start": 246.0,
+"end": 251.0,
+"text": "How can the adequacy of nutritional intake be assessed on critical care?"
+},
+{
+"start": 251.0,
+"end": 256.0,
+"text": "Nutritional adequacy on intensive care is difficult to assess."
+},
+{
+"start": 256.0,
+"end": 268.0,
+"text": "One method uses the energy intake which is usually taken as the kilocalories received on the basis of dietician prescription divided by the resting energy expenditure."
+},
+{
+"start": 268.0,
+"end": 286.0,
+"text": "The latter is best measured by indirect calorie symmetry in critically ill patients, whereby oxygen consumption and carbon dioxide production are measured directly and the values used in a standard equation to yield energy expenditure in kilocalories."
+},
+{
+"start": 286.0,
+"end": 291.0,
+"text": "Why is nutrition important in critical care?"
+},
+{
+"start": 291.0,
+"end": 298.0,
+"text": "The nutrition in critically ill patients is associated with increased morbidity and mortality."
+},
+{
+"start": 298.0,
+"end": 306.0,
+"text": "In patients receiving mechanical ventilation, it has an adverse effect on all physiological processes."
+},
+{
+"start": 306.0,
+"end": 320.0,
+"text": "It increases the risk for infection and pulmonary edema, decreases the phosphorus levels needed for cellular energy production, reduces ventilator redrive and impairs production of surfactant."
+},
+{
+"start": 320.0,
+"end": 333.0,
+"text": "Patients who are undernourished are prone to the complications of a prolonged and difficult course of weaning because of muscle fatigue caused by diaphragmatic and skeletal muscle weakness."
+},
+{
+"start": 333.0,
+"end": 342.0,
+"text": "Randomised control trials show that length of stay is reduced if a source of nutrition is established in critically ill patients."
+},
+{
+"start": 342.0,
+"end": 350.0,
+"text": "There is also evidence of poorer outcomes in critically ill patients who have limited nutritional reserves prior to admission."
+},
+{
+"start": 350.0,
+"end": 368.0,
+"text": "Conversely, some studies have shown that both enteral and parental feeding have been associated with decreased survival in patients with adult respiratory failure or multi-organ system failure with sepsis, but this is yet to be proven."
+},
+{
+"start": 368.0,
+"end": 377.0,
+"text": "Overall, however, it is well accepted that nutritional support is a vital part of patient management in critical care units."
+},
+{
+"start": 377.0,
+"end": 382.0,
+"text": "What are the nutritional requirements of critically ill patients?"
+},
+{
+"start": 382.0,
+"end": 390.0,
+"text": "An average adult weighing 70 kilos requires about 2000 kilocalories per day."
+},
+{
+"start": 390.0,
+"end": 398.0,
+"text": "However, the nutritional requirements of critically ill patients vary widely and are difficult to estimate."
+},
+{
+"start": 398.0,
+"end": 407.0,
+"text": "This group of patients usually have an increased basal metabolic rate but are often sedated immobile and ventilated."
+},
+{
+"start": 407.0,
+"end": 424.0,
+"text": "The requirements are usually worked out using a variety of guidelines and formulae which take into account multiple factors including age, sex and body size as well as disease state and mechanical ventilation."
+},
+{
+"start": 424.0,
+"end": 429.0,
+"text": "Specialised formulae exists for trauma and burns patients."
+},
+{
+"start": 429.0,
+"end": 441.0,
+"text": "An early referral to a dietician with critical care experience is vital in managing patients on critical care and ideally feeding regimes should be reviewed daily."
+},
+{
+"start": 441.0,
+"end": 447.0,
+"text": "What happens to the basal metabolic rate in major surgery, burns trauma?"
+},
+{
+"start": 448.0,
+"end": 461.0,
+"text": "Following major trauma, burns and major surgery, a hypermetabolic response to the injury occurs and energy requirements can initially increase by up to 30%."
+},
+{
+"start": 461.0,
+"end": 471.0,
+"text": "This results in a loss of lean body mass, a compromised immune system, delayed wound healing and loss of muscle strength."
+},
+{
+"start": 471.0,
+"end": 476.0,
+"text": "Resistance to insulin can develop causing deranged blood sugar control."
+},
+{
+"start": 476.0,
+"end": 489.0,
+"text": "Massive fluid shifts due to loss of fluid and electrolytes caused by diarrhea, vomiting, nasogastric drainage and stoma losses, leaky membranes and third space losses."
+},
+{
+"start": 489.0,
+"end": 496.0,
+"text": "Catercol amine and cortisol levels are also altered further affecting metabolism."
+}
+]

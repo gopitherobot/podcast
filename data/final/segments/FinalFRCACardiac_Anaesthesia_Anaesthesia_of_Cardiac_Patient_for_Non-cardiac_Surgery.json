@@ -1,0 +1,797 @@
+[
+{
+"start": 0.0,
+"end": 4.8,
+"text": "Anathes easier of cardiac patients for non-cardiac surgery."
+},
+{
+"start": 4.8,
+"end": 10.24,
+"text": "A 75-year-old man presents on the general surgical list for an AP resection for invasive"
+},
+{
+"start": 10.24,
+"end": 12.52,
+"text": "sigmoid tumour."
+},
+{
+"start": 12.52,
+"end": 18.68,
+"text": "He had an MI two years ago and has since had a coronary artery bypass graft."
+},
+{
+"start": 18.68,
+"end": 23.76,
+"text": "He gets angina on severe exertion and a recent coronary angiogram showed us the notice"
+},
+{
+"start": 23.76,
+"end": 29.92,
+"text": "of one of the diagonal arteries, not amenable for stenting or surgical treatment."
+},
+{
+"start": 29.92,
+"end": 34.08,
+"text": "He is hypertensive for which he takes an ACE inhibitor."
+},
+{
+"start": 34.08,
+"end": 38.92,
+"text": "He is also in atrial fibrillation, which is rate control with the joxen and is taking"
+},
+{
+"start": 38.92,
+"end": 40.92,
+"text": "warfarin."
+},
+{
+"start": 40.92,
+"end": 43.92,
+"text": "What are the main issues that concern you with as gentlemen?"
+},
+{
+"start": 43.92,
+"end": 50.04,
+"text": "You need to summarize the salient points from the history here."
+},
+{
+"start": 50.04,
+"end": 55.32,
+"text": "This is an elderly gentleman with significant cardiac disease who needs a major laparotomy"
+},
+{
+"start": 55.32,
+"end": 56.84,
+"text": "for a cancer."
+},
+{
+"start": 56.84,
+"end": 62.68,
+"text": "He has other comorbidities which increase his perioperative risk and is taking medications"
+},
+{
+"start": 62.68,
+"end": 68.6,
+"text": "that will need to be managed in the perioperative period."
+},
+{
+"start": 68.6,
+"end": 71.68,
+"text": "What would be your anaesthetic plan?"
+},
+{
+"start": 71.68,
+"end": 77.44,
+"text": "I would start off with pre-op assessment, then formulate an intraoperative management plan"
+},
+{
+"start": 77.44,
+"end": 81.84,
+"text": "and then plan for appropriate post-operative care."
+},
+{
+"start": 81.84,
+"end": 84.52,
+"text": "What would you look for in your pre-operative assessment?"
+},
+{
+"start": 84.52,
+"end": 89.64,
+"text": "This is asking about pre-operassessments for any high risk patients."
+},
+{
+"start": 89.64,
+"end": 94.32,
+"text": "My pre-operative assessment would be concerned with assessing the risk of anaesthesia and"
+},
+{
+"start": 94.32,
+"end": 97.68,
+"text": "surgery for this particular patient."
+},
+{
+"start": 97.68,
+"end": 102.4,
+"text": "Assessing if the patient's condition can be optimised prior to surgery, formulating"
+},
+{
+"start": 102.4,
+"end": 108.08,
+"text": "a plan for intraoperative management to minimise the risk of an adverse outcome and planning"
+},
+{
+"start": 108.08,
+"end": 110.32,
+"text": "for post-operative care."
+},
+{
+"start": 110.32,
+"end": 115.24,
+"text": "I would also like to take the opportunity to discuss the anaesthetic plan with the patient"
+},
+{
+"start": 115.24,
+"end": 118.96,
+"text": "and inform him of the particular risks he is facing."
+},
+{
+"start": 118.96,
+"end": 122.84,
+"text": "What factors are involved in this particular case, they will put the patient at increased"
+},
+{
+"start": 122.84,
+"end": 124.16,
+"text": "clinical risk?"
+},
+{
+"start": 124.16,
+"end": 128.6,
+"text": "Try and classify your answer here."
+},
+{
+"start": 128.6,
+"end": 135.68,
+"text": "Predictors for clinical risk can be divided into patient factors and surgical factors."
+},
+{
+"start": 135.88,
+"end": 141.88,
+"text": "This patient can be classified as major, intermediate and minor."
+},
+{
+"start": 141.88,
+"end": 148.2,
+"text": "This patient does not have any major factors which would include unstable coronary syndromes,"
+},
+{
+"start": 148.2,
+"end": 155.24,
+"text": "a myocardial infarction or coronary intervention within the last six weeks, unstable angina,"
+},
+{
+"start": 155.24,
+"end": 162.52,
+"text": "decompensated congestive cardiac failure, symptomatic arrhythmias or severe valuular disease."
+},
+{
+"start": 162.52,
+"end": 168.44,
+"text": "He does have some intermediate risk factors, he has stable angina and he has had a previous"
+},
+{
+"start": 168.44,
+"end": 175.52,
+"text": "MI based on his history, he does not have congestive cardiac failure or diabetes."
+},
+{
+"start": 175.52,
+"end": 182.2,
+"text": "This patient also has some minor risk factors, including his age of greater than 70 years."
+},
+{
+"start": 182.2,
+"end": 188.64,
+"text": "He has an abnormal heart rhythm in that he is in atrial fibrillation and he is hypertensive."
+},
+{
+"start": 188.64,
+"end": 195.64,
+"text": "He does not have a history of stroke, hyperliperdemia or renal insufficiency and he is a non-smoker."
+},
+{
+"start": 195.64,
+"end": 201.08,
+"text": "I would also make an assessment of his functional capacity as reduced functional capacity is another"
+},
+{
+"start": 201.08,
+"end": 202.8,
+"text": "minor risk factor."
+},
+{
+"start": 202.8,
+"end": 208.32,
+"text": "The surgical risk factors are based on the type of surgery and again are divided into high"
+},
+{
+"start": 208.32,
+"end": 214.64,
+"text": "risk procedures with a complication rate of more than 5% into immediate risk procedures"
+},
+{
+"start": 214.64,
+"end": 220.84,
+"text": "with a complication rate of 1% to 5% and low risk procedures with a complication rate"
+},
+{
+"start": 220.84,
+"end": 223.4,
+"text": "of less than 1%."
+},
+{
+"start": 223.4,
+"end": 230.24,
+"text": "High risk procedures are emergency procedures, aortic and major vascular procedures, long"
+},
+{
+"start": 230.24,
+"end": 237.36,
+"text": "operations and those which produce large fluid shifts or hemodynamic instability."
+},
+{
+"start": 237.36,
+"end": 243.68,
+"text": "Intermediate procedures are minor vascular procedures, orthopedic surgery, head and neck"
+},
+{
+"start": 243.68,
+"end": 251.44,
+"text": "surgery, prostate surgery and intraparitoneal and intratheracic procedures."
+},
+{
+"start": 251.44,
+"end": 258.48,
+"text": "Low risk procedures are endoscopic procedures, superficial surgery, plastic and reconstructive"
+},
+{
+"start": 258.48,
+"end": 263.6,
+"text": "surgery, breast surgery and eye surgery."
+},
+{
+"start": 263.6,
+"end": 265.56,
+"text": "How would you assess his functional capacity?"
+},
+{
+"start": 267.44,
+"end": 274.12,
+"text": "Functional capacity is based on exercise tolerance and can be assessed by history."
+},
+{
+"start": 274.12,
+"end": 281.0,
+"text": "The patient's maximal oxygen consumption is estimated and expressed in metabolic equivalence"
+},
+{
+"start": 281.0,
+"end": 289.12,
+"text": "or METS, where 1 METS is equal to approximately 3 mils of oxygen per kilo per minute."
+},
+{
+"start": 289.12,
+"end": 294.68,
+"text": "Poor functional capacity would be between 1 and 4 METS and the patient's activities"
+},
+{
+"start": 294.68,
+"end": 300.92,
+"text": "would be limited to lighthouse work, walking slowly on the flat and taking care of themselves"
+},
+{
+"start": 300.92,
+"end": 304.2,
+"text": "for example, showering or dressing."
+},
+{
+"start": 304.2,
+"end": 310.6,
+"text": "Moderate functional capacity is between 4 and 7 METS and the kind of activities required"
+},
+{
+"start": 310.6,
+"end": 316.0,
+"text": "to produce this are climbing a flight of stairs without stopping, walking briskly on the"
+},
+{
+"start": 316.0,
+"end": 319.72,
+"text": "flat or light gardening."
+},
+{
+"start": 319.8,
+"end": 326.12,
+"text": "More than 7 METS represents excellent functional capacity and this would include activities"
+},
+{
+"start": 326.12,
+"end": 333.44,
+"text": "such as digging in the garden, lifting heavy furniture or more strenuous sporting activities."
+},
+{
+"start": 333.44,
+"end": 338.4,
+"text": "Patients with poor functional capacity and patients who are limited by other conditions"
+},
+{
+"start": 338.4,
+"end": 343.6,
+"text": "should have more detailed investigations prior to surgery."
+},
+{
+"start": 343.6,
+"end": 346.68,
+"text": "Can you describe cardio pulmonary exercise testing?"
+},
+{
+"start": 346.68,
+"end": 353.56,
+"text": "The examiners want a basic description of the test and important findings."
+},
+{
+"start": 353.56,
+"end": 360.28,
+"text": "Cardiopulmonary exercise testing is a non-invasive technique that allows maximal oxygen consumption"
+},
+{
+"start": 360.28,
+"end": 362.2,
+"text": "to be calculated."
+},
+{
+"start": 362.2,
+"end": 368.0,
+"text": "The patients are asked to exercise on a treadmill or bicycle with continuous ECG monitoring"
+},
+{
+"start": 368.0,
+"end": 374.32,
+"text": "and breath-to-breath determination of oxygen uptake and carbon dioxide consumption."
+},
+{
+"start": 374.32,
+"end": 378.92,
+"text": "This allows calculation of the anaerobic threshold which is the amount of oxygen being"
+},
+{
+"start": 378.92,
+"end": 384.2,
+"text": "consumed at the point where aerobic metabolism starts to be supplemented with anaerobic"
+},
+{
+"start": 384.2,
+"end": 385.68,
+"text": "metabolism."
+},
+{
+"start": 385.68,
+"end": 391.32,
+"text": "An anaerobic threshold of 11 mls per kilo per minute or more tends to be associated with"
+},
+{
+"start": 391.32,
+"end": 395.0,
+"text": "a good outcome following surgery."
+},
+{
+"start": 395.0,
+"end": 397.72,
+"text": "How would you work this patient up for surgery?"
+},
+{
+"start": 397.72,
+"end": 403.92,
+"text": "Start with basic assessments and then think of more specific investigations."
+},
+{
+"start": 403.92,
+"end": 410.0,
+"text": "Given the pre-optive workup for this patient would be a full history and clinical examination,"
+},
+{
+"start": 410.0,
+"end": 416.88,
+"text": "baseline investigations such as a 12 lead ECG, chest x-ray and blood tests including a full"
+},
+{
+"start": 416.88,
+"end": 421.56,
+"text": "blood count, urea and electrolytes and a clotting sample."
+},
+{
+"start": 421.56,
+"end": 425.64,
+"text": "More specialist investigations can be considered at this stage."
+},
+{
+"start": 425.64,
+"end": 430.84,
+"text": "This gentleman has a history of coronary artery disease and has had angiography recently"
+},
+{
+"start": 430.84,
+"end": 433.96,
+"text": "that does not suggest any reversible lesion."
+},
+{
+"start": 433.96,
+"end": 438.96,
+"text": "His angiogram would also have an estimate of his left ventricular function, so further"
+},
+{
+"start": 438.96,
+"end": 443.72,
+"text": "echo or angiographic studies are not warranted."
+},
+{
+"start": 443.72,
+"end": 448.8,
+"text": "What advice would you give him regarding his medications?"
+},
+{
+"start": 448.8,
+"end": 453.84,
+"text": "His medications should be reviewed and he should be advised to omit his 8 inhibitor for"
+},
+{
+"start": 453.84,
+"end": 456.6,
+"text": "24 hours prior to surgery."
+},
+{
+"start": 456.6,
+"end": 462.44,
+"text": "His warfarin will need to be stopped in sufficient time for the iron-art to return to one."
+},
+{
+"start": 462.44,
+"end": 468.04,
+"text": "As he is taking warfarin for atrial fibrillation, he may not need heparin perioperatively, but"
+},
+{
+"start": 468.04,
+"end": 472.52,
+"text": "this should be discussed with his cardiologist."
+},
+{
+"start": 472.52,
+"end": 475.28,
+"text": "Are there any other optimisation strategies you're aware of?"
+},
+{
+"start": 475.28,
+"end": 479.88,
+"text": "This is testing your awareness of the literature and may provoke some debate as there are no"
+},
+{
+"start": 479.88,
+"end": 482.88,
+"text": "right answers."
+},
+{
+"start": 482.88,
+"end": 486.84,
+"text": "The problem with the optimization strategies have been discussed in the literature targeting"
+},
+{
+"start": 486.84,
+"end": 489.72,
+"text": "tissue oxygen delivery."
+},
+{
+"start": 489.72,
+"end": 494.28,
+"text": "Patients are admitted to the intensive care unit preoperatively, arterial and central"
+},
+{
+"start": 494.28,
+"end": 498.8,
+"text": "lines are inserted and are means of measuring cardiac output."
+},
+{
+"start": 498.8,
+"end": 505.04,
+"text": "Fluid therapy and dopexamine are titrated to achieve a tissue oxygen delivery of 600"
+},
+{
+"start": 505.04,
+"end": 509.08,
+"text": "mil per minute per meter square of body surface area."
+},
+{
+"start": 509.08,
+"end": 514.56,
+"text": "Unfortunately, the studies to date have not shown a survival benefit from this strategy"
+},
+{
+"start": 514.56,
+"end": 517.96,
+"text": "and it is costly in terms of resources."
+},
+{
+"start": 517.96,
+"end": 522.04,
+"text": "There has also been some discussion in the literature about the use of beta blockers"
+},
+{
+"start": 522.04,
+"end": 525.32,
+"text": "and statins in the perioperative period."
+},
+{
+"start": 525.32,
+"end": 532.8,
+"text": "The Pauise study looked at the use of metoprolol 2-4 hours before surgery, continuing for 30 days"
+},
+{
+"start": 532.8,
+"end": 539.04,
+"text": "afterwards, and they found that although the risk of cardiovascular complications was reduced,"
+},
+{
+"start": 539.04,
+"end": 545.12,
+"text": "the risk of death, stroke and significant hypotension were increased."
+},
+{
+"start": 545.12,
+"end": 550.48,
+"text": "Until more studies are done looking at the types of beta blocker and duration of use,"
+},
+{
+"start": 550.48,
+"end": 555.92,
+"text": "their routine use in high risk patients cannot be recommended, there is a growing body of"
+},
+{
+"start": 555.92,
+"end": 561.28,
+"text": "evidence that suggests that patients who are taking statins prior to major surgery have"
+},
+{
+"start": 561.28,
+"end": 563.52,
+"text": "better outcomes."
+},
+{
+"start": 563.6,
+"end": 568.6,
+"text": "There are also suggestions that stopping statins in patients who are taking them can"
+},
+{
+"start": 568.6,
+"end": 570.6,
+"text": "worsen outcome."
+},
+{
+"start": 570.6,
+"end": 575.96,
+"text": "There is no data however on whether starting a statin in a patient in the perioperative period"
+},
+{
+"start": 575.96,
+"end": 579.8,
+"text": "will improve the outcome for that particular patient."
+},
+{
+"start": 579.8,
+"end": 585.16,
+"text": "There are also potentially serious side effects such as rabdo-myelisis associated with statin"
+},
+{
+"start": 585.16,
+"end": 591.64,
+"text": "use, so their routine use in high risk patients is not without risk."
+},
+{
+"start": 591.64,
+"end": 597.0,
+"text": "Until further evidence is available, patients on statins should continue them in the perioperative"
+},
+{
+"start": 597.0,
+"end": 603.0,
+"text": "period, but patients should not be started on statins day-novo."
+},
+{
+"start": 603.0,
+"end": 605.68,
+"text": "How would you manage this man's anaesthetic?"
+},
+{
+"start": 605.68,
+"end": 613.32,
+"text": "Try and present this one in a logical order, so monitoring, induction, maintenance, etc."
+},
+{
+"start": 613.32,
+"end": 620.12,
+"text": "I would ensure I had full AAGBI monitoring in place, including a five lead ECG in order"
+},
+{
+"start": 620.12,
+"end": 624.08,
+"text": "to detect myocardial ischemia in the introspective period."
+},
+{
+"start": 624.08,
+"end": 629.6,
+"text": "I would put in an arterial line to monitor blood pressure and a central line to guide fluid"
+},
+{
+"start": 629.6,
+"end": 630.6,
+"text": "use."
+},
+{
+"start": 630.6,
+"end": 636.12,
+"text": "Ideally, I would have a transosophageal echo available during the procedure to monitor"
+},
+{
+"start": 636.12,
+"end": 639.32,
+"text": "fluid status and cardiac performance."
+},
+{
+"start": 639.32,
+"end": 644.56,
+"text": "I would cite a low thoracic epidural for pain relief both during the procedure and in"
+},
+{
+"start": 644.56,
+"end": 646.68,
+"text": "the post-operative period."
+},
+{
+"start": 646.68,
+"end": 651.12,
+"text": "They may also be in attenuation of the stress response using an epidural."
+},
+{
+"start": 651.12,
+"end": 657.24,
+"text": "There is, however, a significant risk of hypotension, so I would have a metraminal infusion running"
+},
+{
+"start": 657.24,
+"end": 661.28,
+"text": "in order to maintain coronary perfusion pressure."
+},
+{
+"start": 661.28,
+"end": 666.56,
+"text": "I would induce the patient with propofol and a large dose of opiate to attenuate the"
+},
+{
+"start": 666.56,
+"end": 672.32,
+"text": "hypotensive response to intubation, and I would maintain anesthesia with a volatile anaesthetic"
+},
+{
+"start": 672.32,
+"end": 673.92,
+"text": "agent."
+},
+{
+"start": 673.92,
+"end": 679.08,
+"text": "If an epidural were impossible to cite in this patient, I would run a remyfentinal infusion"
+},
+{
+"start": 679.08,
+"end": 685.4,
+"text": "intra-optively, again, to attenuate the stress response to surgery and to maintain hemodynamic"
+},
+{
+"start": 685.4,
+"end": 687.4,
+"text": "stability."
+},
+{
+"start": 687.4,
+"end": 690.12,
+"text": "Are there any other considerations during surgery?"
+},
+{
+"start": 690.12,
+"end": 693.24,
+"text": "This one is for bonus marks."
+},
+{
+"start": 693.24,
+"end": 699.4,
+"text": "Other factors I would want to pay attention to are temperature control and glucose control."
+},
+{
+"start": 699.4,
+"end": 704.48,
+"text": "I would aim to maintain normal thermia during the procedure, as there is a higher instance"
+},
+{
+"start": 704.48,
+"end": 709.04,
+"text": "of cardiac morbidity in patients who become hypothermic."
+},
+{
+"start": 709.04,
+"end": 715.56,
+"text": "I would keep the patient warm using warmed IV fluids, a warm air blanket, and by wrapping"
+},
+{
+"start": 715.56,
+"end": 719.04,
+"text": "the patient's head to minimize heat loss."
+},
+{
+"start": 719.04,
+"end": 724.64,
+"text": "Tight glucose control is associated with a reduced morbidity and mortality, so I would"
+},
+{
+"start": 724.64,
+"end": 729.76,
+"text": "check a B.M. at the start of the case and every hour during the procedure."
+},
+{
+"start": 729.76,
+"end": 735.2,
+"text": "If the blood sugar starts to rise, I would run an insulin infusion."
+},
+{
+"start": 735.2,
+"end": 738.6,
+"text": "How would you manage the patient in the post-operative period?"
+},
+{
+"start": 738.6,
+"end": 744.24,
+"text": "Think about why, where, and how to manage the patient."
+},
+{
+"start": 744.24,
+"end": 750.36,
+"text": "The 72 hours following surgery is when most perioperative infarcts occur, as the period"
+},
+{
+"start": 750.36,
+"end": 757.44,
+"text": "after surgery is associated with a hyper-coagulable state and increased circulating cataclylamine"
+},
+{
+"start": 757.44,
+"end": 759.0,
+"text": "levels."
+},
+{
+"start": 759.0,
+"end": 764.24,
+"text": "This patient would be best managed in a high dependency area post-operatively."
+},
+{
+"start": 764.24,
+"end": 770.76,
+"text": "He should have humidified oxygen for 48-72 hours, and his analgesia well managed."
+},
+{
+"start": 770.76,
+"end": 775.2,
+"text": "He will need thrombo-prosylaxis and anemia should be avoided."
+},
+{
+"start": 775.2,
+"end": 779.64,
+"text": "His normal cardiac medications should be restarted as soon as possible."
+}
+]

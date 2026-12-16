@@ -1,0 +1,537 @@
+[
+{
+"start": 0.0,
+"end": 2.4,
+"text": "Control of intraocular pressure."
+},
+{
+"start": 2.4,
+"end": 7.36,
+"text": "This is a common topic since understanding of intraocular pressure has implications for"
+},
+{
+"start": 7.36,
+"end": 12.0,
+"text": "ophthalmic anesthesia, in particular penetrating eye injury."
+},
+{
+"start": 12.0,
+"end": 14.32,
+"text": "What is a normal IOP?"
+},
+{
+"start": 14.32,
+"end": 18.44,
+"text": "It looks good if you can define what they are asking for and then give a range of normal"
+},
+{
+"start": 18.44,
+"end": 20.92,
+"text": "values."
+},
+{
+"start": 20.92,
+"end": 26.8,
+"text": "Intraocular pressure is the tissue pressure of the globe contents on the scleror."
+},
+{
+"start": 26.8,
+"end": 30.92,
+"text": "The normal range is 10 to 20mm of mercury."
+},
+{
+"start": 30.92,
+"end": 33.52,
+"text": "What determines intraocular pressure?"
+},
+{
+"start": 33.52,
+"end": 38.12,
+"text": "As ever, classify your answer."
+},
+{
+"start": 38.12,
+"end": 43.92,
+"text": "Intraocular pressure is determined by the contents of the globe, scleror rigidity and"
+},
+{
+"start": 43.92,
+"end": 46.52,
+"text": "external pressure."
+},
+{
+"start": 46.52,
+"end": 52.96,
+"text": "The globe contents are determined by aqueous humor production and drainage, blood volume,"
+},
+{
+"start": 52.96,
+"end": 57.16,
+"text": "both arterial and venous and vitrious humor."
+},
+{
+"start": 57.16,
+"end": 62.44,
+"text": "The vitrious humor volume is relatively fixed, so does not normally affect intraocular"
+},
+{
+"start": 62.44,
+"end": 63.92,
+"text": "pressure."
+},
+{
+"start": 63.92,
+"end": 69.76,
+"text": "Other factors may increase intraocular pressure from within the globe, such as tumour, hemorrhage"
+},
+{
+"start": 69.76,
+"end": 72.0,
+"text": "or a foreign body."
+},
+{
+"start": 72.0,
+"end": 77.28,
+"text": "The scleror becomes more rigid with age and is therefore less compliant to changes in"
+},
+{
+"start": 77.28,
+"end": 80.28,
+"text": "globe contents."
+},
+{
+"start": 80.28,
+"end": 88.12,
+"text": "The global factors include extra-global muscle tone, retro-bulber hematoma, abscess, tumour"
+},
+{
+"start": 88.12,
+"end": 90.52,
+"text": "or anesthetic block."
+},
+{
+"start": 90.52,
+"end": 96.48,
+"text": "There may also be external pressure from face masks, position, for example, in the prone"
+},
+{
+"start": 96.48,
+"end": 100.16,
+"text": "or lateral positions or from the surgeon."
+},
+{
+"start": 100.16,
+"end": 103.28,
+"text": "How is intraocular pressure normally regulated?"
+},
+{
+"start": 103.28,
+"end": 108.8,
+"text": "It would be worth drawing a diagram to show the flow of aqueous humor."
+},
+{
+"start": 108.8,
+"end": 112.36,
+"text": "It is normally regulated by aqueous humor volume."
+},
+{
+"start": 112.36,
+"end": 116.32,
+"text": "The aqueous humor is produced in the silvery bodies."
+},
+{
+"start": 116.32,
+"end": 120.8,
+"text": "This is mainly by active secretion, which is fairly constant."
+},
+{
+"start": 120.8,
+"end": 125.64,
+"text": "There is also some ultra-filtration, which will be reduced if intraocular pressure is"
+},
+{
+"start": 125.64,
+"end": 126.92,
+"text": "high."
+},
+{
+"start": 126.92,
+"end": 133.48,
+"text": "The fluid then flows from the posterior chamber through the iris into the anterior chamber."
+},
+{
+"start": 133.48,
+"end": 138.12,
+"text": "It is then reabsorbed through the canal of Schlem, which is in the angle between the"
+},
+{
+"start": 138.12,
+"end": 140.36,
+"text": "iris and cornea."
+},
+{
+"start": 140.36,
+"end": 143.72,
+"text": "This canal drains into the episcleral veins."
+},
+{
+"start": 143.72,
+"end": 149.32,
+"text": "If intraocular pressure rises, the rate of absorption will increase."
+},
+{
+"start": 149.32,
+"end": 155.56,
+"text": "If the reabsorption is blocked, or episcleroviness pressure is increased, then intraocular pressure"
+},
+{
+"start": 155.56,
+"end": 156.88,
+"text": "will increase."
+},
+{
+"start": 156.88,
+"end": 162.76,
+"text": "An alternative, less important route of drainage, is via the UV-l-tracked route."
+},
+{
+"start": 162.76,
+"end": 166.56,
+"text": "Why don't these tests need to know about intraocular pressure?"
+},
+{
+"start": 166.56,
+"end": 171.44,
+"text": "Remember, it's not only about penetrating eye injury."
+},
+{
+"start": 171.44,
+"end": 177.32,
+"text": "It's important in penetrating eye injury, as an increase in intraocular pressure can cause"
+},
+{
+"start": 177.32,
+"end": 180.28,
+"text": "expulsion of globe contents."
+},
+{
+"start": 180.28,
+"end": 185.84,
+"text": "Also, patients with acute or chronically raised intraocular pressure may present for non-upthalmic"
+},
+{
+"start": 185.84,
+"end": 186.84,
+"text": "surgery."
+},
+{
+"start": 186.84,
+"end": 192.64,
+"text": "Anesthetic drugs and procedures have effects on intraocular pressure."
+},
+{
+"start": 192.64,
+"end": 195.96,
+"text": "Tell me how blood volume affects IOP."
+},
+{
+"start": 195.96,
+"end": 200.28,
+"text": "I would like to see you applying basic physiology to clinical applications."
+},
+{
+"start": 200.28,
+"end": 203.48,
+"text": "Don't wait to be asked."
+},
+{
+"start": 203.48,
+"end": 207.28,
+"text": "The most important factor is venous pressure."
+},
+{
+"start": 207.28,
+"end": 211.96,
+"text": "The coroidal venous plexus drains into the episcleral veins."
+},
+{
+"start": 211.96,
+"end": 217.32,
+"text": "The pressure within these episcleral veins is determined by central venous pressure."
+},
+{
+"start": 217.32,
+"end": 223.08,
+"text": "If the central venous pressure is high, draining is reduced, and intraocular blood volume and"
+},
+{
+"start": 223.08,
+"end": 225.08,
+"text": "pressure will increase."
+},
+{
+"start": 225.08,
+"end": 230.48,
+"text": "If you are trying to control intraocular pressure, then a head up tilt, avoidance of neck"
+},
+{
+"start": 230.48,
+"end": 237.76,
+"text": "ties, a head in the neutral position, and avoidance of coughing and straining will help."
+},
+{
+"start": 237.76,
+"end": 242.12,
+"text": "Artereal blood flow is determined in the same way as cerebral blood flow."
+},
+{
+"start": 242.12,
+"end": 248.44,
+"text": "It increases linearly with arterial carbon dioxide tension, increases in hypoxia and high"
+},
+{
+"start": 248.44,
+"end": 250.08,
+"text": "blood pressure."
+},
+{
+"start": 250.08,
+"end": 253.36,
+"text": "How do anaesthetic drugs affect IOP?"
+},
+{
+"start": 253.36,
+"end": 256.16,
+"text": "Try to not come out with a random selection."
+},
+{
+"start": 256.16,
+"end": 261.16,
+"text": "One way to classify them is in the order that you use them."
+},
+{
+"start": 261.16,
+"end": 266.72,
+"text": "All of the induction agents accept ketamine reduce intraocular pressure."
+},
+{
+"start": 266.72,
+"end": 270.12,
+"text": "Prophefall reduces intraocular pressure the most."
+},
+{
+"start": 270.12,
+"end": 276.32,
+"text": "Non-depolarizing muscular blockers decrease extrocular muscle tone and decrease intraocular"
+},
+{
+"start": 276.32,
+"end": 277.84,
+"text": "pressure."
+},
+{
+"start": 277.84,
+"end": 281.88,
+"text": "Succemethonium transiently increases intraocular pressure."
+},
+{
+"start": 281.88,
+"end": 286.84,
+"text": "Initially this was thought to be due to extrocular muscle for circulation, but in fact occurs"
+},
+{
+"start": 286.84,
+"end": 290.0,
+"text": "even if these muscles have been detached."
+},
+{
+"start": 290.0,
+"end": 295.96,
+"text": "Succemethonium provides the best and quickest intubating conditions for rapid sequence induction"
+},
+{
+"start": 295.96,
+"end": 298.04,
+"text": "in penetrating eye injury."
+},
+{
+"start": 298.04,
+"end": 303.04,
+"text": "It is normally given after an induction agent which decreases intraocular pressure and"
+},
+{
+"start": 303.04,
+"end": 308.8,
+"text": "prevents coughing which may accompany early intubation, which may occur after a non-depolarizing"
+},
+{
+"start": 308.8,
+"end": 310.56,
+"text": "blocker has been given."
+},
+{
+"start": 310.56,
+"end": 315.0,
+"text": "This may increase intraocular pressure to an even greater extent."
+},
+{
+"start": 315.0,
+"end": 319.04,
+"text": "What about volatile agents?"
+},
+{
+"start": 319.04,
+"end": 323.8,
+"text": "All of the volatile anaesthetic agents decrease intraocular pressure."
+},
+{
+"start": 323.8,
+"end": 328.28,
+"text": "What about nitrous oxide?"
+},
+{
+"start": 328.28,
+"end": 334.18,
+"text": "Nitrous oxide has little direct effect on intraocular pressure, however it should be avoided if other"
+},
+{
+"start": 334.18,
+"end": 338.52,
+"text": "gases are being injected into the eye by the ophthalmic surgeons."
+},
+{
+"start": 338.52,
+"end": 344.44,
+"text": "For example, sulfur hexafluoride may be injected in retinal detachment surgery."
+},
+{
+"start": 344.44,
+"end": 350.52,
+"text": "If nitrous oxide is used, it will diffuse in more easily than nitrogen diffuses out, making"
+},
+{
+"start": 350.52,
+"end": 352.6,
+"text": "the gas bubble bigger."
+},
+{
+"start": 352.6,
+"end": 357.76,
+"text": "On stopping anaesthesia, the nitrous oxide will diffuse out more quickly than nitrogen"
+},
+{
+"start": 357.76,
+"end": 362.44,
+"text": "diffuses in and the retina may again become detached."
+},
+{
+"start": 362.44,
+"end": 365.2,
+"text": "What about opioids?"
+},
+{
+"start": 366.08,
+"end": 371.68,
+"text": "Opioids have little direct effect on intraocular pressure but can decrease the hypertensive"
+},
+{
+"start": 371.68,
+"end": 377.96,
+"text": "response to intubation along with lidocane, beta blockers and clonidine."
+},
+{
+"start": 377.96,
+"end": 380.84,
+"text": "What can be done to reduce IOP acutely?"
+},
+{
+"start": 380.84,
+"end": 384.84,
+"text": "For example, if the surgeon says there is protrusion of the orbital contents."
+},
+{
+"start": 384.84,
+"end": 388.64,
+"text": "Make sure you emphasize that you know this is an emergency."
+},
+{
+"start": 388.64,
+"end": 390.32,
+"text": "Don't go straight for a manitone."
+},
+{
+"start": 390.32,
+"end": 394.08,
+"text": "Remember A, B, C."
+},
+{
+"start": 394.08,
+"end": 395.72,
+"text": "This is an emergency."
+},
+{
+"start": 395.72,
+"end": 402.16,
+"text": "First, I need to ensure there are normal physiological variables, the patient is well-oxygenated,"
+},
+{
+"start": 402.16,
+"end": 405.92,
+"text": "is normal-capnic and is normal-tensive."
+},
+{
+"start": 405.92,
+"end": 411.08,
+"text": "I would ensure that venous pressure is not raised by making sure there are no ties around"
+},
+{
+"start": 411.08,
+"end": 416.28,
+"text": "the neck, impeding venous drainage and that the head is in the neutral position."
+},
+{
+"start": 416.28,
+"end": 420.92,
+"text": "I would also ensure that the patient is not coughing or straining with adequate depth"
+},
+{
+"start": 420.92,
+"end": 424.56,
+"text": "of anesthesia and paralyzing the patient."
+},
+{
+"start": 424.56,
+"end": 431.48,
+"text": "In the emergency situation, intravenous propyl can be given to reduce the intracular pressure."
+},
+{
+"start": 431.48,
+"end": 437.4,
+"text": "Propyl is also useful whilst waiting for other agents or techniques to work."
+},
+{
+"start": 437.4,
+"end": 443.72,
+"text": "Other drugs used in the management of intracular pressure include manitol and acetazolamide."
+},
+{
+"start": 443.72,
+"end": 449.24,
+"text": "It is important to remember the rebound side effects that manitol may have on the circulation"
+},
+{
+"start": 449.24,
+"end": 455.32,
+"text": "postoperatively and to the electrolyte arrangements which may occur with acetazolamide, especially"
+},
+{
+"start": 455.32,
+"end": 457.32,
+"text": "in the elderly."
+},
+{
+"start": 457.32,
+"end": 461.4,
+"text": "Regular electrolytes will need to be done if acetazolamide has been given."
+}
+]

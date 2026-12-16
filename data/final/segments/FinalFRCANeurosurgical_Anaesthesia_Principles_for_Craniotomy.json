@@ -1,0 +1,1157 @@
+[
+{
+"start": 0.0,
+"end": 6.32,
+"text": "Anasthesia for craniotomy. You've been asked to assess a 55-year-old gentleman who is scheduled"
+},
+{
+"start": 6.32,
+"end": 12.72,
+"text": "for craniotomy and debulking of a primary brain tumor. What are the key considerations in the"
+},
+{
+"start": 12.72,
+"end": 16.12,
+"text": "history when pre-assessing a neurosurgical patient?"
+},
+{
+"start": 16.12,
+"end": 19.52,
+"text": "A structured approach is vital, mentioning"
+},
+{
+"start": 19.52,
+"end": 23.44,
+"text": "routine history first before focusing on the specific neurological history."
+},
+{
+"start": 23.44,
+"end": 30.24,
+"text": "I would first of all focus on the general points of a history relevant to all patients,"
+},
+{
+"start": 30.88,
+"end": 35.76,
+"text": "and then concentrate on those factors that are specific to the neurosurgical condition."
+},
+{
+"start": 37.04,
+"end": 42.88,
+"text": "Eventually, both the history and examination need to focus on the symptoms and signs of neurological"
+},
+{
+"start": 42.88,
+"end": 49.04,
+"text": "deficit, and whether the presenting features have been chronic, acute, or fluctuating."
+},
+{
+"start": 49.2,
+"end": 55.36,
+"text": "The surgical condition may have resulted in clouding of consciousness or motor deficits,"
+},
+{
+"start": 55.36,
+"end": 60.0,
+"text": "and there may be signs or symptoms of raised intracranial pressure."
+},
+{
+"start": 60.0,
+"end": 68.08,
+"text": "It is important to establish a baseline neurological evaluation, as an anesthesia and surgery"
+},
+{
+"start": 68.08,
+"end": 76.64,
+"text": "may profoundly affect postoperative neurological status. Any new medication started recently,"
+},
+{
+"start": 77.36,
+"end": 84.0,
+"text": "such as Dexamethasone or Osmotic Diuretics to reduce cerebraladema should be noted,"
+},
+{
+"start": 84.0,
+"end": 89.36,
+"text": "with the duration of treatment and dose as they may cause hyperglycemia,"
+},
+{
+"start": 89.36,
+"end": 97.44,
+"text": "hypovolemia, and electrolyte imbalances. Anticonvulsants should be noted as they may affect"
+},
+{
+"start": 97.44,
+"end": 102.88,
+"text": "the metabolism of drugs, such as Vecuronium by Microsomal Enzyme Induction."
+},
+{
+"start": 103.52,
+"end": 107.2,
+"text": "What investigations might you require for this patient?"
+},
+{
+"start": 109.44,
+"end": 114.88,
+"text": "An ECG to show any underlying cardiac abnormalities or ischemic changes."
+},
+{
+"start": 115.68,
+"end": 122.08,
+"text": "Eurea and electrolytes to reveal any imbalance caused by diuretics or persistent vomiting."
+},
+{
+"start": 123.52,
+"end": 129.28,
+"text": "If the patient has been on anticonvulsants, the liver function tests might be deranged."
+},
+{
+"start": 130.16,
+"end": 135.68,
+"text": "Full blood count and calculation studies to ensure there are no bleeding problems"
+},
+{
+"start": 135.68,
+"end": 142.32,
+"text": "or low platelets that might interfere with hemostasis. I would expect imaging of the lesion to be"
+},
+{
+"start": 142.32,
+"end": 150.16,
+"text": "available for the surgeons in the form of CT or MRI scans. What pre-medication would you consider"
+},
+{
+"start": 150.16,
+"end": 151.856,
+"text": "in this patient?"
+},
+{
+"start": 151.856,
+"end": 158.64,
+"text": "As with all areas of anesthetic practice, this needs to be individualised."
+},
+{
+"start": 159.44,
+"end": 164.96,
+"text": "The risk of an extremely anxious patient becoming hyper-attensive and raising their"
+},
+{
+"start": 164.96,
+"end": 170.32,
+"text": "intracranial pressure has to be balanced against the risk of respiratory depression,"
+},
+{
+"start": 170.32,
+"end": 176.4,
+"text": "causing a rise in the arterial carbon dioxide that would also increase the intracranial pressure."
+},
+{
+"start": 177.44,
+"end": 184.8,
+"text": "Therefore, benzodiazepines may be considered for anxiety, dexamethasone for cerebral edema,"
+},
+{
+"start": 185.12,
+"end": 190.08,
+"text": "and the use of anticonvulsants if not already started for potential seizures."
+},
+{
+"start": 191.84,
+"end": 196.4,
+"text": "What would influence your choice of intravenous induction agent for a neurosurgical patient?"
+},
+{
+"start": 198.96,
+"end": 205.52,
+"text": "The aims for patients with intracranial pathology are to prevent increases in intracranial pressure"
+},
+{
+"start": 205.52,
+"end": 211.12,
+"text": "during induction and maintenance of anesthesia and to maintain an adequate cerebral"
+},
+{
+"start": 211.12,
+"end": 216.72,
+"text": "perfusion pressure by preventing any sudden rise or fall in the men arterial pressure."
+},
+{
+"start": 217.92,
+"end": 224.64,
+"text": "As the cerebral perfusion pressure is a product of men arterial pressure minus intracranial pressure."
+},
+{
+"start": 226.88,
+"end": 234.16,
+"text": "Intravenous agents, propyl and thir pentone are most commonly used because they decrease cerebral"
+},
+{
+"start": 234.16,
+"end": 240.88,
+"text": "blood flow under the cerebral metabolic rate. However, induction of anesthesia may"
+},
+{
+"start": 240.88,
+"end": 247.52,
+"text": "cause sudden falls in blood pressure and may require prompt correction with vasopressors and fluid."
+},
+{
+"start": 248.8,
+"end": 255.04,
+"text": "Fire pentones barbiturate structure makes it a good induction agent in the patient at risk of"
+},
+{
+"start": 255.04,
+"end": 262.16,
+"text": "seizure activity. It tomodate also reduces the cerebral metabolic rate, but it maintains the blood"
+},
+{
+"start": 262.16,
+"end": 269.28,
+"text": "pressure. However, its use is limited because induction is less smooth and there are concerns"
+},
+{
+"start": 269.28,
+"end": 276.64,
+"text": "surrounding its effects on steroid synthesis. ketamine should be avoided as it causes a marked"
+},
+{
+"start": 276.64,
+"end": 284.4,
+"text": "increase in cerebral metabolic rate and cerebral blood flow. What volatile agents would you use"
+},
+{
+"start": 284.4,
+"end": 287.058,
+"text": "for a neurosurgical patient?"
+},
+{
+"start": 287.058,
+"end": 293.04,
+"text": "Volatile and aesthetic agents decrease the cerebral metabolic rate"
+},
+{
+"start": 293.44,
+"end": 301.6,
+"text": "up to 40%. But in contrast to the intravenous agents, they cause dose-related vasodilitation."
+},
+{
+"start": 302.64,
+"end": 310.4,
+"text": "The most potent cerebral vasodilators are halothane and end-fluorane and they are no longer used."
+},
+{
+"start": 311.12,
+"end": 318.24,
+"text": "Isofluorane and sever-fluorane are the most commonly used volatile agents in current practice"
+},
+{
+"start": 318.32,
+"end": 325.84,
+"text": "as they have the least effect on the cerebral blood flow. In effect, these agents uncouple cerebral"
+},
+{
+"start": 325.84,
+"end": 333.84,
+"text": "blood flow and cerebral metabolic rate. There is probably no place for nitrous oxide in neuroanesthetic"
+},
+{
+"start": 333.84,
+"end": 341.12,
+"text": "practice as it has well documented detrimental effects such as a significant increase in cerebral"
+},
+{
+"start": 341.12,
+"end": 348.4,
+"text": "perfusion pressure in healthy subjects and to diffusion into air-filled spaces. However,"
+},
+{
+"start": 348.4,
+"end": 354.64,
+"text": "this is difficult to extrapolate into clinical practice as other agents influence the effects of"
+},
+{
+"start": 354.64,
+"end": 359.92,
+"text": "nitrous oxide, making it difficult to demonstrate an adverse clinical outcome."
+},
+{
+"start": 361.68,
+"end": 365.12,
+"text": "Do the neuromuscular blocking agents affect intracranial pressure?"
+},
+{
+"start": 365.6,
+"end": 373.2,
+"text": "Non-depolarizing muscle relaxants do not directly affect the intracranial pressure."
+},
+{
+"start": 373.92,
+"end": 380.64,
+"text": "However, the benzyle isocuinoliniums such as atrocurium can cause a histamine release that"
+},
+{
+"start": 380.64,
+"end": 387.36,
+"text": "can produce a reduction in the blood pressure. Also, all of the muscle relaxants have the potential"
+},
+{
+"start": 387.36,
+"end": 393.6,
+"text": "to cause anaphylaxis that would have potentially catastrophic effects on the intracranial pressure."
+},
+{
+"start": 393.92,
+"end": 401.28,
+"text": "The depolarizing muscle relaxant, succcemethonium, can cause an increase in intracranial pressure."
+},
+{
+"start": 402.0,
+"end": 409.92,
+"text": "In one study, a rise of 15 to 20 millimeters of mercury is quoted. However, this rise is limited"
+},
+{
+"start": 409.92,
+"end": 417.68,
+"text": "by deep anesthesia and succcemethonium is unequaled in achieving rapid total paralysis for a rapid"
+},
+{
+"start": 417.68,
+"end": 426.4,
+"text": "sequence intubation and prompt airway control preventing aspiration. Hypocsia and hypercarbia"
+},
+{
+"start": 426.4,
+"end": 432.88,
+"text": "are more harmful to the brain than the transient elevation in intracranial pressure seen with succcemethonium."
+},
+{
+"start": 434.56,
+"end": 438.08,
+"text": "Would be your preferred anaesthetic maintenance technique for this patient?"
+},
+{
+"start": 439.36,
+"end": 444.48,
+"text": "The aim is for a smooth induction avoiding coughing, hypocsia, hypercarbia and raised"
+},
+{
+"start": 444.48,
+"end": 452.4,
+"text": "intracranial pressure. Assuming that this patient does not require a rapid sequence induction"
+},
+{
+"start": 452.4,
+"end": 458.72,
+"text": "and does not have any anticipated airway difficulties, my preferred technique would be total"
+},
+{
+"start": 458.72,
+"end": 466.32,
+"text": "intravenous anaesthesia using propyl and remyphentonyl and a non-depolarizing neuromuscular blocker"
+},
+{
+"start": 466.32,
+"end": 474.08,
+"text": "such as rachuronium. Remyphentonyl provides cardiovascular stability during times of intense"
+},
+{
+"start": 474.08,
+"end": 480.8,
+"text": "stimulation such as intubation and headpin application, preventing a rise in menatereal"
+},
+{
+"start": 480.8,
+"end": 488.48,
+"text": "pressure and intracranial pressure. Propyl and remyphentonyl are both short-acting and allow for"
+},
+{
+"start": 488.48,
+"end": 496.16,
+"text": "a rapid wake-up and assessment of neurological status postoperatively. Also, if neurophysiological"
+},
+{
+"start": 496.16,
+"end": 502.4,
+"text": "monitoring is required for the surgery, then further muscle relaxation can be avoided with adequate"
+},
+{
+"start": 502.4,
+"end": 508.64,
+"text": "infusion doses of remyphentonyl. What monitoring would you use for this neurosurgical patient?"
+},
+{
+"start": 510.64,
+"end": 516.16,
+"text": "Mandatory monitoring for any neuroanesthetic procedure include ECG,"
+},
+{
+"start": 516.8,
+"end": 521.84,
+"text": "pulse oximetry, non-invasive blood pressure, capnography,"
+},
+{
+"start": 522.56,
+"end": 529.92,
+"text": "inspired oxygen concentration, expired volatile concentration depending upon the technique"
+},
+{
+"start": 530.0,
+"end": 536.96,
+"text": "and peripheral nerve stimulator. In many procedures, temperature and urine output monitoring is"
+},
+{
+"start": 536.96,
+"end": 543.76,
+"text": "required. Invasive arterial blood pressure for any craniotomy and central venous pressure"
+},
+{
+"start": 543.76,
+"end": 550.24,
+"text": "monitoring will be required in patients at risk of air embolism, plus a pre-cordial Doppler ultrasound"
+},
+{
+"start": 550.24,
+"end": 558.56,
+"text": "may be used for air embolism detection. Intracranial pressure, sensory evoked potentials,"
+},
+{
+"start": 558.56,
+"end": 563.52,
+"text": "and jugular bulb oximeter monitors can be used to gain further information."
+},
+{
+"start": 565.28,
+"end": 568.8,
+"text": "Can you tell me more about sensory evoked potentials than why they are monitored?"
+},
+{
+"start": 570.96,
+"end": 576.56,
+"text": "They are principally used to monitor the integrity of the sensory pathways during anesthesia,"
+},
+{
+"start": 577.2,
+"end": 583.68,
+"text": "particularly when they are at risk of damage due to the surgery. The electrical manifestation of"
+},
+{
+"start": 583.84,
+"end": 591.04,
+"text": "the central nervous systems response to external stimuli is monitored. The low amplitude signal"
+},
+{
+"start": 591.04,
+"end": 597.44,
+"text": "is difficult to distinguish from background EEG activity. Therefore, the activity following"
+},
+{
+"start": 597.44,
+"end": 604.8,
+"text": "both repetitive, evoked, and spontaneous sensory stimulus is averaged, and the signal is then"
+},
+{
+"start": 604.8,
+"end": 613.52,
+"text": "extracted by summation and subtraction electronically. Brainstem auditory evoked potentials are used"
+},
+{
+"start": 613.52,
+"end": 621.68,
+"text": "for surgery near the auditory pathway or posterior fossa and brainstem. Visual evoked potentials"
+},
+{
+"start": 621.68,
+"end": 628.4,
+"text": "are used in any lesion close to the optic pathway. What positions are patients commonly placed"
+},
+{
+"start": 628.4,
+"end": 633.84,
+"text": "in for neurosurgical operations, and what are the implications or special care you take with each"
+},
+{
+"start": 633.84,
+"end": 634.64,
+"text": "position?"
+},
+{
+"start": 634.64,
+"end": 642.64,
+"text": "Neurosurgical procedures tend to be relatively long operations, therefore specific"
+},
+{
+"start": 642.64,
+"end": 649.28,
+"text": "attention should be taken to safeguard the pressure areas. Numatic calf compression boots"
+},
+{
+"start": 649.28,
+"end": 657.68,
+"text": "should be used where possible. A supine position is commonly used, and the important consideration here"
+},
+{
+"start": 657.68,
+"end": 664.96,
+"text": "is that there is good venous drainage. A 10 degree reverse trendellanberg tilt decreases the"
+},
+{
+"start": 664.96,
+"end": 672.4,
+"text": "intracranial pressure and leaves the cerebral perfusion pressure unchanged. Trichial tubes"
+},
+{
+"start": 672.4,
+"end": 678.32,
+"text": "should be taped rather than tied to prevent obstruction to the flow of blood returning to the"
+},
+{
+"start": 678.32,
+"end": 686.72,
+"text": "heart from the head. The prone position is commonly used for spinal cord and posterior fossa surgery."
+},
+{
+"start": 687.52,
+"end": 693.76,
+"text": "It is important with prone positioning to ensure that the patient is cardiovascular stable"
+},
+{
+"start": 693.76,
+"end": 698.88,
+"text": "prior to turning, and all intravenous and monitoring lines are well secured."
+},
+{
+"start": 699.92,
+"end": 704.0,
+"text": "Care is required with respect to all of the pressure areas,"
+},
+{
+"start": 704.0,
+"end": 712.48,
+"text": "axili, breasts, iliac crests, groin and knees. There must be adequate support of the chest"
+},
+{
+"start": 712.48,
+"end": 720.48,
+"text": "and pelvis to allow free movement of the abdomen and diaphragm. Support of the head is imperative,"
+},
+{
+"start": 720.48,
+"end": 726.48,
+"text": "so that it is not overextended or flexed at the neck, and there should be no pressure on the"
+},
+{
+"start": 726.48,
+"end": 734.32,
+"text": "eyes that could cause retinal ischemia and subsequent blindness. Sitting is a controversial"
+},
+{
+"start": 734.32,
+"end": 741.6,
+"text": "position used for surgery for tumors in the cerebellopontine angle and in the posterior third ventricular"
+},
+{
+"start": 741.6,
+"end": 749.92,
+"text": "region. The advantages of this position are optimized surgical access, improved surgical field,"
+},
+{
+"start": 750.48,
+"end": 758.24,
+"text": "and reduced tumour vascularity. The disadvantages are increased risk of air embolism,"
+},
+{
+"start": 758.24,
+"end": 766.32,
+"text": "hemodynamic instability causing profound hypotension, tension pneumocéphilus and quadriplegia."
+},
+{
+"start": 767.36,
+"end": 773.44,
+"text": "It has been suggested that the risks are higher if there is poor patient selection"
+},
+{
+"start": 773.44,
+"end": 778.08,
+"text": "and inexperienced teams making use of the position within adequate monitoring."
+},
+{
+"start": 778.56,
+"end": 786.24,
+"text": "In dedicated neurosurgical departments, it may still have a place. However, the patients should"
+},
+{
+"start": 786.24,
+"end": 793.04,
+"text": "be evaluated with an echocardiogram searching for a patent foramen ovale and intraoperative"
+},
+{
+"start": 793.04,
+"end": 800.72,
+"text": "monitoring should include a pre-cordial Doppler probe. The lateral or park bench position is"
+},
+{
+"start": 800.72,
+"end": 807.6,
+"text": "commonly used for spinal cord and lateral posterior phosphosurgery as it presents a lower risk of"
+},
+{
+"start": 807.6,
+"end": 815.44,
+"text": "venous air embolism than the sitting position. Consideration of all the pressure areas is important,"
+},
+{
+"start": 815.44,
+"end": 821.2,
+"text": "particularly the arms, the lower due to pressure and the upper arm due to traction."
+},
+{
+"start": 822.08,
+"end": 828.64,
+"text": "Care is required that the patient is not moved after head fixation, as this could cause considerable"
+},
+{
+"start": 828.64,
+"end": 835.76,
+"text": "stress on the cervical spine and venous drainage. Could this patient be operated on whilst awake and"
+},
+{
+"start": 835.76,
+"end": 839.195,
+"text": "what advantages or disadvantages of this create?"
+},
+{
+"start": 839.195,
+"end": 843.12,
+"text": "It is possible to perform an awake craniotomy"
+},
+{
+"start": 843.12,
+"end": 850.08,
+"text": "on this patient, providing they are not confused and there are no communication difficulties"
+},
+{
+"start": 850.08,
+"end": 857.84,
+"text": "since absolute cooperation is required from the patient. Low occipital tumors requiring the"
+},
+{
+"start": 857.84,
+"end": 865.44,
+"text": "prone position are an absolute contraindication and extreme anxiety is a relative contraindication."
+},
+{
+"start": 866.48,
+"end": 871.6,
+"text": "Patients would also be excluded if their lesions require significant"
+},
+{
+"start": 871.6,
+"end": 879.36,
+"text": "jurorous section as this is potentially painful. Also excluded would be patients for whom"
+},
+{
+"start": 879.36,
+"end": 886.32,
+"text": "physiological or anatomical factors such as orthopnea or joint pain would prevent them lying"
+},
+{
+"start": 886.32,
+"end": 893.76,
+"text": "relatively flat and still for many hours. Ideally an experienced surgeon will keep the"
+},
+{
+"start": 893.76,
+"end": 900.72,
+"text": "operative time to a minimum. The advantages of awake craniotomy are that during surgery"
+},
+{
+"start": 900.72,
+"end": 907.68,
+"text": "undertaken on lesions in or adjacent to eloquent areas of the cortex, continuous reassurance can"
+},
+{
+"start": 907.68,
+"end": 913.76,
+"text": "be provided to the neurosurgeon that essential neurological function is not being compromised."
+},
+{
+"start": 915.28,
+"end": 922.16,
+"text": "It is also used in surgery for Parkinson's disease and epilepsy, as it allows more accurate"
+},
+{
+"start": 922.16,
+"end": 928.64,
+"text": "intraoperative localization of the area requiring surgery. These advantages have to be"
+},
+{
+"start": 928.64,
+"end": 934.0,
+"text": "balanced against the loss of control of ventilation and the assurance of immobility."
+},
+{
+"start": 934.96,
+"end": 943.2,
+"text": "There is also a risk of seizures developing in approximately 16 to 18% of patients, most commonly"
+},
+{
+"start": 943.2,
+"end": 950.96,
+"text": "during epilepsy surgery and nausea and vomiting occurs in 8 to 50% of patients with the risk of"
+},
+{
+"start": 950.96,
+"end": 959.6,
+"text": "pulmonary aspiration. Respiratory depression and airway obstruction may occur due to sedation"
+},
+{
+"start": 959.6,
+"end": 967.36,
+"text": "and analgesic regimes. There is a 2 to 6% requirement for conversion to general anesthetic."
+},
+{
+"start": 968.8,
+"end": 971.44,
+"text": "How may vascular neurosurgical lesions present?"
+},
+{
+"start": 972.08,
+"end": 979.28,
+"text": "Subarachnoid hemorrhages may present with severe sudden onset headache,"
+},
+{
+"start": 980.0,
+"end": 986.16,
+"text": "loss of consciousness that may be transient or prolonged, vomiting and seizures."
+},
+{
+"start": 987.28,
+"end": 994.4,
+"text": "Focal neurological signs due to pressure from hematoma or a large aneurysm may result in next"
+},
+{
+"start": 994.48,
+"end": 998.32,
+"text": "stiffness, reactive hypertension and pyrrexia."
+},
+{
+"start": 999.68,
+"end": 1004.48,
+"text": "Arteriavenous malformations present with headache, seizures,"
+},
+{
+"start": 1005.04,
+"end": 1012.4,
+"text": "focal neurological signs due to the mass effect, high output cardiac failure and subarachnoid"
+},
+{
+"start": 1012.4,
+"end": 1018.24,
+"text": "or intracranial hemorrhage. What different treatment is available for these vascular lesions?"
+},
+{
+"start": 1018.72,
+"end": 1021.806,
+"text": "How would this affect your anesthetic?"
+},
+{
+"start": 1021.806,
+"end": 1025.92,
+"text": "Intracranial aneurysms may either be surgically clipped via"
+},
+{
+"start": 1025.92,
+"end": 1033.44,
+"text": "a craniotomy or occluded by an interventional radiologist using coils or balloons and minimally"
+},
+{
+"start": 1033.44,
+"end": 1041.12,
+"text": "invasive techniques. For surgical clipping, the goals of anesthesia are to provide optimum"
+},
+{
+"start": 1041.12,
+"end": 1046.88,
+"text": "operating conditions for the surgeon by preventing an increase in transmural pressure"
+},
+{
+"start": 1046.88,
+"end": 1053.44,
+"text": "that may rupture the aneurysm and maintaining adequate cerebral perfusion pressure and cerebral"
+},
+{
+"start": 1053.44,
+"end": 1060.48,
+"text": "oxygenation. Therefore, consideration needs to be given to preventing a rise in mean arterial"
+},
+{
+"start": 1060.48,
+"end": 1066.08,
+"text": "pressure at times of stimulation such as intubation and headpin placement."
+},
+{
+"start": 1068.16,
+"end": 1074.56,
+"text": "Controlled hypotension was a method used to reduce transmural tension in the aneurysm"
+},
+{
+"start": 1074.56,
+"end": 1080.72,
+"text": "prior to clipping, but most surgeons now prefer temporary clipping of major feeding arteries"
+},
+{
+"start": 1080.72,
+"end": 1088.24,
+"text": "at the time of clipping of the aneurysm. Routine monitoring should include ECG, pulse"
+},
+{
+"start": 1088.24,
+"end": 1096.56,
+"text": "oximetry, capnography, intra arterial blood pressure, central venous pressure, urine output"
+},
+{
+"start": 1096.56,
+"end": 1102.88,
+"text": "and temperature. Intracranial pressure monitoring, brain stem evoked potentials,"
+},
+{
+"start": 1102.88,
+"end": 1109.52,
+"text": "and venous jugular booboxymetry should be considered in patients at high risk of cerebral ischemia."
+},
+{
+"start": 1111.2,
+"end": 1118.48,
+"text": "For interventional radiology, the same anesthetic goals are important. However, there is the caveat"
+},
+{
+"start": 1118.48,
+"end": 1124.56,
+"text": "that these procedures are performed in angiography suites, that are at remote sites,"
+},
+{
+"start": 1124.56,
+"end": 1130.88,
+"text": "away from main theatres and often cramped for space with reduced access to the patient"
+},
+{
+"start": 1130.96,
+"end": 1136.24,
+"text": "once the procedure has started. Rupter of the lesion can be catastrophic,"
+},
+{
+"start": 1136.8,
+"end": 1143.04,
+"text": "so the anesthetist should be prepared to reverse heprin anticoagulation with protamine and take"
+},
+{
+"start": 1143.04,
+"end": 1149.92,
+"text": "prompt measures to reduce the rises in intracranial pressure with hyperventilation and manitol"
+},
+{
+"start": 1149.92,
+"end": 1155.36,
+"text": "prior to surgery if appropriate. What can you tell me about surgery in the posterior fossa?"
+},
+{
+"start": 1155.68,
+"end": 1163.12,
+"text": "Tumors in this region are considered critical lesions because of the limited space in the"
+},
+{
+"start": 1163.12,
+"end": 1171.04,
+"text": "posterior fossa and the potential involvement of vital brain stem nuclei. Posteria fossa tumors"
+},
+{
+"start": 1171.04,
+"end": 1179.12,
+"text": "are more common in children, accounting for 50-70% of brain tumors compared to 15-20% of brain"
+},
+{
+"start": 1179.44,
+"end": 1186.72,
+"text": "tumors in adults. The clinical presentation depends on the site of the tumor, the biological"
+},
+{
+"start": 1186.72,
+"end": 1194.08,
+"text": "behavior and aggressiveness of the tumor and the rate of growth. The indications for surgery"
+},
+{
+"start": 1194.08,
+"end": 1200.0,
+"text": "are to decompress the posterior fossa and release pressure on the brain stem to avoid the risk of"
+},
+{
+"start": 1200.0,
+"end": 1206.4,
+"text": "herniation or to obtain a histopathological diagnosis allowing further management planning."
+},
+{
+"start": 1206.64,
+"end": 1212.72,
+"text": "What specific complications are you aware of during and post surgery in the posterior fossa?"
+},
+{
+"start": 1214.88,
+"end": 1221.92,
+"text": "As with any surgical procedure there are the risks of infection, hemorrhage, chest infection,"
+},
+{
+"start": 1222.48,
+"end": 1229.6,
+"text": "a telectasis, peripheral nerve injuries, deep venous thrombosis and pulmonary embolism."
+},
+{
+"start": 1230.56,
+"end": 1237.28,
+"text": "However, the specific complications that the anesthetist needs to be aware of during and post"
+},
+{
+"start": 1237.28,
+"end": 1242.0,
+"text": "operatively often relate to the position that the patient is in during the operation."
+},
+{
+"start": 1242.88,
+"end": 1252.32,
+"text": "Venus air embolism, paradoxical air embolism, pneumocophilus, hemodynamic instability, macroglossia"
+},
+{
+"start": 1252.8,
+"end": 1262.24,
+"text": "quadriplegia. The commonly used positions are prone and lateral or park bench, occasionally the"
+},
+{
+"start": 1262.24,
+"end": 1269.12,
+"text": "sitting position is used. The sitting position deserves special consideration as it carries the"
+},
+{
+"start": 1269.12,
+"end": 1276.64,
+"text": "highest risk of specific complications, especially venous air embolism. Therefore, patients should be"
+},
+{
+"start": 1276.64,
+"end": 1283.92,
+"text": "screened for intracardiac connections between the left and right side of the heart prior to surgery"
+},
+{
+"start": 1283.92,
+"end": 1288.32,
+"text": "to identify those patients at risk of paradoxical air embolism."
+},
+{
+"start": 1289.68,
+"end": 1295.2,
+"text": "Methods to reduce this risk should be taken, such as avoiding hypoverlemia,"
+},
+{
+"start": 1295.2,
+"end": 1301.44,
+"text": "use of compression stockings and possibly the application of peep, but this does increase the"
+},
+{
+"start": 1301.52,
+"end": 1309.68,
+"text": "risk of paradoxical air embolism. Despite these steps, the incidence of venous air embolism"
+},
+{
+"start": 1309.68,
+"end": 1317.6,
+"text": "is in the order of 30%. However, the risk of hemodynamically significant events is much lower"
+},
+{
+"start": 1317.6,
+"end": 1323.44,
+"text": "and relates to the volume and rate of air entrainment along with the patient's pre-anesthetic"
+},
+{
+"start": 1323.92,
+"end": 1332.56,
+"text": "pulmonary reserve. Hypotension is much more likely in the seated position because venous pooling"
+},
+{
+"start": 1332.56,
+"end": 1338.64,
+"text": "in the lower body, the effects of positive pressure ventilation, peep and the effects of the"
+},
+{
+"start": 1338.64,
+"end": 1345.76,
+"text": "anesthetic agents, impair venous return to the heart. The transition from supine to sitting"
+},
+{
+"start": 1345.76,
+"end": 1353.12,
+"text": "position following induction of anesthesia must be gradual as sudden hypotension would be undesirable."
+},
+{
+"start": 1354.16,
+"end": 1360.0,
+"text": "Hypotension commonly requires treatment with fluids and vasopressor agents."
+},
+{
+"start": 1360.88,
+"end": 1367.68,
+"text": "Secondary cardiovascular responses by surgical stimulation of the brainstem may be sudden"
+},
+{
+"start": 1367.68,
+"end": 1372.24,
+"text": "and can be masked with the use of anticolynergics or beta blockers."
+},
+{
+"start": 1373.68,
+"end": 1381.28,
+"text": "Macroglossia is thought to be due to extreme flexion and reduction in the auro-farangial volume,"
+},
+{
+"start": 1381.28,
+"end": 1385.36,
+"text": "which reduces lingual venous drainage or lymphatic drainage."
+},
+{
+"start": 1386.24,
+"end": 1393.12,
+"text": "Extreme flexion is thought to be the cause of quadriplegia due to insufficient nutrient supply"
+},
+{
+"start": 1393.12,
+"end": 1400.96,
+"text": "and drainage of the cervical spinal cord. If there is delay in emergence from anesthesia postoperatively,"
+},
+{
+"start": 1400.96,
+"end": 1407.52,
+"text": "then alongside the usual differential diagnoses, symptomatic tension pneumocéphilus,"
+},
+{
+"start": 1408.08,
+"end": 1415.36,
+"text": "cerebral ischemia due to paradoxical air embolus and brainstem injury, hematoma or cerebral"
+},
+{
+"start": 1415.36,
+"end": 1420.72,
+"text": "adema need to be considered so that appropriate therapy can be instituted promptly."
+},
+{
+"start": 1421.76,
+"end": 1429.04,
+"text": "Also postoperative respiratory compromise may be due to injury to brainstem respiratory centers,"
+},
+{
+"start": 1429.04,
+"end": 1436.0,
+"text": "airway obstruction from macroglossia or injury to lower cranial nerves 9, 10 or 12."
+},
+{
+"start": 1436.96,
+"end": 1440.24,
+"text": "How would you diagnose and manage a suspected venous air embolism?"
+},
+{
+"start": 1442.56,
+"end": 1448.96,
+"text": "To allow early diagnosis, you need to be aware when a patient is at high risk of a venous air"
+},
+{
+"start": 1448.96,
+"end": 1456.16,
+"text": "embolism and maintain a high index of suspicion. The main methods for detecting them are"
+},
+{
+"start": 1456.16,
+"end": 1462.64,
+"text": "pre-cordial Doppler transosophageal echocardiogram or transtherasic echocardiogram."
+},
+{
+"start": 1463.52,
+"end": 1468.72,
+"text": "A drop in the end tidal carbon dioxide is indicative but not specific."
+},
+{
+"start": 1469.92,
+"end": 1476.0,
+"text": "Once a significant venous air embolism has been detected, which is causing cardiovascular"
+},
+{
+"start": 1476.0,
+"end": 1482.96,
+"text": "instability, management would be preventing further air entrainments by flooding the wound with"
+},
+{
+"start": 1482.96,
+"end": 1489.52,
+"text": "saline or lowering the head and considering compression of the jugular vein, and respiratory"
+},
+{
+"start": 1489.52,
+"end": 1497.52,
+"text": "and cardiovascular support in the form of 100% oxygen, fluid volume and vasopressors or"
+},
+{
+"start": 1497.52,
+"end": 1504.24,
+"text": "ionotropes. Ideally, a central venous catheter should be cited prior to the procedure"
+},
+{
+"start": 1504.24,
+"end": 1508.4,
+"text": "and this should be used to aspirate the air from the right side of the heart."
+},
+{
+"start": 1509.6,
+"end": 1513.2,
+"text": "How would you confirm the correct placement of the central venous pressure line?"
+},
+{
+"start": 1513.76,
+"end": 1521.84,
+"text": "There are three ways to confirm the correct placement of the catheter tip, which is just proximal"
+},
+{
+"start": 1521.84,
+"end": 1528.88,
+"text": "to the caveoatrial junction. Chest X-ray may be used, however there are possible difficulties"
+},
+{
+"start": 1528.88,
+"end": 1535.6,
+"text": "in interpreting the image. The pressure waveform from a pulmonary artery catheter will allow you"
+},
+{
+"start": 1535.68,
+"end": 1544.56,
+"text": "to identify the correct placement. The last way involves the use of an IV-ECG that has an ECG"
+},
+{
+"start": 1544.56,
+"end": 1551.12,
+"text": "electrode at the tip of the catheter and therefore allows you to identify the correct position"
+},
+{
+"start": 1551.12,
+"end": 1557.28,
+"text": "when a biffid P-wave occurs. This technique has the added risk of microshop."
+},
+{
+"start": 1558.24,
+"end": 1564.48,
+"text": "In all cases, there is a high chance that the catheter tip will move when the patient's position"
+},
+{
+"start": 1564.48,
+"end": 1571.04,
+"text": "is changed for surgery and therefore rechecking will be necessary making the latter two techniques"
+},
+{
+"start": 1571.04,
+"end": 1579.04,
+"text": "more appropriate."
+}
+]

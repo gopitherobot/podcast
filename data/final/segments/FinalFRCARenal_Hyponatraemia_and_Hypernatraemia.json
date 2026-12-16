@@ -1,0 +1,532 @@
+[
+{
+"start": 0.0,
+"end": 3.0,
+"text": "Hypernatremia and hypernatremia."
+},
+{
+"start": 3.0,
+"end": 6.0,
+"text": "What are the causes of hypernatremia?"
+},
+{
+"start": 7.0,
+"end": 16.0,
+"text": "Hypernatremia is defined as a plasma sodium level of greater than 145 millimoles per liter."
+},
+{
+"start": 17.0,
+"end": 26.0,
+"text": "This may be due to sodium excess, water depletion or sodium deficiency with proportionally greater water loss."
+},
+{
+"start": 27.0,
+"end": 37.0,
+"text": "Causes of sodium excess include hyper-aldrosterinism, cushing's disease, and excessive administration of hypertonic saline."
+},
+{
+"start": 38.0,
+"end": 45.0,
+"text": "Water depletion may be due to nephrogenic diabetes in sypedus, inadequate water intake and burns."
+},
+{
+"start": 46.0,
+"end": 54.0,
+"text": "Water depletion greater than sodium loss might be caused by renal dioresis, secondary to osmotic diuretics,"
+},
+{
+"start": 54.0,
+"end": 58.0,
+"text": "for example, manitol, glucose or urea."
+},
+{
+"start": 59.0,
+"end": 66.0,
+"text": "How does hyper-aldrestonearism, corms disease or cushing syndrome lead to hypernatremia?"
+},
+{
+"start": 67.0,
+"end": 75.0,
+"text": "Excessive mineralocorticoid levels lead to activation of aldosterone receptors in the distal convoluted tubule within the kidney."
+},
+{
+"start": 76.0,
+"end": 81.0,
+"text": "This causes increased sodium retention with potassium loss."
+},
+{
+"start": 81.0,
+"end": 86.0,
+"text": "Cushing's disease is caused by excess glucocorticoid excretion."
+},
+{
+"start": 87.0,
+"end": 92.0,
+"text": "These hormones can have a weak mineralocorticoid action causing similar effect."
+},
+{
+"start": 93.0,
+"end": 96.0,
+"text": "What can you tell me about diabetes in sypedus?"
+},
+{
+"start": 97.0,
+"end": 101.0,
+"text": "This question might form part of a clinical or physiology viable."
+},
+{
+"start": 103.0,
+"end": 108.0,
+"text": "Diabetes in sypedus is due to impaired water reabsorption from the kidney."
+},
+{
+"start": 108.0,
+"end": 113.0,
+"text": "It may be cranial or nephrogenic in origin."
+},
+{
+"start": 113.0,
+"end": 120.0,
+"text": "Cranial diabetes in sypedus is caused by reduced ADH secretion from the posterior pituitary,"
+},
+{
+"start": 120.0,
+"end": 126.0,
+"text": "and nephrogenic diabetes in sypedus is due to impaired response of the kidney to ADH."
+},
+{
+"start": 127.0,
+"end": 135.0,
+"text": "Cranial diabetes in sypedus may develop after a head injury or infection, pituitary tumour or autoimmune disease."
+},
+{
+"start": 136.0,
+"end": 146.0,
+"text": "Nephrogenic diabetes in sypedus may be due to infection of the kidney, hypokalemia or drugs such as lithium or domestic cyclin."
+},
+{
+"start": 147.0,
+"end": 157.0,
+"text": "Investigations to confirm diabetes in sypedus should reveal hypernatremia with high plasma osmolality and low urine osmolality."
+},
+{
+"start": 158.0,
+"end": 162.0,
+"text": "A water deprivation test should confirm the diagnosis."
+},
+{
+"start": 163.0,
+"end": 168.0,
+"text": "A normal response to water deprivation would be an increase in urine osmolality,"
+},
+{
+"start": 168.0,
+"end": 174.0,
+"text": "but a patient with diabetes in sypedus would have an abnormally dilute urine."
+},
+{
+"start": 175.0,
+"end": 181.0,
+"text": "In cranial diabetes in sypedus, the administration of Desmopressin, synthetic ADH,"
+},
+{
+"start": 181.0,
+"end": 184.0,
+"text": "would cause an increase in urine osmolality,"
+},
+{
+"start": 184.0,
+"end": 189.0,
+"text": "whereas with an nephrogenic diabetes in sypedus, no such response should occur."
+},
+{
+"start": 190.0,
+"end": 196.0,
+"text": "The treatments would depend on finding the cause of the diabetes in sypedus and attempting to cracked this."
+},
+{
+"start": 196.0,
+"end": 202.0,
+"text": "Intravenous hypotonic fluids and Desmopressin might be required."
+},
+{
+"start": 202.0,
+"end": 207.0,
+"text": "What other changes in sodium regulation might you observe after a head injury?"
+},
+{
+"start": 207.0,
+"end": 214.0,
+"text": "This question has the potential to get very confusing. Stick to basic physiology."
+},
+{
+"start": 215.0,
+"end": 221.0,
+"text": "Both SIADH and cerebral salt wasting syndrome might occur."
+},
+{
+"start": 221.0,
+"end": 225.0,
+"text": "In both of these diseases, the sodium level may fall."
+},
+{
+"start": 225.0,
+"end": 236.0,
+"text": "In SIADH, the action of excess ADH would increase water reabsorption, causing a dilution or hyponatremia with increased total body water."
+},
+{
+"start": 237.0,
+"end": 243.0,
+"text": "In cerebral salt wasting syndrome, excessive sodium and water loss occur together."
+},
+{
+"start": 243.0,
+"end": 248.0,
+"text": "Moving back to hyponatremia, what are its effects?"
+},
+{
+"start": 249.0,
+"end": 255.0,
+"text": "The symptoms of hyponatremia depend upon the rate of rise of the sodium level."
+},
+{
+"start": 255.0,
+"end": 266.0,
+"text": "The patients may present with effects of dehydration, including thirst, nausea, tachycardia, hypotension, confusion and lethargy."
+},
+{
+"start": 266.0,
+"end": 276.0,
+"text": "Central nervous system effects may also include seizures, muscle spasms, hyperreflexia and possibly intracranial hemorrhage."
+},
+{
+"start": 276.0,
+"end": 284.0,
+"text": "The patient may be hyperthermic. Pre-renal failure may occur due to a fall in cardiac output."
+},
+{
+"start": 284.0,
+"end": 289.0,
+"text": "How should hyponatremia be treated?"
+},
+{
+"start": 289.0,
+"end": 293.0,
+"text": "The treatment of hyponatremia depends on the cause."
+},
+{
+"start": 293.0,
+"end": 298.0,
+"text": "If water excess is suspected, then diuretics would be appropriate."
+},
+{
+"start": 298.0,
+"end": 306.0,
+"text": "If water depletion is evident, then rehydration with fluids containing minimal sodium would be required."
+},
+{
+"start": 306.0,
+"end": 313.0,
+"text": "If sodium depletion is the cause, then treatment with 0.9% saline is necessary."
+},
+{
+"start": 313.0,
+"end": 319.0,
+"text": "Patients suffering from diabetes in cipadas might need desmopressin."
+},
+{
+"start": 319.0,
+"end": 324.0,
+"text": "What are the anaesthetic implications of hyponatremia?"
+},
+{
+"start": 324.0,
+"end": 338.0,
+"text": "Elective surgery should be postponed if the sodium level is above 155 millimoles per litre due to the potential effects of sodium changes in intracerebral fluid compartments."
+},
+{
+"start": 338.0,
+"end": 349.0,
+"text": "If the patient requires emergency surgery, then a central line should be placed and cautious correction of the sodium level with regular checks should be commenced."
+},
+{
+"start": 349.0,
+"end": 353.0,
+"text": "What's the cause of hyponatremia?"
+},
+{
+"start": 353.0,
+"end": 360.0,
+"text": "Hyponatremia is defined as a plasma sodium level below 135 millimoles per litre."
+},
+{
+"start": 360.0,
+"end": 373.0,
+"text": "This may be due to water excess, sodium redistribution, water excess disproportionate to sodium excess, or water depletion with greater sodium deficiency."
+},
+{
+"start": 373.0,
+"end": 384.0,
+"text": "Water excess may be further split into causes of excess administration of hypotonic IV fluids, drinking too much water or TUR syndrome,"
+},
+{
+"start": 384.0,
+"end": 395.0,
+"text": "or reduced water excretion in the case of SIADH, drugs such as oxytocin, or the normal physiological response to surgery."
+},
+{
+"start": 395.0,
+"end": 405.0,
+"text": "Unbalanced sodium and water excess may be evident in patients with nephrotic syndrome, heart failure, or hepatic failure."
+},
+{
+"start": 405.0,
+"end": 422.0,
+"text": "Unbalanced sodium and water deficiency is predominantly due to renal compromise due to diuretics, renal tubular acidosis, or hypodrenalism, but may be due to diarrhea and vomiting or pancreatitis."
+},
+{
+"start": 422.0,
+"end": 431.0,
+"text": "Finally, redistribution of sodium into the intracellular space may be found in patients with hypoglycemia."
+},
+{
+"start": 431.0,
+"end": 435.0,
+"text": "What are the effects of hyponatremia?"
+},
+{
+"start": 435.0,
+"end": 442.0,
+"text": "The speed of onset will have some impact on the speed and severity of the effects of hyponatremia."
+},
+{
+"start": 442.0,
+"end": 452.0,
+"text": "Plasma sodium levels of 125 to 130 millimoles per litre tend to present with gastrointestinal upset."
+},
+{
+"start": 452.0,
+"end": 464.0,
+"text": "Whilst levels below 125 millimoles per litre lead to neurological symptoms of lethargy, headache, seizures, psychosis and coma,"
+},
+{
+"start": 464.0,
+"end": 469.0,
+"text": "respiratory depression and muscle weakness may also occur."
+},
+{
+"start": 469.0,
+"end": 473.0,
+"text": "How should hyponatremia be treated?"
+},
+{
+"start": 473.0,
+"end": 480.0,
+"text": "Management is aimed at treating the underlying cause and cautious correction of the hyponatremia."
+},
+{
+"start": 480.0,
+"end": 485.0,
+"text": "This may include fluid restriction and diuretics."
+},
+{
+"start": 485.0,
+"end": 490.0,
+"text": "In cases of SIADH, Demeculocycline may offer some relief."
+},
+{
+"start": 490.0,
+"end": 501.0,
+"text": "The administration of hypotonic saline should be carefully considered due to the risk of inadvertent over or rapid correction."
+},
+{
+"start": 501.0,
+"end": 507.0,
+"text": "Rapid correction of hyponatremia may lead to central pontine myelinolysis."
+},
+{
+"start": 507.0,
+"end": 513.0,
+"text": "What are the anaesthetic implications of hyponatremia?"
+},
+{
+"start": 513.0,
+"end": 525.0,
+"text": "Severe hyponatremia, i.e. a sodium level of less than 125 millimoles per litre, is a contraindication to elective procedures."
+},
+{
+"start": 525.0,
+"end": 536.0,
+"text": "In emergency cases, severe hyponatremia should be corrected cautiously with ECG monitoring and regular plasma levels to help guide resuscitation."
+},
+{
+"start": 536.0,
+"end": 547.0,
+"text": "Invasive arterial and central venous pressure monitoring may also be indicated and to the patient nursed in a high dependency unit or intensive care."
+},
+{
+"start": 547.0,
+"end": 552.0,
+"text": "What can you tell me about transuretial resection of the prostate or terps syndrome?"
+},
+{
+"start": 552.0,
+"end": 556.0,
+"text": "This is a surgical complication that you have to be aware of."
+},
+{
+"start": 556.0,
+"end": 565.0,
+"text": "Try and explain the cause of the problem as this will indicate to the examiner that you really understand the condition."
+},
+{
+"start": 565.0,
+"end": 573.0,
+"text": "TURP syndrome occurs in about 5% of operations of transuretial resection of the prostate."
+},
+{
+"start": 573.0,
+"end": 587.0,
+"text": "The resection of vascular prostate tissue opens venous sinuses which allow absorption of hypotonic glycine 1.5% irrigation fluid into the systemic circulation."
+},
+{
+"start": 587.0,
+"end": 598.0,
+"text": "The volume of fluid absorbed depends on the duration of the procedure, hydrostatic pressure of the irrigation fluid and vascularity of the prostate."
+},
+{
+"start": 598.0,
+"end": 602.0,
+"text": "What are the features of TURP syndrome?"
+},
+{
+"start": 602.0,
+"end": 606.0,
+"text": "There are three classical features of TURP syndrome."
+},
+{
+"start": 606.0,
+"end": 616.0,
+"text": "Firstly, a dilutional hyponatremia, secondly fluid overload and thirdly glycine toxicity."
+},
+{
+"start": 616.0,
+"end": 624.0,
+"text": "The symptoms and signs of TURP syndrome are predominantly cardiovascular and neurological."
+},
+{
+"start": 624.0,
+"end": 635.0,
+"text": "Cardiovascular effects include tachycardia and hypertension followed by hypotension, angina and cardiovascular collapse."
+},
+{
+"start": 635.0,
+"end": 642.0,
+"text": "Neurological features include confusion, convulsions and coma."
+},
+{
+"start": 642.0,
+"end": 655.0,
+"text": "A regional anaesthetic technique within a wake patient potentially allows the anesthetist to monitor the neurological features more closely when they might be masked by general anesthesia."
+},
+{
+"start": 655.0,
+"end": 659.0,
+"text": "How would you treat TURP syndrome?"
+},
+{
+"start": 659.0,
+"end": 664.0,
+"text": "Treatment involves recognition and resuscitation of the patient."
+},
+{
+"start": 664.0,
+"end": 670.0,
+"text": "Liaison with the surgeon to terminate surgery as soon as possible is essential."
+},
+{
+"start": 670.0,
+"end": 680.0,
+"text": "Initial management would involve an airway breathing and circulation approach with assessment and treatment occurring simultaneously."
+},
+{
+"start": 680.0,
+"end": 687.0,
+"text": "If the patient has airway compromised, the airway will need to be secured with an endratrochial tube."
+},
+{
+"start": 687.0,
+"end": 695.0,
+"text": "Breathing complications such as pulmonary edema may also necessitate intubation and controlled ventilation."
+},
+{
+"start": 695.0,
+"end": 699.0,
+"text": "Oxygen should be applied to the awake patient."
+},
+{
+"start": 699.0,
+"end": 707.0,
+"text": "Treatment of fluid overload and hyponatremia involves stopping IV fluids and commencing fluid restriction."
+},
+{
+"start": 707.0,
+"end": 714.0,
+"text": "Frusomide will promote a diuresis and is indicated if pulmonary edema is present."
+},
+{
+"start": 714.0,
+"end": 721.0,
+"text": "Antirithmics and vasopressors may be needed to combat arrhythmias and hypotension."
+},
+{
+"start": 721.0,
+"end": 733.0,
+"text": "Hyponatremia causing end-kephalopathy will require cautious correction of plasma sodium levels with fluid restriction and possibly hypotonic saline."
+},
+{
+"start": 733.0,
+"end": 737.0,
+"text": "Invasive patient monitoring should be considered."
+},
+{
+"start": 737.0,
+"end": 748.0,
+"text": "Due to the potential development of seizures and cerebral edema, anticonvulsive therapy and measures to reduce raised intra cranial pressure may be instituted."
+},
+{
+"start": 748.0,
+"end": 751.0,
+"text": "Can you tell me more about hypotonic saline?"
+},
+{
+"start": 751.0,
+"end": 760.0,
+"text": "Hypotonic saline is indicated when several symptoms develop or serum sodium levels fall below 120 millimoles per liter."
+},
+{
+"start": 760.0,
+"end": 767.0,
+"text": "Ideally, sodium levels should rise by 1 millimole per hour and not more than 20 millimoles over 48 hours."
+},
+{
+"start": 767.0,
+"end": 776.0,
+"text": "Once sodium levels reach 125 millimoles per liter or symptom-susate, hypotonic saline should be discontinued."
+},
+{
+"start": 776.0,
+"end": 780.0,
+"text": "The patient will need to be closely monitored during this treatment."
+},
+{
+"start": 780.0,
+"end": 792.0,
+"text": "A suggested infusion regimen is 1 mill per kilogram per hour of 3% saline to produce a rise of 1 to 2 millimoles per liter per hour in a 70 kilo male adult."
+},
+{
+"start": 792.0,
+"end": 800.0,
+"text": "I would need to check the correct infusion rate for the specific patient's weight before instigating treatment."
+}
+]

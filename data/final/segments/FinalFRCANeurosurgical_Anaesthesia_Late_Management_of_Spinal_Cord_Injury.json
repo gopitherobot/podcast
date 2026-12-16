@@ -1,0 +1,567 @@
+[
+{
+"start": 0.0,
+"end": 4.0,
+"text": "Late management of patients with spinal cord injury."
+},
+{
+"start": 4.0,
+"end": 9.0,
+"text": "You were asked to anesthetize a patient seven months after complete transection of the cord"
+},
+{
+"start": 9.0,
+"end": 13.0,
+"text": "for the bridesmaid of an ischial tuberosity pressure saw."
+},
+{
+"start": 13.0,
+"end": 16.0,
+"text": "He gives a history of significant reflux."
+},
+{
+"start": 16.0,
+"end": 20.0,
+"text": "Please describe your anaesthetic management of the case."
+},
+{
+"start": 20.0,
+"end": 26.0,
+"text": "I will divide this into pre, peri and post-operative phases."
+},
+{
+"start": 27.0,
+"end": 33.0,
+"text": "The main anaesthetic issues specific to his spinal injury are the risk of hyperkalemia"
+},
+{
+"start": 33.0,
+"end": 38.0,
+"text": "with succcemethonium secondary to proliferation of astyle-coiline receptors"
+},
+{
+"start": 38.0,
+"end": 42.0,
+"text": "and also the risks of sympathetic dysreflexia."
+},
+{
+"start": 42.0,
+"end": 46.0,
+"text": "Most anaesthetists will not have direct experience of these patients."
+},
+{
+"start": 46.0,
+"end": 51.0,
+"text": "Therefore an awareness of the key issues should be sufficient for your answer."
+},
+{
+"start": 51.0,
+"end": 55.0,
+"text": "By structuring your answer and flagging up the key points at the beginning,"
+},
+{
+"start": 55.0,
+"end": 60.0,
+"text": "your examiner is able to relax, already confident in your approach."
+},
+{
+"start": 60.0,
+"end": 65.0,
+"text": "Also, if time is short, you have already gained crucial marks."
+},
+{
+"start": 65.0,
+"end": 70.0,
+"text": "What do you mean by the term dys or hyperreflexia?"
+},
+{
+"start": 70.0,
+"end": 77.0,
+"text": "This refers to a massive disordered autonomic response to stimuli below the level of the lesion."
+},
+{
+"start": 77.0,
+"end": 83.0,
+"text": "In the awake patient, there can be headache, sweating and other sympathetic signs"
+},
+{
+"start": 83.0,
+"end": 85.0,
+"text": "such as hornas syndrome."
+},
+{
+"start": 85.0,
+"end": 94.0,
+"text": "The most dangerous effect is hypertension, which may be severe and could lead to intra cranial hemorrhage."
+},
+{
+"start": 94.0,
+"end": 100.0,
+"text": "It is more common with high spinal lesions and seems to be caused by both loss of descending inhibition"
+},
+{
+"start": 100.0,
+"end": 105.0,
+"text": "and altered neuronal connections within the distal spinal cord."
+},
+{
+"start": 106.0,
+"end": 112.0,
+"text": "The most common triggers are from cordal root levels in particular bladder distension."
+},
+{
+"start": 112.0,
+"end": 117.0,
+"text": "The patient may already be receiving prophylactic agents such as clonidine"
+},
+{
+"start": 117.0,
+"end": 121.0,
+"text": "to try and minimize cardiovascular instability."
+},
+{
+"start": 121.0,
+"end": 123.0,
+"text": "This is a difficult one."
+},
+{
+"start": 123.0,
+"end": 126.0,
+"text": "The pathophysiology of dysreflexia is tricky."
+},
+{
+"start": 126.0,
+"end": 129.0,
+"text": "It should be enough that you are aware of it."
+},
+{
+"start": 129.0,
+"end": 133.0,
+"text": "Please go on with your anaesthetic management."
+},
+{
+"start": 133.0,
+"end": 141.0,
+"text": "Preoperatively, as well as the usual equipment and drug checks, I would clarify patient positioning with a surgeon."
+},
+{
+"start": 141.0,
+"end": 146.0,
+"text": "Surgery may be conducted in the lateral or prone position."
+},
+{
+"start": 146.0,
+"end": 150.0,
+"text": "I would review the notes looking for any operation since the injury,"
+},
+{
+"start": 150.0,
+"end": 153.0,
+"text": "in particular focusing on any airway difficulties,"
+},
+{
+"start": 153.0,
+"end": 157.0,
+"text": "whether the patient required a tracheostomy at the time of his injury,"
+},
+{
+"start": 157.0,
+"end": 163.0,
+"text": "ventilation difficulties, including the need for post-operative non-invasive or invasive ventilation,"
+},
+{
+"start": 163.0,
+"end": 166.0,
+"text": "and problems with dysreflexia."
+},
+{
+"start": 166.0,
+"end": 174.0,
+"text": "I would take a full anaesthetic history and examine the patient, again focusing on these areas."
+},
+{
+"start": 174.0,
+"end": 178.0,
+"text": "If he had spinal fixation, he may have limited neck movement."
+},
+{
+"start": 178.0,
+"end": 186.0,
+"text": "Contractures may lead to difficulties with positioning, vascular access or surgical access."
+},
+{
+"start": 186.0,
+"end": 192.0,
+"text": "In addition, I would ask him about muscular spasm, which could interfere with surgery."
+},
+{
+"start": 192.0,
+"end": 196.0,
+"text": "You have mentioned he had a complete transection of the cord,"
+},
+{
+"start": 196.0,
+"end": 201.0,
+"text": "so I would expect him to have no sensation or motor power below that level."
+},
+{
+"start": 201.0,
+"end": 206.0,
+"text": "I would clarify this with him and assess any requirement for analgesia."
+},
+{
+"start": 206.0,
+"end": 211.0,
+"text": "I would also ask him about the symptoms of gastroesophageal reflux."
+},
+{
+"start": 211.0,
+"end": 216.0,
+"text": "Most spinal cord injured patients have delayed gastric emptying,"
+},
+{
+"start": 216.0,
+"end": 219.0,
+"text": "but this does not usually lead to reflux."
+},
+{
+"start": 219.0,
+"end": 224.0,
+"text": "I would prescribe antacid and pro-kinetic therapy."
+},
+{
+"start": 224.0,
+"end": 231.0,
+"text": "With regards to the anaesthetic plan, after clarifying positioning and estimate of duration with a surgeon,"
+},
+{
+"start": 231.0,
+"end": 235.0,
+"text": "I would discuss with the patient the anaesthetic options."
+},
+{
+"start": 235.0,
+"end": 246.0,
+"text": "These include sedation, width and without analgesia, central neural axial blockade and general anaesthesia."
+},
+{
+"start": 246.0,
+"end": 252.0,
+"text": "If there were no symptoms and signs of autonomic dysreflexia and he had no sensation,"
+},
+{
+"start": 252.0,
+"end": 257.0,
+"text": "then the simplest approach would be for him to remain awake for the procedure."
+},
+{
+"start": 257.0,
+"end": 262.0,
+"text": "And what if there was a history of dysreflexia?"
+},
+{
+"start": 262.0,
+"end": 272.0,
+"text": "If there was a history, or if the risk was unknown, I would suggest central neural axial blockade with a spinal anaesthetic to abolish the risk."
+},
+{
+"start": 272.0,
+"end": 279.0,
+"text": "Your patient declined central neural axial blockade and asks to have a general."
+},
+{
+"start": 279.0,
+"end": 287.0,
+"text": "In that case, I would first seek to clarify his concerns and any misconceptions about spinal anaesthesia,"
+},
+{
+"start": 287.0,
+"end": 290.0,
+"text": "for example if he fears worsening of his lesion."
+},
+{
+"start": 290.0,
+"end": 296.0,
+"text": "Or whether he simply wishes to be asleep and light sedation might be sufficient."
+},
+{
+"start": 296.0,
+"end": 307.0,
+"text": "If he still insisted on general anaesthesia, I would seek senior anaesthetic advice and explain the increased risk of aspiration with all of its consequences."
+},
+{
+"start": 307.0,
+"end": 314.0,
+"text": "If consensus was that a general anaesthetic was reasonable, I would go ahead and prepare for that."
+},
+{
+"start": 314.0,
+"end": 328.0,
+"text": "Given his C5 lesion, unless there was good evidence of previous and eventful operations without any respiratory complications, I would request a high dependency bed for his post-operative care."
+},
+{
+"start": 328.0,
+"end": 331.0,
+"text": "And how would you ennecetize?"
+},
+{
+"start": 331.0,
+"end": 337.0,
+"text": "I will consider induction, maintenance, and then monitoring into position."
+},
+{
+"start": 337.0,
+"end": 339.0,
+"text": "Induction first."
+},
+{
+"start": 339.0,
+"end": 350.0,
+"text": "With trained assistance and all my usual checks, I would establish large bore intravenous access, which may be difficult with atrophic skin and poor blood flow."
+},
+{
+"start": 350.0,
+"end": 361.0,
+"text": "I would connect a giving set with crystalloid, the patient may have a reduced blood volume depending on pre-optimization, so I would consider a fluid preload."
+},
+{
+"start": 361.0,
+"end": 370.0,
+"text": "I would also have prepared an alpha agonist, such as metramanol, anticipating exaggerated hypotension on induction of anaesthesia."
+},
+{
+"start": 370.0,
+"end": 376.0,
+"text": "As with any induction, I would have atropine in a pre-drawn syringe."
+},
+{
+"start": 376.0,
+"end": 382.0,
+"text": "If there were any concerns regarding his airway, I would consider an awake fibre optic incubation."
+},
+{
+"start": 382.0,
+"end": 394.0,
+"text": "Otherwise, I would carry out a modified rapid sequence induction with thio pentone and rockuronium as a rapid onset non-depolarizing alternative to succimethonium."
+},
+{
+"start": 394.0,
+"end": 397.0,
+"text": "Why avoid succimethonium?"
+},
+{
+"start": 397.0,
+"end": 411.0,
+"text": "As I have mentioned, in spinal cord injury there is a proliferation of astyle-coline receptors throughout muscle, away from the motor end plate, presumably as a response to the sudden loss of efferent transmission."
+},
+{
+"start": 412.0,
+"end": 423.0,
+"text": "The use of succimethonium can therefore lead to a massive depolarization with subsequent hyperkalemia and potentially arrhythmias and cardiac arrest."
+},
+{
+"start": 423.0,
+"end": 426.0,
+"text": "Do you know how long the risk lasts?"
+},
+{
+"start": 426.0,
+"end": 438.0,
+"text": "I have read various estimates of the time period. Taking a cautious approach, I would avoid succimethonium from 48 hours after the initial event until 9 months later."
+},
+{
+"start": 439.0,
+"end": 442.0,
+"text": "In all circumstances?"
+},
+{
+"start": 442.0,
+"end": 447.0,
+"text": "Every case would have to be assessed on a benefit-harm basis."
+},
+{
+"start": 447.0,
+"end": 458.0,
+"text": "The potential for a hyperkalemic crisis within that time period is unquantifiable and is also treatable with calcium, insulin and so on."
+},
+{
+"start": 458.0,
+"end": 466.0,
+"text": "It is possible to imagine a situation where an airway crisis leads to the need to use succimethonium despite the risk."
+},
+{
+"start": 466.0,
+"end": 470.0,
+"text": "In an elective case such as this, it should be avoidable."
+},
+{
+"start": 470.0,
+"end": 478.0,
+"text": "These types of questions are more about awareness of the issues and a safety-first approach than any one technique."
+},
+{
+"start": 478.0,
+"end": 488.0,
+"text": "You successfully intubate the patient and after a period of initial hypertension the patient remains stable. You've described induction, please continue."
+},
+{
+"start": 489.0,
+"end": 495.0,
+"text": "So on to maintenance. I would ensure adequate depth of anesthesia with sever fluorane."
+},
+{
+"start": 495.0,
+"end": 501.0,
+"text": "I would use remyfentinal to aid in minimizing the risk of muscular spasm or dysreflexia."
+},
+{
+"start": 501.0,
+"end": 514.0,
+"text": "I would use intermittent positive pressure ventilation to avoid the increased risk of hypoxia or hyperkalemia with his high-cord lesion while being alert for the exaggerated hypotension that may ensue."
+},
+{
+"start": 515.0,
+"end": 517.783,
+"text": "The original question was, how would you enistatise?"
+},
+{
+"start": 517.783,
+"end": 523.0,
+"text": "You don't have to go through all the possible methods, just what you would do."
+},
+{
+"start": 523.0,
+"end": 532.0,
+"text": "Not everyone would use remyfentinal for example. Alternatively, a total intravenous anesthetic is equally appropriate."
+},
+{
+"start": 532.0,
+"end": 542.0,
+"text": "I would actively warm the patient using forced air blankets and fluid warming as he is likely to have altered thermoregulation."
+},
+{
+"start": 542.0,
+"end": 556.0,
+"text": "Though not anticipating major blood loss, I would frequently monitor the surgical site and replace any losses immediately as the patient will not have the normal cardiovascular compensatory mechanisms."
+},
+{
+"start": 556.0,
+"end": 567.0,
+"text": "I would also have a rapid acting anti-hypertensive such as glycerine trinitrate immediately available for any episodes of dysreflexia."
+},
+{
+"start": 568.0,
+"end": 583.0,
+"text": "As with any patient, I would take care with positioning using padding to protect sites vulnerable to pressure damage. In his case, there is a greater risk as I have already mentioned the skin is likely to be thin and relatively avascular."
+},
+{
+"start": 583.0,
+"end": 592.0,
+"text": "As well as standard monitoring as per the association of anesthetist guidelines, I would consider using intra arterial blood pressure monitoring."
+},
+{
+"start": 592.0,
+"end": 595.0,
+"text": "Would you use it or not?"
+},
+{
+"start": 596.0,
+"end": 605.0,
+"text": "As I do not have experience with these patients and given the concerns with both hypo and hyper-attensive crises, I would use it."
+},
+{
+"start": 605.0,
+"end": 613.0,
+"text": "In fact, some centres with a large volume of surgery for these patients don't routinely employ intra arterial monitoring."
+},
+{
+"start": 613.0,
+"end": 621.0,
+"text": "Given you have already explained the risks of cardiovascular instability, it's easier to justify using it."
+},
+{
+"start": 621.0,
+"end": 631.0,
+"text": "Despite all your preventative measures, during surgery his blood pressure rapidly rises to 210 over 140mm of mercury. What would you do?"
+},
+{
+"start": 631.0,
+"end": 644.0,
+"text": "This is almost certainly spinal dysreflexia. I would send for senior assistants, ensure the patient is adequately anesthetised, inform the surgeon and ask them to stop."
+},
+{
+"start": 645.0,
+"end": 652.0,
+"text": "If withdrawing surgical stimulus did not reduce blood pressure, I would increase the depth of anesthesia."
+},
+{
+"start": 652.0,
+"end": 663.0,
+"text": "If that failed to obviate the hypotensive crisis, I would administer intravenous glycerine trinitrativ available or via metadose or osprey."
+},
+{
+"start": 663.0,
+"end": 668.0,
+"text": "I would also consider bladder distension and check for a blocked urinary catheter."
+},
+{
+"start": 668.0,
+"end": 682.0,
+"text": "Intravenous GTN is faster acting and can be titrated to response. In high volume centres where central neural axial block aid is routinely used to obviate dysreflexia, hypotensive crises are rarely encountered."
+},
+{
+"start": 682.0,
+"end": 687.0,
+"text": "A metadose spray may be kept immediately available in theatre."
+},
+{
+"start": 687.0,
+"end": 691.0,
+"text": "Why use glycerine trinitrate?"
+},
+{
+"start": 692.0,
+"end": 705.0,
+"text": "For hypertension is likely to be paroxysmal and therefore any agent must be rapid acting and have a short duration of action. Another alternative is the alpha blocking agent phentolamine."
+},
+{
+"start": 705.0,
+"end": 720.0,
+"text": "There is a large list of drugs in the literature that have been used to prevent or treat including recipe, doxasicin, niphetamine and clonidine, which treats spasm as well as hypertension, knowing one of these should be enough."
+},
+{
+"start": 720.0,
+"end": 734.0,
+"text": "Having treated that crisis the patient once again stabilises. You are nearing the end of the case and the surgeon informs you he plans to infiltrate with some hupypivocane and adrenaline. What do you think about this?"
+},
+{
+"start": 734.0,
+"end": 743.0,
+"text": "I would suggest he doesn't use it. I would explain that the patient has a complete delusion and therefore will not require the analgesia."
+},
+{
+"start": 743.0,
+"end": 757.0,
+"text": "If there was some concern about sensation then I would insist that he use plain local anaesthetic. The patient has already had one hypotensive crisis and is likely to have increased sensitivity to cataclyclic amines."
+},
+{
+"start": 757.0,
+"end": 774.0,
+"text": "Cataclyclic amines levels nor adrenaline especially increased during dysreflexic episodes. However they remain lower than levels in normal non-ingered patients so the implication is an increased sensitivity is at least in part responsible for the crises."
+},
+{
+"start": 774.0,
+"end": 785.0,
+"text": "Most anaesthetists should be able to answer the questions about acute management of the patient with a spinal cord injury so you would be expected to be confident and decisive in your answers here."
+},
+{
+"start": 785.0,
+"end": 800.0,
+"text": "In contrast the second part of this viability deals with a specific patient group that many anaesthetists will never encounter. Don't worry if you don't know all the details especially the pathophysiology of autonomic dysreflexia."
+},
+{
+"start": 800.0,
+"end": 814.0,
+"text": "Most of the issues you can work out for example the risk of respiratory compromise. An awareness of the issues surrounding succumbethanium and hypotensive crises should be sufficient."
+}
+]

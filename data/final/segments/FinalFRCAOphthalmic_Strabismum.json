@@ -1,0 +1,512 @@
+[
+{
+"start": 0.0,
+"end": 7.28,
+"text": "Strabismus. You've been asked to anesthize a four-year-old child for correction of a squint."
+},
+{
+"start": 7.28,
+"end": 12.12,
+"text": "What factors should be considered in the pre-operative assessment?"
+},
+{
+"start": 12.12,
+"end": 17.08,
+"text": "In addition to the general assessment of the child, it is important to consider whether"
+},
+{
+"start": 17.08,
+"end": 23.56,
+"text": "this is an isolated strabismus or whether it is secondary to a muscular disorder. Squints"
+},
+{
+"start": 23.56,
+"end": 30.24,
+"text": "are associated with rare conditions such as cruisons and apert syndrome and also with"
+},
+{
+"start": 30.24,
+"end": 36.0,
+"text": "malignant hyperthermia, so it is important to elicit whether there is a family history"
+},
+{
+"start": 36.0,
+"end": 38.28,
+"text": "of this condition."
+},
+{
+"start": 38.28,
+"end": 44.84,
+"text": "Muscle disorders associated with malignant hyperthermia include central core disease,"
+},
+{
+"start": 44.84,
+"end": 52.12,
+"text": "myotonia congenitor, and douchens muscular dystrophy. It is also important to establish"
+},
+{
+"start": 52.12,
+"end": 59.48,
+"text": "whether there are any other congenital abnormalities or whether the child has learning difficulties."
+},
+{
+"start": 59.48,
+"end": 65.24,
+"text": "General considerations for pediatric anesthesia include a history of medical conditions such"
+},
+{
+"start": 65.24,
+"end": 73.56,
+"text": "as asthma, recent respiratory tract infections, epilepsy, or a history of prematurity. Other"
+},
+{
+"start": 73.56,
+"end": 81.08,
+"text": "factors to consider include previous anesthetic history, family history of anesthetic problems,"
+},
+{
+"start": 81.08,
+"end": 87.04,
+"text": "medications, allergies, and period of starvation."
+},
+{
+"start": 87.04,
+"end": 92.8,
+"text": "The child and parents must be prepared for the conduct of anesthesia involving the child"
+},
+{
+"start": 92.8,
+"end": 99.08,
+"text": "where appropriate. The presence of a parent in the anesthetic room and afterwards in recovery"
+},
+{
+"start": 99.08,
+"end": 106.44,
+"text": "should be discussed. Consent should be taken for suppositories and a topical local anesthetics"
+},
+{
+"start": 106.44,
+"end": 114.48,
+"text": "such as amatop should be applied. Pharmacological premedication such as oral medazolam should"
+},
+{
+"start": 114.48,
+"end": 120.08,
+"text": "be considered if difficulties with induction are anticipated. The parents should be warned"
+},
+{
+"start": 120.08,
+"end": 125.8,
+"text": "of the risk of postoperative vomiting, which is high in strabismus surgery, but it should"
+},
+{
+"start": 125.8,
+"end": 130.92,
+"text": "be explained that measures will be taken to attempt to reduce this risk, although it"
+},
+{
+"start": 130.92,
+"end": 137.08,
+"text": "cannot be entirely eliminated. So how would you enneast ties this child?"
+},
+{
+"start": 137.08,
+"end": 141.96,
+"text": "If this is a short case scenario, it is unlikely that the examiners will expect you to go into"
+},
+{
+"start": 141.96,
+"end": 147.96,
+"text": "any great detail regarding drug doses and equipment type incisors, but it is worth mentioning"
+},
+{
+"start": 147.96,
+"end": 153.44,
+"text": "that you would ascertain the child's weight and calculate drug doses accordingly. Be prepared"
+},
+{
+"start": 153.44,
+"end": 157.56,
+"text": "to provide this information if asked."
+},
+{
+"start": 157.56,
+"end": 164.36,
+"text": "All monitoring to minimum standards and preparation of all drugs and equipment is essential based"
+},
+{
+"start": 164.36,
+"end": 170.68,
+"text": "on the child's age and weight. I would have 20 micrograms per kilogram of atropine drawn"
+},
+{
+"start": 170.68,
+"end": 177.36,
+"text": "up and immediately available due to the high incidence of the ocular cardiac reflex."
+},
+{
+"start": 177.36,
+"end": 184.78,
+"text": "A prophylactic dose of glycopyrolate, 5 micrograms per kilogram, can be given to children"
+},
+{
+"start": 184.78,
+"end": 191.42,
+"text": "under two years of age, however routine prophylaxis is not now recommended."
+},
+{
+"start": 191.42,
+"end": 198.22,
+"text": "Induction may be inhalational or intravenous depending on the cooperation of the child. The"
+},
+{
+"start": 198.22,
+"end": 204.78,
+"text": "choice of whether to use an armoured LMA or to intubate the patient with a ray tube depends"
+},
+{
+"start": 204.78,
+"end": 212.02,
+"text": "on several factors and there are disadvantages and advantages of each. It may be advisable"
+},
+{
+"start": 212.02,
+"end": 218.42,
+"text": "to intubate children under one year, however using laryngeal masks in older children is"
+},
+{
+"start": 218.42,
+"end": 225.94,
+"text": "perfectly acceptable. The pressure response to intubation and coughing on extubation are"
+},
+{
+"start": 225.94,
+"end": 233.94,
+"text": "not usually a problem in squint surgery as it is not an intraocular procedure. If an LMA is used,"
+},
+{
+"start": 233.94,
+"end": 240.5,
+"text": "it is essential that it is correctly seated as access to the airway during surgery will be restricted."
+},
+{
+"start": 240.82,
+"end": 248.42,
+"text": "It is acceptable to use spontaneous or controlled ventilation but my preference would be to use"
+},
+{
+"start": 248.42,
+"end": 254.98,
+"text": "controlled ventilation because avoiding hypercapnea is thought to decrease the incidence of the"
+},
+{
+"start": 254.98,
+"end": 263.06,
+"text": "ocular cardiac reflex. In addition, many squint surgeons request complete muscle relaxation"
+},
+{
+"start": 263.06,
+"end": 269.78,
+"text": "because of the requirement for a forcedduction test whereby the eye is moved to assess any"
+},
+{
+"start": 269.78,
+"end": 275.54,
+"text": "mechanical restriction in movement as distinct from that attributable to muscle tone."
+},
+{
+"start": 276.26,
+"end": 281.62,
+"text": "For this reason, it is preferable to give a muscle relaxant at least to cover the period of"
+},
+{
+"start": 281.62,
+"end": 288.66,
+"text": "the forcedduction test. If bilateral surgery is planned, both eyes should be assessed at the same"
+},
+{
+"start": 288.66,
+"end": 295.06,
+"text": "time. If the surgeon is repairing the squint with an adjustable suture, it is important that the"
+},
+{
+"start": 295.06,
+"end": 302.74,
+"text": "effects of the muscle relaxant have worn off before the suture is adjusted. I would avoid succumbethonium"
+},
+{
+"start": 302.74,
+"end": 309.46,
+"text": "due to its tonic contraction effects on extroocular muscles and its potential trigger for malignant"
+},
+{
+"start": 309.46,
+"end": 317.3,
+"text": "hyperthermia. I would use a mixture of oxygen and air or nitrous oxide with a volatile agent for"
+},
+{
+"start": 317.3,
+"end": 324.42,
+"text": "maintenance. The depth of anesthesia with volatile agents should be sufficient to ensure neutral"
+},
+{
+"start": 325.38,
+"end": 331.3,
+"text": "gaze. This can sometimes be difficult to achieve with modern agents, especially see the flurrain"
+},
+{
+"start": 331.3,
+"end": 337.78,
+"text": "unlike halethane. The eyes may remain rolled up in the head, which is known as bell sign."
+},
+{
+"start": 339.06,
+"end": 345.22,
+"text": "Botulinium toxin is occasionally used in the treatment of strabismus and blepharospasm."
+},
+{
+"start": 345.86,
+"end": 352.1,
+"text": "ketamine is a useful anesthetic agent in this instance, as it does not reduce muscle tone,"
+},
+{
+"start": 352.1,
+"end": 358.9,
+"text": "which the surgeon tests intraoperatively. However, ketamine has well-known side effects,"
+},
+{
+"start": 358.9,
+"end": 366.58,
+"text": "which may deter its use. Proper foll infusion is being increasingly used for older children"
+},
+{
+"start": 366.58,
+"end": 371.94,
+"text": "over six years of age, where vomiting starts to become troublesome due to its less"
+},
+{
+"start": 371.94,
+"end": 378.98,
+"text": "emetogenic potential compared with the volatile agents. Target controlled infusion, using"
+},
+{
+"start": 378.98,
+"end": 386.18,
+"text": "catarias formula, at four to five micrograms per mil, is appropriate. You mentioned the"
+},
+{
+"start": 386.18,
+"end": 392.02,
+"text": "ocular cardiac reflex. Can I tell me more about this reflex, in particular the afferent and efferent"
+},
+{
+"start": 392.02,
+"end": 392.633,
+"text": "pathways?"
+},
+{
+"start": 392.633,
+"end": 401.22,
+"text": "This reflex occurs frequently during strabismus surgery in as many as 60% of cases."
+},
+{
+"start": 401.94,
+"end": 408.26,
+"text": "It is caused by traction on the extroocular muscles, particularly the medial rectus muscle,"
+},
+{
+"start": 408.26,
+"end": 413.62,
+"text": "or pressure on the globe, and reverts almost immediately when the stimulus is removed."
+},
+{
+"start": 414.34,
+"end": 421.94,
+"text": "It usually manifests as brady-dysridmiers with ectopics, although very occasionally sinus arrest"
+},
+{
+"start": 421.94,
+"end": 429.38,
+"text": "or major dysridmiers may occur. Afferent pathways run from the long and short"
+},
+{
+"start": 429.38,
+"end": 435.7,
+"text": "ciliary nerves via the ciliary ganglion to the ophthalmic division of the trigeminal nerve."
+},
+{
+"start": 436.42,
+"end": 442.34,
+"text": "They are then transmitted to the gasserion ganglion, and finally to the main sensory nucleus of"
+},
+{
+"start": 442.34,
+"end": 449.38,
+"text": "the trigeminal nerve in the floor of the fourth ventricle. The efferent pathway starts in the"
+},
+{
+"start": 449.38,
+"end": 456.42,
+"text": "nucleus of the vagus cardiac depressor nerve in the medulla and runs to the heart via the vagus nerve."
+},
+{
+"start": 457.94,
+"end": 462.02,
+"text": "Okay, so let's say that half of through the operation you notice the heart rate has dropped to"
+},
+{
+"start": 462.02,
+"end": 466.22,
+"text": "50 beats per minute. What would you do?"
+},
+{
+"start": 466.22,
+"end": 470.42,
+"text": "Having quickly confirmed the rate, I would promptly"
+},
+{
+"start": 470.42,
+"end": 477.54,
+"text": "inform the surgeons and ask them to remove the stimulus. This is usually all that is required,"
+},
+{
+"start": 477.54,
+"end": 483.54,
+"text": "but if the heart rate does not improve, I would call for senior help and administer 10"
+},
+{
+"start": 483.54,
+"end": 490.74,
+"text": "micrograms per kilogram of atropine. This dose of atropine can be repeated if it has little effect."
+},
+{
+"start": 491.38,
+"end": 496.42,
+"text": "If cardiac output is lost, I would commence cardiopulmonary resuscitation."
+},
+{
+"start": 497.54,
+"end": 503.22,
+"text": "Fine. What would you use for intraoperative and postoperative analgesia for squint surgery?"
+},
+{
+"start": 505.3,
+"end": 511.7,
+"text": "This type of surgery is not particularly painful, and opioids should be avoided to decrease the risk"
+},
+{
+"start": 511.7,
+"end": 518.42,
+"text": "of postoperative nausea and vomiting. A combination of fentanyl or alphentanyl with a"
+},
+{
+"start": 518.42,
+"end": 525.3,
+"text": "Volterol suppository at a dose of 1 milligram per kilogram and intravenous paracetamol at a dose"
+},
+{
+"start": 525.3,
+"end": 533.22,
+"text": "of 15 milligrams per kilogram is usually adequate. Supplemental local anesthesia should also be used,"
+},
+{
+"start": 533.22,
+"end": 539.22,
+"text": "and subconjunctival local anesthetic has a longer lasting effect than topical eye drops."
+},
+{
+"start": 540.1,
+"end": 548.1,
+"text": "Some surgeons also apply 0.5% dichylophanec eye drops on the muscle insurgents before closing the"
+},
+{
+"start": 548.18,
+"end": 556.66,
+"text": "conjunctival. Peribolba blocks, whilst producing effective analgesia and reducing the incidence of the"
+},
+{
+"start": 556.66,
+"end": 564.66,
+"text": "ocular cardiac reflex, are inadvisable in children due to the risk of globe perforation and retrobolba"
+},
+{
+"start": 564.66,
+"end": 572.18,
+"text": "hemorrhage. The patients should be given regular ibuprofen at a dose of 5 milligrams per kilogram"
+},
+{
+"start": 572.18,
+"end": 578.66,
+"text": "and paracetamol at a dose of 15 milligrams per kilogram to be taken four times a day for three"
+},
+{
+"start": 578.66,
+"end": 585.22,
+"text": "days postoperatively. You mentioned postoperative nausea and vomiting. Is this usually a problem?"
+},
+{
+"start": 587.3,
+"end": 595.06,
+"text": "Yes, it can be. Untreated, the incidence of postoperative vomiting in squint surgery is very high"
+},
+{
+"start": 595.14,
+"end": 602.82,
+"text": "and can be greater than 50%. Actually, it is not as high as that with resection and recession"
+},
+{
+"start": 602.82,
+"end": 610.74,
+"text": "and is closer to 25 to 30%. It is much higher with the fade-in operation, which involves the placement"
+},
+{
+"start": 610.74,
+"end": 616.5,
+"text": "of a posterior fixation suture, however this is no longer performed in the United Kingdom."
+},
+{
+"start": 617.54,
+"end": 622.66,
+"text": "Postoperative nausea and vomiting is also worse with bilateral operations."
+},
+{
+"start": 622.98,
+"end": 630.74,
+"text": "Its precise mechanism is unknown, but may be due to an ocular emetic reflex involving the"
+},
+{
+"start": 630.74,
+"end": 637.06,
+"text": "ophthalmic division of the trigeminal nerve under the vomiting centre in the medulla. It can be"
+},
+{
+"start": 637.06,
+"end": 644.42,
+"text": "prevented by prophylaxis with intravenous endanceratron and dexamethasone, a combination of which is"
+},
+{
+"start": 644.42,
+"end": 652.58,
+"text": "recommended by a recent association of pediatric anesthesiokide line in 2008 on the prevention of postoperative"
+},
+{
+"start": 652.66,
+"end": 660.02,
+"text": "vomiting in high-risk children. Maintaining adequate hydration is also important, and all children"
+},
+{
+"start": 660.02,
+"end": 666.58,
+"text": "should receive 20 mils per kilo of intravenous fluids. It is possible to reduce the incidence of"
+},
+{
+"start": 666.58,
+"end": 674.98,
+"text": "vomiting to less than 10% when a multimodal approach is used. Also, if not, is that the predisposition"
+},
+{
+"start": 674.98,
+"end": 682.58,
+"text": "to postoperative nausea and vomiting persists for 48 hours postoperatively."
+}
+]

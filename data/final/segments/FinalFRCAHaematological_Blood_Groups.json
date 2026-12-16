@@ -1,0 +1,317 @@
+[
+{
+"start": 0.0,
+"end": 4.0,
+"text": "Blood groups. What is a blood group and how are they classified?"
+},
+{
+"start": 6.0,
+"end": 10.0,
+"text": "Blood groups are defined as inherited character of the red cell surface,"
+},
+{
+"start": 10.0,
+"end": 14.0,
+"text": "which are detected by a specific alloantibolly."
+},
+{
+"start": 14.0,
+"end": 22.0,
+"text": "The main system in use is the ABO system. There are, however, over 285 blood group antigens."
+},
+{
+"start": 22.0,
+"end": 29.0,
+"text": "Examples of other systems are the MNS, the RISIS, KEL, and Duffy systems."
+},
+{
+"start": 29.0,
+"end": 35.0,
+"text": "Blood group antigens may be proteins, glycoproteins, or glycolipids,"
+},
+{
+"start": 35.0,
+"end": 39.0,
+"text": "which form an integral structure of the red cell membrane."
+},
+{
+"start": 39.0,
+"end": 49.0,
+"text": "Adults have A or B, or both antigens, and naturally occurring antibodies to those ABO antigens they lack."
+},
+{
+"start": 49.0,
+"end": 56.0,
+"text": "Describe the antigens, antibodies, and patterns of inheritance of the ABO blood groups."
+},
+{
+"start": 56.0,
+"end": 64.0,
+"text": "The system has two antigens, A and B. These are products of the A and B allials."
+},
+{
+"start": 64.0,
+"end": 70.0,
+"text": "There is a third allial O that produces no antigen and is recessive to A and B."
+},
+{
+"start": 70.0,
+"end": 85.0,
+"text": "A, B, AB, and O are the phenotypes that result from the genotypes A or AO, BB or BO,"
+},
+{
+"start": 85.0,
+"end": 91.0,
+"text": "AB from AB and O and O from OO."
+},
+{
+"start": 91.0,
+"end": 107.0,
+"text": "In the UK, the commonest phenotype is O, 47%, followed by A, 42%, B, 8%, and AB, 3%."
+},
+{
+"start": 107.0,
+"end": 118.0,
+"text": "Anti-A antibody is present when the A antigen is absent, and anti-B antibody is present when the B antigen is absent."
+},
+{
+"start": 118.0,
+"end": 127.0,
+"text": "The antibodies in adults are most commonly IgM, however IgG and IgA may occur."
+},
+{
+"start": 128.0,
+"end": 138.0,
+"text": "In neonates, the antibodies are usually IgG inherited from the mother and begin to reach adult levels by 5 to 10 years of age."
+},
+{
+"start": 138.0,
+"end": 142.0,
+"text": "Are you aware of any recent changes to the transfusion guidelines?"
+},
+{
+"start": 142.0,
+"end": 149.0,
+"text": "The AA-BGI published new guidelines titled Blood Transfusion and the Anisotus in 2008."
+},
+{
+"start": 149.0,
+"end": 154.0,
+"text": "This is a lengthy document which has been summarized over the next few minutes."
+},
+{
+"start": 155.0,
+"end": 166.0,
+"text": "Every patient should have an appropriate pre-operative assessment within an assist involved and be optimised if required prior to surgery that is likely to involve blood transfusion."
+},
+{
+"start": 166.0,
+"end": 175.0,
+"text": "Normal hemoglobin post-operatively is an unnecessary as transfusion is not devoid of risks."
+},
+{
+"start": 175.0,
+"end": 180.0,
+"text": "It is necessary to have written and readily available guidelines on blood transfusion."
+},
+{
+"start": 180.0,
+"end": 189.0,
+"text": "European law advocates the permanent recording of every transfusion and the track and trace system should be in place in all departments."
+},
+{
+"start": 189.0,
+"end": 193.0,
+"text": "The reason for transfusions should be clearly recorded in the patient's notes."
+},
+{
+"start": 193.0,
+"end": 199.0,
+"text": "All hospitals should have a transfusion committee with an anaesthetic representative."
+},
+{
+"start": 199.0,
+"end": 204.0,
+"text": "Blood loss of 30% may be treated effectively with colloids or crystalloids."
+},
+{
+"start": 205.0,
+"end": 209.0,
+"text": "The main function of the hemoglobin is oxygen carriage and delivery."
+},
+{
+"start": 209.0,
+"end": 217.0,
+"text": "Post-optive patients are likely to be less mobile and the oxygen demand will not necessarily exceed the supply."
+},
+{
+"start": 217.0,
+"end": 225.0,
+"text": "Hence, patients should not be transfused if the hemoglobin concentration is greater than 10 grams per desi-litre."
+},
+{
+"start": 226.0,
+"end": 236.0,
+"text": "A hemoglobin concentration of 8-10 grams per desi-litre is a safe level even for those patients with significant cardiorespiratory disease."
+},
+{
+"start": 236.0,
+"end": 243.0,
+"text": "However, if these patients become symptomatic, they should be transfused."
+},
+{
+"start": 243.0,
+"end": 250.0,
+"text": "Patients with hemoglobin concentrations of less than 7 grams per desi-litre are likely to need transfusion."
+},
+{
+"start": 250.0,
+"end": 256.0,
+"text": "And those with a concentration less than 5 grams per desi-litre should certainly be transfused."
+},
+{
+"start": 256.0,
+"end": 261.0,
+"text": "How can the need for allergenic blood transfusion be minimized?"
+},
+{
+"start": 261.0,
+"end": 267.0,
+"text": "Appropriate pre-optive assessment is the key to minimizing post-operative transfusion."
+},
+{
+"start": 267.0,
+"end": 274.0,
+"text": "Elective surgery in anemic patients should be postponed until they have been appropriately investigated and treated."
+},
+{
+"start": 275.0,
+"end": 281.0,
+"text": "Patients on anti-coagulants should have their medications stopped for the prerequisite time before surgery."
+},
+{
+"start": 281.0,
+"end": 288.0,
+"text": "Early hematological advice should be sought in patients with bleeding and coagulation disorders."
+},
+{
+"start": 288.0,
+"end": 295.0,
+"text": "Autologous blood transfusion is the collection of blood from a patient and re-transfusioned to the same patient."
+},
+{
+"start": 295.0,
+"end": 298.0,
+"text": "Three techniques are commonly described."
+},
+{
+"start": 298.0,
+"end": 309.0,
+"text": "Pre-operative autologous transfusion, where the patient donates blood pre-operatively, it is stored appropriately and then transfused back to the patient if required."
+},
+{
+"start": 309.0,
+"end": 321.0,
+"text": "The next technique commonly used is cell salvage, where blood collected from surgical sites and drains is washed, filtered and transfused, and then back to the patient."
+},
+{
+"start": 321.0,
+"end": 327.0,
+"text": "A technique less commonly used is the acute normovalemic hemodilution,"
+},
+{
+"start": 327.0,
+"end": 333.0,
+"text": "where blood is collected just before surgery and is repaced with colloidal crystalloid."
+},
+{
+"start": 333.0,
+"end": 338.0,
+"text": "Once hemostasis is achieved, the blood is re-transfused."
+},
+{
+"start": 338.0,
+"end": 350.0,
+"text": "Blood loss may be minimized by using a hypotensive anesthetic technique, regional anesthesia, the use of tornocase and local infiltration of vasoconstrictors."
+},
+{
+"start": 350.0,
+"end": 363.0,
+"text": "Pharmacotherapy involves the use of trinocaminic acid and desmopressin, post-operatively the oxygen consumption may be decreased by elective ventilation of the patient and avoiding hyperthermia."
+},
+{
+"start": 363.0,
+"end": 375.0,
+"text": "Alternative oxygen delivering fluids also commonly referred to as blood substitutes include perfluoro-carbon and modified hemoglobin solutions."
+},
+{
+"start": 375.0,
+"end": 384.0,
+"text": "These have been under investigation for many years and there is no indication that these components will become available for routine use."
+},
+{
+"start": 384.0,
+"end": 388.0,
+"text": "What are the risks of blood transfusion?"
+},
+{
+"start": 388.0,
+"end": 393.0,
+"text": "Have a systematic approach to the answer and most complications should be covered."
+},
+{
+"start": 393.0,
+"end": 401.0,
+"text": "A system-wise approach is used here however, alternative classifications such as immediate and delayed may also be used."
+},
+{
+"start": 401.0,
+"end": 405.0,
+"text": "Immunological reactions occur in 2% of transfusions."
+},
+{
+"start": 405.0,
+"end": 418.0,
+"text": "IgE-mediated anaphylaxis, IgM-mediated hemolysis, and IgG-mediated hemolysis and hemolytic disease of the newborn may occur."
+},
+{
+"start": 418.0,
+"end": 430.0,
+"text": "Other immune-mediated complications are delayed hemolysis, transfusion-related acute lung injury, graft-facestus-host disease in immunocompromised patients,"
+},
+{
+"start": 430.0,
+"end": 442.0,
+"text": "and fibroial-erticarial reactions. Metabolic complications include hyperkalemia, hypocalcemia, citrate toxicity and alkylosis."
+},
+{
+"start": 442.0,
+"end": 448.0,
+"text": "Fluid overload and cardiac failure may occur in susceptible patients."
+},
+{
+"start": 448.0,
+"end": 456.0,
+"text": "Impaired coagulation may occur due to lack of clotting factors and platelets impact red cell transfusions."
+},
+{
+"start": 456.0,
+"end": 462.0,
+"text": "Embellism, microaggregates and ex-travisation are possible during transfusion."
+},
+{
+"start": 462.0,
+"end": 468.0,
+"text": "Rapid transfusion of cold blood may lead to hypothermia."
+},
+{
+"start": 468.0,
+"end": 477.0,
+"text": "Due to the left shift of the oxyhemoglobin dissociation curve installed blood tissue oxygen delivery is impaired."
+},
+{
+"start": 477.0,
+"end": 497.0,
+"text": "Infective risks associated with blood transfusion include transmission of hepatitis B, hepatitis C, HIV, HTL, malaria, cytomegalovirus, brusolosis, bacterial contamination and prion diseases."
+}
+]

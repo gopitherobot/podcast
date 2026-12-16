@@ -1,0 +1,852 @@
+[
+{
+"start": 0.0,
+"end": 2.0,
+"text": "hypothermia"
+},
+{
+"start": 2.72,
+"end": 8.0,
+"text": "You'll call to the emergency department to assess a 35-year-old patient who has run a half marathon"
+},
+{
+"start": 8.96,
+"end": 11.76,
+"text": "He is drowsy and his temperature is 42 degrees"
+},
+{
+"start": 12.88,
+"end": 19.52,
+"text": "The ED registrar is concerned that his hypothermic and needs HDU care. What is hypothermia?"
+},
+{
+"start": 19.76,
+"end": 30.0,
+"text": "Hyperthermia is defined as an acute condition which occurs when the body produces or absorbs more heat than it can dissipate"
+},
+{
+"start": 30.0,
+"end": 32.24,
+"text": "What can cause hypothermia?"
+},
+{
+"start": 32.24,
+"end": 34.16,
+"text": "Be general and brief"
+},
+{
+"start": 34.16,
+"end": 45.04,
+"text": "Causes of hypothermia can be environmental, drug-related or related to a medical condition such as sepsis or an acute burn injury"
+},
+{
+"start": 45.04,
+"end": 48.16,
+"text": "What form of hypothermia is this patient suffering from?"
+},
+{
+"start": 50.0,
+"end": 59.04,
+"text": "This patient is suffering from environmental hypothermia. This can range from mild heat exhaustion to the more extreme heat stroke"
+},
+{
+"start": 59.92,
+"end": 62.48,
+"text": "Heat stroke exists in two forms"
+},
+{
+"start": 63.12,
+"end": 66.4,
+"text": "Classical heat stroke and exertional heat stroke"
+},
+{
+"start": 67.12,
+"end": 70.64,
+"text": "This patient is likely to be suffering from exertional heat stroke"
+},
+{
+"start": 71.04,
+"end": 79.28,
+"text": "Which typically occurs acutely in young fit and healthy patients who have taken part in exercise during high ambient"
+},
+{
+"start": 79.28,
+"end": 81.28,
+"text": "temperatures"
+},
+{
+"start": 81.68,
+"end": 91.92,
+"text": "Classical heat stroke occurs over several hours or days and tends to occur in the elderly and in firm when ambient temperatures are raised for several days"
+},
+{
+"start": 92.56,
+"end": 95.44,
+"text": "How do you differentiate between heat exhaustion and heat stroke?"
+},
+{
+"start": 97.28,
+"end": 103.04,
+"text": "Heat stroke requires the presence of hyperpirexia and neurological dysfunction"
+},
+{
+"start": 103.52,
+"end": 107.44,
+"text": "It typically involves temperatures of greater than 40 degrees C"
+},
+{
+"start": 107.44,
+"end": 112.88,
+"text": "And the patient is often confused or unconscious and can be hypotensive"
+},
+{
+"start": 112.88,
+"end": 117.44,
+"text": "Suffer from cardiac dysrhythmias and even cardiac respiratory arrest"
+},
+{
+"start": 117.44,
+"end": 121.6,
+"text": "If your diagnosis of heat stroke is correct in this patient, how would you manage him?"
+},
+{
+"start": 123.6,
+"end": 127.44,
+"text": "I would assess his airway, breathing and circulation"
+},
+{
+"start": 128.0,
+"end": 132.24,
+"text": "Make an assessment of his conscious level and commence cooling of the patient"
+},
+{
+"start": 133.04,
+"end": 136.08,
+"text": "I would start by externally cooling the patient"
+},
+{
+"start": 136.08,
+"end": 138.56,
+"text": "Place him in a cold environment if possible"
+},
+{
+"start": 138.56,
+"end": 142.96,
+"text": "And begin surface cooling him with cold towels, ice packs"
+},
+{
+"start": 142.96,
+"end": 145.28,
+"text": "And I could consider cold water immersion"
+},
+{
+"start": 145.92,
+"end": 150.8,
+"text": "As he is severely hypothermic, I could also use internal cooling methods"
+},
+{
+"start": 150.8,
+"end": 155.28,
+"text": "Such as cold intravenous fluids, cold lavage of the stomach,"
+},
+{
+"start": 155.28,
+"end": 159.36,
+"text": "Peritoneum or bladder, and intravascular cooling techniques"
+},
+{
+"start": 159.36,
+"end": 162.72,
+"text": "Such as hemofiltration or cardiopulmonary bypass"
+},
+{
+"start": 163.2,
+"end": 167.04,
+"text": "Apart from cooling the patient, other and other therapies that are indicated"
+},
+{
+"start": 171.12,
+"end": 177.52,
+"text": "Heat stroke patients are often intra-vascular deplete and require fluid resuscitation"
+},
+{
+"start": 177.52,
+"end": 180.8,
+"text": "guided by cardiovascular parameters and urine output"
+},
+{
+"start": 181.52,
+"end": 185.44,
+"text": "Cooling reduces heat-induced vasodilitation"
+},
+{
+"start": 185.44,
+"end": 191.36,
+"text": "And over-resuscitating with fluid can cause circulatory overload, cardiac failure"
+},
+{
+"start": 191.44,
+"end": 196.16,
+"text": "And pulmonary edema, especially if the patient has pre-existing heart disease"
+},
+{
+"start": 196.8,
+"end": 201.68,
+"text": "The patient may therefore also require ionotropal vasopressor support"
+},
+{
+"start": 202.16,
+"end": 204.24,
+"text": "What tests might you order on this patient?"
+},
+{
+"start": 206.0,
+"end": 212.72,
+"text": "If the cause of the hyperthermia is not clear, tests may be indicated to find an underlying cause"
+},
+{
+"start": 213.36,
+"end": 220.08,
+"text": "A full blood count, urea and electrolytes, liver function tests, creatinine kinase"
+},
+{
+"start": 220.16,
+"end": 223.76,
+"text": "and a coagulation screen should be taken as a baseline"
+},
+{
+"start": 223.76,
+"end": 228.8,
+"text": "as well as thyroid function tests and screens for possible recreational drugs"
+},
+{
+"start": 229.36,
+"end": 233.04,
+"text": "What is this patient at risk of if their temperature is not reduced in a timely manner?"
+},
+{
+"start": 235.12,
+"end": 239.76,
+"text": "Temperatures of more than 40 degrees C can be destructive to the brain"
+},
+{
+"start": 239.76,
+"end": 243.12,
+"text": "and ultimately progressed to multi-organ failure and death"
+},
+{
+"start": 244.4,
+"end": 249.6,
+"text": "A response similar to that which occurs in this systemic inflammatory response syndrome occurs"
+},
+{
+"start": 250.08,
+"end": 256.64,
+"text": "and can affect all organs within the body, resulting in seizures, coma, dysrhythmias,"
+},
+{
+"start": 256.64,
+"end": 260.8,
+"text": "hypotension, disseminated intravascular calculation,"
+},
+{
+"start": 260.8,
+"end": 265.76,
+"text": "raptomylicis, hepatic failure and even cardiorespiratory arrest"
+},
+{
+"start": 266.24,
+"end": 271.2,
+"text": "Your esitzo calls you to theatre as their concern the patient on the table having an appendicectomy"
+},
+{
+"start": 271.2,
+"end": 272.56,
+"text": "has a very high temperature"
+},
+{
+"start": 273.76,
+"end": 277.92,
+"text": "This off-ageal probe in situ is recording a temperature of 40 degrees centigrade"
+},
+{
+"start": 278.88,
+"end": 280.56,
+"text": "What is a differential diagnosis?"
+},
+{
+"start": 281.2,
+"end": 286.88,
+"text": "As with other questions divide these into patient factors, environmental factors etc"
+},
+{
+"start": 288.88,
+"end": 295.12,
+"text": "Causes of a high temperature intraoperatively include patient-related, drug-related"
+},
+{
+"start": 295.12,
+"end": 297.28,
+"text": "and environmental-related factors"
+},
+{
+"start": 298.0,
+"end": 302.8,
+"text": "The patient is undergoing an appendicectomy so has a potential source of sepsis"
+},
+{
+"start": 303.36,
+"end": 309.6,
+"text": "Interabdominal abscesses can cause significant febriar response which often settle once source"
+},
+{
+"start": 309.6,
+"end": 310.64,
+"text": "control is gained"
+},
+{
+"start": 311.28,
+"end": 317.76,
+"text": "The patient may also be suffering from sepsis from another source such as pulmonary or urinary tract"
+},
+{
+"start": 317.76,
+"end": 318.4,
+"text": "infection"
+},
+{
+"start": 319.2,
+"end": 322.32,
+"text": "Pulmonary embolus can also cause a febriar response"
+},
+{
+"start": 322.96,
+"end": 329.36,
+"text": "Hyperthyroidism, either pre-existing or acute undiagnosed, should also be considered"
+},
+{
+"start": 329.36,
+"end": 331.28,
+"text": "as should fiochromositoma"
+},
+{
+"start": 332.24,
+"end": 339.36,
+"text": "Drug-related factors, particular tannisthenics, include the much-veered malignant hyperpirexia"
+},
+{
+"start": 339.36,
+"end": 343.6,
+"text": "associated with the inhalation ul anoscetic drugs and seximophobia"
+},
+{
+"start": 344.16,
+"end": 351.68,
+"text": "Drug-related factors, particular tannisthenics include the much-veered malignant hyperpirexia"
+},
+{
+"start": 351.68,
+"end": 356.0,
+"text": "associated with the inhalational anoscetic drugs and to seximothonium"
+},
+{
+"start": 356.0,
+"end": 363.2,
+"text": "If the patient usually takes antipsychotics, they are also at risk of neuroelptic malignant"
+},
+{
+"start": 363.2,
+"end": 369.48,
+"text": "syndrome. A febrile response can also occur in response to the administration of blood"
+},
+{
+"start": 369.48,
+"end": 377.32,
+"text": "products or drugs such as N-Astylcystine. Environmental factors are those such as a very"
+},
+{
+"start": 377.32,
+"end": 384.64,
+"text": "high ambient temperature, excessive warming by warm intravenous fluids, air warming blankets,"
+},
+{
+"start": 384.64,
+"end": 389.65,
+"text": "or warming mattresses. What further information would you require?"
+},
+{
+"start": 389.65,
+"end": 391.32,
+"text": "Think history, investigation,"
+},
+{
+"start": 391.32,
+"end": 398.08,
+"text": "examination. Further information that I would require would include an assessment of the"
+},
+{
+"start": 398.08,
+"end": 402.84,
+"text": "would be able to discover if there were any pre-morbid conditions of note or any current"
+},
+{
+"start": 402.84,
+"end": 409.8,
+"text": "medications, transfusions or recreational drugs which may be implicated in the pyrexia."
+},
+{
+"start": 409.8,
+"end": 415.0,
+"text": "There may also be a family history of malignant hyperpyrexia recorded in the anesthetic"
+},
+{
+"start": 415.0,
+"end": 420.36,
+"text": "history, or history of problems during prior anesthetics. Although I would hope that this"
+},
+{
+"start": 420.36,
+"end": 425.52,
+"text": "would have been considered when choosing an appropriate mode of anesthesia, and indeed"
+},
+{
+"start": 425.52,
+"end": 430.6,
+"text": "I would make a note of any potential drugs given during the anesthetic which may have triggered"
+},
+{
+"start": 430.6,
+"end": 436.6,
+"text": "a malignant hyperpyrexia. I would want to determine the time frame within which the pyrexia"
+},
+{
+"start": 436.6,
+"end": 442.48,
+"text": "has arisen. Examining the observations prior to coming to theatre may show a pre-existing"
+},
+{
+"start": 442.48,
+"end": 449.16,
+"text": "pyrexia which may suggest a septic origin. If the pyrexia was not pre-existing, I would"
+},
+{
+"start": 449.16,
+"end": 454.0,
+"text": "want to ascertain how quickly it has arisen interpretively. A temperature that has"
+},
+{
+"start": 454.0,
+"end": 459.52,
+"text": "crept up over the course of two to three hours is likely to be of a very different origin"
+},
+{
+"start": 459.52,
+"end": 464.96,
+"text": "than one which has increased by a number of degrees over a short time period. I would"
+},
+{
+"start": 464.96,
+"end": 470.68,
+"text": "review any blood tests that had been recorded prior to theatre as a leukocytosis or raised"
+},
+{
+"start": 470.68,
+"end": 477.32,
+"text": "CRP may suggest an effective cause of the temperature. I would also review the patient's"
+},
+{
+"start": 477.32,
+"end": 482.92,
+"text": "current observations as a tachycardia and high blood pressure would be more in keeping"
+},
+{
+"start": 482.92,
+"end": 489.32,
+"text": "with a malignant hyperpyrexia rather than a sepsis. Further information may be gathered"
+},
+{
+"start": 489.32,
+"end": 496.08,
+"text": "from the patient's end-title carbon dioxide and inspired expired oxygen levels. As"
+},
+{
+"start": 496.08,
+"end": 502.56,
+"text": "a patient suffering from malignant hyperpyrexia would be hypermetabolic and have an increased"
+},
+{
+"start": 502.56,
+"end": 509.0,
+"text": "oxygen requirement and carbon dioxide production out of keeping with that which would be expected"
+},
+{
+"start": 509.0,
+"end": 516.32,
+"text": "from a high temperature alone. Performing a full clinical examination of the patient"
+},
+{
+"start": 516.32,
+"end": 523.32,
+"text": "may also allow me to elicit signs of sepsis or features consistent with a malignant hyperpyrexia"
+},
+{
+"start": 523.32,
+"end": 528.6,
+"text": "such as muscle rigidity. You've deduced the most likely cause of the hypothermia is malignant"
+},
+{
+"start": 528.6,
+"end": 535.36,
+"text": "hyperpyrexia caused either by the succcemethonium or the inhaled anaesthetic volatile. Describe"
+},
+{
+"start": 535.36,
+"end": 541.08,
+"text": "your initial management. This management is based on an AAGBI document which should be"
+},
+{
+"start": 541.08,
+"end": 546.76,
+"text": "a well-rehearsed drill. I would cease all potential precipitant"
+},
+{
+"start": 546.76,
+"end": 553.44,
+"text": "drugs and convert to a malignant hyperthermia safe technique. I would ask the surgeon to"
+},
+{
+"start": 553.44,
+"end": 560.64,
+"text": "stop operating and inform him of my suspicions and potential evolving anaesthetic emergency."
+},
+{
+"start": 560.64,
+"end": 568.44,
+"text": "I would then call for senior help and reassess the patient's airway, breathing and circulation."
+},
+{
+"start": 568.44,
+"end": 573.48,
+"text": "I would remove the patient from the anaesthetic breathing circuit and hyperventilate them"
+},
+{
+"start": 573.48,
+"end": 582.12,
+"text": "with 100% oxygen and provide anaesthesia with an intravenous agent such as propyl."
+},
+{
+"start": 582.12,
+"end": 588.32,
+"text": "I would ask my anaesthetic assistant to prepare 2-3 mg per kilogram of dantraline and have"
+},
+{
+"start": 588.32,
+"end": 594.8,
+"text": "further bonuses of 1 mg per kilogram ready. I would begin calling of the patient by giving"
+},
+{
+"start": 594.8,
+"end": 601.04,
+"text": "cold intravenous fluids, switching the warming blanket to a cooling temperature and asking"
+},
+{
+"start": 601.04,
+"end": 607.72,
+"text": "the surgeon to perform cold peritoneal ofage. I would also consider extra corporeal heat"
+},
+{
+"start": 607.72,
+"end": 614.64,
+"text": "exchange. I would insert an arterial line and send blood for gas analysis, potassium,"
+},
+{
+"start": 614.64,
+"end": 621.44,
+"text": "hematocrit, platelet count, clotting and cratine kinase. I would also consider inserting"
+},
+{
+"start": 621.44,
+"end": 628.36,
+"text": "a central venous line under urinary catheter and perform dipstick urinalysis for marglobenuria,"
+},
+{
+"start": 628.36,
+"end": 632.2,
+"text": "as well as sending a sample to the lab for formal analysis."
+},
+{
+"start": 632.2,
+"end": 636.84,
+"text": "How would your management continue for the duration of the operation?"
+},
+{
+"start": 636.84,
+"end": 642.52,
+"text": "My management from this point would depend on the clinical situation. I would ask the surgeon"
+},
+{
+"start": 642.52,
+"end": 649.04,
+"text": "to complete the surgery as soon as possible, calling in a senior surgeon if necessary."
+},
+{
+"start": 649.04,
+"end": 656.68,
+"text": "My perventilation with 100% oxygen and consideration of giving sodium bicarbonate would help to treat"
+},
+{
+"start": 656.68,
+"end": 664.08,
+"text": "acidosis and hypoxemia. I would treat hyperkalemia with glucose and insulin, intravenous calcium"
+},
+{
+"start": 664.08,
+"end": 671.96,
+"text": "chloride and sodium bicarbonate if levels were dangerously high. If myoglobinemia were detected,"
+},
+{
+"start": 671.96,
+"end": 677.84,
+"text": "I would consider forced alkaline diuresis, aiming for more than 3 mils per kilo per hour"
+},
+{
+"start": 677.84,
+"end": 685.04,
+"text": "of urine, with a pH of greater than 7. I could consider giving manatol to induce a diuresis,"
+},
+{
+"start": 685.04,
+"end": 690.6,
+"text": "although I do not know of any evidence to show that this would improve outcome. I would treat"
+},
+{
+"start": 690.6,
+"end": 696.76,
+"text": "disseminated intravascular calculation with fresh frozen plasma, platelets and cryoprecipitate"
+},
+{
+"start": 696.76,
+"end": 702.76,
+"text": "as indicated, and treat cardiac dysrhythmias with appropriate drugs such as magnesium,"
+},
+{
+"start": 702.76,
+"end": 708.2,
+"text": "amiodarone and procanomide. Where would you care for the patient postoperatively?"
+},
+{
+"start": 708.2,
+"end": 715.0,
+"text": "I would continue invasive monitoring of this patient in intensive care and continue to"
+},
+{
+"start": 715.0,
+"end": 721.56,
+"text": "call to normothermia and treat evolving symptoms appropriately. He would need assessment for"
+},
+{
+"start": 721.56,
+"end": 727.72,
+"text": "renal failure and consideration of renal replacement therapy as well as vigilance for compartment"
+},
+{
+"start": 727.8,
+"end": 734.6,
+"text": "syndrome. He may need further dantraline and other diagnoses should be ruled out. This patient"
+},
+{
+"start": 734.6,
+"end": 740.44,
+"text": "will also need counseling and referral to the MH unit. You are called to review a long-term"
+},
+{
+"start": 740.44,
+"end": 745.88,
+"text": "slow-weaning patient on the ICU, who has spiked a temperature of 39.6 degrees centigrade."
+},
+{
+"start": 747.0,
+"end": 750.44,
+"text": "What physiological effects is this have on a critically ill patient?"
+},
+{
+"start": 750.44,
+"end": 753.96,
+"text": "Be organised here and work through systems methodically."
+},
+{
+"start": 754.28,
+"end": 764.04,
+"text": "A fever on the ICU is defined as a temperature of greater than 38.3 degrees C. An increase in body"
+},
+{
+"start": 764.04,
+"end": 770.92,
+"text": "temperature has effects upon each system within the body. It increases both oxygen demand and"
+},
+{
+"start": 770.92,
+"end": 779.64,
+"text": "expenditure of energy approximately 10% for every one degree C increase. This can have a profound"
+},
+{
+"start": 779.64,
+"end": 785.72,
+"text": "effect upon a critically ill patient who may already have insufficient oxygen supplies and"
+},
+{
+"start": 785.72,
+"end": 791.72,
+"text": "will be in a catabolic state and already have high energy demands. The hemoglobin oxygen"
+},
+{
+"start": 791.72,
+"end": 797.4,
+"text": "dissociation curve shifts to the right which increases offload of oxygen to the tissues."
+},
+{
+"start": 798.12,
+"end": 804.92,
+"text": "Cardiovascular the patient is often tachycardic and can be hypotensive which may require fluid"
+},
+{
+"start": 804.92,
+"end": 810.76,
+"text": "resuscitation and even vasoactive support. What aspects of the patient's clinical history"
+},
+{
+"start": 810.76,
+"end": 814.2,
+"text": "may be of importance when trying to determine the cause of the fever?"
+},
+{
+"start": 816.04,
+"end": 821.0,
+"text": "As the patient is a long-term patient any potential infection will likely be nose"
+},
+{
+"start": 821.0,
+"end": 826.76,
+"text": "acomial in nature. I would want to ascertain the duration of insertion of any invasive lines,"
+},
+{
+"start": 826.76,
+"end": 833.0,
+"text": "catheters or drains as well as determining for how long they had been ventilated and noting the"
+},
+{
+"start": 833.08,
+"end": 839.8,
+"text": "site of the Androtochial tube as a patient who is nasally intubated is at more risk of sinus infections."
+},
+{
+"start": 840.52,
+"end": 845.56,
+"text": "I would also question the nurses regarding the presence of any purulence secretions from"
+},
+{
+"start": 845.56,
+"end": 851.64,
+"text": "Androtochial suctioning or discharge from drain or line sites or indeed any other wounds."
+},
+{
+"start": 852.44,
+"end": 858.84,
+"text": "A history of prior hematological disease, recent foreign travel or prior infection with diseases"
+},
+{
+"start": 859.0,
+"end": 865.32,
+"text": "such as TB would also be important to ascertain, as would the patient's current acute medical"
+},
+{
+"start": 865.32,
+"end": 870.92,
+"text": "or surgical problems. What aspects of the patient's clinical examination may give further information?"
+},
+{
+"start": 872.6,
+"end": 875.8,
+"text": "There may be crepitations or bronchial breathing audible on"
+},
+{
+"start": 875.8,
+"end": 881.72,
+"text": "oscillation of the lungs or don't as to percussion consistent with effusion. There may be a new"
+},
+{
+"start": 881.72,
+"end": 888.28,
+"text": "heart murmur or other evidence of endocarditis such as splinter hemorrhages or Janeway lesions."
+},
+{
+"start": 889.0,
+"end": 895.64,
+"text": "Examination of the skin may show evidence of septic embolite, cellulitis or fungal infection of"
+},
+{
+"start": 895.64,
+"end": 903.08,
+"text": "skin folds. A review of the patient's recent microbiology results may also herald clues as to"
+},
+{
+"start": 903.08,
+"end": 910.04,
+"text": "potential infective pathogens and the trends of inflammatory markers such as CRP, procal"
+},
+{
+"start": 910.04,
+"end": 915.8,
+"text": "cetonin, platelet count and white cell count may also give an indication of an ongoing"
+},
+{
+"start": 915.8,
+"end": 919.72,
+"text": "infective process. How might you treat the fever in this patient?"
+},
+{
+"start": 921.72,
+"end": 927.96,
+"text": "After ensuring that the patient is physiologically stable and that appropriate samples of blood,"
+},
+{
+"start": 927.96,
+"end": 934.52,
+"text": "sputum, urine and any wound site swabs have been sent, my management then is centered on reducing"
+},
+{
+"start": 934.52,
+"end": 940.92,
+"text": "the patient's temperature back towards normothermia, ordering further tests which may help to"
+},
+{
+"start": 941.08,
+"end": 945.56,
+"text": "determine the site of the potential infection and then gaining source control."
+},
+{
+"start": 946.12,
+"end": 948.6,
+"text": "How might you pharmacologically reduce that temperature?"
+},
+{
+"start": 950.44,
+"end": 955.96,
+"text": "Antipyretic agents such as paracetamol are often administered with good effect."
+},
+{
+"start": 956.76,
+"end": 962.52,
+"text": "Non-steroidal anti-inflammatory drugs also have an antibiotic effect and although these"
+},
+{
+"start": 962.52,
+"end": 968.52,
+"text": "drugs are also associated with renal dysfunction they have been proven to lower body temperature,"
+},
+{
+"start": 968.52,
+"end": 973.48,
+"text": "tachycardia and lactate accumulation in septic patients."
+}
+]

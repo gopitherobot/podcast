@@ -1,0 +1,432 @@
+[
+{
+"start": 0.0,
+"end": 5.78,
+"text": "Epilepsy. A 28-year-old female presents to the accident in emergency department with"
+},
+{
+"start": 5.78,
+"end": 11.0,
+"text": "generalized tonic clonic seizures for the past 30 minutes. You've been called to provide"
+},
+{
+"start": 11.0,
+"end": 13.5,
+"text": "assistance. What is your approach?"
+},
+{
+"start": 13.5,
+"end": 16.0,
+"text": "Epilepsy is important to the"
+},
+{
+"start": 16.0,
+"end": 23.08,
+"text": "anaesthetist in clinical practice and therefore in the final FRCA. Epilepsy is a common comorbidity"
+},
+{
+"start": 23.08,
+"end": 28.88,
+"text": "in our surgical patients and we need to be aware of medication and drug interactions, the"
+},
+{
+"start": 28.88,
+"end": 34.4,
+"text": "effect of our anaesthetic technique on post-operative seizures and intensive care management of"
+},
+{
+"start": 34.4,
+"end": 44.4,
+"text": "status epilepticas. This is a case of status epilepticas. It is a medical emergency. The immediate"
+},
+{
+"start": 44.4,
+"end": 51.96,
+"text": "management involves protecting the airway, ensuring adequate breathing, obtaining intravenous"
+},
+{
+"start": 51.96,
+"end": 61.52,
+"text": "access and supporting the circulation. The first line antipoleptic is lorazapam at a dose"
+},
+{
+"start": 61.52,
+"end": 73.88,
+"text": "of 0.1 mg per kilogram or a total dose of 4 mg in most adults. In the face of continued seizures,"
+},
+{
+"start": 73.88,
+"end": 82.92,
+"text": "penitoin at a dose of 15 mg per kilogram or a total dose of 1 g in a 70 kg adult should"
+},
+{
+"start": 82.92,
+"end": 90.84,
+"text": "be given at a rate of less than 50 mg per minute with continuous ECG and blood pressure monitoring."
+},
+{
+"start": 90.84,
+"end": 101.56,
+"text": "An alternative at this stage would be phosphenitoin at a dose of 15 mg per kilogram at a rate of"
+},
+{
+"start": 101.56,
+"end": 112.12,
+"text": "100 to 150 mg per minute. Continued seizures may prompt general anesthesia with thio pentone and"
+},
+{
+"start": 112.12,
+"end": 121.4,
+"text": "intubation and ventilation. Further management includes the monitoring of ECG, blood pressure and"
+},
+{
+"start": 121.4,
+"end": 128.76,
+"text": "pulse oximetry and fluids should be given to maintain cerebral perfusion pressure. Blood should"
+},
+{
+"start": 128.76,
+"end": 138.28,
+"text": "be taken for a full blood count, urea and electrolytes, glucose, toxicology, drug levels and an arterial"
+},
+{
+"start": 138.28,
+"end": 146.76,
+"text": "blood gas. EEG monitoring is useful if available. What are the complications of status epilepticas?"
+},
+{
+"start": 148.92,
+"end": 153.48,
+"text": "The complications can be divided up into the systems of the body,"
+},
+{
+"start": 154.2,
+"end": 160.2,
+"text": "beginning with the central nervous system, cerebral hypoxia, cerebral edema,"
+},
+{
+"start": 160.84,
+"end": 168.68,
+"text": "hemorrhage and venous thrombosis can occur. In the cardiovascular system there may be hyper or"
+},
+{
+"start": 168.68,
+"end": 177.32,
+"text": "hypotension, myocardial infarction, arrhythmias, cardiogenic shock and cardiac arrest."
+},
+{
+"start": 178.2,
+"end": 187.48,
+"text": "In the respiratory system complications include apnea, respiratory failure, pulmonary edema,"
+},
+{
+"start": 187.48,
+"end": 195.48,
+"text": "aspiration and pneumonia. Metabolic complications include hyponatremia,"
+},
+{
+"start": 195.48,
+"end": 206.76,
+"text": "hypoglycemia, hyperkalemia, metabolic acidosis, acute tubular necrosis, acute hepatic necrosis,"
+},
+{
+"start": 207.48,
+"end": 214.36,
+"text": "and acute pancreatitis. Other complications include disseminated intravascular"
+},
+{
+"start": 214.36,
+"end": 222.68,
+"text": "calculation, rapdo myelitis and fractures. What is the differential diagnosis of epileptic seizures?"
+},
+{
+"start": 225.08,
+"end": 232.04,
+"text": "The differential diagnosis is broad and includes arrhythmias, drug-induced seizures,"
+},
+{
+"start": 232.68,
+"end": 244.76,
+"text": "hypoglycemia, head injury, syncopy, transient ischemic attacks, narcolepsy, cataplexi and pseudosesias."
+},
+{
+"start": 246.04,
+"end": 247.96,
+"text": "Can you classify epileptic seizures?"
+},
+{
+"start": 250.52,
+"end": 257.32,
+"text": "Epilepsy is defined as recurrent i.e. two or more epileptic seizures"
+},
+{
+"start": 257.32,
+"end": 261.08,
+"text": "unprovoked by any immediately identifiable cause."
+},
+{
+"start": 262.36,
+"end": 269.4,
+"text": "A seizure can be defined as the clinical manifestations of an abnormal and excessive discharge of"
+},
+{
+"start": 269.4,
+"end": 276.92,
+"text": "neurons, which is seen as an alteration of consciousness, motor, sensory or autonomic events."
+},
+{
+"start": 278.12,
+"end": 284.92,
+"text": "Seizures are classified based upon its clinical presentation and the electro-encephalographic picture."
+},
+{
+"start": 285.88,
+"end": 290.76,
+"text": "They can be divided up into generalized and partial seizures."
+},
+{
+"start": 291.96,
+"end": 298.36,
+"text": "Generalized seizures are characterized by diffuse symmetric brain involvement"
+},
+{
+"start": 298.36,
+"end": 304.04,
+"text": "and can be further broken down into inhibitory and excitatory seizures."
+},
+{
+"start": 305.4,
+"end": 311.64,
+"text": "Inhibitory generalized seizures are absence or pity mal and atonic."
+},
+{
+"start": 312.6,
+"end": 319.0,
+"text": "Exitatory seizures are the classic tonic, clonic and myoclonic variations."
+},
+{
+"start": 320.12,
+"end": 327.4,
+"text": "In partial seizures there is seizure activity restricted to discrete areas of the cerebral hemispheres."
+},
+{
+"start": 328.28,
+"end": 336.04,
+"text": "Consciousness is preserved in simple partial seizures, whereas it is impaired in complex partial"
+},
+{
+"start": 336.04,
+"end": 340.44,
+"text": "seizures. What drugs are used in preventing epileptic seizures?"
+},
+{
+"start": 342.6,
+"end": 350.84,
+"text": "Commonly used drugs include fenetone, sodium valprowate, carbamazepine and lumotrogen."
+},
+{
+"start": 351.96,
+"end": 357.24,
+"text": "Other anti-epileptics include leverteracetam and gabapentin."
+},
+{
+"start": 358.04,
+"end": 362.04,
+"text": "Clonazepam is used for absence and atonic seizures."
+},
+{
+"start": 362.04,
+"end": 364.84,
+"text": "Tell me about fenetone."
+},
+{
+"start": 392.12,
+"end": 420.6,
+"text": "Fenetoin is used for the prevention and treatment of generalized tonic, clonic seizures."
+},
+{
+"start": 421.32,
+"end": 427.32,
+"text": "It is also used as an anti-arithmic and neuropathic pain modulating agent."
+},
+{
+"start": 428.28,
+"end": 431.48,
+"text": "Its chemical class is a high dantuin derivative."
+},
+{
+"start": 432.28,
+"end": 439.4,
+"text": "In its intravenous form it is presented as a clear colorless solution of a concentration of"
+},
+{
+"start": 439.4,
+"end": 448.52,
+"text": "50 mg per mill of fenetoin sodium. The main actions are anti-convulsant and anti-arithmic."
+},
+{
+"start": 449.48,
+"end": 456.84,
+"text": "Fenetoin works by inhibiting sodium and calcium influx during depolarization, thereby"
+},
+{
+"start": 456.84,
+"end": 465.32,
+"text": "exerting a membrane stabilizing effect. The intravenous loading dose for the management of epilepsy"
+},
+{
+"start": 465.32,
+"end": 474.84,
+"text": "is a slow bolus of 10 to 15 mg per kilogram. It is highly lipid soluble and peak brain levels"
+},
+{
+"start": 475.0,
+"end": 482.2,
+"text": "are achieved within 15 minutes. The maintenance dose is 100 mg 8 hourly."
+},
+{
+"start": 483.32,
+"end": 490.12,
+"text": "Fenetoin has an anti-convulsant effect on the central nervous system stabilizing the neuronal"
+},
+{
+"start": 490.12,
+"end": 497.4,
+"text": "membrane and preventing the spread of seizure activity. It exhibits class one anti-arithmic"
+},
+{
+"start": 497.4,
+"end": 507.08,
+"text": "properties but may cause hypotension and arrhythmias itself. Metabolic effects include hyperglycemia,"
+},
+{
+"start": 507.08,
+"end": 514.68,
+"text": "hypocalcemia, alterations in liver function tests and inhibition of ADH secretion."
+},
+{
+"start": 515.96,
+"end": 525.16,
+"text": "The side effects include gum hyperplasia, megaloblastic anemia, nausea and vomiting, tremor and"
+},
+{
+"start": 525.16,
+"end": 535.0,
+"text": "ataxia. Fenetoin is 95% protein bound. It is metabolized in the liver and exhibits zero water"
+},
+{
+"start": 535.0,
+"end": 542.44,
+"text": "kinetics just above its therapeutic range. It is excreted as an inactive metabolite by the kidney."
+},
+{
+"start": 544.52,
+"end": 552.68,
+"text": "Fenetoin is a potent enzyme inducer, increasing the metabolism of many drugs, including carbamazepine,"
+},
+{
+"start": 552.68,
+"end": 561.88,
+"text": "benzodiazepines and warfarin. Importantly, Fenetoin toxicity can be precipitated by metronidazole"
+},
+{
+"start": 561.88,
+"end": 568.28,
+"text": "and isonizid co-administration. What specific features might an epileptic patient"
+},
+{
+"start": 568.28,
+"end": 571.8,
+"text": "get rid of an elective surgery present in pre-operative assessment?"
+},
+{
+"start": 574.04,
+"end": 580.84,
+"text": "I would perform a full routine pre-operative anaesthetic assessment. In the history,"
+},
+{
+"start": 580.84,
+"end": 586.6,
+"text": "I would focus on seizure, frequency and complications, and a full drug history of"
+},
+{
+"start": 586.6,
+"end": 595.0,
+"text": "anti-epileptic medications and compliance. Airway assessment may reveal gingival hyperplasia"
+},
+{
+"start": 595.0,
+"end": 603.0,
+"text": "and poor dentition caused by fenetoin. ECG may reveal dysrhythmias caused by carbamazepine or"
+},
+{
+"start": 603.0,
+"end": 611.64,
+"text": "fenetoin. A full blood count may identify anemia, thrombocytopenia or leukopenia"
+},
+{
+"start": 611.64,
+"end": 620.04,
+"text": "again caused by the anti-convulsant medication. Electralite abnormalities include hyponatremia,"
+},
+{
+"start": 620.04,
+"end": 629.24,
+"text": "hypocalcemia and hypoglycemia. A number of anti-convulsants cause hepatocellular dysfunction"
+},
+{
+"start": 629.24,
+"end": 636.6,
+"text": "and colostatic jaundice. Anti-convulsant drug levels may be relevant where poor compliance"
+},
+{
+"start": 636.6,
+"end": 641.96,
+"text": "or toxicity is suspected. Which anaesthetic drugs are pro-convulsant?"
+},
+{
+"start": 644.28,
+"end": 651.0,
+"text": "Automodate and ketamine can precipitate generalized tonic clonic seizures in epileptic patients."
+},
+{
+"start": 651.96,
+"end": 660.04,
+"text": "Toxic doses of local anaesthetics can cause seizures. Tramadol lowers the seizure threshold"
+},
+{
+"start": 660.04,
+"end": 667.48,
+"text": "and high doses of other opioids can induce seizure activity. The metabolites of pephidine"
+},
+{
+"start": 667.48,
+"end": 675.08,
+"text": "and atrocurium are epileptogenic. Enfluorane is pro-convulsant at greater than 2 Mac."
+},
+{
+"start": 675.48,
+"end": 678.44,
+"text": "Which anaesthetic drugs are anti-convulsant?"
+},
+{
+"start": 680.44,
+"end": 686.76,
+"text": "Benzodiazepines are potent anti-convulsants at sub-anesthetic doses."
+},
+{
+"start": 687.8,
+"end": 692.68,
+"text": "Fire pentone effectively terminates seizures in therapeutic doses."
+},
+{
+"start": 693.4,
+"end": 699.72,
+"text": "Prophefall is anti-convulsant but may cause myoclonic jerks which mimic seizures."
+},
+{
+"start": 699.72,
+"end": 713.08,
+"text": "The inhalational anaesthetic agents barring enfluorane are anti-convulsant."
+}
+]

@@ -1,0 +1,917 @@
+[
+{
+"start": 0.0,
+"end": 2.24,
+"text": "Management of multi-organ failure."
+},
+{
+"start": 2.24,
+"end": 6.56,
+"text": "This is an extremely wide topic and could go almost anywhere."
+},
+{
+"start": 6.56,
+"end": 12.64,
+"text": "If asked about management, be reassured that there is unlikely to be one right way to do things,"
+},
+{
+"start": 12.64,
+"end": 18.72,
+"text": "and as long as you are safe, sensible and can justify your actions, you will be unlucky to fail."
+},
+{
+"start": 19.44,
+"end": 24.72,
+"text": "You can help yourself by thinking of patients and clinical problems you have encountered"
+},
+{
+"start": 24.72,
+"end": 26.0,
+"text": "and how they were managed."
+},
+{
+"start": 26.88,
+"end": 29.52,
+"text": "What do you understand by the term multi-organ failure?"
+},
+{
+"start": 30.72,
+"end": 36.08,
+"text": "I associate the term with critically ill patients in the intensive care unit."
+},
+{
+"start": 37.12,
+"end": 42.8,
+"text": "In one sense it just means failure of more than one organ, but is usually used in the context"
+},
+{
+"start": 42.8,
+"end": 50.0,
+"text": "of acute severe illness and refers to new organ failures requiring advanced organ support techniques,"
+},
+{
+"start": 50.0,
+"end": 53.04,
+"text": "for example ventilation and hemofiltration."
+},
+{
+"start": 54.24,
+"end": 59.2,
+"text": "So far as I'm aware, there is no accepted definition of multi-organ failure,"
+},
+{
+"start": 59.2,
+"end": 64.8,
+"text": "and it can be difficult to decide if, say, caragulopathy and thrombocytopenia"
+},
+{
+"start": 64.8,
+"end": 67.76,
+"text": "should be considered liver or blood failure, for example."
+},
+{
+"start": 68.96,
+"end": 70.8,
+"text": "So do you think this is a useful concept?"
+},
+{
+"start": 72.8,
+"end": 75.52,
+"text": "As it stands, probably not that useful."
+},
+{
+"start": 76.16,
+"end": 81.28,
+"text": "It is very non-specific and really says nothing detailed about the cause of the problem."
+},
+{
+"start": 81.28,
+"end": 85.12,
+"text": "The organ is involved in the severity or the overall prognosis."
+},
+{
+"start": 86.08,
+"end": 91.44,
+"text": "Organ failure itself can be difficult to define as it is often a matter of degree,"
+},
+{
+"start": 91.44,
+"end": 93.28,
+"text": "not an all or nothing phenomenon."
+},
+{
+"start": 94.08,
+"end": 95.28,
+"text": "Are there any alternatives?"
+},
+{
+"start": 95.92,
+"end": 98.88,
+"text": "I'm thinking of more specific descriptions of organ dysfunction."
+},
+{
+"start": 100.96,
+"end": 104.16,
+"text": "There are two ways of looking at individual organ dysfunction."
+},
+{
+"start": 104.8,
+"end": 110.96,
+"text": "First, there are definitions that do reduce it to a simple question of failure or no failure."
+},
+{
+"start": 111.04,
+"end": 115.6,
+"text": "For example, brain failure or delirium, which is either present or absent."
+},
+{
+"start": 118.32,
+"end": 122.4,
+"text": "Then there are scores which recognise that organ failure is a matter of degree."
+},
+{
+"start": 123.04,
+"end": 127.6,
+"text": "For example, the difference between acute lung injury and ARDS,"
+},
+{
+"start": 127.6,
+"end": 131.12,
+"text": "according to the PAO2-FIO2 ratio."
+},
+{
+"start": 132.08,
+"end": 138.8,
+"text": "Other examples include the child puescore for liver dysfunction or the GCS for conscious level."
+},
+{
+"start": 139.76,
+"end": 142.32,
+"text": "Yes, that's true, but not quite what I was getting at."
+},
+{
+"start": 144.16,
+"end": 149.76,
+"text": "Well, there are consensus definitions of organ failure, produced by European and American"
+},
+{
+"start": 149.76,
+"end": 156.32,
+"text": "societies of intensive care medicine, as part of the updated sepsis definition in 2001,"
+},
+{
+"start": 156.32,
+"end": 159.44,
+"text": "but these tend to be present or absent kinds of definition."
+},
+{
+"start": 160.08,
+"end": 166.0,
+"text": "And there are elements of organ dysfunction included in prognostic schools, such as Apache."
+},
+{
+"start": 166.16,
+"end": 167.92,
+"text": "Again, true."
+},
+{
+"start": 168.96,
+"end": 174.4,
+"text": "Have you heard of any composite schools of organ dysfunction relating more directly to multi-organ failure?"
+},
+{
+"start": 176.72,
+"end": 181.92,
+"text": "Yes, I've heard of SOFA, the sequential organ failure assessment."
+},
+{
+"start": 182.48,
+"end": 188.0,
+"text": "This well-established and validated scoring system was developed in Europe in the mid-90s."
+},
+{
+"start": 188.32,
+"end": 194.4,
+"text": "It uses daily assessments of function in six organ systems and assigns a value to each,"
+},
+{
+"start": 194.4,
+"end": 199.52,
+"text": "depending on the deviation from normal, where higher numbers mean worse function."
+},
+{
+"start": 200.4,
+"end": 206.72,
+"text": "The advantage of SOFA is that the progress of organ dysfunction can be followed from day to day,"
+},
+{
+"start": 206.72,
+"end": 210.48,
+"text": "both overall and within each of the six organs monitored."
+},
+{
+"start": 211.04,
+"end": 215.12,
+"text": "It has been shown that mortality is related to the total score,"
+},
+{
+"start": 215.12,
+"end": 220.88,
+"text": "as well as the change in the score, where a particularly poor prognostic sign is an increase"
+},
+{
+"start": 221.04,
+"end": 223.76,
+"text": "in the SOFA score after the first 24 hours."
+},
+{
+"start": 224.88,
+"end": 231.28,
+"text": "These scores are increasingly used as outcome measures in clinical trials in the intensive care unit."
+},
+{
+"start": 232.32,
+"end": 234.48,
+"text": "What problems do you think these scores suffer from?"
+},
+{
+"start": 236.64,
+"end": 240.48,
+"text": "These scores seem to work well, but there are one or two questions."
+},
+{
+"start": 241.2,
+"end": 243.84,
+"text": "First, there is the issue of case mix."
+},
+{
+"start": 243.84,
+"end": 250.08,
+"text": "For example, the SOFA score was developed by consensus to apply to septic patients"
+},
+{
+"start": 250.08,
+"end": 256.72,
+"text": "and must not be assumed to apply to all critically ill patients, particularly in specialist areas,"
+},
+{
+"start": 256.72,
+"end": 262.72,
+"text": "although in fact, validation of SOFA score has been performed in populations of trauma,"
+},
+{
+"start": 262.72,
+"end": 268.56,
+"text": "cardiac surgery and bone marrow transplant patients, among others, and appears robust in each."
+},
+{
+"start": 269.76,
+"end": 275.28,
+"text": "The problem of lead time bias is less with daily scores than with the general prognostic"
+},
+{
+"start": 275.28,
+"end": 277.52,
+"text": "scores that use only admission data."
+},
+{
+"start": 278.48,
+"end": 283.04,
+"text": "There are two other difficulties I can think of relating to trial use and everyday application."
+},
+{
+"start": 285.12,
+"end": 290.64,
+"text": "Well, it was not developed as an outcome measure, and some skepticism regarding the relevance"
+},
+{
+"start": 290.64,
+"end": 296.56,
+"text": "to the patient of a drop in SOFA must be maintained, and there does not seem to be a simple"
+},
+{
+"start": 296.56,
+"end": 301.36,
+"text": "bedside way of quantifying cardiac dysfunction independent of therapy."
+},
+{
+"start": 302.32,
+"end": 308.48,
+"text": "SOFA currently uses dose of vasoactive drugs, but maybe the future is measurement of brain"
+},
+{
+"start": 308.48,
+"end": 311.04,
+"text": "naturaletic peptide and trapeonins."
+},
+{
+"start": 312.32,
+"end": 316.32,
+"text": "Okay, we'll change tack. What causes multi-organ failure?"
+},
+{
+"start": 318.16,
+"end": 322.96,
+"text": "Multi-organ failure is seen with all the illnesses that present to intensive care,"
+},
+{
+"start": 323.6,
+"end": 329.6,
+"text": "medical, traumatic and surgical. It is the end point of a severe systemic inflammatory"
+},
+{
+"start": 329.68,
+"end": 335.44,
+"text": "response, whatever the trigger. When it develops after some time in the intensive care unit,"
+},
+{
+"start": 335.44,
+"end": 337.44,
+"text": "the most likely trigger is infection."
+},
+{
+"start": 338.56,
+"end": 341.04,
+"text": "Is there a final common pathway at cellular level?"
+},
+{
+"start": 343.2,
+"end": 348.88,
+"text": "Yes, probably. There are several theories of the origin of cell dysfunction in multi-organ"
+},
+{
+"start": 348.88,
+"end": 354.4,
+"text": "dysfunction, which may just reflect the large number of triggering events rather than the cell"
+},
+{
+"start": 354.4,
+"end": 359.52,
+"text": "processes responsible for organ failure, which are more likely to be stereotypical."
+},
+{
+"start": 360.56,
+"end": 366.56,
+"text": "Examples of triggers include sepsis, trauma or ischemia, especially with repofusion injury."
+},
+{
+"start": 367.44,
+"end": 373.92,
+"text": "Each induces a pro-inflammatory response that includes local and systemic leukocyte and endothelial"
+},
+{
+"start": 373.92,
+"end": 378.56,
+"text": "activation, and activation of innate immune and coagulation systems."
+},
+{
+"start": 379.52,
+"end": 381.68,
+"text": "So how does it actually lead to organ failure?"
+},
+{
+"start": 382.64,
+"end": 389.6,
+"text": "Many believe that this produces microvascular occlusion within organs that results in cellular"
+},
+{
+"start": 389.6,
+"end": 397.04,
+"text": "hypoxia and dysfunction, even if global hemodynamics and oxygen transport appear relatively normal,"
+},
+{
+"start": 397.04,
+"end": 403.2,
+"text": "and there is certainly evidence of microvascular dysfunction in sears and multi-organ failure,"
+},
+{
+"start": 403.2,
+"end": 410.0,
+"text": "especially with sepsis. One step further, others have noted the lack of evidence of infarction"
+},
+{
+"start": 410.08,
+"end": 416.32,
+"text": "in affected organs and their potential for complete recovery, and have proposed that multi-organ"
+},
+{
+"start": 416.32,
+"end": 423.52,
+"text": "failure is a form of adaptive cellular hibernation triggered by periods of cytopathic hypoxia"
+},
+{
+"start": 423.52,
+"end": 428.88,
+"text": "and maintained by the hormonal and metabolic changes induced by systemic inflammation."
+},
+{
+"start": 429.52,
+"end": 435.04,
+"text": "What has not been explained is why some develop multi-organ failure and others do not,"
+},
+{
+"start": 435.04,
+"end": 439.76,
+"text": "and why a particular organ might be affected in one individual and not another."
+},
+{
+"start": 441.04,
+"end": 443.6,
+"text": "What treatments are available for multi-organ failure?"
+},
+{
+"start": 445.6,
+"end": 451.2,
+"text": "As yet, there are no treatments for multi-organ failure, although singers' hypothesis of"
+},
+{
+"start": 451.2,
+"end": 457.6,
+"text": "hibernation may generate some interesting therapies. At the moment, the focus is on prevention,"
+},
+{
+"start": 457.6,
+"end": 464.4,
+"text": "support, and avoiding secondary insults, ensuring adequate early resuscitation and control of"
+},
+{
+"start": 464.56,
+"end": 471.12,
+"text": "the trigger for sears are the basis of prevention. Maintaining oxygen delivery to mitochondria early in"
+},
+{
+"start": 471.12,
+"end": 477.6,
+"text": "the critical illness in theory prevents the switch off that underpins cell and organ dysfunction."
+},
+{
+"start": 478.16,
+"end": 483.52,
+"text": "If multi-organ failure does occur, then the patient must be supported until recovery of"
+},
+{
+"start": 483.52,
+"end": 490.24,
+"text": "function occurs. In this period, avoidance of secondary insults, notably infection, but also"
+},
+{
+"start": 490.24,
+"end": 496.56,
+"text": "hypoxia, hypotension, hypoglycemia will all reduce the period of organ failure."
+},
+{
+"start": 497.44,
+"end": 498.8,
+"text": "Is this true in every case?"
+},
+{
+"start": 501.12,
+"end": 506.48,
+"text": "There is the odd situation, such as formannant, hepatic failure, where single organ"
+},
+{
+"start": 506.48,
+"end": 512.8,
+"text": "transplantation is a treatment for multi-organ failure, but the general principle of supporting organs"
+},
+{
+"start": 512.8,
+"end": 519.44,
+"text": "and maintaining homeostasis does apply to all. So, what organ support techniques are there?"
+},
+{
+"start": 520.64,
+"end": 527.52,
+"text": "Mechanical devices are available to support lungs, heart, kidneys, and liver, although some are"
+},
+{
+"start": 527.52,
+"end": 533.52,
+"text": "more effective than others, or more suitable for long-term use. Drugs are also available for"
+},
+{
+"start": 533.52,
+"end": 539.76,
+"text": "support of cardiovascular function, with there being no real effective pharmacological support of"
+},
+{
+"start": 539.76,
+"end": 544.08,
+"text": "other organs. So, are you saying that there is no support for other organs?"
+},
+{
+"start": 544.64,
+"end": 549.6,
+"text": "No, because the gut may be supported by"
+},
+{
+"start": 549.6,
+"end": 554.24,
+"text": "enteral or parental feeding, or drug therapy of motility disorders."
+},
+{
+"start": 555.04,
+"end": 561.6,
+"text": "Blood products, erythropoetin, vitamin K, and hematinics are used to support hematology"
+},
+{
+"start": 561.6,
+"end": 565.84,
+"text": "in regulation, and dressings and grafting to support the skin."
+},
+{
+"start": 567.2,
+"end": 573.68,
+"text": "Endocrine support currently consists of insulin and glucocorticoids in selected patients,"
+},
+{
+"start": 573.68,
+"end": 576.96,
+"text": "although this may be an area that develops further in the future."
+},
+{
+"start": 577.84,
+"end": 584.0,
+"text": "There is no substitute for the brain, although a wide range of drugs are used to alter function,"
+},
+{
+"start": 584.0,
+"end": 589.36,
+"text": "usually depressing it to reduce oxygen demand, thus protecting against ischemia."
+},
+{
+"start": 590.24,
+"end": 591.6,
+"text": "Are these techniques benign?"
+},
+{
+"start": 593.76,
+"end": 600.0,
+"text": "None are entirely benign. Drugs have side effects that may be unpredictable in the context of"
+},
+{
+"start": 600.0,
+"end": 607.28,
+"text": "critical illness, or there are unintended consequences. For example, iron supplementation may"
+},
+{
+"start": 607.28,
+"end": 613.52,
+"text": "help prevent anemia and avoid transfusion, but the same iron may promote bacterial overgrowth."
+},
+{
+"start": 614.4,
+"end": 621.12,
+"text": "Catacolomins are widely used for hemodynamic support, but increase myocardial oxygen demand"
+},
+{
+"start": 621.12,
+"end": 625.04,
+"text": "have metabolic consequences and enhance bacterial growth."
+},
+{
+"start": 625.92,
+"end": 630.96,
+"text": "Blood products carry risks of immunosuppression, incompatibility, and infection."
+},
+{
+"start": 632.08,
+"end": 639.12,
+"text": "Catheters are associated with complications of insertion, infection, and if intravascular thrombosis."
+},
+{
+"start": 640.48,
+"end": 644.96,
+"text": "Ventilation, the supportive therapy that distinguishes intensive care,"
+},
+{
+"start": 644.96,
+"end": 651.6,
+"text": "has the potential to cause further lung injury when used badly. It is also forgotten that many"
+},
+{
+"start": 651.6,
+"end": 657.92,
+"text": "interventions in the intensive care unit are painful if nothing else. Before starting any therapy,"
+},
+{
+"start": 657.92,
+"end": 663.92,
+"text": "the benefits, risks, alternatives, and consequences of doing nothing must be considered."
+},
+{
+"start": 664.72,
+"end": 669.36,
+"text": "Other and other important adjuncts to support a therapy, prophylaxis, for example."
+},
+{
+"start": 671.2,
+"end": 676.88,
+"text": "DVT and stress ulcer prophylaxis are essential in the absence of contraindications."
+},
+{
+"start": 677.6,
+"end": 682.16,
+"text": "Good nursing care and physiotherapy are also important in general supportive care."
+},
+{
+"start": 683.04,
+"end": 688.48,
+"text": "Infection control and good hygiene are vital, as patients with multi-organ failure"
+},
+{
+"start": 688.48,
+"end": 691.04,
+"text": "have increased susceptibility to infections."
+},
+{
+"start": 691.84,
+"end": 694.72,
+"text": "What is the mortality associated with multi-organ failure?"
+},
+{
+"start": 696.48,
+"end": 702.72,
+"text": "It is very difficult to predict individual outcome, and models such as Apache scores are intended"
+},
+{
+"start": 702.88,
+"end": 710.64,
+"text": "for population, not personal use. A very rough guide is approximately 20% risk of mortality"
+},
+{
+"start": 710.64,
+"end": 717.36,
+"text": "per organ failure, although this will vary with the cause, comorbidity, organs failed, and initial"
+},
+{
+"start": 717.36,
+"end": 721.28,
+"text": "response to therapy. Are there any particularly ominous signs?"
+},
+{
+"start": 723.2,
+"end": 727.28,
+"text": "Some organ failures have a particularly high associated mortality."
+},
+{
+"start": 728.08,
+"end": 734.88,
+"text": "Liver failure in the context of multi-organ failure is a poor sign, so hypoglycemia with high"
+},
+{
+"start": 734.88,
+"end": 743.76,
+"text": "billi-rubin and lactate is ominous. The presence of DIC is similarly bad, and a simple DIC score"
+},
+{
+"start": 743.76,
+"end": 750.56,
+"text": "using INR, platelets, fibrinogen, and D-diamonds has good predictive accuracy for mortality."
+},
+{
+"start": 751.52,
+"end": 758.08,
+"text": "The response to therapy is also important, and any failure to improve or deterioration after"
+},
+{
+"start": 758.08,
+"end": 765.04,
+"text": "supporters started is a poor sign. As I said before, this may be tracked more objectively using"
+},
+{
+"start": 765.04,
+"end": 768.72,
+"text": "sofa scores. How long would you continue organ support?"
+},
+{
+"start": 770.72,
+"end": 776.4,
+"text": "I would continue for as long as I thought the risks and burdens were outweighed by the benefits."
+},
+{
+"start": 776.72,
+"end": 781.36,
+"text": "I, the possibility of survival with a quality of life meaningful to the patient."
+},
+{
+"start": 782.64,
+"end": 788.16,
+"text": "Each decision is made on an individual basis considering the clinical context and the wishes"
+},
+{
+"start": 788.16,
+"end": 794.72,
+"text": "of the patient if they are known or can be ascertained. The relatives can give useful information"
+},
+{
+"start": 794.72,
+"end": 799.6,
+"text": "bearing on the patient's best interests, and their wishes should also be listened to."
+},
+{
+"start": 800.64,
+"end": 805.28,
+"text": "It remains a medical decision, although the recent Mental Capacity Act"
+},
+{
+"start": 805.28,
+"end": 811.36,
+"text": "contains guidance on how to proceed when considering the best interests of incompetent patients."
+},
+{
+"start": 812.08,
+"end": 814.24,
+"text": "What are the long-term effects on survivors?"
+},
+{
+"start": 815.6,
+"end": 821.28,
+"text": "Long-term effects can be considered in two groups, those that are present in hospital"
+},
+{
+"start": 821.28,
+"end": 827.2,
+"text": "and those that persist after discharge home. Some sequely of multi-organ failure are"
+},
+{
+"start": 827.2,
+"end": 832.8,
+"text": "slow to resolve and lead to problems within hospital and indeed delay discharge home."
+},
+{
+"start": 833.04,
+"end": 841.12,
+"text": "In particular, critical illness polyneuropathy and polymyopathy are associated with multi-organ failure"
+},
+{
+"start": 841.12,
+"end": 845.04,
+"text": "and perhaps should be considered part of neurological system failure."
+},
+{
+"start": 846.48,
+"end": 852.88,
+"text": "Muscle weakness is the most obvious manifestation and leads to prolonged dependency because of poor"
+},
+{
+"start": 852.88,
+"end": 859.92,
+"text": "mobility and muscle strength. Even feeding oneself may be difficult or impossible and supplements"
+},
+{
+"start": 859.92,
+"end": 865.12,
+"text": "or NG feeding may be needed for some time. Is there anything else?"
+},
+{
+"start": 867.44,
+"end": 872.96,
+"text": "Many things that we take for granted like sleep or bowel and bladder function may take time"
+},
+{
+"start": 872.96,
+"end": 879.44,
+"text": "to return to normal after multi-organ failure. Delirium is another neurological failure that can be"
+},
+{
+"start": 879.44,
+"end": 886.4,
+"text": "very subtle and slow to resolve and may be misattributed to memory impairment or considered a normal"
+},
+{
+"start": 886.4,
+"end": 892.8,
+"text": "response to the events surrounding critical illness. For some particularly the elderly,"
+},
+{
+"start": 892.8,
+"end": 896.8,
+"text": "any of these effects may prevent return to home or independence."
+},
+{
+"start": 897.76,
+"end": 899.28,
+"text": "And how about after discharge?"
+},
+{
+"start": 901.68,
+"end": 907.92,
+"text": "Overall mortality is increased after discharge from hospital. This is affected by age and"
+},
+{
+"start": 907.92,
+"end": 913.92,
+"text": "comorbidity but there is a clear effect of multi-organ failure that lasts for a year or more."
+},
+{
+"start": 914.88,
+"end": 920.64,
+"text": "Of those who survive between one quarter and one half need assistance with activities of"
+},
+{
+"start": 920.64,
+"end": 927.2,
+"text": "daily living at one year, though it is much less than this at three years. Again this is affected"
+},
+{
+"start": 927.2,
+"end": 934.96,
+"text": "by age and previous functional status. Few require long-term respiratory support and under 10%"
+},
+{
+"start": 934.96,
+"end": 940.96,
+"text": "go on to need long-term dialysis for example but testing will reveal subclinical deficits."
+},
+{
+"start": 941.28,
+"end": 948.48,
+"text": "After ARDS a restrictive deficit with reduced diffusing capacity is present for months."
+},
+{
+"start": 949.28,
+"end": 954.8,
+"text": "Studies of cognitive functions suggest that problems persist for months or years afterwards"
+},
+{
+"start": 954.8,
+"end": 960.32,
+"text": "across several domains such as attention, memory and task planning and execution."
+},
+{
+"start": 961.04,
+"end": 963.92,
+"text": "So what does this mean for patients and how do they feel about it?"
+},
+{
+"start": 964.16,
+"end": 971.36,
+"text": "This can cause problems with return to work, relationships and general quality of life."
+},
+{
+"start": 972.32,
+"end": 978.88,
+"text": "Using validated questionnaires most patients report a lower quality of life than matched controls"
+},
+{
+"start": 978.88,
+"end": 982.0,
+"text": "but most would undergo the ICU episode again."
+},
+{
+"start": 983.04,
+"end": 986.34,
+"text": "Are there any other problems to arise from the ICU stay?"
+},
+{
+"start": 986.34,
+"end": 987.84,
+"text": "How can patients with problems"
+},
+{
+"start": 988.24,
+"end": 989.568,
+"text": "identified and treated?"
+},
+{
+"start": 989.568,
+"end": 994.88,
+"text": "There are many other problems that can result but there is insufficient"
+},
+{
+"start": 994.88,
+"end": 999.28,
+"text": "data to make confident estimates of the size of the problem in the United Kingdom."
+},
+{
+"start": 1000.4,
+"end": 1007.28,
+"text": "Chronic pain, chronic fatigue and sleep problems occur as does anxiety, depression and post-traumatic"
+},
+{
+"start": 1007.28,
+"end": 1014.64,
+"text": "stress disorder. These may be difficult to diagnose or may not be attributed to time spent in ICU"
+},
+{
+"start": 1014.72,
+"end": 1022.24,
+"text": "with multi-organ failure. As attention turns from simple mortality-based statistics to patient-related"
+},
+{
+"start": 1022.24,
+"end": 1029.36,
+"text": "outcome measures such problems are likely to be better identified. An ICU follow-up clinic"
+},
+{
+"start": 1029.36,
+"end": 1035.44,
+"text": "is one way in which patients can be identified earlier and appropriate support and treatment organized."
+},
+{
+"start": 1036.08,
+"end": 1037.44,
+"text": "Thank you, we'll finish there."
+}
+]

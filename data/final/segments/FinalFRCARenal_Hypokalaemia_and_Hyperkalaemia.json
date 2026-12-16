@@ -1,0 +1,467 @@
+[
+{
+"start": 0.0,
+"end": 3.84,
+"text": "Hypocolemia and hypercalemia."
+},
+{
+"start": 3.84,
+"end": 9.24,
+"text": "You are most likely to discuss plasma electrolyte disturbances as part of a blood result in a clinical"
+},
+{
+"start": 9.24,
+"end": 13.04,
+"text": "viber or when looking at an ECG."
+},
+{
+"start": 13.04,
+"end": 18.92,
+"text": "You might also be asked to discuss your initial management of an electrolyte result."
+},
+{
+"start": 18.92,
+"end": 23.84,
+"text": "Please also listen to the primary podcast titled Fluid Balance."
+},
+{
+"start": 23.84,
+"end": 26.4,
+"text": "Let's start with potassium."
+},
+{
+"start": 26.4,
+"end": 29.16,
+"text": "How is this ion regulated in the body?"
+},
+{
+"start": 29.16,
+"end": 36.36,
+"text": "This is a core topic that you should remember from the primary FRCA."
+},
+{
+"start": 36.36,
+"end": 42.28,
+"text": "Potassium intake is approximately 50 to 150 millimoles per day."
+},
+{
+"start": 42.28,
+"end": 48.4,
+"text": "Potassium is predominantly an intracellular ion present in concentrations 20 to 30 times"
+},
+{
+"start": 48.4,
+"end": 51.36,
+"text": "higher than in plasma."
+},
+{
+"start": 51.36,
+"end": 58.36,
+"text": "The plasma potassium concentration is 3.5 to 4.5 millimoles per liter."
+},
+{
+"start": 58.36,
+"end": 64.2,
+"text": "A cute regulation of plasma potassium levels is achieved by the actions of insulin which"
+},
+{
+"start": 64.2,
+"end": 68.48,
+"text": "promotes uptake of potassium into cells."
+},
+{
+"start": 68.48,
+"end": 73.68,
+"text": "Chronic regulation of plasma potassium levels is achieved by the kidney."
+},
+{
+"start": 73.68,
+"end": 80.08,
+"text": "Normally, all of the filtered potassium is reabsorbed in the proximal tubule and then actively"
+},
+{
+"start": 80.08,
+"end": 84.8,
+"text": "secreted in the distal tubule and collecting duct."
+},
+{
+"start": 84.8,
+"end": 92.16,
+"text": "Ourosterone acts on the sodium potassium ATPase pump in the distal convoluted tubule to increase"
+},
+{
+"start": 92.16,
+"end": 94.52,
+"text": "potassium excretion."
+},
+{
+"start": 94.52,
+"end": 101.68,
+"text": "Its release is stimulated by hyperkalemia and via the renin angiotensin pathway."
+},
+{
+"start": 101.68,
+"end": 103.88,
+"text": "What are the causes of hypochalemia?"
+},
+{
+"start": 103.88,
+"end": 109.68,
+"text": "Don't forget folks, try and structure your answer whenever possible."
+},
+{
+"start": 109.68,
+"end": 116.88,
+"text": "Hypochalemia may be due to intercompartmental shifts, increased potassium loss or reduced"
+},
+{
+"start": 116.88,
+"end": 119.64,
+"text": "potassium intake."
+},
+{
+"start": 119.64,
+"end": 129.72,
+"text": "Intercompartmental shifts may be due to alkylosis, insulin, beta-2 agonists and hypothermia."
+},
+{
+"start": 129.72,
+"end": 137.44,
+"text": "Increased losses may be caused by diuretics, mineralocorticoids, renal tubular acidosis,"
+},
+{
+"start": 137.44,
+"end": 146.04,
+"text": "isleal conduit, diurea and vomiting, sweating and dialysis."
+},
+{
+"start": 146.04,
+"end": 151.68,
+"text": "Reduced intake may be due to lack of potassium in IV fluids or diet."
+},
+{
+"start": 151.68,
+"end": 155.32,
+"text": "What are the ECG changes of hypochalemia?"
+},
+{
+"start": 155.32,
+"end": 161.28,
+"text": "This question may be posed in the context of an abnormally ECG."
+},
+{
+"start": 161.28,
+"end": 170.04,
+"text": "The ECG changes include T-wave flattening and inversion, U-waves, ST depression, a prolonged"
+},
+{
+"start": 170.04,
+"end": 174.64,
+"text": "PR interval and increased QT interval."
+},
+{
+"start": 174.64,
+"end": 179.36,
+"text": "There may be progression to arrhythmias and possibly acistyle."
+},
+{
+"start": 179.36,
+"end": 183.52,
+"text": "What are the effects of hypochalemia?"
+},
+{
+"start": 183.52,
+"end": 188.64,
+"text": "A reduction in myocardial contractility can lead to heart failure."
+},
+{
+"start": 188.64,
+"end": 195.44,
+"text": "Generalized skeletal muscle weakness may be a feature along with Ilius and Polyurea."
+},
+{
+"start": 195.44,
+"end": 199.84,
+"text": "How can we treat hypochalemia?"
+},
+{
+"start": 199.84,
+"end": 205.88,
+"text": "Treatment is aimed at replacement of potassium, which can be oral or intravenous depending"
+},
+{
+"start": 205.88,
+"end": 208.2,
+"text": "on the severity of the condition."
+},
+{
+"start": 208.2,
+"end": 214.0,
+"text": "What are the anaesthetic implications of hypochalemia?"
+},
+{
+"start": 214.08,
+"end": 219.08,
+"text": "Electives with hypochalemia are at risk of developing arythmias."
+},
+{
+"start": 219.08,
+"end": 224.48,
+"text": "Elective operations should be cancelled if the potassium level is below 3 millimoles"
+},
+{
+"start": 224.48,
+"end": 226.16,
+"text": "per litre."
+},
+{
+"start": 226.16,
+"end": 231.16,
+"text": "Emergency procedures may warrant more rapid correction with ECG monitoring in a high"
+},
+{
+"start": 231.16,
+"end": 233.8,
+"text": "dependency environment."
+},
+{
+"start": 233.8,
+"end": 239.68,
+"text": "The maximum rate of potassium administration via central-venous access is 40 millimoles"
+},
+{
+"start": 239.68,
+"end": 241.68,
+"text": "per hour."
+},
+{
+"start": 241.68,
+"end": 247.12,
+"text": "Thermal levels would need to be closely monitored and I would aim to achieve a level of 4 to"
+},
+{
+"start": 247.12,
+"end": 249.6,
+"text": "5 millimoles per litre."
+},
+{
+"start": 249.6,
+"end": 254.72,
+"text": "This is particularly important for patients taking digoxin due to an increased risk of"
+},
+{
+"start": 254.72,
+"end": 259.12,
+"text": "toxicity if the level is below 4 millimoles per litre."
+},
+{
+"start": 259.12,
+"end": 261.52,
+"text": "What's the causes of hyperchalemia?"
+},
+{
+"start": 261.52,
+"end": 267.24,
+"text": "Can't say enough folks, try and structure your answer."
+},
+{
+"start": 267.24,
+"end": 275.52,
+"text": "They can be split into inter-compartmental shifts, reduced excretion and increased intake."
+},
+{
+"start": 275.52,
+"end": 283.44,
+"text": "Causes of inter-compartmental shifts include acidosis, aryptomyelitisis, trauma, malignant"
+},
+{
+"start": 283.44,
+"end": 290.56,
+"text": "hypothermia, succcemethonium use in patients with burns and spinal injury."
+},
+{
+"start": 290.56,
+"end": 297.04,
+"text": "Reduced excretion may be due to renal failure, adrenal cortical insufficiency and drugs such"
+},
+{
+"start": 297.04,
+"end": 301.96,
+"text": "as ACE inhibitors or potassium-sparing diuretics."
+},
+{
+"start": 301.96,
+"end": 307.44,
+"text": "Increased intake might be due to excessive intravenous potassium or as a consequence of a"
+},
+{
+"start": 307.44,
+"end": 310.12,
+"text": "massive blood transfusion."
+},
+{
+"start": 310.12,
+"end": 314.8,
+"text": "What are the ECG changes of hyperchalemia?"
+},
+{
+"start": 314.8,
+"end": 322.64,
+"text": "The ECG changes include peaked T-waves, wired QRS and prolonged PR intervals which may"
+},
+{
+"start": 322.64,
+"end": 330.08,
+"text": "progress to a loss of P-waves, ST depression, ventricular fibrillation and a cystily."
+},
+{
+"start": 330.08,
+"end": 338.16,
+"text": "These changes are patensuated by hypocalcemia, hyponatremia and acidosis."
+},
+{
+"start": 338.16,
+"end": 342.32,
+"text": "What are the effects of hyperchalemia?"
+},
+{
+"start": 342.32,
+"end": 349.16,
+"text": "A patient may present with muscle weakness or gastrointestinal symptoms of nausea, vomiting"
+},
+{
+"start": 349.16,
+"end": 350.64,
+"text": "and diarrhea."
+},
+{
+"start": 350.64,
+"end": 356.32,
+"text": "Furthermore, they may present with palpitations or cardiovascular collapse."
+},
+{
+"start": 356.32,
+"end": 360.2,
+"text": "How can we treat hyperchalemia?"
+},
+{
+"start": 360.2,
+"end": 367.04,
+"text": "A potassium level of greater than or equal to 6.5 millimoles per litre or ECG changes"
+},
+{
+"start": 367.04,
+"end": 374.04,
+"text": "consistent with hyperchalemia require urgent treatment to avoid deterioration and cardiac"
+},
+{
+"start": 374.04,
+"end": 375.52,
+"text": "arrest."
+},
+{
+"start": 376.24,
+"end": 384.6,
+"text": "10 mills of 10% calcium chloride given intravenously will provide some cardiac protection by acting"
+},
+{
+"start": 384.6,
+"end": 388.84,
+"text": "as a physiological antagonist to the potassium."
+},
+{
+"start": 388.84,
+"end": 397.68,
+"text": "15 units of insulin in 100 mills of 20% dextrose infused over 30 minutes or any other similar"
+},
+{
+"start": 397.68,
+"end": 403.6,
+"text": "raisemen will derive the potassium into the cells and therefore reduce the plasma potassium"
+},
+{
+"start": 403.6,
+"end": 405.56,
+"text": "level."
+},
+{
+"start": 405.56,
+"end": 412.12,
+"text": "Additional emergency treatment might include beta-2 agonists such as Soutbutamol which will"
+},
+{
+"start": 412.12,
+"end": 418.6,
+"text": "also move potassium into the intracellular space and dialysis to remove potassium from the"
+},
+{
+"start": 418.6,
+"end": 420.28,
+"text": "plasma."
+},
+{
+"start": 420.28,
+"end": 427.08,
+"text": "Less acute treatment of hyperchalemia may include calcium razonium either orally or rectally."
+},
+{
+"start": 427.48,
+"end": 433.0,
+"text": "What are the anesthetic implications of hyperchalemia?"
+},
+{
+"start": 433.0,
+"end": 439.04,
+"text": "Hyperchalemia will predispose the patient to arrhythmias which may be fatal."
+},
+{
+"start": 439.04,
+"end": 445.6,
+"text": "It is therefore essential to treat symptomatic hyperchalemia prior to induction of an anesthetic"
+},
+{
+"start": 445.6,
+"end": 448.8,
+"text": "as I described earlier."
+},
+{
+"start": 448.8,
+"end": 453.84,
+"text": "Considerations during anesthesia would then involve avoidance of succcemethonium which would"
+},
+{
+"start": 453.84,
+"end": 461.68,
+"text": "transiently increase the potassium level by 0.5 to 1 millimoles per liter and may be fatal."
+},
+{
+"start": 461.68,
+"end": 467.88,
+"text": "Acidosis and hypothermia would also worsen the hyperchalemia by encouraging the shift"
+},
+{
+"start": 467.88,
+"end": 473.32,
+"text": "of potassium from the intracellular space into the plasma."
+},
+{
+"start": 473.32,
+"end": 478.8,
+"text": "Controlled ventilation would allow potential correction of pH via optimization of carbon"
+},
+{
+"start": 478.8,
+"end": 481.08,
+"text": "dioxide levels."
+},
+{
+"start": 481.08,
+"end": 487.6,
+"text": "An arterial line would allow regular monitoring of electrolyte and acid-based status."
+},
+{
+"start": 487.6,
+"end": 492.64,
+"text": "Neuromuscular blockade may also be prolonged and therefore should be monitored."
+}
+]

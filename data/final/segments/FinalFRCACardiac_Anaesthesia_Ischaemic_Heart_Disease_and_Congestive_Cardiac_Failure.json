@@ -1,0 +1,922 @@
+[
+{
+"start": 0.0,
+"end": 5.5,
+"text": "Anathesia for patients with a Schemic heart disease and congestive cardiac failure."
+},
+{
+"start": 5.5,
+"end": 10.98,
+"text": "Schemic heart disease is widely prevalent in the adult population in the UK."
+},
+{
+"start": 10.98,
+"end": 16.0,
+"text": "Figures from the National Confidential Inquiry into Perioperative Deaths 2000"
+},
+{
+"start": 16.0,
+"end": 20.7,
+"text": "show that in the surgical population, Schemic heart disease is the leading cause of death"
+},
+{
+"start": 20.7,
+"end": 27.7,
+"text": "within 30 days of a surgical procedure, accounting for 36% of all Perioperative deaths."
+},
+{
+"start": 27.9,
+"end": 32.1,
+"text": "As a result, the anesthetic management of patients with the Schemic heart disease"
+},
+{
+"start": 32.1,
+"end": 35.9,
+"text": "undergoing non-cardiac surgery is a very important issue"
+},
+{
+"start": 35.9,
+"end": 40.9,
+"text": "and the examiner will be looking for a good understanding of the key principles of management."
+},
+{
+"start": 40.9,
+"end": 46.7,
+"text": "Explain the pathophysiology behind myocardial Schemia in the Perioperative period."
+},
+{
+"start": 46.7,
+"end": 48.7,
+"text": "This is quite a dry question."
+},
+{
+"start": 48.7,
+"end": 55.2,
+"text": "However, the key to this question is understanding that myocardial oxygen supply must meet demand."
+},
+{
+"start": 55.2,
+"end": 60.2,
+"text": "The examiner will want to see relevant physiology linked to clinical practice."
+},
+{
+"start": 61.2,
+"end": 68.2,
+"text": "The pathological feature in patients with a Schemic heart disease is atheromatous plaques"
+},
+{
+"start": 68.2,
+"end": 71.2,
+"text": "within the walls of the coronary arteries."
+},
+{
+"start": 71.2,
+"end": 74.2,
+"text": "Two problems can arise from this."
+},
+{
+"start": 74.2,
+"end": 83.2,
+"text": "Firstly, myocardial ischemia, as myocardial oxygen demand exceeds a limited myocardial oxygen supply."
+},
+{
+"start": 83.2,
+"end": 92.2,
+"text": "Secondly, plaque rupture with thrombus formation leading to complete or near-complete coronary artery occlusion."
+},
+{
+"start": 92.2,
+"end": 97.2,
+"text": "Correct, but why is this important during the Perioperative period?"
+},
+{
+"start": 97.2,
+"end": 102.2,
+"text": "The overriding principle is to avoid cardiac Schemia."
+},
+{
+"start": 102.2,
+"end": 109.2,
+"text": "This is done by ensuring that the supply of oxygen to the myocardium always meets the demand."
+},
+{
+"start": 110.2,
+"end": 117.2,
+"text": "In patients who undergo anesthesia and surgery, a number of stresses, including tissue trauma,"
+},
+{
+"start": 117.2,
+"end": 125.2,
+"text": "temperature changes, alteration in organ function, as well as the stress and inflammatory responses,"
+},
+{
+"start": 125.2,
+"end": 130.2,
+"text": "may combine to produce a range of pathophysiological derangements."
+},
+{
+"start": 130.2,
+"end": 137.2,
+"text": "In the presence of a Schemic heart disease, these derangements may upset the balance of oxygen supply"
+},
+{
+"start": 137.2,
+"end": 140.2,
+"text": "and demand to the myocardium."
+},
+{
+"start": 140.2,
+"end": 149.2,
+"text": "This may lead to myocardial injury, arrhythmias, ventricular failure, or sudden cardiac death."
+},
+{
+"start": 149.2,
+"end": 156.2,
+"text": "Furthermore, the inflammatory response may result in the activation of the vascular endothelium"
+},
+{
+"start": 156.2,
+"end": 162.2,
+"text": "leading to plaque instability, rupture, and coronary artery spasm."
+},
+{
+"start": 162.2,
+"end": 168.2,
+"text": "Changes in platelet function, collagulation, and the fibrenolithic system"
+},
+{
+"start": 168.2,
+"end": 174.2,
+"text": "also contribute and predispose to coronary artery thrombosis."
+},
+{
+"start": 174.2,
+"end": 181.2,
+"text": "How important an IHD and congestive cardiac failure as risk factors for cardiac morbidity and mortality?"
+},
+{
+"start": 181.2,
+"end": 188.2,
+"text": "This question gives you a good opportunity to show your knowledge on at least one of the clinical risk stratification indices."
+},
+{
+"start": 188.2,
+"end": 192.2,
+"text": "Many candidates will mention the Goldman cardiac risk index."
+},
+{
+"start": 192.2,
+"end": 198.2,
+"text": "However, this dates back to 1977, and like a number of other scoring systems that followed soon after,"
+},
+{
+"start": 198.2,
+"end": 200.2,
+"text": "its predictive value was poor."
+},
+{
+"start": 200.2,
+"end": 209.2,
+"text": "Lee's revised Goldman cardiac risk index in 1999 has an improved predictive value and is a better one to mention."
+},
+{
+"start": 209.2,
+"end": 217.2,
+"text": "A number of scoring systems have been developed to assess cardiac risk for non-cardiac surgery."
+},
+{
+"start": 217.2,
+"end": 224.2,
+"text": "In all of them, ischemic heart disease and congestive cardiac failure score highly."
+},
+{
+"start": 224.2,
+"end": 233.2,
+"text": "The revised Goldman index, produced in 1999, has a better predictive value than many of the other indexes."
+},
+{
+"start": 233.2,
+"end": 238.2,
+"text": "Can you give me some more details on the revised Goldman cardiac risk index?"
+},
+{
+"start": 238.2,
+"end": 243.2,
+"text": "This index is very simple and worth knowing."
+},
+{
+"start": 243.2,
+"end": 249.2,
+"text": "The index identifies six predictors for major cardiac complications."
+},
+{
+"start": 249.2,
+"end": 259.2,
+"text": "These are high-risk surgery, which includes any intraperitoneal, intra-therasic or suprainguinal vascular procedures,"
+},
+{
+"start": 259.2,
+"end": 270.2,
+"text": "ischemic heart disease, congestive cardiac failure, cerebral vascular disease, insular independent diabetes and renal impairment."
+},
+{
+"start": 271.2,
+"end": 281.2,
+"text": "In essence, if a patient fits into three or more of these groups, then their risk of perioperative cardiac morbidity or mortality is 11%."
+},
+{
+"start": 281.2,
+"end": 288.2,
+"text": "It is 7% with 2, and under 1% with 1 or no predictors."
+},
+{
+"start": 288.2,
+"end": 293.2,
+"text": "It may be useful to have some knowledge of the American Heart Association guidelines."
+},
+{
+"start": 293.2,
+"end": 299.2,
+"text": "They also provide a framework for considering cardiac risk in patients undergoing non-cardiac surgery."
+},
+{
+"start": 299.2,
+"end": 305.2,
+"text": "Furthermore, give guidance on cardiovascular pre-optimization."
+},
+{
+"start": 305.2,
+"end": 313.2,
+"text": "The American Heart Association updated their 1996 guidelines in 2007."
+},
+{
+"start": 313.2,
+"end": 320.2,
+"text": "They provide a framework for considering cardiac risk in patients undergoing non-cardiac surgery."
+},
+{
+"start": 320.2,
+"end": 326.2,
+"text": "They assess risk and give guidance on cardiovascular pre-optimization."
+},
+{
+"start": 326.2,
+"end": 330.2,
+"text": "Clinical predictors of outcome are assessed."
+},
+{
+"start": 330.2,
+"end": 337.2,
+"text": "Based on these, the patient is placed into a major, intermediate or minor risk group."
+},
+{
+"start": 337.2,
+"end": 347.2,
+"text": "The five major clinical predictors are myocardial infarction within 30 days, unstable or severe angina,"
+},
+{
+"start": 347.2,
+"end": 355.2,
+"text": "decompensated heart failure, significant arrhythmias and severe vascular disease."
+},
+{
+"start": 355.2,
+"end": 369.2,
+"text": "The five intermediate predictors include myocardial infarction over 30 days, mild angina, compensated heart failure, diabetes and renal insufficiency."
+},
+{
+"start": 369.2,
+"end": 384.2,
+"text": "Advice is that elective surgery in those with any major clinical predictors is cancelled or delayed for further investigation, medical optimization or referral for re-vascularization."
+},
+{
+"start": 384.2,
+"end": 395.2,
+"text": "The presence of intermediate predictors necessitates further consideration based on functional capacity measured in METS and the extent of the planned surgery."
+},
+{
+"start": 395.2,
+"end": 403.2,
+"text": "Patients would then either proceed with surgery or go for further investigations initially non-invasive."
+},
+{
+"start": 403.2,
+"end": 415.2,
+"text": "Coronary re-vascularization occurring between six weeks and five years without the recurrence of symptoms or signs constitutes a low-risk group."
+},
+{
+"start": 415.2,
+"end": 420.2,
+"text": "What is your approach to the anaesthetic management of patients with IHD?"
+},
+{
+"start": 420.2,
+"end": 424.2,
+"text": "Remember, any management question must be approached logically."
+},
+{
+"start": 424.2,
+"end": 431.2,
+"text": "Split this one into the pre-operative, operative and post-operative management."
+},
+{
+"start": 431.2,
+"end": 443.2,
+"text": "This can be split into pre-operative, operative and post-operative management as well as the detection and treatment of ischemia if it occurs."
+},
+{
+"start": 443.2,
+"end": 449.2,
+"text": "Good. Can you tell me about the pre-operative management first?"
+},
+{
+"start": 449.2,
+"end": 473.2,
+"text": "The aims of pre-operative management are firstly optimization of pre-operative status which involves appropriate investigations, review of anti-eschemic medical therapy and occasionally re-vascularization and to secondly consideration of the most appropriate anaesthetic level of monitoring and post-operative care."
+},
+{
+"start": 473.2,
+"end": 478.2,
+"text": "Tell me about pre-operative medical therapy in these patients."
+},
+{
+"start": 478.2,
+"end": 487.2,
+"text": "In general, all cardiovascular medications are continued throughout the operative period to protect against dyschemic stresses."
+},
+{
+"start": 487.2,
+"end": 494.2,
+"text": "There is evidence that starting some drugs may carry additional benefit."
+},
+{
+"start": 494.2,
+"end": 497.2,
+"text": "Which drugs are these?"
+},
+{
+"start": 497.2,
+"end": 503.2,
+"text": "Initial evidence for the use of beta blockers in the perioperative period was compelling."
+},
+{
+"start": 503.2,
+"end": 517.2,
+"text": "Numerous clinical trials showed that the perioperative use of beta blockers could lead to reduction in the incidence of post-operative myocardial ischemia, myocardial infarction and cardiac mortality."
+},
+{
+"start": 517.2,
+"end": 521.2,
+"text": "However, controversy still surrounds this issue."
+},
+{
+"start": 521.2,
+"end": 533.2,
+"text": "The recent publication of some large prospective randomized trials such as the Poise trial have presented mixed results for the effectiveness of perioperative beta blockade."
+},
+{
+"start": 533.2,
+"end": 545.2,
+"text": "Although a reduction in non-fatal myocardial infarction was seen in the Poise trial, it came at the cost of an increased stroke and total mortality rate."
+},
+{
+"start": 545.2,
+"end": 554.2,
+"text": "As a result, there may be a move away from the acute initiation of higher dose beta blocker therapy in the perioperative period."
+},
+{
+"start": 554.2,
+"end": 566.2,
+"text": "Those already on beta blockers should of course stay on them, indeed stopping them perioperatively is associated with a 2.6-fold increase in one year mortality."
+},
+{
+"start": 566.2,
+"end": 578.2,
+"text": "Statins have been shown to be useful perioperatively due to their plaque stabilizing effects. They have been shown to lower the incidence of perioperative cardiac events."
+},
+{
+"start": 578.2,
+"end": 593.2,
+"text": "There is current interest in alpha-2 agonists such as clonidine. These drugs can moderate the stress response by reducing prostaglandin mediated noradrenaline output. They are also analgesic."
+},
+{
+"start": 593.2,
+"end": 599.2,
+"text": "What is a general approach for nest-tising a patient with IHD?"
+},
+{
+"start": 599.2,
+"end": 606.2,
+"text": "There is no evidence to demonstrate a consistent advantage with either general or regional anesthesia."
+},
+{
+"start": 606.2,
+"end": 614.2,
+"text": "There is also no consistent evidence to support any general anesthetic agent or technique over another."
+},
+{
+"start": 614.2,
+"end": 629.2,
+"text": "What is important is not the choice of agent or technique but how the anesthetic is managed to avoid cardiac ischemia by ensuring that the supply of oxygen to the macardium always meets the demand."
+},
+{
+"start": 629.2,
+"end": 642.2,
+"text": "It is also important to remember that these patients often have a number of related comorbidities such as hypertension, diabetes and smoking-related lung disease."
+},
+{
+"start": 642.2,
+"end": 653.2,
+"text": "At all times, good communication is required between relevant carers including cardiologists, critical care and surgical teams."
+},
+{
+"start": 653.2,
+"end": 657.2,
+"text": "Can you give me some more details on the anesthetic and why particular facts are important?"
+},
+{
+"start": 657.2,
+"end": 665.2,
+"text": "This is an easy question, folks, and it gives you the opportunity to put physiology into practice."
+},
+{
+"start": 665.2,
+"end": 675.2,
+"text": "Supply of oxygen to the macardium depends on two factors. The coronary artery blood flow and arterial oxygen content."
+},
+{
+"start": 675.2,
+"end": 692.2,
+"text": "Coronary artery flow is determined by the coronary perfusion pressure and the duration of diastole. Due to the high macardial wall tension in systole, most macardial perfusion especially to the left ventricle occurs in diastole."
+},
+{
+"start": 692.2,
+"end": 703.2,
+"text": "Therefore, it is the aortic diastolic pressure minus the left ventricular end diastolic pressure that determines the coronary perfusion pressure."
+},
+{
+"start": 703.2,
+"end": 713.2,
+"text": "The duration of diastole is dependent upon the heart rate. As the heart rate increases, this time is reduced for two reasons."
+},
+{
+"start": 713.2,
+"end": 724.2,
+"text": "Firstly, the length of the cardiac cycle is shorter and secondly, the proportion of time devoted to diastole in the cycle is reduced."
+},
+{
+"start": 724.2,
+"end": 731.2,
+"text": "Arterial oxygen content can be derived from the oxygen content equation."
+},
+{
+"start": 731.2,
+"end": 741.2,
+"text": "Oxygen content equals 1.34 times by the concentration of hemoglobin times by the oxygen saturation."
+},
+{
+"start": 741.2,
+"end": 749.2,
+"text": "This is then added to 0.003 multiplied by the partial pressure of oxygen."
+},
+{
+"start": 749.2,
+"end": 761.2,
+"text": "From this equation, we can conclude that oxygen content is dependent upon hemoglobin concentration, oxygen saturation and arterial oxygen tension."
+},
+{
+"start": 761.2,
+"end": 765.2,
+"text": "What about demand?"
+},
+{
+"start": 765.2,
+"end": 777.2,
+"text": "Four factors determine myocardial oxygen demand. The preload, afterload, heart rate and the contractility."
+},
+{
+"start": 777.2,
+"end": 780.2,
+"text": "What does this mean in practice?"
+},
+{
+"start": 780.2,
+"end": 794.2,
+"text": "Avoid hypoxemia, avoid hypotension, especially diastolic hypotension. There should not be a sustained drop of over 20% in the patient's baseline blood pressure."
+},
+{
+"start": 794.2,
+"end": 809.2,
+"text": "Avoid hypertension. This increases afterload and hence the macardial oxygen demand. In fact, pressure work increases oxygen consumption much more than volume work."
+},
+{
+"start": 809.2,
+"end": 816.2,
+"text": "The increased wall tension also causes further compression of the macardial vessels."
+},
+{
+"start": 816.2,
+"end": 828.2,
+"text": "Avoid tachycardia. This shortens diastole and increases oxygen demand. Avoid autonomic stimulation. Avoid anemia."
+},
+{
+"start": 828.2,
+"end": 836.2,
+"text": "One of the particular risk times during anesthesia in patients with IHD and how can they be managed?"
+},
+{
+"start": 837.2,
+"end": 844.2,
+"text": "These are any occasions which upset the balance between oxygen supply and demand."
+},
+{
+"start": 844.2,
+"end": 853.2,
+"text": "Preoperative anxiety. This can cause tachycardia and hyper-tension. Use an anxiolytic or beta blockade."
+},
+{
+"start": 854.2,
+"end": 869.2,
+"text": "Induction of anesthesia. This may cause hypotension. Reduce the induction dose by concurrent use of opiates such as fentanyl, alphentanyl or remy fentanyl or the use of medazolam."
+},
+{
+"start": 869.2,
+"end": 886.2,
+"text": "Larynoscopy and intubation. This may cause hypoxemia, hyper-tension and tachycardia. Ensure good preoxygenation and adequate anesthesia or local anesthetic to the cords for intubation."
+},
+{
+"start": 886.2,
+"end": 897.2,
+"text": "Consider the use of a short-acting beta blocker such as Esmolol. Alternatively avoid intubation and use a laryngeal mask."
+},
+{
+"start": 898.2,
+"end": 917.2,
+"text": "Surgical incision. This causes autonomic stimulation. Use regional anesthesia. Neuraxial blockade is associated with reduced perioperative myocardial ischemia and infarction. However this must be balanced against the risk of hypotension."
+},
+{
+"start": 917.2,
+"end": 927.2,
+"text": "Extubation. Extubate deep or use a short-acting beta blocker to avoid hyper-tension and tachycardia."
+},
+{
+"start": 927.2,
+"end": 934.2,
+"text": "Postoperative pain must be controlled to avoid stimulation of the stress response."
+},
+{
+"start": 934.2,
+"end": 944.2,
+"text": "Postoperative hypoxemia. Ensure adequate oxygenation. Patients should receive three to four days of supplemental oxygen after major surgery."
+},
+{
+"start": 944.2,
+"end": 955.2,
+"text": "Avoid anemia. The optimum level of hemoglobin is a subject of much discussion but is probably around 10 grams per deciliter in this group."
+},
+{
+"start": 955.2,
+"end": 959.2,
+"text": "Pay attention to fluid balance."
+},
+{
+"start": 959.2,
+"end": 963.2,
+"text": "What about specific anesthetic agents?"
+},
+{
+"start": 963.2,
+"end": 975.2,
+"text": "It tomodates will cause less myocardial depression than other agents but others are often used. Catamine may increase cardiac workload and should be avoided."
+},
+{
+"start": 975.2,
+"end": 981.2,
+"text": "Rockuronium and vecoronium are considered the most cardiac stable neuromuscular blockers."
+},
+{
+"start": 981.2,
+"end": 997.2,
+"text": "Isofluorane may be the most appropriate volatile agent. While all volatiles cause vasodilitation, cardiac depression and bradycardia in a dose-dependent manner, isofluorane may cause the least of these."
+},
+{
+"start": 997.2,
+"end": 1006.2,
+"text": "In humans isofluorane has never convincingly been shown to cause the coronary steel that is described in animal models."
+},
+{
+"start": 1006.2,
+"end": 1011.2,
+"text": "What about monitoring and patients with IHD?"
+},
+{
+"start": 1011.2,
+"end": 1018.2,
+"text": "The level of monitoring should be appropriate to the disease severity and the magnitude of the surgery."
+},
+{
+"start": 1018.2,
+"end": 1029.2,
+"text": "It should be based around the detection of factors important in the balancing of myocardial oxygen supply and demand and for the detection of introspective ischemia."
+},
+{
+"start": 1029.2,
+"end": 1035.2,
+"text": "For the majority of patients the association of anesthetist's guidelines will be enough."
+},
+{
+"start": 1035.2,
+"end": 1047.2,
+"text": "These are ECG, noninvasive blood pressure, pulse oximetry, oxygen, carbon dioxide and vapor analysis and airway pressure."
+},
+{
+"start": 1047.2,
+"end": 1054.2,
+"text": "These should be started before induction and continued until recovery from anesthesia."
+},
+{
+"start": 1054.2,
+"end": 1064.2,
+"text": "A CMV-5 configuration should be used for the ECG electrodes as this is the most sensitive to ischemia in the left ventricle."
+},
+{
+"start": 1064.2,
+"end": 1076.2,
+"text": "However, with more complicated patients further monitoring may be appropriate, including invasive cardiovascular monitoring, temperature and urine output."
+},
+{
+"start": 1076.2,
+"end": 1082.2,
+"text": "Invasive monitoring includes an arterial line and a central venous pressure line."
+},
+{
+"start": 1082.2,
+"end": 1094.2,
+"text": "The use of a pulmonary artery catheter is controversial and less intensive cardiac output monitors such as isophagyledoppler and picot may be more appropriate."
+},
+{
+"start": 1094.2,
+"end": 1109.2,
+"text": "Consider their uses in patients with very recent myocardial infarction, significant ischemic heart disease, high-risk procedures and patients with significant left ventricular dysfunction."
+},
+{
+"start": 1109.2,
+"end": 1115.2,
+"text": "Can you tell me a little about the postoperative care of patients with IHD?"
+},
+{
+"start": 1115.2,
+"end": 1123.2,
+"text": "Interestingly, postoperative ischemia and myocardial infarction have a peak incidence at 48 hours."
+},
+{
+"start": 1123.2,
+"end": 1130.2,
+"text": "The ischemia is silent in 90% of cases and often occurs in the early hours of the morning."
+},
+{
+"start": 1130.2,
+"end": 1136.2,
+"text": "Its etiology is not simply explained by oxygen supply and demand."
+},
+{
+"start": 1136.2,
+"end": 1145.2,
+"text": "However, management in the postoperative period is based around continuing the principles of care outlined previously."
+},
+{
+"start": 1145.2,
+"end": 1152.2,
+"text": "Attention to postoperative analgesia is particularly important in reducing sympathetic activity."
+},
+{
+"start": 1152.2,
+"end": 1164.2,
+"text": "Unfortunately, postoperative ischemia in these patients remains common and is associated with the development of significant cardiac morbidity and mortality."
+},
+{
+"start": 1164.2,
+"end": 1174.2,
+"text": "As a result, the plan for postoperative care should be considered thoroughly preoperatively and critical care support sought in advance."
+},
+{
+"start": 1174.2,
+"end": 1179.2,
+"text": "How would you treat an intraoperative acute ischemic episode?"
+},
+{
+"start": 1179.2,
+"end": 1193.2,
+"text": "The management of intraoperative ischemia should concentrate on firstly correcting any deranged hemodynamic variables by manipulation of the depth of anesthesia and the use of vasoactive drugs."
+},
+{
+"start": 1193.2,
+"end": 1205.2,
+"text": "The intravenous beta blocker, Esmolol, is particularly useful in reducing heart rate and oxygen demand due to its rapid onset and titrate ability."
+},
+{
+"start": 1205.2,
+"end": 1216.2,
+"text": "Secondly, the use of intravenous nitrates which appear to redistribute myocardial blood flow and may reverse myocardial ischemia."
+},
+{
+"start": 1216.2,
+"end": 1224.2,
+"text": "As previously mentioned, there should be a high index of suspicion for ischemia in the postoperative period."
+},
+{
+"start": 1224.2,
+"end": 1236.2,
+"text": "The diagnosis of myocardial infarction is made on the basis of history, ECG changes and a rise in the cardiac troponins T or I."
+},
+{
+"start": 1236.2,
+"end": 1244.2,
+"text": "Standard therapy is then started depending on the diagnosis of the particular acute coronary syndrome."
+},
+{
+"start": 1244.2,
+"end": 1252.2,
+"text": "The nature of the surgery may preclude the use of thrombolysis, if so primary angioplasty is preferred."
+},
+{
+"start": 1252.2,
+"end": 1259.2,
+"text": "Cautious heparinization and the use of anti-plate let agents is usually acceptable."
+},
+{
+"start": 1259.2,
+"end": 1266.2,
+"text": "Can you tell me about the management of patients with congestive cardiac failure undergoing anesthesia and surgery?"
+},
+{
+"start": 1266.2,
+"end": 1275.2,
+"text": "This is a very open question. Run through the management systematically. Start with a good introduction to set the scene."
+},
+{
+"start": 1276.2,
+"end": 1283.2,
+"text": "Conjective cardiac failure is an increasingly common condition in the elderly population."
+},
+{
+"start": 1283.2,
+"end": 1290.2,
+"text": "Prognosis is poor with 82% of patients dying within six years of diagnosis."
+},
+{
+"start": 1290.2,
+"end": 1304.2,
+"text": "As a result, it is of no surprise that congestive cardiac failure is a significant risk factor for cardiac morbidity and mortality in all risk stratification scoring systems."
+},
+{
+"start": 1304.2,
+"end": 1310.2,
+"text": "Conjective cardiac failure refers to both left and right heart involvement."
+},
+{
+"start": 1310.2,
+"end": 1319.2,
+"text": "The commonest causes are a schemic heart disease, hyper tension, vascular disease and alcohol abuse."
+},
+{
+"start": 1319.2,
+"end": 1327.2,
+"text": "The anaesthetic management can be split into preoperative, operative and postoperative."
+},
+{
+"start": 1327.2,
+"end": 1330.2,
+"text": "Tell me about preoperative management."
+},
+{
+"start": 1330.2,
+"end": 1336.2,
+"text": "Answer this one in exactly the same way as with the schemic heart disease."
+},
+{
+"start": 1336.2,
+"end": 1353.2,
+"text": "The aims of the preoperative management are firstly optimization of preoperative status by appropriate investigations, review of anti-failure medical therapy and correction of any exacerbating causes."
+},
+{
+"start": 1353.2,
+"end": 1361.2,
+"text": "And secondly, deciding on the most appropriate anaesthetic, level of monitoring and postoperative care."
+},
+{
+"start": 1361.2,
+"end": 1373.2,
+"text": "History and examination are aimed at identifying the presence of or recent episodes of decomposition within six months is significant."
+},
+{
+"start": 1373.2,
+"end": 1381.2,
+"text": "Medical therapy should be optimised to maximise left ventricular function and functional capacity."
+},
+{
+"start": 1381.2,
+"end": 1387.2,
+"text": "All anti-failure medication is continued throughout the operative period."
+},
+{
+"start": 1387.2,
+"end": 1400.2,
+"text": "Rhythms other than sinus rhythm are poorly tolerated and if they occur, efforts should be taken to restore normal sinus rhythm or optimise the rate to around 80 beats per minute."
+},
+{
+"start": 1400.2,
+"end": 1426.2,
+"text": "Investigations should include blood tests to look for biochemical disturbances, aggravating factors such as anemia or comorbidities such as renal impairment, 12 lead ECG to look for arrhythmias, chest x-ray to look for signs of heart failure, trans-theratic echo may be useful to quantify the severity of the heart failure,"
+},
+{
+"start": 1426.2,
+"end": 1436.2,
+"text": "and also to look for a possible etiology, for example, of alveolar disease, wall motion abnormalities or pericardial effusion."
+},
+{
+"start": 1436.2,
+"end": 1446.2,
+"text": "Cardiac catheterisation is sometimes performed if significant coronary artery disease or valvular heart disease is suspected."
+},
+{
+"start": 1446.2,
+"end": 1451.2,
+"text": "Good. Can it quantify the severity of heart failure for me?"
+},
+{
+"start": 1452.2,
+"end": 1461.2,
+"text": "This is usually based on the ejection fraction. A normal ejection fraction is 60 to 80 per cent."
+},
+{
+"start": 1461.2,
+"end": 1481.2,
+"text": "Mild left ventricular impairment, an ejection fraction of 40 to 50 per cent, moderate left ventricular impairment, an ejection fraction of 30 to 40 per cent, severe left ventricular impairment, an ejection fraction under 30 per cent."
+},
+{
+"start": 1481.2,
+"end": 1485.2,
+"text": "What about the perioperative management?"
+},
+{
+"start": 1486.2,
+"end": 1498.2,
+"text": "For major surgery there is little conclusive evidence for choice between general or regional anesthesia. However, for peripheral surgery, regional anesthesia is preferred."
+},
+{
+"start": 1499.2,
+"end": 1511.2,
+"text": "Whichever anesthetic technique is chosen, the aim is to minimise negative Ionotropy, Tachycardia, Diastolic hypotension and Cystolic Hyper-Tension."
+},
+{
+"start": 1511.2,
+"end": 1526.2,
+"text": "Attention should be paid to fluid balance and temperature control and urine output. For all major surgery, invasive cardiac monitoring is required, including measurements of cardiac output."
+},
+{
+"start": 1526.2,
+"end": 1535.2,
+"text": "Some patients may be considered too unfit for surgery. Beware those with an ejection fraction under 30 per cent."
+},
+{
+"start": 1535.2,
+"end": 1545.2,
+"text": "These patients are dependent on their preload to maintain ventricular filling and may also rely on an increased sympathetic tone."
+},
+{
+"start": 1545.2,
+"end": 1553.2,
+"text": "These patients live life on a knife edge, under extremely sensitive to small changes in their physiology."
+},
+{
+"start": 1554.2,
+"end": 1566.2,
+"text": "In general, all antifalier medications should be given on the morning of surgery. Some anesthetists may withhold or reduce the dose of ACE inhibitors on the morning of surgery."
+},
+{
+"start": 1566.2,
+"end": 1577.2,
+"text": "They can make the patient more prone to hypotension in the operative period. However, they should be resumed as soon as possible postoperatively."
+},
+{
+"start": 1577.2,
+"end": 1582.2,
+"text": "All patients should receive supplemental oxygen postoperatively."
+},
+{
+"start": 1582.2,
+"end": 1600.2,
+"text": "Good postoperative analgesia is essential to minimise the detrimental effects of cataclyclic amine release. However, non-steeroidal anti-inflammatories should be avoided due to the susceptibility of these patients to renal failure and their effect on fluid retention."
+},
+{
+"start": 1600.2,
+"end": 1608.2,
+"text": "Have a low threshold for admission to the intensive therapy unit or high dependency unit in the postoperative period."
+},
+{
+"start": 1608.2,
+"end": 1613.2,
+"text": "Decompensation may require treatment with ionotropes."
+}
+]

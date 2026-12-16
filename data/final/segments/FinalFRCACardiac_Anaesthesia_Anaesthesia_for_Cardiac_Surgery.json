@@ -1,0 +1,1292 @@
+[
+{
+"start": 0.0,
+"end": 5.36,
+"text": "Anacesia for cardiac surgery, cardiopulmonary bypass and cardioplegia."
+},
+{
+"start": 5.36,
+"end": 11.36,
+"text": "Don't panic if this topic comes up, folks. Your examiners will either not be cardiac anesthetist"
+},
+{
+"start": 11.36,
+"end": 17.04,
+"text": "or are not allowed to use specialist knowledge in the bivore, unless you are doing extremely well"
+},
+{
+"start": 17.04,
+"end": 23.36,
+"text": "and have already achieved a good pass. This is a large subject and you only need to demonstrate"
+},
+{
+"start": 23.36,
+"end": 28.16,
+"text": "that you have a working knowledge of the normal principles and practice of cardiac anesthesia."
+},
+{
+"start": 29.12,
+"end": 35.44,
+"text": "A 68-year-old man presents an elective aortic valve replacement with coronary archibyeparthgrafting."
+},
+{
+"start": 35.44,
+"end": 40.64,
+"text": "What areas in the history are of particular relevance to your anesthetic management plan?"
+},
+{
+"start": 40.64,
+"end": 46.08,
+"text": "As always, to show your thinking clearly, it's a good idea to give an opening sentence"
+},
+{
+"start": 46.08,
+"end": 48.88,
+"text": "to show how you are going to continue with your answer."
+},
+{
+"start": 50.96,
+"end": 57.28,
+"text": "The three key areas to address are firstly the cardiac defect that has resulted in the need"
+},
+{
+"start": 57.28,
+"end": 62.96,
+"text": "for elective surgery, secondly the severity of impairment of cardiac function,"
+},
+{
+"start": 63.76,
+"end": 69.92,
+"text": "and thirdly any comorbidities. An initial assessment of the severity of the symptoms that"
+},
+{
+"start": 69.92,
+"end": 76.48,
+"text": "brought the patient to their doctor is important. The patient's exercise tolerance and how it has"
+},
+{
+"start": 76.48,
+"end": 81.76,
+"text": "changed over time and with treatment are important pieces of the history to bring out."
+},
+{
+"start": 82.72,
+"end": 89.12,
+"text": "I would quantify exercise tolerance using metabolic equivalents. I would hope to see an exercise"
+},
+{
+"start": 89.12,
+"end": 96.08,
+"text": "tolerance of greater than or equal to four mets, the equivalent of moderate exercise or climbing"
+},
+{
+"start": 96.08,
+"end": 102.96,
+"text": "a flight of stairs. Many patients presenting for cardiac surgery may have significant medical"
+},
+{
+"start": 102.96,
+"end": 108.48,
+"text": "comorbidities. These may have a common etiology to the cause of the cardiac problem."
+},
+{
+"start": 109.2,
+"end": 115.76,
+"text": "For example, congenital cardiac defects may be associated with other anatomical defects."
+},
+{
+"start": 116.88,
+"end": 123.44,
+"text": "Marcardial ischemia, secondary to coronary atheromatous disease, will be accompanied by peripheral"
+},
+{
+"start": 123.44,
+"end": 131.12,
+"text": "vasculatheromatous disease affecting other arteries such as the carotid, cerebral, and renal arteries."
+},
+{
+"start": 132.32,
+"end": 138.4,
+"text": "Diabetes is common for this patient group and is an underlying cause of ischemic heart disease."
+},
+{
+"start": 139.44,
+"end": 146.4,
+"text": "Smoking is also a risk factor and pulmonary disease such as bronchitis and emphysema are common."
+},
+{
+"start": 147.6,
+"end": 154.32,
+"text": "More general features in the history include a past anesthetic history, current medication,"
+},
+{
+"start": 154.32,
+"end": 161.76,
+"text": "past anesthetic experiences, allergies, dentition, and an assessment of the patient's airway will"
+},
+{
+"start": 161.76,
+"end": 168.08,
+"text": "need to be undertaken with a view to intubation. How do we classify aortic stenosis?"
+},
+{
+"start": 170.4,
+"end": 177.92,
+"text": "Stenosis may be mild, moderate, severe, or critical and can be classified according to the"
+},
+{
+"start": 177.92,
+"end": 185.2,
+"text": "mean pressure gradient across the valve and valve area. It is the valve area that is the key"
+},
+{
+"start": 185.2,
+"end": 195.68,
+"text": "factor determining flow. A normal aortic valve has a cross-sectional area of 2.5 to 3.5 cm squared."
+},
+{
+"start": 196.88,
+"end": 207.44,
+"text": "Mild stenosis has a mean gradient of less than 25 mm of mercury and a valve area of 1.3 to 2 cm squared."
+},
+{
+"start": 208.32,
+"end": 217.28,
+"text": "Moderate stenosis has a pressure gradient of 25 to 50 mm of mercury and a valve area of 1 to 1.3"
+},
+{
+"start": 217.28,
+"end": 225.28,
+"text": "cm squared and severe stenosis is when there is a gradient of greater than 50 mm of mercury"
+},
+{
+"start": 225.28,
+"end": 232.56,
+"text": "and a valve area of 1 cm squared. This is an indication for immediate surgical intervention."
+},
+{
+"start": 232.96,
+"end": 242.96,
+"text": "A valve area of less than 0.7 cm squared is critical and any demand for an increased cardiac output"
+},
+{
+"start": 242.96,
+"end": 247.76,
+"text": "will result in symptoms of angina, syncopy, and sudden death."
+},
+{
+"start": 247.76,
+"end": 252.36,
+"text": "What are the causes of aortic stenosis?"
+},
+{
+"start": 252.36,
+"end": 256.96,
+"text": "Aortic stenosis may result from degeneration and"
+},
+{
+"start": 257.12,
+"end": 264.96,
+"text": "calcification of the valve over time, rheumatic heart disease, or a congenitally by cuspid valve,"
+},
+{
+"start": 264.96,
+"end": 272.08,
+"text": "which affects 1 to 2% of the population. What are the signs and symptoms of aortic stenosis?"
+},
+{
+"start": 272.08,
+"end": 274.265,
+"text": "And why do they occur?"
+},
+{
+"start": 274.265,
+"end": 277.76,
+"text": "Aortic stenosis may be a symptomatic for years."
+},
+{
+"start": 278.48,
+"end": 286.08,
+"text": "The classical symptoms of angina, syncopy, and left ventricular failure may occur and"
+},
+{
+"start": 286.08,
+"end": 292.8,
+"text": "once this triad of symptoms is present, life expectancy is usually less than five years."
+},
+{
+"start": 294.16,
+"end": 302.08,
+"text": "The signs that may be present include a narrowed pulse pressure, slow rising peripheral pulses,"
+},
+{
+"start": 302.08,
+"end": 308.96,
+"text": "and a tapping apex beat which may or may not be displaced depending on disease severity."
+},
+{
+"start": 309.92,
+"end": 315.28,
+"text": "Usually an ejection systolic murmur would be audible in the aortic area,"
+},
+{
+"start": 315.28,
+"end": 320.32,
+"text": "which may radiate to the carotids and become louder on expiration."
+},
+{
+"start": 321.68,
+"end": 329.6,
+"text": "Aortic stenosis results in concentric hypertrophy of the left ventricle and a fixed cardiac output state."
+},
+{
+"start": 330.72,
+"end": 336.32,
+"text": "The hypertrophied ventricle is less compliant and with greater muscle mass and higher"
+},
+{
+"start": 336.32,
+"end": 342.56,
+"text": "diastolic pressures results in higher myocardial oxygen demand and lower supply."
+},
+{
+"start": 343.44,
+"end": 351.44,
+"text": "This is why angina pectoris develops. Loss of recoil reduces diastolic filling and"
+},
+{
+"start": 351.44,
+"end": 358.16,
+"text": "atrial contribution to ventricular filling becomes more important, so atrial fibrillation can"
+},
+{
+"start": 358.16,
+"end": 366.08,
+"text": "trigger decomposition. A significant fall in systemic vascular resistance will precipitate a"
+},
+{
+"start": 366.08,
+"end": 372.8,
+"text": "drastic fall in blood pressure that can result in the symptoms of syncopy and also a fall in"
+},
+{
+"start": 372.8,
+"end": 380.16,
+"text": "coronary perfusion pressure leading to myocardial ischemia. What investigations are of particular"
+},
+{
+"start": 380.16,
+"end": 383.46,
+"text": "importance for this patient's anaesthetic management?"
+},
+{
+"start": 383.46,
+"end": 388.96,
+"text": "For this gentleman, a 12 lead ECG will also be"
+},
+{
+"start": 388.96,
+"end": 394.88,
+"text": "a value in assessing the rate, rhythm, axis and any conduction abnormalities."
+},
+{
+"start": 395.84,
+"end": 403.28,
+"text": "To demonstrate the severity of myocardial ischemia, an exercise ECG may need to be performed"
+},
+{
+"start": 403.28,
+"end": 410.96,
+"text": "to show when ischemic changes are provoked and what the changes in rhythm, rate, arterial pressure"
+},
+{
+"start": 410.96,
+"end": 418.8,
+"text": "and conduction result from increased activity. Debuted mean stress testing may be helpful if"
+},
+{
+"start": 418.8,
+"end": 425.36,
+"text": "the patient is unable to exercise due to other comorbidities such as severe osteoarthritis."
+},
+{
+"start": 427.44,
+"end": 433.92,
+"text": "I would expect there to be up-to-date studies demonstrating the area and pressure gradient"
+},
+{
+"start": 433.92,
+"end": 440.96,
+"text": "across his aortic valve has he has been listed for an aortic valve replacement. He may have had a"
+},
+{
+"start": 440.96,
+"end": 448.64,
+"text": "recent trans thoracic echocardiogram or a transisophageal echocardiogram. The latter provides"
+},
+{
+"start": 448.64,
+"end": 457.36,
+"text": "better images for assessment of valvular size, function and dynamics. A recent angiogram would be"
+},
+{
+"start": 457.36,
+"end": 463.84,
+"text": "useful to demonstrate abnormalities of the flow through his coronary arteries and to determine"
+},
+{
+"start": 463.84,
+"end": 471.12,
+"text": "indices of his left ventricular function. From these investigations, the degree of valvular"
+},
+{
+"start": 471.12,
+"end": 478.16,
+"text": "disease and cardiac impairment can be determined which will help us decide upon the anaesthetic approach"
+},
+{
+"start": 478.16,
+"end": 482.8,
+"text": "and appropriately predict risk. What are the principles of how you would"
+},
+{
+"start": 482.8,
+"end": 486.672,
+"text": "ennecetize a patient with aortic stenosis?"
+},
+{
+"start": 486.672,
+"end": 492.48,
+"text": "The principles to ennecetizing a patient with aortic stenosis"
+},
+{
+"start": 492.48,
+"end": 500.72,
+"text": "are to avoid decompensation. Myocardial oxygen supply must be maintained by avoiding a drop in"
+},
+{
+"start": 500.72,
+"end": 508.24,
+"text": "systemic vascular resistance and avoiding tachycardias. Arithmias must be avoided,"
+},
+{
+"start": 508.24,
+"end": 514.96,
+"text": "particularly atrial fibrillation, as atrial contraction plays an important part in ventricular"
+},
+{
+"start": 514.96,
+"end": 521.84,
+"text": "filling. Intravascular volume should be optimal to help maintain cardiac output."
+},
+{
+"start": 522.88,
+"end": 525.28,
+"text": "Would you offer a premed to a patient such as this?"
+},
+{
+"start": 525.76,
+"end": 533.92,
+"text": "The preoperative visit brings the opportunity to make the patient's acquaintance and establish"
+},
+{
+"start": 533.92,
+"end": 540.96,
+"text": "some trust and should include a full discussion of what the patient will experience and the risks"
+},
+{
+"start": 540.96,
+"end": 548.56,
+"text": "associated with the surgery and anesthesia. A preoperative sedative can be useful to reduce the"
+},
+{
+"start": 548.56,
+"end": 554.56,
+"text": "cardiovascular effects of anxiety, including the effects of increased cataclysmines."
+},
+{
+"start": 555.76,
+"end": 558.96,
+"text": "Describe how you would induce anesthesia for this patient."
+},
+{
+"start": 559.6,
+"end": 564.8,
+"text": "Here it pays to visualize what you do in practice and talk it through step-by-step."
+},
+{
+"start": 565.52,
+"end": 571.28,
+"text": "An examiner will not expect you to have extensive first-hand experience of cardiac anesthesia,"
+},
+{
+"start": 571.28,
+"end": 576.88,
+"text": "but knowledge of the principles of managing patients with severe cardiac disease will be required."
+},
+{
+"start": 576.96,
+"end": 586.24,
+"text": "All anaesthetic and resuscitation drugs, equipment and staff should be ready before the patient"
+},
+{
+"start": 586.24,
+"end": 595.36,
+"text": "arrives in the anaesthetic room. Ina tropes, vasopressors and vasodilators must be prepared in advance."
+},
+{
+"start": 596.88,
+"end": 604.72,
+"text": "Prior to induction of anaesthesia, continuous ECG monitoring using a CM-5 configuration,"
+},
+{
+"start": 604.72,
+"end": 610.56,
+"text": "oxygen saturations probe and invasive arterial monitoring should be established."
+},
+{
+"start": 611.28,
+"end": 614.56,
+"text": "It may be appropriate to monitor central venous pressure,"
+},
+{
+"start": 615.2,
+"end": 622.96,
+"text": "insert a pulmonary artery catheter or use non-invasive methods of cardiac output monitoring at this stage."
+},
+{
+"start": 624.4,
+"end": 631.52,
+"text": "At least one large bore intravenous cannula should be inserted whilst oxygen is administered"
+},
+{
+"start": 631.52,
+"end": 638.4,
+"text": "and the patients should be pre-oxygenated. If sedatives are administered as pre-medication"
+},
+{
+"start": 638.4,
+"end": 642.96,
+"text": "on the ward, oxygen therapy should commence at this early stage."
+},
+{
+"start": 644.0,
+"end": 649.92,
+"text": "The choice of anaesthetic agents is governed by the preference of the anesthetist and the"
+},
+{
+"start": 649.92,
+"end": 658.0,
+"text": "requirement for cardiovascular stability. Intravenous induction may be performed using a combination"
+},
+{
+"start": 658.0,
+"end": 665.52,
+"text": "of high-dose opioid such as 10-15 micrograms per kilo of fentanyl and a carefully"
+},
+{
+"start": 665.52,
+"end": 673.76,
+"text": "titrated intravenous induction agent such as propifol or thio pentone, while carefully monitoring"
+},
+{
+"start": 673.76,
+"end": 680.96,
+"text": "the arterial pressure. It is important to obtain the presser response to endotracheal intubation,"
+},
+{
+"start": 681.68,
+"end": 687.92,
+"text": "avoid myocardial depression and sudden decreases in systemic vascular resistance."
+},
+{
+"start": 689.84,
+"end": 697.44,
+"text": "Any adverse hemodynamic changes should be treated promptly. A muscle relaxant is given after"
+},
+{
+"start": 697.44,
+"end": 704.72,
+"text": "loss of consciousness and mask ventilation with oxygen performed with anesthesia being maintained"
+},
+{
+"start": 704.72,
+"end": 712.48,
+"text": "with a volatile agent such as civa fluorine or an infusion of propifol until neuromuscular blockade"
+},
+{
+"start": 712.48,
+"end": 719.12,
+"text": "is adequate for intubation. Once the airway has been secured with a tracheal tube,"
+},
+{
+"start": 719.12,
+"end": 725.6,
+"text": "mandatory ventilation is continued whilst a central venous catheter is inserted to provide"
+},
+{
+"start": 725.6,
+"end": 733.28,
+"text": "venous pressure monitoring and access for inotropic agents. Routine cannulation of the internal"
+},
+{
+"start": 733.28,
+"end": 739.68,
+"text": "jugular vein with a large bore sheath to allow flotation of a pulmonary artery catheter"
+},
+{
+"start": 739.68,
+"end": 747.36,
+"text": "introducer is advocated in many centres. Prior to surgery, the patient should have a urinary"
+},
+{
+"start": 747.36,
+"end": 754.48,
+"text": "catheter and a nasopharyngeal temperature probe inserted. A temperature probe positioned to"
+},
+{
+"start": 754.48,
+"end": 762.0,
+"text": "measure core temperature should be used. Capnography should be used as per the association guidelines."
+},
+{
+"start": 762.8,
+"end": 771.04,
+"text": "Some centres advocate cerebral perfusion and processed EEG monitoring during cardio-bulmonary bypass"
+},
+{
+"start": 771.04,
+"end": 780.0,
+"text": "as awareness during anesthesia is a recognised risk. Transysophagial echo is now used in most centres."
+},
+{
+"start": 781.52,
+"end": 788.24,
+"text": "Maintenance of anesthesia can be provided using a volatile agent or a total intravenous technique"
+},
+{
+"start": 788.32,
+"end": 796.16,
+"text": "with propifol and remyventinil. Increments of neuromuscular blockade and longer acting analgesics"
+},
+{
+"start": 796.16,
+"end": 803.76,
+"text": "will also be required. Nitrous oxide is best avoided because of cardiovascular depression"
+},
+{
+"start": 803.76,
+"end": 807.76,
+"text": "and there is a risk of expanding air bubbles within the circulation."
+},
+{
+"start": 809.04,
+"end": 811.751,
+"text": "What volatile agent would you use?"
+},
+{
+"start": 811.751,
+"end": 816.72,
+"text": "The volatile agent of choice is a subject of some debate,"
+},
+{
+"start": 817.44,
+"end": 824.32,
+"text": "with isofluorane particularly being implicated in coronary steel. This is when blood flow is"
+},
+{
+"start": 824.32,
+"end": 830.64,
+"text": "directed away from ischemic areas due to vasodilitation of healthy coronary arteries."
+},
+{
+"start": 831.44,
+"end": 838.24,
+"text": "However, this is not thought to be a major consideration clinically and isofluorane can be used."
+},
+{
+"start": 839.04,
+"end": 845.44,
+"text": "Desphluorane may be avoided as it can cause sympathetic stimulation and tachycardias should"
+},
+{
+"start": 845.44,
+"end": 849.493,
+"text": "be avoided. What can you tell me about ischemic preconditioning?"
+},
+{
+"start": 849.493,
+"end": 851.52,
+"text": "Don't panic if you don't"
+},
+{
+"start": 851.52,
+"end": 859.76,
+"text": "know much on this subject. If you get asked this, you're doing well. Ischemic preconditioning"
+},
+{
+"start": 859.76,
+"end": 866.96,
+"text": "involves the induction of short ischemic periods prior to a period of prolonged tissue ischemia."
+},
+{
+"start": 868.16,
+"end": 874.96,
+"text": "The brief ischemic periods have been shown to render the tissue more resistant to the adverse"
+},
+{
+"start": 874.96,
+"end": 882.16,
+"text": "effects of prolonged ischemia or reperfusion. The mechanism underlying this phenomenon"
+},
+{
+"start": 882.16,
+"end": 888.96,
+"text": "is thought to involve reactive oxygen species triggering the release of endogenous agents"
+},
+{
+"start": 888.96,
+"end": 898.8,
+"text": "such as adenosine, nitric oxide, heat shock protein, protein kinase C and mitochondrial ATP"
+},
+{
+"start": 899.52,
+"end": 905.92,
+"text": "potassium channels. Studies have shown that in addition to brief ischemic periods,"
+},
+{
+"start": 905.92,
+"end": 912.32,
+"text": "pharmacological agents, particularly the volatile agents can be used perioperatively"
+},
+{
+"start": 912.32,
+"end": 919.44,
+"text": "to precondition the macardium via similar pathways. What is cardiopulmonary bypass and what are"
+},
+{
+"start": 919.44,
+"end": 920.987,
+"text": "its functions?"
+},
+{
+"start": 920.987,
+"end": 928.72,
+"text": "Cardiopulmonary bypass is an extra-corporial circulation that takes over the"
+},
+{
+"start": 928.8,
+"end": 936.96,
+"text": "role of the heart and lungs to allow open heart surgery to proceed. That is, it allows continued"
+},
+{
+"start": 936.96,
+"end": 944.4,
+"text": "oxygenation and circulation of the blood. The functions are to allow surgical access to a"
+},
+{
+"start": 944.4,
+"end": 952.56,
+"text": "bloodless and motionless heart and provide the patient with oxygenated non-pulsatile blood flow"
+},
+{
+"start": 952.56,
+"end": 959.68,
+"text": "at a predetermined temperature and pressure. Carbon dioxide can also be removed from the blood"
+},
+{
+"start": 959.68,
+"end": 967.92,
+"text": "by the machine. Anesthetic vapor and vasopressors or vasodilators may be added to this flow."
+},
+{
+"start": 968.88,
+"end": 975.28,
+"text": "The cardiopulmonary bypass machine can also enable rapid cooling or heating of blood"
+},
+{
+"start": 975.28,
+"end": 982.0,
+"text": "whenever required and temperatures between 15 to 37 degrees Celsius can be used."
+},
+{
+"start": 983.12,
+"end": 986.32,
+"text": "Which operations require cardiopulmonary bypass?"
+},
+{
+"start": 988.72,
+"end": 996.96,
+"text": "Cardiopulmonary bypass is required for coronary artery bypass surgery, valve surgery, repair of"
+},
+{
+"start": 996.96,
+"end": 1005.6,
+"text": "large septal defects and congenital heart defects. It is also necessary for heart and or lung"
+},
+{
+"start": 1005.6,
+"end": 1013.36,
+"text": "transplants and repair of some aneurysms. Newer techniques are evolving, which avoid the use"
+},
+{
+"start": 1013.36,
+"end": 1021.92,
+"text": "of cardiopulmonary bypass. These include minimally invasive direct coronary artery bypass surgery,"
+},
+{
+"start": 1021.92,
+"end": 1030.08,
+"text": "robotic surgery or endovascular valve surgery. These techniques are referred to as off-pump surgery."
+},
+{
+"start": 1030.96,
+"end": 1034.32,
+"text": "What are the key steps in instituting cardiopulmonary bypass?"
+},
+{
+"start": 1036.48,
+"end": 1042.16,
+"text": "The skin will be prepared and draped by the surgical team and a median stenotomy will be"
+},
+{
+"start": 1042.16,
+"end": 1049.84,
+"text": "performed soon after skin incision. The surgical stimulation of this and perhaps concurrent harvesting"
+},
+{
+"start": 1049.84,
+"end": 1056.72,
+"text": "of leg veins may result in a surge in blood pressure and pulse rate, which will need intervention"
+},
+{
+"start": 1056.72,
+"end": 1065.28,
+"text": "without producing negative ionotropy. A short-acting opioid is often used. Blood samples"
+},
+{
+"start": 1065.36,
+"end": 1072.32,
+"text": "for measurement of baseline routine biochemical and hematological variables are sent prior to"
+},
+{
+"start": 1072.32,
+"end": 1080.48,
+"text": "cardiopulmonary bypass. Before the arterial and venous bypass canily are inserted, the patient"
+},
+{
+"start": 1080.48,
+"end": 1086.96,
+"text": "will need to be fully anticoagulated. Heparin should be administered via the central line"
+},
+{
+"start": 1087.04,
+"end": 1095.76,
+"text": "at a dose of 3mg or 300 international units per kilo. An activated clotting time should"
+},
+{
+"start": 1095.76,
+"end": 1104.16,
+"text": "be checked after 3 minutes to ensure adequate anticoagulation. The activated clotting time"
+},
+{
+"start": 1104.16,
+"end": 1112.24,
+"text": "should be 4 times normal, which is 100 to 140 seconds to allow bypass to proceed."
+},
+{
+"start": 1113.2,
+"end": 1120.56,
+"text": "The addition of pump priming solution to the extra-corporial circuit will result in an acute fall"
+},
+{
+"start": 1120.56,
+"end": 1126.88,
+"text": "in hematocrit during bypass, which potentially improves micro-circulatory blood flow."
+},
+{
+"start": 1127.84,
+"end": 1134.4,
+"text": "The solution can be crystalloid, such as heartmins, heparin and occasionally manitol."
+},
+{
+"start": 1135.28,
+"end": 1141.36,
+"text": "The systolic pressure may need to be reduced to 80 to 100 millimetres of mercury"
+},
+{
+"start": 1141.44,
+"end": 1146.8,
+"text": "to reduce the risk of aortic dissection at the time of aortic cross-clamping."
+},
+{
+"start": 1147.76,
+"end": 1154.88,
+"text": "Cardioplegia solution should be prepared and administered in a bubble-free pressurized circuit"
+},
+{
+"start": 1154.88,
+"end": 1162.24,
+"text": "if it is to be used. Once the patient is on bypass, the ventilator can be turned off"
+},
+{
+"start": 1162.24,
+"end": 1169.68,
+"text": "and an infusion of proper fall started or a volatile agent can be used by mounting the vaporizer"
+},
+{
+"start": 1169.76,
+"end": 1175.36,
+"text": "on the bypass machine. What are the key components of the Cardioplegia solution to the bypass circuit?"
+},
+{
+"start": 1176.08,
+"end": 1182.8,
+"text": "Remember to keep it simple. It's just a circuit with tubes in and out, a pump, an oxygenator,"
+},
+{
+"start": 1182.8,
+"end": 1188.16,
+"text": "and a heat exchanger. You may be asked to sketch a diagram of the Cardioplegia solution to the"
+},
+{
+"start": 1188.16,
+"end": 1192.0,
+"text": "bypass circuit, so it will be worth practicing this a few times."
+},
+{
+"start": 1192.24,
+"end": 1202.32,
+"text": "Venus canule from the superior and inferior Vena Kvi or right atrium drain blood into a reservoir."
+},
+{
+"start": 1203.44,
+"end": 1207.68,
+"text": "Filtered blood from the suction can be added to the reservoir also."
+},
+{
+"start": 1208.8,
+"end": 1216.16,
+"text": "The blood is passed through an oxygenator, normally a membrane oxygenator, and a heat exchanger"
+},
+{
+"start": 1216.16,
+"end": 1222.64,
+"text": "before being pumped through a filter into the arterial cannula, which is normally inserted"
+},
+{
+"start": 1222.64,
+"end": 1229.68,
+"text": "into the ascending aorta, distal to the cross clamp, so returning blood to the patient's circulation."
+},
+{
+"start": 1230.8,
+"end": 1233.259,
+"text": "What do you know about the blood pumps?"
+},
+{
+"start": 1233.259,
+"end": 1236.64,
+"text": "It is possible you could be asked to discuss the physics"
+},
+{
+"start": 1236.64,
+"end": 1244.88,
+"text": "of blood flow and the Hagen-Prassele equation within this topic. The pumps used are either roller"
+},
+{
+"start": 1244.88,
+"end": 1252.24,
+"text": "or centrifugal pumps and are required to deliver flow against resistance. They must avoid any"
+},
+{
+"start": 1252.24,
+"end": 1258.96,
+"text": "areas of blood stasis, potentially causing embelly or turbulence which may cause hemolosis."
+},
+{
+"start": 1259.84,
+"end": 1266.8,
+"text": "The pumps deliver a flow of 2.4 litres per minute per metre squared to correspond with a normal"
+},
+{
+"start": 1266.8,
+"end": 1274.4,
+"text": "cardiac index. In contrast to the physiological circulation, the flow delivered is non-pulsatile."
+},
+{
+"start": 1275.52,
+"end": 1280.4,
+"text": "You mentioned membrane oxygenators. Do you know any other types of oxygenators and the"
+},
+{
+"start": 1280.4,
+"end": 1283.429,
+"text": "advantages and disadvantages of each?"
+},
+{
+"start": 1283.429,
+"end": 1288.88,
+"text": "Yes, I am aware of membrane and bubble oxygenators."
+},
+{
+"start": 1289.68,
+"end": 1296.88,
+"text": "Membrane oxygenators are most commonly used. They contain hollow fibers giving a large surface"
+},
+{
+"start": 1296.88,
+"end": 1304.64,
+"text": "area for gas exchange which occurs down concentration gradients. Bubble oxygenators are when the gases"
+},
+{
+"start": 1304.64,
+"end": 1311.6,
+"text": "are bubbled through the blood but this leads to increased risk of air embolism and is less commonly used."
+},
+{
+"start": 1312.8,
+"end": 1316.4,
+"text": "What are the complications associated with cardiopulmonary bypass?"
+},
+{
+"start": 1318.64,
+"end": 1324.96,
+"text": "The complications of cardiopulmonary bypass relate to the circuit and to perfusion."
+},
+{
+"start": 1325.92,
+"end": 1333.28,
+"text": "Circuit-related complications include obstruction of the cannulae, failure of the oxygenator,"
+},
+{
+"start": 1333.28,
+"end": 1338.4,
+"text": "inadequate anti-coagulation causing embolism and aortic dissection."
+},
+{
+"start": 1339.44,
+"end": 1346.8,
+"text": "Air embolism is also a risk and hemorrhage can also occur during the surgery or postoperatively."
+},
+{
+"start": 1347.84,
+"end": 1354.64,
+"text": "Complications associated with perfusion include hypothermia, fluid overload,"
+},
+{
+"start": 1355.12,
+"end": 1362.24,
+"text": "myocardial stunning and coagulopathy which occurs particularly with pump times greater than 2 hours."
+},
+{
+"start": 1363.52,
+"end": 1370.56,
+"text": "Prolonged cardiopulmonary bypass can lead to release of cytokines and a systemic inflammatory"
+},
+{
+"start": 1370.56,
+"end": 1377.44,
+"text": "response resulting in organ dysfunction. This may clinically manifest as confusion,"
+},
+{
+"start": 1378.08,
+"end": 1386.64,
+"text": "renal dysfunction and failure, ischemic gut, thrombocytopenia and impaired gas exchange due to"
+},
+{
+"start": 1386.64,
+"end": 1394.4,
+"text": "ventilation perfusion mismatch. Hypothermia can occur and careful temperature management"
+},
+{
+"start": 1394.4,
+"end": 1398.88,
+"text": "and active rewarming are essential prior to coming off bypass."
+},
+{
+"start": 1400.08,
+"end": 1406.72,
+"text": "Electrolite and acid-based disturbances may also occur and should also be corrected prior to"
+},
+{
+"start": 1406.72,
+"end": 1416.16,
+"text": "coming off bypass. Seribrovascular events occur in between 1 and 5% of patients ranging from a"
+},
+{
+"start": 1416.16,
+"end": 1421.68,
+"text": "transient postoperative cognitive dysfunction to a major disabling stroke."
+},
+{
+"start": 1422.88,
+"end": 1425.92,
+"text": "What do you understand by the term myocardial preservation?"
+},
+{
+"start": 1428.16,
+"end": 1435.76,
+"text": "Myocardial preservation or protection aims to preserve myocardial function and prevent cell death."
+},
+{
+"start": 1436.88,
+"end": 1443.12,
+"text": "Cardioplegic solutions are used to achieve this. They are administered to the myocardium"
+},
+{
+"start": 1443.12,
+"end": 1451.76,
+"text": "to cause a diastolic electro-mechanical arrest. A cold solution can be used to reduce metabolic rate"
+},
+{
+"start": 1451.76,
+"end": 1459.76,
+"text": "and cardioplegia solution is stored at 4°C then injected into the coronary arteries or coronary"
+},
+{
+"start": 1459.76,
+"end": 1469.84,
+"text": "sinus. Cooling is also achieved with cardioplegia at 4°C poured into the pericardium and chambers"
+},
+{
+"start": 1469.84,
+"end": 1479.76,
+"text": "to achieve a uniformly cooled heart at between 10 and 12°C. Further doses of cardioplegia"
+},
+{
+"start": 1479.76,
+"end": 1487.84,
+"text": "are required every 20 minutes or when electrical activity returns. The core body temperature"
+},
+{
+"start": 1487.84,
+"end": 1497.2,
+"text": "is allowed to fall to a target value of between 28 and 32°C. Modifications of this technique"
+},
+{
+"start": 1497.28,
+"end": 1502.96,
+"text": "are used in different centres. What is the composition of cardioplegic solution?"
+},
+{
+"start": 1505.44,
+"end": 1512.64,
+"text": "There are a number of different formulations. These are crystalloid or blood-based solutions"
+},
+{
+"start": 1512.64,
+"end": 1520.32,
+"text": "to which a number of ingredients are added. Ringer's lactate, dextrose and saline dextrose"
+},
+{
+"start": 1520.4,
+"end": 1528.48,
+"text": "solutions have all been used. Potassium is the agent used to induce cardiac arrest. It is added"
+},
+{
+"start": 1528.48,
+"end": 1536.56,
+"text": "at a concentration of 20mm per litre potassium chloride to depolarise macardial cells with"
+},
+{
+"start": 1536.56,
+"end": 1545.52,
+"text": "procane as a membrane stabilising agent and magnesium may also be added. The cardioplegia solution"
+},
+{
+"start": 1545.6,
+"end": 1553.68,
+"text": "is stored at 4°C and is rapidly infused under pressure, making sure no air bubbles enter the"
+},
+{
+"start": 1553.68,
+"end": 1561.12,
+"text": "coronary circulation. There is some debate as to whether blood cardioplegia is superior to its"
+},
+{
+"start": 1561.12,
+"end": 1567.12,
+"text": "crystalloid counterpart due to the theoretical advantage of oxygen carrying capacity."
+},
+{
+"start": 1568.32,
+"end": 1570.48,
+"text": "What events occur when coming off bypass?"
+},
+{
+"start": 1570.88,
+"end": 1579.6,
+"text": "There must be clear communication between the surgeon, anesthetist and perfusionist."
+},
+{
+"start": 1580.32,
+"end": 1590.08,
+"text": "The patient's temperature should be returned to 37°C, the potassium should be 4-5mm per litre"
+},
+{
+"start": 1590.08,
+"end": 1599.92,
+"text": "and the hematocrit should be greater than 24%. A sinus rate of 70-100 beats per minute is desirable"
+},
+{
+"start": 1600.48,
+"end": 1608.56,
+"text": "and if sinus rhythm does not return spontaneously, DC cardioversion or an internal defibrillator"
+},
+{
+"start": 1608.56,
+"end": 1615.76,
+"text": "or temporary pacing wires may be needed. The venous pump is gradually restricted,"
+},
+{
+"start": 1615.76,
+"end": 1622.72,
+"text": "so allowing venous return back into the right atrium. As cardiac activity returns,"
+},
+{
+"start": 1622.72,
+"end": 1628.96,
+"text": "blood begins to circulate into the pulmonary vasculature and artificial ventilation with"
+},
+{
+"start": 1628.96,
+"end": 1637.04,
+"text": "oxygen and an inhalational volatile agent is recommended. Once the ventricles are contracting well,"
+},
+{
+"start": 1637.04,
+"end": 1645.52,
+"text": "the circulating volume is returned to the heart. Protamine, 1mg per 100 units of heparin,"
+},
+{
+"start": 1645.52,
+"end": 1653.2,
+"text": "is administered by slow infusion to reverse the effects of heparin, but only when surgically"
+},
+{
+"start": 1653.2,
+"end": 1658.4,
+"text": "indicated and at this point the perfusionist must turn off the suction."
+},
+{
+"start": 1659.52,
+"end": 1667.6,
+"text": "Protamine may precipitate systemic hypotension, pulmonary vasoconstriction and anaphylaxis."
+},
+{
+"start": 1668.72,
+"end": 1671.6,
+"text": "What investigation should be performed post-biparse?"
+},
+{
+"start": 1673.84,
+"end": 1681.28,
+"text": "Serum samples should be taken for an activated clotting time, hematology, biochemistry"
+},
+{
+"start": 1681.28,
+"end": 1688.24,
+"text": "and coagulation screen and an arterial blood cast should be taken to allow correction of disturbances."
+},
+{
+"start": 1689.52,
+"end": 1692.08,
+"text": "What are the important features of post-operative care?"
+},
+{
+"start": 1694.64,
+"end": 1698.8,
+"text": "The patient should be looked after in a critical care environment,"
+},
+{
+"start": 1698.8,
+"end": 1704.32,
+"text": "with invasive monitoring and appropriately experienced nursing and medical care."
+},
+{
+"start": 1705.04,
+"end": 1710.96,
+"text": "The patient will usually require a period of sedation and ventilation post-operatively."
+},
+{
+"start": 1712.0,
+"end": 1718.48,
+"text": "The length of time will depend on which anesthetic drugs and analgesic drugs are used"
+},
+{
+"start": 1718.48,
+"end": 1725.28,
+"text": "and whether the patient is stable cardiovascular. Fast-track cardiac anesthesia,"
+},
+{
+"start": 1725.28,
+"end": 1731.84,
+"text": "meaning excavation within eight hours after cardiac surgery, has been established as routine"
+},
+{
+"start": 1731.84,
+"end": 1737.92,
+"text": "in many cardiac centres in the world. The patient should be normothermic,"
+},
+{
+"start": 1737.92,
+"end": 1745.28,
+"text": "hemodynamically stable and have any acid-base or electrolyte disturbances corrected prior to"
+},
+{
+"start": 1745.28,
+"end": 1752.96,
+"text": "excavation. Most patients will require volume expansion as they warm up, and are high"
+},
+{
+"start": 1752.96,
+"end": 1760.4,
+"text": "urine output as a result of the filtration of the pump prime can lead to hypocholemia."
+},
+{
+"start": 1761.6,
+"end": 1767.52,
+"text": "Bleeding from the chest or the pericardial drains in the post-operative period may need"
+},
+{
+"start": 1767.52,
+"end": 1775.04,
+"text": "investigating, necessitating the administration of blood, platelets, fresh frozen plasma,"
+},
+{
+"start": 1775.04,
+"end": 1782.0,
+"text": "or more protamine. If bleeding continues, then surgical exploration may be required."
+},
+{
+"start": 1782.96,
+"end": 1790.16,
+"text": "Once exhumated, analgesia can be maintained using patient-controlled opioid analgesia"
+},
+{
+"start": 1790.16,
+"end": 1797.44,
+"text": "and regular paracetamol. High thoracic epidural anesthesia provides good hemodinamidum"
+},
+{
+"start": 1797.44,
+"end": 1805.2,
+"text": "and anachystability throughout surgery, superior analgesia, facilitating respiratory movements,"
+},
+{
+"start": 1805.2,
+"end": 1811.12,
+"text": "and adequate muscle tone, all necessary criteria for safe early excavation."
+},
+{
+"start": 1812.4,
+"end": 1819.36,
+"text": "Centres using this technique claim that immediate excavation at the end of surgery is possible."
+},
+{
+"start": 1819.36,
+"end": 1827.6,
+"text": "Extubation is not contraindicated if the patient is dependent on moderate doses of ionotropes."
+}
+]

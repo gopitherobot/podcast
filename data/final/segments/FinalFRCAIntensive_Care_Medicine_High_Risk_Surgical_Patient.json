@@ -1,0 +1,837 @@
+[
+{
+"start": 0.0,
+"end": 2.4,
+"text": "The high-risk surgical patient."
+},
+{
+"start": 2.4,
+"end": 8.24,
+"text": "This topic would be most likely to appear as either a long or short clinical case,"
+},
+{
+"start": 8.24,
+"end": 12.88,
+"text": "as it allows ample opportunity to discuss common clinical problems."
+},
+{
+"start": 12.88,
+"end": 16.08,
+"text": "It could follow on from some relevant basic science,"
+},
+{
+"start": 16.08,
+"end": 19.84,
+"text": "for example, the stress response to surgery."
+},
+{
+"start": 19.84,
+"end": 24.24,
+"text": "Have you any idea of mortality rates after surgery in the UK?"
+},
+{
+"start": 25.2,
+"end": 34.72,
+"text": "Data from NC Pod puts 30-day mortality somewhere between 0.7 and 1.7 percent for all operations."
+},
+{
+"start": 35.52,
+"end": 45.2,
+"text": "Using a sample of over 4 million operations between 1999 and 2004 from ICNARC and CHKS,"
+},
+{
+"start": 45.76,
+"end": 54.4,
+"text": "overall 30-day mortality after elective surgery is approximately 0.5 percent and 5.5 percent after"
+},
+{
+"start": 54.4,
+"end": 61.68,
+"text": "emergency surgery. This data also showed that a small group of patients accounted for the majority"
+},
+{
+"start": 61.68,
+"end": 68.64,
+"text": "of deaths. About 1 in 8 patients were in this high-risk group that had a crude mortality rate"
+},
+{
+"start": 68.64,
+"end": 78.4,
+"text": "after all surgery of 12.5 percent. Interestingly, in absolute terms, this group accounted for over 80"
+},
+{
+"start": 78.4,
+"end": 85.04,
+"text": "percent of the total number of deaths, but fewer than 15 percent of them were admitted to an ICU."
+},
+{
+"start": 86.16,
+"end": 88.88,
+"text": "Which groups of patients have higher mortality rates?"
+},
+{
+"start": 90.88,
+"end": 98.08,
+"text": "There are patient and surgery-related factors. NC Pod have shown that mortality increased"
+},
+{
+"start": 98.08,
+"end": 105.44,
+"text": "with age. Over 70s have a quarter of all operations, but suffer 3-4 of all deaths."
+},
+{
+"start": 106.4,
+"end": 113.36,
+"text": "Comorbidity, especially heart failure and current physiological status are also important."
+},
+{
+"start": 114.24,
+"end": 121.52,
+"text": "With regard to surgical factors, mortality increases with emergency surgery and with major"
+},
+{
+"start": 121.52,
+"end": 128.96,
+"text": "and major plus procedures, laparotomies for example. These operations are generally longer"
+},
+{
+"start": 128.96,
+"end": 135.76,
+"text": "and result in more tissue damage. You could add anesthetic-related factors as there is data to"
+},
+{
+"start": 135.76,
+"end": 144.0,
+"text": "suggest that fluid management, location of post-operative care and even analgesic technique influences"
+},
+{
+"start": 144.0,
+"end": 149.04,
+"text": "mortality in high-risk patients. How would you define high-risk?"
+},
+{
+"start": 149.44,
+"end": 158.24,
+"text": "Risk is difficult to define and means different things to different people, so this is somewhat"
+},
+{
+"start": 158.24,
+"end": 166.64,
+"text": "subjective. Practically speaking, a common threshold is to consider a patient or procedure high-risk,"
+},
+{
+"start": 166.64,
+"end": 174.32,
+"text": "if mortality is estimated at over 5 percent or twice the usual mortality associated with that"
+},
+{
+"start": 174.4,
+"end": 181.92,
+"text": "procedure. More NC Pod data shows that surgeons miss one in three high-risk patients,"
+},
+{
+"start": 181.92,
+"end": 188.0,
+"text": "if asked to identify them preoperatively. So how can these patients be identified beforehand?"
+},
+{
+"start": 189.28,
+"end": 192.36,
+"text": "Are any tests any better than surgeons?"
+},
+{
+"start": 192.36,
+"end": 196.32,
+"text": "I don't know, but I think it unlikely that"
+},
+{
+"start": 196.32,
+"end": 202.48,
+"text": "anesthetists are much better than surgeons in this regard. It is probably better to use more"
+},
+{
+"start": 202.48,
+"end": 208.24,
+"text": "objective means of assessment than personal opinion, and there are a number of assessment and"
+},
+{
+"start": 208.24,
+"end": 214.88,
+"text": "prediction tools that can be applied in the preoperative clinic or at the bedside to estimate risk."
+},
+{
+"start": 215.84,
+"end": 222.48,
+"text": "Both patient risk and surgical risk need to be evaluated, but the latter should be easier"
+},
+{
+"start": 222.48,
+"end": 229.68,
+"text": "as more surgeon, unit and national data on complication rates, including mortality is available"
+},
+{
+"start": 229.68,
+"end": 234.48,
+"text": "to use as a benchmark. What assessment and prediction tools do you know?"
+},
+{
+"start": 236.96,
+"end": 244.4,
+"text": "There are checklists and scores based on a clinical history examination and simple lab tests,"
+},
+{
+"start": 244.4,
+"end": 250.64,
+"text": "and then there are those that involve more sophisticated investigation. The Goldman and"
+},
+{
+"start": 250.64,
+"end": 258.08,
+"text": "Dezky scores each use slightly different factors weighted in slightly different ways to produce"
+},
+{
+"start": 258.08,
+"end": 263.36,
+"text": "estimates of the risk of cardiac death or cardiac complications postoperatively,"
+},
+{
+"start": 264.08,
+"end": 270.8,
+"text": "whereas the possum score estimates mortality and all not just cardiac morbidity."
+},
+{
+"start": 271.92,
+"end": 277.2,
+"text": "Several authors have devised criteria for identifying high-risk patients,"
+},
+{
+"start": 277.2,
+"end": 284.16,
+"text": "but with less accurate estimates of risk. Moving on, cardiac investigations have dominated"
+},
+{
+"start": 284.16,
+"end": 291.04,
+"text": "the field of risk prediction in non-cardiac surgery, with the exception of thoracic surgery"
+},
+{
+"start": 291.04,
+"end": 299.84,
+"text": "where lung function testing is well established. Echo, stress echo, nuclear investigations and even"
+},
+{
+"start": 299.84,
+"end": 306.64,
+"text": "angiography are all used, but these are tests for the presence or absence of cardiac disease"
+},
+{
+"start": 306.64,
+"end": 313.84,
+"text": "and are not preoperative screening tests. Recently, interest has grown in functional tests of the"
+},
+{
+"start": 313.84,
+"end": 320.4,
+"text": "cardiac respiratory system, such as quantification of activities of daily living, using metabolic"
+},
+{
+"start": 320.4,
+"end": 327.2,
+"text": "equivalents or METS, six-minute or shuttle walks or cardiopulmonary exercise testing."
+},
+{
+"start": 328.16,
+"end": 329.675,
+"text": "Why is this?"
+},
+{
+"start": 329.675,
+"end": 336.24,
+"text": "What is seen as more important is the functional ability of the heart,"
+},
+{
+"start": 336.24,
+"end": 342.96,
+"text": "not merely the presence or absence of coronary artery disease. Even the Goldman index reflects"
+},
+{
+"start": 342.96,
+"end": 350.24,
+"text": "this as the highest weighting for any score is for heart failure. Individual patient risk"
+},
+{
+"start": 350.24,
+"end": 356.72,
+"text": "depends on individual physiological reserve and this cannot be assessed by history and clinical"
+},
+{
+"start": 356.72,
+"end": 361.36,
+"text": "examination alone. Why identify these patients preoperatively?"
+},
+{
+"start": 361.36,
+"end": 366.0,
+"text": "First, so that the patient can be"
+},
+{
+"start": 366.0,
+"end": 372.8,
+"text": "given accurate information about the likely risks of the procedure, and second, so that the"
+},
+{
+"start": 372.8,
+"end": 378.8,
+"text": "additional resources can be used to reduce these risks and increase the chances of survival."
+},
+{
+"start": 379.6,
+"end": 386.8,
+"text": "These resources, for example, intensive care beds are expensive and scarce, so must be used"
+},
+{
+"start": 386.8,
+"end": 392.88,
+"text": "to greatest effect. What you understand by the terms optimization and goal-directed therapy?"
+},
+{
+"start": 393.12,
+"end": 402.64,
+"text": "Goal-directed therapy is a term used widely in anesthesia and critical care that usually refers to"
+},
+{
+"start": 402.64,
+"end": 409.68,
+"text": "more or less protocolized care aimed at achieving a set of predominantly hemodynamic goals that have"
+},
+{
+"start": 409.68,
+"end": 416.8,
+"text": "been identified with improved outcome in a clearly defined group of patients. Optimization"
+},
+{
+"start": 416.88,
+"end": 421.76,
+"text": "refers more specifically to this process in the context of perioperative care."
+},
+{
+"start": 423.12,
+"end": 425.6,
+"text": "What is the principle behind goal-directed therapy?"
+},
+{
+"start": 427.84,
+"end": 434.32,
+"text": "It was first noted over 40 years ago that patients who could not increase their cardiac output"
+},
+{
+"start": 434.32,
+"end": 442.32,
+"text": "postoperatively had a higher mortality, and in the 80s this observation was again made by Schumaker"
+},
+{
+"start": 442.32,
+"end": 450.08,
+"text": "in trauma patients. It was thought that cardiac ischemia and organ failure was caused by low"
+},
+{
+"start": 450.08,
+"end": 457.68,
+"text": "cardiac output and reduced oxygen delivery, so it was hypothesized that increasing cardiac output"
+},
+{
+"start": 457.68,
+"end": 463.84,
+"text": "and oxygen delivery to the levels attained by survivors would lead to reduced mortality."
+},
+{
+"start": 464.72,
+"end": 471.76,
+"text": "In a landmark trial, he was able to show that achieving oxygen delivery goals with oxygen,"
+},
+{
+"start": 471.76,
+"end": 478.48,
+"text": "fluids and ionotropes mortality was reduced, but there are some methodological concerns."
+},
+{
+"start": 479.44,
+"end": 486.32,
+"text": "The modern conception of goal-directed therapy also concentrates on oxygen supply demand"
+},
+{
+"start": 486.32,
+"end": 494.0,
+"text": "imbalance but less on cardiac ischemia. The stress response to surgery imposes the extra"
+},
+{
+"start": 494.0,
+"end": 501.68,
+"text": "oxygen demand for adequate mitochondrial generation of ATP required primarily for wound healing."
+},
+{
+"start": 502.08,
+"end": 510.56,
+"text": "And the postoperative inflammatory response. This is met by increasing cardiac output and oxygen"
+},
+{
+"start": 510.56,
+"end": 518.08,
+"text": "extraction. Patients with an inability to respond to this increase in demand are those who are at"
+},
+{
+"start": 518.08,
+"end": 525.28,
+"text": "risk of complications as mitochondrial function is affected by prolonged inadequate oxygen delivery."
+},
+{
+"start": 526.16,
+"end": 533.44,
+"text": "On this view, complications other than cardiac ischemia and macadial infarction are accounted for"
+},
+{
+"start": 533.44,
+"end": 540.4,
+"text": "as mitochondrial dysfunction leads to immunosuppression and is thought to underline multi-organ failure."
+},
+{
+"start": 541.12,
+"end": 545.2,
+"text": "It also explains why heart failure is so significant,"
+},
+{
+"start": 545.2,
+"end": 550.72,
+"text": "why lower central venous oxygen saturation identifies a high risk group,"
+},
+{
+"start": 550.8,
+"end": 557.52,
+"text": "and why functional tests like CPX testing are good at predicting postoperative complications."
+},
+{
+"start": 559.04,
+"end": 561.449,
+"text": "Practically speaking, how would you go about it?"
+},
+{
+"start": 561.449,
+"end": 564.16,
+"text": "Let us say your face with an 81-year-old woman"
+},
+{
+"start": 564.16,
+"end": 570.56,
+"text": "presenting for elective AP resection with cardiomyopathy and COPD. Her cardiopulmonary test shows an"
+},
+{
+"start": 570.56,
+"end": 574.8,
+"text": "aerobic threshold of 10.5 ml per kilogram per minute without aschemia."
+},
+{
+"start": 575.44,
+"end": 580.32,
+"text": "Remember to answer the question folks, you have been asked how you would actually go about"
+},
+{
+"start": 580.32,
+"end": 585.84,
+"text": "anaesthetizing this patient and not how it could be done in an ideal world. Focus on the"
+},
+{
+"start": 585.84,
+"end": 590.24,
+"text": "gold-directed therapy aspect as this is the topic you are being examined on."
+},
+{
+"start": 592.48,
+"end": 600.08,
+"text": "Both the operation and cardiopulmonary exercise results indicate a high risk procedure as an"
+},
+{
+"start": 600.08,
+"end": 607.12,
+"text": "anaerobic threshold of 11 is usually taken as the cutoff point. Prior to admission,"
+},
+{
+"start": 607.2,
+"end": 613.52,
+"text": "this patient's medical therapy should be reviewed by her consultant physician and optimised,"
+},
+{
+"start": 613.52,
+"end": 617.52,
+"text": "and an intensive care bed should be arranged for postoperative care."
+},
+{
+"start": 618.32,
+"end": 624.88,
+"text": "I would plan to use gold-directed therapy, so I would use full hemodynamic monitoring,"
+},
+{
+"start": 624.88,
+"end": 631.44,
+"text": "including cardiac output monitoring, as relying on menatereal pressure and central venous"
+},
+{
+"start": 631.44,
+"end": 638.56,
+"text": "pressure alone does not allow the calculation of oxygen delivery, and both may be normal when"
+},
+{
+"start": 638.56,
+"end": 645.76,
+"text": "cardiac output is insufficient. In an ideal world, the intensive care bed would be available"
+},
+{
+"start": 645.76,
+"end": 652.24,
+"text": "preoperatively so that the monitoring and therapy could be started in advance, but this is rarely"
+},
+{
+"start": 652.24,
+"end": 660.08,
+"text": "possible. In practice, most patients achieve the targets with fluid supplementation alone,"
+},
+{
+"start": 660.08,
+"end": 667.2,
+"text": "and a minority need ionotropes. The highest risk time for problems is intraoperatively,"
+},
+{
+"start": 667.2,
+"end": 674.08,
+"text": "and within the first eight hours postoperatively. Although the stress response does go on longer than"
+},
+{
+"start": 674.08,
+"end": 680.08,
+"text": "this, effective therapy during this period prevents complications days after surgery."
+},
+{
+"start": 680.48,
+"end": 683.12,
+"text": "What cardiac output monitoring would you use?"
+},
+{
+"start": 685.44,
+"end": 691.84,
+"text": "There is no evidence to suggest that one cardiac output monitor is any better than another,"
+},
+{
+"start": 691.84,
+"end": 697.2,
+"text": "so I would use whatever was available in my current hospital. Similarly,"
+},
+{
+"start": 697.2,
+"end": 703.12,
+"text": "debutamine, dopexamine, and adrenaline have all been used successfully,"
+},
+{
+"start": 703.12,
+"end": 709.2,
+"text": "so I would probably use debutamine as an ionotrop, as it is the drug with which I'm most familiar"
+},
+{
+"start": 709.36,
+"end": 716.8,
+"text": "for that indication. What seems to be important is the achievement of appropriate targets before"
+},
+{
+"start": 716.8,
+"end": 724.4,
+"text": "organ failure can occur rather than how you do it. I agree. Now we could go into more detail about"
+},
+{
+"start": 724.4,
+"end": 728.8,
+"text": "the practical aspects. I'd be interested in your views of the use of blood, for example,"
+},
+{
+"start": 728.8,
+"end": 734.0,
+"text": "or whether you will need to start pre-op. But for now, tell me, are there any dangers associated with"
+},
+{
+"start": 734.0,
+"end": 735.387,
+"text": "gold-direct therapy?"
+},
+{
+"start": 735.387,
+"end": 742.32,
+"text": "Yes. As with any intervention, there are risks and benefits."
+},
+{
+"start": 742.96,
+"end": 747.84,
+"text": "There are risks associated with the insertion of intravascular catheters,"
+},
+{
+"start": 747.84,
+"end": 753.28,
+"text": "with the fluids and drugs used, and with the use of cardiac output monitoring."
+},
+{
+"start": 754.08,
+"end": 761.44,
+"text": "The main problem seen with the drugs is tachycardia, which increases mycardial oxygen demand,"
+},
+{
+"start": 761.44,
+"end": 767.68,
+"text": "and this is a common reason for failure to achieve the goals. There is a danger with cardiac"
+},
+{
+"start": 767.68,
+"end": 773.76,
+"text": "output monitoring, particularly with the pulmonary artery catheter, that the measurement technique"
+},
+{
+"start": 773.76,
+"end": 778.88,
+"text": "and interpretation are done badly, so that the numbers produced are unreliable."
+},
+{
+"start": 780.32,
+"end": 782.96,
+"text": "Now, what about beta blockers?"
+},
+{
+"start": 782.96,
+"end": 788.24,
+"text": "Yes. There is considerable interest in beta blockers in high"
+},
+{
+"start": 788.24,
+"end": 794.4,
+"text": "risk patients, mainly because of their effects on reducing mycardial oxygen demand,"
+},
+{
+"start": 794.4,
+"end": 802.4,
+"text": "and increasing plaque stability. And the 2006 guidelines from the AHA recommend their use in"
+},
+{
+"start": 802.4,
+"end": 809.76,
+"text": "high risk patients, or high risk surgery. It must be said that none of these recommendations are"
+},
+{
+"start": 809.76,
+"end": 817.04,
+"text": "based on evidence from multiple randomized control trials, and the recent PoE study casts more"
+},
+{
+"start": 817.36,
+"end": 821.92,
+"text": "down on widespread use of beta blockers. What was the PoE's trial?"
+},
+{
+"start": 824.16,
+"end": 832.88,
+"text": "PoE's randomized over 8,000 patients to 30 days of metoprolol or placebo started two to four"
+},
+{
+"start": 832.88,
+"end": 840.08,
+"text": "hours prior to surgery. Although fewer patients in the metoprolol group had a mycardial infarction,"
+},
+{
+"start": 840.08,
+"end": 845.76,
+"text": "more patients had strokes or died. So when do you think beta blockers should be used?"
+},
+{
+"start": 848.0,
+"end": 853.6,
+"text": "Patients who are already taking beta blockers should remain on them, and those with an"
+},
+{
+"start": 853.6,
+"end": 859.36,
+"text": "independent indication should start, preferably well in advance of their operation."
+},
+{
+"start": 860.4,
+"end": 867.12,
+"text": "Those with a high risk of cardiac complications, or undergoing high risk surgery, are more difficult."
+},
+{
+"start": 867.84,
+"end": 873.44,
+"text": "At present, there is not enough evidence to make firm recommendations, but there may well be"
+},
+{
+"start": 873.52,
+"end": 880.0,
+"text": "groups of patients who will benefit from beta blockers. In the emergency setting, a cause for"
+},
+{
+"start": 880.0,
+"end": 886.56,
+"text": "tachycardia should be sought and corrected before even cautious use of beta blockers is considered."
+},
+{
+"start": 887.44,
+"end": 890.256,
+"text": "Could you combine beta blockers and gold-direct therapy?"
+},
+{
+"start": 890.256,
+"end": 890.96,
+"text": "Should you?"
+},
+{
+"start": 893.2,
+"end": 899.04,
+"text": "There is a practical problem in that patients taking beta blockers will be less susceptible to"
+},
+{
+"start": 899.12,
+"end": 904.32,
+"text": "the effects of Ina tropes, although there may still be beneficial beta two effects."
+},
+{
+"start": 905.12,
+"end": 910.16,
+"text": "There is no other reason why they could not be combined, and arguably they should,"
+},
+{
+"start": 910.16,
+"end": 916.16,
+"text": "as high risk patients may have multiple pathologies and benefit from multiple therapies."
+},
+{
+"start": 917.2,
+"end": 921.6,
+"text": "Beta blockers are used for different indications than gold-directed therapy."
+},
+{
+"start": 922.32,
+"end": 928.56,
+"text": "Withdrawal of beta blockers is also associated with significant morbidity and mortality."
+},
+{
+"start": 929.76,
+"end": 936.64,
+"text": "For patients stable on beta blockers, the cardiac adaptation of increased stroke volumes at"
+},
+{
+"start": 936.64,
+"end": 944.0,
+"text": "lower heart rates are ideal for the perioperative period, where an increase in cardiac output"
+},
+{
+"start": 944.0,
+"end": 950.8,
+"text": "by increased stroke volume is associated with less ischemia than by increased heart rate."
+},
+{
+"start": 951.84,
+"end": 958.96,
+"text": "Overall, the risks and benefits are likely to be related to the hemodynamic effects of beta blockers"
+},
+{
+"start": 959.52,
+"end": 966.96,
+"text": "especially if used acutely. More fluid may be required and greater attention to detail,"
+},
+{
+"start": 966.96,
+"end": 972.96,
+"text": "but that is no bad thing. There could be a role for new Ina tropes like Livo's cemendum."
+},
+{
+"start": 974.32,
+"end": 975.2,
+"text": "What about statins?"
+},
+{
+"start": 977.84,
+"end": 982.48,
+"text": "Statins have a number of effects, independent of their lipid lowering properties,"
+},
+{
+"start": 982.48,
+"end": 987.84,
+"text": "that are advantageous in the perioperative period. They are anti-inflammatory,"
+},
+{
+"start": 988.4,
+"end": 996.88,
+"text": "they reduce thrombosis, endothelial activation, platelet activation, and ischemia re-perfusion injury,"
+},
+{
+"start": 996.88,
+"end": 1002.32,
+"text": "and enhance fibrolysis and vasodilitation in the micro-circulation."
+},
+{
+"start": 1003.28,
+"end": 1010.08,
+"text": "Several cohort studies show increased cardiac morbidity and mortality risk if statins are"
+},
+{
+"start": 1010.08,
+"end": 1017.44,
+"text": "stopped perioperatively. A single small randomised control trial showed a reduction in death or"
+},
+{
+"start": 1017.44,
+"end": 1022.8,
+"text": "cardiac complications after vascular surgery in a group given a torver statin."
+},
+{
+"start": 1023.68,
+"end": 1030.4,
+"text": "Altogether, there is sufficient evidence to test the utility of statins in high risk patients,"
+},
+{
+"start": 1030.4,
+"end": 1034.88,
+"text": "but not enough yet to recommend initiation in those not already taking them."
+},
+{
+"start": 1036.0,
+"end": 1038.56,
+"text": "Why do you think gold-duret therapy is not more widely practiced?"
+},
+{
+"start": 1040.8,
+"end": 1047.2,
+"text": "I think that there are three main reasons. First, there is confusion because of conflicting"
+},
+{
+"start": 1047.2,
+"end": 1054.64,
+"text": "trial evidence and some skepticism about positive trials relating to their methodology and generalise"
+},
+{
+"start": 1054.64,
+"end": 1062.16,
+"text": "ability. Second, there is a problem of a limited number of critical care beds, both intensive care"
+},
+{
+"start": 1062.16,
+"end": 1069.12,
+"text": "and high dependency care. Finally, there is a reluctance to use pulmonary artery catheters"
+},
+{
+"start": 1069.12,
+"end": 1074.96,
+"text": "or other cardiac output monitoring, which may also be affected by availability of"
+},
+{
+"start": 1075.04,
+"end": 1078.72,
+"text": "and familiarity with the appropriate equipment in theatres."
+},
+{
+"start": 1080.16,
+"end": 1082.16,
+"text": "Thank you. We'll finish there."
+}
+]

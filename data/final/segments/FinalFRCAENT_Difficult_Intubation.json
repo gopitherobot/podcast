@@ -1,0 +1,637 @@
+[
+{
+"start": 0.0,
+"end": 6.0,
+"text": "Prediction of a difficult track hill intubation and the management of intubation difficulties."
+},
+{
+"start": 6.0,
+"end": 11.0,
+"text": "In your day to day practice, how do you attempt to predict a difficult track hill intubation?"
+},
+{
+"start": 11.0,
+"end": 16.0,
+"text": "Remember to classify your answer. A great way to approach this question is"
+},
+{
+"start": 16.0,
+"end": 22.0,
+"text": "History, Examination and Investigations. There are a lot of different aspects to remember here."
+},
+{
+"start": 22.0,
+"end": 26.0,
+"text": "It may help to jot things down on a piece of paper."
+},
+{
+"start": 26.0,
+"end": 31.0,
+"text": "There are many factors that might contribute to a difficult intubation."
+},
+{
+"start": 31.0,
+"end": 36.0,
+"text": "I therefore approach airway assessment in a systematic way."
+},
+{
+"start": 36.0,
+"end": 40.0,
+"text": "I take a full medical and anaesthetic history from the patient,"
+},
+{
+"start": 40.0,
+"end": 45.0,
+"text": "paying particular attention to previous airway management."
+},
+{
+"start": 45.0,
+"end": 50.0,
+"text": "The patient may have been told that they are difficult to intubate"
+},
+{
+"start": 50.0,
+"end": 55.0,
+"text": "and may even have been given a card, letter or medical hurt bracelet."
+},
+{
+"start": 55.0,
+"end": 60.0,
+"text": "They may have medical conditions which are associated with difficult intubation"
+},
+{
+"start": 60.0,
+"end": 65.0,
+"text": "such as rheumatoid arthritis or ankylosing spondylitis."
+},
+{
+"start": 65.0,
+"end": 70.0,
+"text": "I check previous anaesthetic charts for airway difficulties and"
+},
+{
+"start": 70.0,
+"end": 77.0,
+"text": "Kormak and Lehane gradings, bearing in mind that these may have changed over time."
+},
+{
+"start": 77.0,
+"end": 81.0,
+"text": "I then examine the patient. On general examination,"
+},
+{
+"start": 81.0,
+"end": 87.0,
+"text": "findings that are associated with difficult intubation are obesity, pregnancy,"
+},
+{
+"start": 87.0,
+"end": 94.0,
+"text": "large breasts, a short thick neck, goiter, hematoma or other mass in the neck,"
+},
+{
+"start": 94.0,
+"end": 102.0,
+"text": "micro or macrognathy, prominent upper incisors, high arched palate, large tongue,"
+},
+{
+"start": 102.0,
+"end": 109.0,
+"text": "undilimited mouth opening. Are there any more specific airway assessments that we use?"
+},
+{
+"start": 109.0,
+"end": 113.0,
+"text": "There are several bedside tests that can be performed."
+},
+{
+"start": 113.0,
+"end": 119.0,
+"text": "None of these is entirely reliable, but in combination they may predict a difficult intubation"
+},
+{
+"start": 119.0,
+"end": 127.0,
+"text": "about 75% of the time. I regularly use the modified malampati test."
+},
+{
+"start": 127.0,
+"end": 131.0,
+"text": "Can you tell me how you'd perform this test?"
+},
+{
+"start": 131.0,
+"end": 135.0,
+"text": "This involves visually inspecting the pharyngeal structures"
+},
+{
+"start": 135.0,
+"end": 141.0,
+"text": "with the patient sitting, with the mouth fully open, tone protruded and without"
+},
+{
+"start": 141.0,
+"end": 148.0,
+"text": "fination. In a class one view, the soft palate, uvula and tonsular pillars"
+},
+{
+"start": 148.0,
+"end": 155.0,
+"text": "are visible. In class two, the soft palate and the base of the uvula, in class three,"
+},
+{
+"start": 155.0,
+"end": 160.0,
+"text": "the soft palate only, and in class four, just the hard palate."
+},
+{
+"start": 160.0,
+"end": 167.0,
+"text": "This test yields many false positive results and 50% false negative results."
+},
+{
+"start": 167.0,
+"end": 171.0,
+"text": "What are the bedside assessments do you perform?"
+},
+{
+"start": 171.0,
+"end": 178.0,
+"text": "Another bedside test is the thyrimental distance, which is the distance in centimeters"
+},
+{
+"start": 178.0,
+"end": 185.0,
+"text": "from the notch of the thyroid cartilage to the chin with the head fully extended."
+},
+{
+"start": 185.0,
+"end": 190.0,
+"text": "A distance of less than seven centimeters is associated with difficult"
+},
+{
+"start": 190.0,
+"end": 193.0,
+"text": "intubation."
+},
+{
+"start": 193.0,
+"end": 200.0,
+"text": "I also always assess mouth opening. Less than three centimeters is abnormal in an"
+},
+{
+"start": 200.0,
+"end": 205.0,
+"text": "adult. Mouth opening can be affected by acute local pain and"
+},
+{
+"start": 205.0,
+"end": 210.0,
+"text": "inflammation, so it's important to try to assess whether pain is the only"
+},
+{
+"start": 210.0,
+"end": 216.0,
+"text": "limiting factor, in which case mouth opening can often improve on induction of"
+},
+{
+"start": 216.0,
+"end": 218.0,
+"text": "anesthesia."
+},
+{
+"start": 218.0,
+"end": 224.0,
+"text": "I also test jaw protrusion. The patient should be able to protrude the lower"
+},
+{
+"start": 224.0,
+"end": 231.0,
+"text": "incisors in front of the upper incisors. I also assess neck extension at the"
+},
+{
+"start": 231.0,
+"end": 238.0,
+"text": "Atlanta-Excipital joint. A range of movement of 35 degrees or more is normal."
+},
+{
+"start": 238.0,
+"end": 244.0,
+"text": "This may be limited by arthritis and collosing spondylitis, injury or surgery"
+},
+{
+"start": 244.0,
+"end": 250.0,
+"text": "to the cervical spine, a rigid collar or the need for manual inline stabilization."
+},
+{
+"start": 250.0,
+"end": 255.0,
+"text": "How specific and sensitive are these tests?"
+},
+{
+"start": 255.0,
+"end": 261.0,
+"text": "A combination of a modified mal and patty test, grade three or four, with a"
+},
+{
+"start": 261.0,
+"end": 266.0,
+"text": "thyrimental distance of less than seven centimeters, has been shown to be highly"
+},
+{
+"start": 266.0,
+"end": 273.0,
+"text": "sensitive and specific for a grade four, calmer can lehane view at larangoscopy."
+},
+{
+"start": 273.0,
+"end": 276.0,
+"text": "Do you know of any scoring systems for predicting a difficult"
+},
+{
+"start": 276.0,
+"end": 278.0,
+"text": "airway?"
+},
+{
+"start": 278.0,
+"end": 285.0,
+"text": "The Wilson-Risk score combines five patient factors. Weight, head and neck"
+},
+{
+"start": 285.0,
+"end": 292.0,
+"text": "movement, mouth and jaw movement, receding jaw and prominent incisors."
+},
+{
+"start": 292.0,
+"end": 299.0,
+"text": "These are scored from zero to two. A score of over three predicts 75% of"
+},
+{
+"start": 299.0,
+"end": 304.0,
+"text": "difficult intubations but has a false positive rate of 12%."
+},
+{
+"start": 304.0,
+"end": 309.0,
+"text": "Is there anything else we can do to investigate further?"
+},
+{
+"start": 309.0,
+"end": 315.0,
+"text": "There are several special airway investigations we can request. X-rays can be used"
+},
+{
+"start": 315.0,
+"end": 320.0,
+"text": "to assess the amount of neck extension at the Atlanta-Excipital or Atlanta"
+},
+{
+"start": 320.0,
+"end": 325.0,
+"text": "Axial joints or the relative length and depth of the mandible."
+},
+{
+"start": 325.0,
+"end": 331.0,
+"text": "We can get CT scans to look for soft tissue swelling or airway compression by"
+},
+{
+"start": 331.0,
+"end": 337.0,
+"text": "extrinsic forces. We can also perform fiber optic examination usually by"
+},
+{
+"start": 337.0,
+"end": 343.0,
+"text": "nasal endoscopy to help to predict the view we might get at direct larangoscopy."
+},
+{
+"start": 343.0,
+"end": 347.0,
+"text": "You would use René's Tyser healthy adult patient for an elective operation"
+},
+{
+"start": 347.0,
+"end": 352.0,
+"text": "during track ill intubation. After your airway assessment you conclude that"
+},
+{
+"start": 352.0,
+"end": 356.0,
+"text": "intubation by direct larangoscopy will be difficult or impossible."
+},
+{
+"start": 356.0,
+"end": 358.0,
+"text": "How will you proceed?"
+},
+{
+"start": 358.0,
+"end": 362.0,
+"text": "Remember the exam is all about putting patient safety first."
+},
+{
+"start": 362.0,
+"end": 367.0,
+"text": "You are going to perform an awake fiber optic intubation. There are many"
+},
+{
+"start": 367.0,
+"end": 372.0,
+"text": "recipes for awake intubation and you may have limited experience. Choose a recipe"
+},
+{
+"start": 372.0,
+"end": 377.0,
+"text": "and plan it and be prepared to justify the method you use."
+},
+{
+"start": 377.0,
+"end": 382.0,
+"text": "I would explain to the patient that they require awake intubation. I would"
+},
+{
+"start": 382.0,
+"end": 388.0,
+"text": "describe the technique to them and run through exactly what they would experience."
+},
+{
+"start": 388.0,
+"end": 392.0,
+"text": "I would try to put the patient at ease and reassure them."
+},
+{
+"start": 392.0,
+"end": 396.0,
+"text": "Can you outline a method for awake intubation?"
+},
+{
+"start": 396.0,
+"end": 402.0,
+"text": "I gain informed consent and ensure minimum monitoring standards are in place."
+},
+{
+"start": 402.0,
+"end": 408.0,
+"text": "The procedure requires a skilled assistant and ideally a second anacetist."
+},
+{
+"start": 408.0,
+"end": 414.0,
+"text": "I would secure intravenous access and have an intravenous infusion running."
+},
+{
+"start": 414.0,
+"end": 420.0,
+"text": "I give glycopyralate 200 micrograms intravenously as an anti-silogog"
+},
+{
+"start": 420.0,
+"end": 427.0,
+"text": "and then spray both nostrils with a vasoconstrictor, usually xylomatazoline spray."
+},
+{
+"start": 427.0,
+"end": 435.0,
+"text": "I have found a low dose remyfentinal infusion to be useful for its sedative and antitussive properties."
+},
+{
+"start": 435.0,
+"end": 442.0,
+"text": "I run this at a rate that results in a respiratory rate of 8 to 10 breaths per minute."
+},
+{
+"start": 442.0,
+"end": 446.0,
+"text": "There are many ways to provide local anesthesia for the airway"
+},
+{
+"start": 446.0,
+"end": 454.0,
+"text": "but the method I prefer is to atomise 2% lidocaine with a 3-way tap attached to a long 20 gauge cannula"
+},
+{
+"start": 454.0,
+"end": 461.0,
+"text": "and oxygen tubing with oxygen running at 2 litres per minute as the driving gas."
+},
+{
+"start": 461.0,
+"end": 468.0,
+"text": "I then atomise 1 mil of 2% lidocaine on inspiration every 1 to 2 minutes"
+},
+{
+"start": 468.0,
+"end": 472.0,
+"text": "until there is an obvious change in the patient's voice."
+},
+{
+"start": 472.0,
+"end": 477.0,
+"text": "What is the maximum dose of lidocaine that you would use?"
+},
+{
+"start": 477.0,
+"end": 487.0,
+"text": "I use a maximum dose of 8 milligrams per kilogram, which is recommended by the British thoracic society guidelines for flexible bronchoscopy."
+},
+{
+"start": 487.0,
+"end": 492.0,
+"text": "What can the needs to do to prepare for the unanticipated failed intubation?"
+},
+{
+"start": 492.0,
+"end": 496.0,
+"text": "This question is designed to assess your safety as an inistist."
+},
+{
+"start": 496.0,
+"end": 501.0,
+"text": "The examiner wants to establish that if this potentially life threatening situation happens to you,"
+},
+{
+"start": 501.0,
+"end": 508.0,
+"text": "you will approach it in a calm and measured way with patient safety as your prime concern."
+},
+{
+"start": 508.0,
+"end": 519.0,
+"text": "About half of difficult intubations are not predicted and so anistatists should prepare for all intubations as if failure could occur."
+},
+{
+"start": 519.0,
+"end": 529.0,
+"text": "On a basic level, we should ensure that we are familiar with all of the airway equipment and techniques that can be used during a difficult intubation."
+},
+{
+"start": 529.0,
+"end": 536.0,
+"text": "We should all know exactly what equipment is available on the difficult intubation trolley and where it is."
+},
+{
+"start": 536.0,
+"end": 545.0,
+"text": "A trolley should be present in all operating theatre suites, intensive care units and emergency departments."
+},
+{
+"start": 545.0,
+"end": 555.0,
+"text": "Difficult intubation is a rare occurrence, so we need to practice the rescue techniques, for example on mannequins or in simulators."
+},
+{
+"start": 555.0,
+"end": 560.0,
+"text": "We should also be familiar with a difficult intubation algorithm."
+},
+{
+"start": 560.0,
+"end": 565.0,
+"text": "Which difficult intubation algorithm do you use?"
+},
+{
+"start": 565.0,
+"end": 582.0,
+"text": "I use the difficult airway society guidelines. These are well regarded, evidence-based guidelines, which give separate, structured approaches to a difficult intubation during routine and rapid sequence induction."
+},
+{
+"start": 582.0,
+"end": 592.0,
+"text": "I always have a clear plan A and plan B, which I communicate to my assistant before any intubation attempt."
+},
+{
+"start": 592.0,
+"end": 598.0,
+"text": "The guidelines emphasize optimization of the initial intubation attempt."
+},
+{
+"start": 598.0,
+"end": 610.0,
+"text": "Summoning senior anesthetic help as soon as possible, avoiding repeated attempts at larynxoscopy and maintaining oxygenation above all else."
+},
+{
+"start": 610.0,
+"end": 620.0,
+"text": "You perform a rapid sequence induction of anesthesia and a patient in whom you would not predict difficulty and obtain a callmack and lehane grade 4 view on larynxoscopy."
+},
+{
+"start": 620.0,
+"end": 622.0,
+"text": "How do you approach this situation?"
+},
+{
+"start": 622.0,
+"end": 632.0,
+"text": "You should have a difficult airway algorithm such as the difficult airway society guideline or the one used in your own hospital committed to memory."
+},
+{
+"start": 632.0,
+"end": 647.0,
+"text": "Firstly, I would ensure oxygenation at all times and if oxygen saturation start to fall, I would abandon intubation attempts and ventilate the patient with a face mask and airway adjuncts."
+},
+{
+"start": 647.0,
+"end": 654.0,
+"text": "Let us assume that the oxygen saturation is maintained in the first instance. How would you proceed?"
+},
+{
+"start": 654.0,
+"end": 669.0,
+"text": "Initially, I would attempt to optimize the initial view at larynxoscopy. I would ensure that the head was in the correct position and try external laryngeal manipulation like backward, upward, right, wood pressure."
+},
+{
+"start": 669.0,
+"end": 685.0,
+"text": "I may try an alternative larynxoscope blade such as the McCoy or a straight blade. If I obtained a view of any laryngeal structures, I would attempt to pass a gammelastic bougie either under direct vision or blindly into the midline."
+},
+{
+"start": 685.0,
+"end": 694.0,
+"text": "If I was successful, I may feel clicks as the bougie passes down the trachea and hold up as the tip of the bougie reaches the carina."
+},
+{
+"start": 694.0,
+"end": 701.0,
+"text": "Unfortunately, none of your maneuvers allowed you to intubate. What should you do next?"
+},
+{
+"start": 701.0,
+"end": 716.0,
+"text": "I would avoid repeated attempts at laryngeoscopy and would not give a second dose of muscle relaxant. After three attempts at intubation or if oxygen saturation began to fall, I would abandon attempts at intubation."
+},
+{
+"start": 716.0,
+"end": 741.0,
+"text": "I would call for senior help and concentrate all of my efforts on oxygenating the patient. I would allow the patient to awake unless surgery is immediately life threatening. Initially, I would attempt to face mask ventilation with airway adjuncts such as an auro-pharyngeal or nasopharyngeal airway and a two-person technique if necessary."
+},
+{
+"start": 741.0,
+"end": 760.0,
+"text": "If oxygen saturation falls below 90% using these techniques, I would attempt to insert a laryngeal mask airway. This may involve reducing crycoyd pressure both for insertion and subsequent ventilation, but this is acceptable in the circumstances."
+},
+{
+"start": 760.0,
+"end": 775.0,
+"text": "Despite your best efforts, you are unable to ventilate the patient with the bag valve mask or the laryngeal mask airway. Your patient is sign-osed with falling oxygen saturations. No senior help is available. Now what will you do?"
+},
+{
+"start": 775.0,
+"end": 789.0,
+"text": "Don't mess about here. You are all the way down the Plan D of the Difficult Airway Society guidelines that can't intubate, can't ventilate scenario. You have to perform a crycothyroidosomy."
+},
+{
+"start": 790.0,
+"end": 804.0,
+"text": "The patient requires a crycothyroidotomy, which I could either achieve with a cannula or a surgical technique. I could use either a standard intravenous cannula or a specialized crycothyroidotomy cannula."
+},
+{
+"start": 804.0,
+"end": 808.0,
+"text": "What oxygen supply can you connect these two?"
+},
+{
+"start": 808.0,
+"end": 817.0,
+"text": "These cannuli require high pressure ventilation, which means wall oxygen at 400 kilopascals."
+},
+{
+"start": 817.0,
+"end": 831.0,
+"text": "This involves either connecting oxygen tubing to a wall flow meter turned to 15 litres per minute, or using a specialized high pressure ventilator, such as the Sanders or Manuject."
+},
+{
+"start": 831.0,
+"end": 844.0,
+"text": "The common gas outlet of the anaesthetic machine cannot be used as there is a pressure relief valve, which will vent at 4 kilopascals, which is insufficient for high pressure ventilation."
+},
+{
+"start": 844.0,
+"end": 851.0,
+"text": "I would need to allow a long time for exploration, which needs to occur through the upper airway to avoid volume trauma."
+},
+{
+"start": 851.0,
+"end": 856.0,
+"text": "What is your alternative to needle techniques?"
+},
+{
+"start": 856.0,
+"end": 873.0,
+"text": "The other option is a surgical technique, which I could perform with either a kit that employs a celldinger technique, or by incising the skin and crycothyroid membrane using a scalpel, then dilating the orifice in order to insert a standard endotracheal tube"
+},
+{
+"start": 873.0,
+"end": 877.0,
+"text": "of approximately size 6mm of internal diameter."
+},
+{
+"start": 877.0,
+"end": 880.0,
+"text": "You've saved the patient's life. Well done."
+}
+]

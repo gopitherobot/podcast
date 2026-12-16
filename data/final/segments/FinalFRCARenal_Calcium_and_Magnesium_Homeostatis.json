@@ -1,0 +1,637 @@
+[
+{
+"start": 0.0,
+"end": 3.0,
+"text": "Calcium magnesium homeostasis."
+},
+{
+"start": 3.0,
+"end": 6.0,
+"text": "How is calcium metabolism controlled?"
+},
+{
+"start": 6.0,
+"end": 10.0,
+"text": "This is another physiology by the question."
+},
+{
+"start": 11.0,
+"end": 15.0,
+"text": "Calcium metabolism is controlled by parathyroid hormone,"
+},
+{
+"start": 15.0,
+"end": 18.0,
+"text": "vitamin D and calcitonin."
+},
+{
+"start": 18.0,
+"end": 24.0,
+"text": "Parathyroid hormone is secreted in response to low plasma calcium levels."
+},
+{
+"start": 24.0,
+"end": 27.0,
+"text": "It causes a rise in plasma calcium"
+},
+{
+"start": 27.0,
+"end": 30.0,
+"text": "and a fall in plasma phosphate."
+},
+{
+"start": 30.0,
+"end": 34.0,
+"text": "The parathyroid hormone increases bone reabsorption,"
+},
+{
+"start": 34.0,
+"end": 37.0,
+"text": "enhances vitamin D activity,"
+},
+{
+"start": 37.0,
+"end": 41.0,
+"text": "and also reduces phosphate reabsorption by the kidney."
+},
+{
+"start": 41.0,
+"end": 46.0,
+"text": "Vitamin D is produced in the skin in response to sunlight."
+},
+{
+"start": 46.0,
+"end": 54.0,
+"text": "It is then activated in the liver and then kidney to form 125 dihydroxyvitamine D."
+},
+{
+"start": 55.0,
+"end": 60.0,
+"text": "This active vitamin D is stimulated by low calcium and phosphate levels"
+},
+{
+"start": 60.0,
+"end": 64.0,
+"text": "as well as by parathyroid hormone."
+},
+{
+"start": 64.0,
+"end": 68.0,
+"text": "Active vitamin D increases calcium and phosphate levels"
+},
+{
+"start": 68.0,
+"end": 73.0,
+"text": "by increasing gut absorption and bone reabsorption."
+},
+{
+"start": 73.0,
+"end": 80.0,
+"text": "The active vitamin D has a negative feedback effect on parathyroid hormone levels."
+},
+{
+"start": 80.0,
+"end": 85.0,
+"text": "Calcitonin reduces plasma calcium and phosphate levels."
+},
+{
+"start": 85.0,
+"end": 89.0,
+"text": "What are normal plasma calcium levels?"
+},
+{
+"start": 89.0,
+"end": 95.0,
+"text": "The normal level is 2.2 to 2.6 millimoles per liter."
+},
+{
+"start": 95.0,
+"end": 101.0,
+"text": "It is important to remember that calcium is 40% bound to albumin"
+},
+{
+"start": 101.0,
+"end": 106.0,
+"text": "and it is the unbound ionized portion which is active."
+},
+{
+"start": 106.0,
+"end": 111.0,
+"text": "Calcium measurements should therefore be adjusted for the albumin level,"
+},
+{
+"start": 111.0,
+"end": 118.0,
+"text": "thus for every 4 grams per liter of albumin that is below the normal level of 40 grams per liter."
+},
+{
+"start": 118.0,
+"end": 124.0,
+"text": "0.1 millimoles per liter of calcium should be added to the initial result."
+},
+{
+"start": 124.0,
+"end": 128.0,
+"text": "What are the causes of hypocalcemia?"
+},
+{
+"start": 128.0,
+"end": 133.0,
+"text": "Calcium levels need to be considered in conjunction with phosphate levels."
+},
+{
+"start": 133.0,
+"end": 139.0,
+"text": "If calcium and phosphate are low, the cause may be removal of the parathyroid tissue,"
+},
+{
+"start": 139.0,
+"end": 146.0,
+"text": "chronic renal failure, hypoparathyroidism or pseudo-hypoparathyroidism,"
+},
+{
+"start": 146.0,
+"end": 151.0,
+"text": "which is a failure of the target cell response to parathyroid hormone."
+},
+{
+"start": 151.0,
+"end": 154.0,
+"text": "If the phosphate level is normal or raised,"
+},
+{
+"start": 154.0,
+"end": 160.0,
+"text": "the cause might be osteomalacia, overhydration or pancreatitis."
+},
+{
+"start": 160.0,
+"end": 165.0,
+"text": "What are the actions of calcium?"
+},
+{
+"start": 165.0,
+"end": 169.0,
+"text": "Calcium is vital for a number of different systems."
+},
+{
+"start": 169.0,
+"end": 174.0,
+"text": "In the hematological system, calcium is required for hemostasis."
+},
+{
+"start": 174.0,
+"end": 180.0,
+"text": "In the musculoskeletal system, it is vital for the structural integrity of bone."
+},
+{
+"start": 180.0,
+"end": 186.0,
+"text": "It plays a key role in the release of astylecoline at the presynaptic bulb"
+},
+{
+"start": 186.0,
+"end": 194.0,
+"text": "and is also integral to the function of the actin-myosin power stroke in skeletal muscle contraction."
+},
+{
+"start": 194.0,
+"end": 200.0,
+"text": "Calcium is also important in cardiac and smooth muscle contraction."
+},
+{
+"start": 200.0,
+"end": 206.0,
+"text": "Finally, in the neurological system, calcium has functions as a neurotransmitter"
+},
+{
+"start": 206.0,
+"end": 209.0,
+"text": "and as a second messenger system."
+},
+{
+"start": 209.0,
+"end": 213.0,
+"text": "What are the features of hypocalcemia?"
+},
+{
+"start": 213.0,
+"end": 218.0,
+"text": "Patients may present with tetany, perioral tingling,"
+},
+{
+"start": 218.0,
+"end": 221.0,
+"text": "carpopedal spasm and a depression."
+},
+{
+"start": 221.0,
+"end": 225.0,
+"text": "Neuromuscular excitability may also be seen"
+},
+{
+"start": 225.0,
+"end": 229.0,
+"text": "and can be elicited by tapping over the facial nerve causing twitching."
+},
+{
+"start": 229.0,
+"end": 232.0,
+"text": "This is show-stech sign."
+},
+{
+"start": 232.0,
+"end": 237.0,
+"text": "The ECG findings would be of an increased QT interval."
+},
+{
+"start": 237.0,
+"end": 241.0,
+"text": "How can we treat hypocalcemia?"
+},
+{
+"start": 241.0,
+"end": 246.0,
+"text": "Myeltypocalcemia can be treated with oral calcium."
+},
+{
+"start": 246.0,
+"end": 256.0,
+"text": "Severe symptomatic hypocalcemia should be treated with intravenous calcium gluconate 10% repeated as necessary."
+},
+{
+"start": 256.0,
+"end": 261.0,
+"text": "What are the possible causes of hypercalcemia?"
+},
+{
+"start": 261.0,
+"end": 269.0,
+"text": "The most common causes of hypercalcemia are malignancy and primary hyperparthyroidism."
+},
+{
+"start": 269.0,
+"end": 272.0,
+"text": "What are the features of hypercalcemia?"
+},
+{
+"start": 272.0,
+"end": 281.0,
+"text": "Remember the pneumonic bones, stones, groans and psychic bones to help remind you of the different systems involved."
+},
+{
+"start": 281.0,
+"end": 289.0,
+"text": "Abdominal symptoms of pain, vomiting, weight loss and constipation are all features."
+},
+{
+"start": 289.0,
+"end": 295.0,
+"text": "As are polyureia, polydipsia, renal failure and stones."
+},
+{
+"start": 295.0,
+"end": 300.0,
+"text": "Patients may also develop depression and confusion."
+},
+{
+"start": 300.0,
+"end": 306.0,
+"text": "Furthermore, hypertension and event cardiac arrest may ensue."
+},
+{
+"start": 306.0,
+"end": 311.0,
+"text": "The ECG may reveal a reduced QT interval."
+},
+{
+"start": 311.0,
+"end": 315.0,
+"text": "How would you treat hypercalcemia?"
+},
+{
+"start": 315.0,
+"end": 320.0,
+"text": "Calcium levels greater than 3.5 millimoles per liter,"
+},
+{
+"start": 320.0,
+"end": 325.0,
+"text": "or patients with symptomatic hypercalcemia require treating."
+},
+{
+"start": 325.0,
+"end": 331.0,
+"text": "Treatment includes rehydration, diuretics and bisfosphenates."
+},
+{
+"start": 331.0,
+"end": 334.0,
+"text": "We're now going to discuss magnesium."
+},
+{
+"start": 334.0,
+"end": 342.0,
+"text": "Can you tell me where most magnesium is located in the body and what the normal plasma concentration is?"
+},
+{
+"start": 342.0,
+"end": 352.0,
+"text": "It is predominantly an intracellular ion with an intracellular concentration of 5-20 millimoles per liter."
+},
+{
+"start": 352.0,
+"end": 358.0,
+"text": "The normal plasma concentration ranges from 0.5 to 1 millimoles per liter."
+},
+{
+"start": 358.0,
+"end": 361.0,
+"text": "What are the roles of magnesium?"
+},
+{
+"start": 361.0,
+"end": 365.0,
+"text": "Magnesium is an ion that has a number of therapeutic applications."
+},
+{
+"start": 365.0,
+"end": 370.0,
+"text": "You need to have detailed accurate knowledge of its actions."
+},
+{
+"start": 370.0,
+"end": 377.0,
+"text": "Magnesium is important in maintaining electrical potentials across cell membranes."
+},
+{
+"start": 377.0,
+"end": 386.0,
+"text": "It is vital in the function of ATP and the synthesis of DNA, RNA and proteins."
+},
+{
+"start": 386.0,
+"end": 393.0,
+"text": "It affects calcium metabolism and so is often associated with hypocalcemia."
+},
+{
+"start": 393.0,
+"end": 403.0,
+"text": "Intracellular magnesium also inhibits calcium influx and it is therefore described as a physiological calcium antagonist."
+},
+{
+"start": 403.0,
+"end": 409.0,
+"text": "With regards to the body systems, magnesium has effects on most systems."
+},
+{
+"start": 409.0,
+"end": 416.0,
+"text": "It is a cardiovascular depressant which can cause a reduction in cardiac output and vascular tone."
+},
+{
+"start": 416.0,
+"end": 422.0,
+"text": "It has anti-arhythmic effects and inhibits the release of cataclylamines."
+},
+{
+"start": 422.0,
+"end": 432.0,
+"text": "Magnesium is an anti-convulsant that reduces excitability of nerves and antagonizes calcium at the presynaptic junction."
+},
+{
+"start": 432.0,
+"end": 439.0,
+"text": "Magnesium will cause skeletal muscle weakness and in theory precipitate respiratory failure."
+},
+{
+"start": 439.0,
+"end": 442.0,
+"text": "It is an effective bronchodilator."
+},
+{
+"start": 442.0,
+"end": 449.0,
+"text": "With regards to the genotyuronry system, magnesium is a topolytic and amyled diuretic."
+},
+{
+"start": 449.0,
+"end": 454.0,
+"text": "Finally, magnesium reduces platelet activity."
+},
+{
+"start": 454.0,
+"end": 459.0,
+"text": "How is magnesium stored and how levels controlled?"
+},
+{
+"start": 459.0,
+"end": 465.0,
+"text": "Magnesium is the second most common intracellular cation after potassium."
+},
+{
+"start": 465.0,
+"end": 472.0,
+"text": "It is distributed 65% in bone and 35% in cells."
+},
+{
+"start": 472.0,
+"end": 478.0,
+"text": "About one third of dietary magnesium is absorbed in the small intestine."
+},
+{
+"start": 478.0,
+"end": 484.0,
+"text": "The kidneys control the plasma levels by controlling excretion of magnesium."
+},
+{
+"start": 484.0,
+"end": 494.0,
+"text": "Normally, filtered magnesium is reabsorbed in the ascending limb of the loop of Henley, with only 1% excreted in the urine."
+},
+{
+"start": 494.0,
+"end": 503.0,
+"text": "Parathyroid hormone enhances both gut and kidney reabsorption whilst aldosterone increases renal excretion."
+},
+{
+"start": 503.0,
+"end": 508.0,
+"text": "What are the causes of abnormal magnesium levels?"
+},
+{
+"start": 508.0,
+"end": 519.0,
+"text": "Magnesium deficiency is due to magnesium loss from diarrhea or due to lack of intake, classically in patients receiving TPN."
+},
+{
+"start": 519.0,
+"end": 525.0,
+"text": "Raised magnesium levels may be caused by excessive treatment or intake."
+},
+{
+"start": 525.0,
+"end": 530.0,
+"text": "What are the effects of hypermagnesemia?"
+},
+{
+"start": 530.0,
+"end": 537.0,
+"text": "Parasthesia, fits, tetanine and arrhythmias have all been observed."
+},
+{
+"start": 537.0,
+"end": 542.0,
+"text": "It is important to remember that hypocalcemia may also occur."
+},
+{
+"start": 542.0,
+"end": 545.0,
+"text": "The treatment is replacement of magnesium."
+},
+{
+"start": 545.0,
+"end": 550.0,
+"text": "What about hypermagnesemia?"
+},
+{
+"start": 550.0,
+"end": 554.0,
+"text": "The effect of magnesium depends on the plasma level."
+},
+{
+"start": 554.0,
+"end": 558.0,
+"text": "At plasma concentrations of 4 to 5 millimoles per liter,"
+},
+{
+"start": 558.0,
+"end": 564.0,
+"text": "the patient may lose their tendon reflexes and suffer from muscle weakness."
+},
+{
+"start": 564.0,
+"end": 571.0,
+"text": "At levels of 7 to 8 millimoles per liter, the patient will have respiratory muscle paralysis,"
+},
+{
+"start": 571.0,
+"end": 576.0,
+"text": "and at levels over 10 millimoles per liter, cardiac arrest will occur."
+},
+{
+"start": 576.0,
+"end": 579.0,
+"text": "Treatment is aimed at reducing levels."
+},
+{
+"start": 579.0,
+"end": 587.0,
+"text": "Calcium gluconate will antagonize magnesium whilst dioresis and dialysis are implemented."
+},
+{
+"start": 587.0,
+"end": 592.0,
+"text": "What are the therapeutic actions of magnesium?"
+},
+{
+"start": 592.0,
+"end": 595.0,
+"text": "Magnesium has a number of therapeutic roles."
+},
+{
+"start": 595.0,
+"end": 599.0,
+"text": "It is used in acute asthma to treat bronchospasm."
+},
+{
+"start": 599.0,
+"end": 607.0,
+"text": "The 2008 British Theratic Society guidelines recommend two grams of intravenous magnesium sulfate,"
+},
+{
+"start": 607.0,
+"end": 612.0,
+"text": "be given over 20 minutes for adults with acute severe asthma,"
+},
+{
+"start": 612.0,
+"end": 616.0,
+"text": "who have not had a good response to initial bronchodilator therapy."
+},
+{
+"start": 616.0,
+"end": 625.0,
+"text": "Magnesium is used as an anti-arithmic, in torsade de pois and ventricular arrhythmias unresponsive to other treatment."
+},
+{
+"start": 625.0,
+"end": 631.0,
+"text": "Again, a 2 gram intravenous bolus should be given, but over 10 minutes."
+},
+{
+"start": 631.0,
+"end": 640.0,
+"text": "Magnesium is also used during surgery for removal of fiochromositoma in order to suppress cataclyclic amine release."
+},
+{
+"start": 640.0,
+"end": 648.0,
+"text": "Suggested regimen include an initial bolus of 40 mg per kilogram followed by a 2 gram per hour infusion,"
+},
+{
+"start": 648.0,
+"end": 652.0,
+"text": "although levels will need to be closely monitored."
+},
+{
+"start": 652.0,
+"end": 658.0,
+"text": "Prieclampsia and declampsia is another area in which magnesium now has a role."
+},
+{
+"start": 658.0,
+"end": 665.0,
+"text": "It is proposed that convulsions are due to cerebral vasospasm and a reduction in cerebral blood flow,"
+},
+{
+"start": 665.0,
+"end": 668.0,
+"text": "which can be counteracted by the magnesium."
+},
+{
+"start": 668.0,
+"end": 681.0,
+"text": "After the results of the Magpie trial in 2002, the World Health Organization has advised that women with severe preeclampsia be given magnesium for prevention of eclampsia."
+},
+{
+"start": 681.0,
+"end": 689.0,
+"text": "A loading dose of 4 grams, followed by an infusion of 1 gram per hour, is used in my hospital."
+},
+{
+"start": 689.0,
+"end": 698.0,
+"text": "Again, levels are monitored closely by checking patellar reflexes, respiratory rate and plasma concentrations."
+},
+{
+"start": 698.0,
+"end": 703.0,
+"text": "We aim for a therapeutic range of about 2 to 3 millimoles per litre."
+},
+{
+"start": 703.0,
+"end": 715.0,
+"text": "Magnesium is also indicated for eclampsic seizures, and again 4 grams is given as a bolus, although this is reduced if the woman is already on an infusion."
+},
+{
+"start": 715.0,
+"end": 722.0,
+"text": "Finally, magnesium is used in cases of tetanus to reduce spasm and autonomic instability."
+},
+{
+"start": 722.0,
+"end": 730.0,
+"text": "It is again given as a bolus, followed by an infusion titrated to symptoms and plasma levels."
+}
+]
