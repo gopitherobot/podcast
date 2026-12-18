@@ -38,7 +38,7 @@
     $$('.rtab').forEach(x => x.classList.toggle('on', x.dataset.p === p));
     $$('.rpane').forEach(x => x.hidden = x.id !== p);
     P.setPref('rtab', p);
-    if (p === 'r-cards') cardsStart(); if (p === 'r-marks') paintMarks();
+    if (p === 'r-cards') cardsStart(); if (p === 'r-marks') paintMarks(); if (p === 'r-mcq') mcqStart();
   }
   $$('.rtab').forEach(b => b.addEventListener('click', () => tab(b.dataset.p)));
 
@@ -370,6 +370,16 @@
     audio.addEventListener('loadedmetadata', () => { audio.currentTime = t; sync(true); }, { once: true });
     $('#resume').hidden = true;
   }
+  /* ================= MCQs ================= */
+  const MCQS = (window.MCQS || []).map((q, i) => Object.assign({ n: i + 1 }, q));
+  let mq = null;
+  function mcqCount() { const r = P.peek(T.id).mcq || {}, k = Object.values(r).filter(x => !x.cleared).length; $('#mq-count').textContent = MCQS.length ? (k ? k + '/' + MCQS.length : MCQS.length) : ''; }
+  function mcqStart() {
+    if (mq) { mq.repaint(); return; }
+    mq = A.mcqRender($('#mcq'), MCQS, q => { const x = (P.peek(T.id).mcq || {})[q.n]; return x && !x.cleared ? x : null; }, /* cleared = tombstone so a reset syncs */
+      (q, res) => { const r = rec(); r.mcq = r.mcq || {}; if (res) r.mcq[q.n] = res; else r.mcq[q.n] = { s: 0, m: 0, p: [], at: Date.now(), cleared: 1 }; P.save(); mcqCount(); });
+  }
+  mcqCount();
   tab(P.pref('rtab', 'r-notes'));
   setPlayIcon(); repaint();
 })();

@@ -103,8 +103,55 @@ window.PApp = (function () {
     el.hidden = false; clearTimeout(tt); tt = setTimeout(() => { el.hidden = true; }, 5000);
   }
 
+
+  /* ---------- MCQ renderer (topic page + study hub) ----------
+     qs: [{t:'mtf', s, i:[{a,x,e}]} | {t:'sba', s, o:[..], a, e}], each item may carry .tid/.n/.title for cross-topic practice.
+     get(q) -> saved result or null; put(q, res) stores {s, m, p, at}. */
+  function mcqRender(box, qs, get, put, opts) {
+    opts = opts || {};
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const max = q => q.t === 'mtf' ? q.i.length : 1;
+    function score(q, p) { return q.t === 'mtf' ? q.i.reduce((n, it, j) => n + (p[j] === (it.a ? 1 : 0) ? 1 : 0), 0) : (p[0] === q.a ? 1 : 0); }
+    function one(q, k) {
+      const res = get(q), done = !!res, p = done ? res.p.slice() : [];
+      const el = document.createElement('div'); el.className = 'mq-card' + (done ? ' done' : '');
+      const head = `<div class="mq-s"><span class="mq-n">${k + 1}</span><div>${opts.showTopic && q.title ? `<a class="mq-t" href="${q.href}">${esc(q.title)}</a>` : ''}${esc(q.s)}${q.t === 'sba' ? ' <em>(single best answer)</em>' : ' <em>(true / false)</em>'}</div></div>`;
+      let body = '';
+      if (q.t === 'mtf') body = q.i.map((it, j) => {
+        const pick = p[j], ok = done ? (pick === (it.a ? 1 : 0)) : null;
+        return `<div class="mq-i ${done ? (ok ? 'ok' : 'bad') : ''}" data-j="${j}"><span class="mq-l">${String.fromCharCode(97 + j)}</span><span class="mq-x">${esc(it.x)}</span><span class="mq-b"><button data-v="1" class="${pick === 1 ? 'on' : ''}">T</button><button data-v="0" class="${pick === 0 ? 'on' : ''}">F</button></span>${done ? `<div class="mq-e"><b>${it.a ? 'True' : 'False'}.</b> ${esc(it.e || '')}</div>` : ''}</div>`;
+      }).join('');
+      else body = q.o.map((o, j) => `<button class="mq-o ${done ? (j === q.a ? 'ok' : (p[0] === j ? 'bad' : '')) : ''}" data-j="${j}"><span class="mq-l">${'ABCDE'[j]}</span>${esc(o)}</button>`).join('') + (done ? `<div class="mq-e"><b>Answer ${'ABCDE'[q.a]}.</b> ${esc(q.e || '')}</div>` : '');
+      const foot = done ? `<div class="mq-f"><b>${res.s}/${res.m}</b><button class="pill" data-retry>Try again</button></div>` : (q.t === 'mtf' ? `<div class="mq-f"><span class="mut">Mark all ${q.i.length} statements</span></div>` : '');
+      el.innerHTML = head + body + foot;
+      const finish = () => { put(q, { s: score(q, p), m: max(q), p: p.slice(), at: Date.now() }); repaint(); };
+      if (!done) {
+        el.querySelectorAll('.mq-b button').forEach(b => b.onclick = () => {
+          const j = +b.closest('.mq-i').dataset.j; p[j] = +b.dataset.v;
+          b.parentElement.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+          if (q.i.every((_, i) => p[i] === 0 || p[i] === 1)) finish();
+        });
+        el.querySelectorAll('.mq-o').forEach(b => b.onclick = () => { p[0] = +b.dataset.j; finish(); });
+      } else el.querySelector('[data-retry]').onclick = () => { put(q, null); repaint(); };
+      return el;
+    }
+    function repaint() {
+      box.innerHTML = '';
+      if (!qs.length) { box.innerHTML = '<div class="pending">MCQs for this topic come with its revision notes.</div>'; return; }
+      let s = 0, m = 0, n = 0; qs.forEach(q => { const r = get(q); if (r) { s += r.s; m += r.m; n++; } });
+      const top = document.createElement('div'); top.className = 'mq-top';
+      top.innerHTML = `<b>${qs.length} questions</b><span>${n} answered${m ? ` · score <b>${Math.round(s / m * 100)}%</b> (${s}/${m})` : ''}</span><span class="sp"></span>${n ? '<button class="pill" data-reset>Reset all</button>' : ''}`;
+      box.append(top);
+      const rb = top.querySelector('[data-reset]'); if (rb) rb.onclick = () => { qs.forEach(q => put(q, null)); repaint(); };
+      qs.forEach((q, k) => box.append(one(q, k)));
+      if (opts.onPaint) opts.onPaint(s, m, n);
+    }
+    repaint();
+    return { repaint };
+  }
+
   function init() { drawer(); paintMini(); }
   document.addEventListener('podcast:synced', paintMini);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
-  return { srs, cards, exam, toast, paintMini, startOfDay, DAY };
+  return { srs, cards, exam, toast, paintMini, startOfDay, DAY, mcqRender };
 })();

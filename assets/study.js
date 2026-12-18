@@ -18,6 +18,7 @@
         (soon.length ? `<h3>Coming up</h3><div class="rows">` + soon.map(([id, r]) => `<div class="row">${tlink(id)}<span class="b">${A.srs.label(r)}</span></div>`).join('') + '</div>' : '');
     }
     if (id === 'cards') cardsHub();
+    if (id === 'mcq') mcqHub();
     if (id === 'marks') {
       const M = P.state.marks || {}; const ids = Object.keys(M).filter(k => Object.keys(M[k]).length);
       const fl = P.pref('markFilter', 'all');
@@ -62,7 +63,27 @@
     const flip = () => { box.querySelector('.fc-b').hidden = false; box.querySelector('.fc').classList.add('flipped'); box.querySelector('.fc-act').innerHTML = '<button data-g="0" class="g0">Again</button><button data-g="1" class="g1">Hard</button><button data-g="2" class="g2">Good</button><button data-g="3" class="g3">Easy</button>'; box.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { A.cards.grade(x.cid, +b.dataset.g); i++; paint(); }); };
     $('#fl').onclick = flip; box.querySelector('.fc').onclick = flip;
   }
+  /* cross-topic MCQ practice */
+  function mcqHub() {
+    const M = window.ALLMCQS || {}, all = [];
+    for (const [id, list] of Object.entries(M)) list.forEach((q, k) => { const t = byId[id]; if (t) all.push(Object.assign({ tid: id, n: k + 1, title: t.title, href: t.href, seg: t.seg }, q)); });
+    const box = $('#mcq');
+    if (!all.length) { box.innerHTML = '<div class="empty">MCQs arrive with each topic\'s revision notes.</div>'; return; }
+    const res = q => { const x = (P.peek(q.tid).mcq || {})[q.n]; return x && !x.cleared ? x : null; };
+    const done = all.filter(res), wrong = done.filter(q => res(q).s < res(q).m);
+    const sc = done.reduce((a, q) => a + res(q).s, 0), mx = done.reduce((a, q) => a + res(q).m, 0);
+    box.innerHTML = `<p class="mut">${all.length} MCQs from ${Object.keys(M).length} topics · ${done.length} answered${mx ? ` · overall <b>${Math.round(sc / mx * 100)}%</b>` : ''}.</p>
+      <div class="st-act"><select id="mq-seg"><option value="">Primary + Final</option>${C.segs.map(s => `<option value="${s.id}">${s.name}</option>`).join('')}</select>
+      <select id="mq-n"><option>10</option><option>20</option><option>40</option></select>
+      <button class="pill on" id="mq-new">Random unseen set</button><button class="pill" id="mq-wrong" ${wrong.length ? '' : 'disabled'}>Retry ${wrong.length} missed</button></div><div id="mq-set"></div>`;
+    const start = list => {
+      list.filter(res).forEach(q => { const r = P.topic(q.tid); r.mcq[q.n] = { s: 0, m: 0, p: [], at: Date.now(), cleared: 1 }; });
+      A.mcqRender($('#mq-set'), list, res, (q, v) => { const r = P.topic(q.tid); r.mcq = r.mcq || {}; r.mcq[q.n] = v || { s: 0, m: 0, p: [], at: Date.now(), cleared: 1 }; P.save(); }, { showTopic: true });
+    };
+    $('#mq-new').onclick = () => { const sg = $('#mq-seg').value, n = +$('#mq-n').value; let pool = all.filter(q => (!sg || q.seg === sg)); const un = pool.filter(q => !res(q)); start(shuffle(un.length >= n ? un : pool).slice(0, n)); };
+    $('#mq-wrong').onclick = () => start(shuffle(wrong).slice(0, 40));
+  }
   document.addEventListener('podcast:synced', () => render(P.pref('studyTab', 'due')));
   const h = (location.hash || '').slice(1);
-  tab(['due', 'cards', 'marks', 'tests', 'conf'].includes(h) ? h : P.pref('studyTab', 'due'));
+  tab(['due', 'cards', 'mcq', 'marks', 'tests', 'conf'].includes(h) ? h : P.pref('studyTab', 'due'));
 })();

@@ -16,7 +16,7 @@ from recut import recut
 from corrections import fix
 E = html.escape
 CFG = json.load(open(os.path.join(HERE, 'site.json'), encoding='utf-8'))
-V = '4'
+V = '5'
 
 def fmt(t): t = int(t); return f'{t // 60}:{t % 60:02d}'
 
@@ -36,13 +36,39 @@ def split_cards(md):
             f, b = line[2:].split('::', 1); cards.append(dict(f=f.strip(), b=b.strip()))
     return md[:m.start()] + md[m.end():], cards
 
+def split_mcqs(md):
+    """Pull '## MCQs' out of the notes. Stems are '### ' headings.
+    MTF item: '- T :: statement :: explanation' (or F). SBA stem: '### SBA: stem', options '- A :: text', then '- Answer :: C :: explanation'."""
+    m = re.search(r'^## MCQs?\s*$(.*?)(?=^## |\Z)', md, flags=re.M | re.S)
+    if not m: return md, []
+    qs, cur = [], None
+    for line in m.group(1).splitlines():
+        line = line.strip()
+        if line.startswith('### '):
+            stem = re.sub(r'^\d+[.)]\s*', '', line[4:].strip())
+            if stem.upper().startswith('SBA:'): cur = dict(t='sba', s=stem[4:].strip(), o=[], a=0, e='')
+            else: cur = dict(t='mtf', s=stem, i=[])
+            qs.append(cur)
+        elif cur and line.startswith(('- ', '* ')) and '::' in line:
+            parts = [x.strip() for x in line[2:].split('::')]
+            k = parts[0].upper()
+            if cur['t'] == 'mtf' and k in ('T', 'F', 'TRUE', 'FALSE'):
+                cur['i'].append(dict(a=k.startswith('T'), x=parts[1], e=parts[2] if len(parts) > 2 else ''))
+            elif cur['t'] == 'sba' and k == 'ANSWER':
+                cur['a'] = 'ABCDE'.index(parts[1].strip().upper()[0]); cur['e'] = parts[2] if len(parts) > 2 else ''
+            elif cur['t'] == 'sba' and len(k) == 1 and k in 'ABCDE':
+                cur['o'].append(parts[1])
+    qs = [q for q in qs if (q['t'] == 'mtf' and q['i']) or (q['t'] == 'sba' and q['o'])]
+    return md[:m.start()] + md[m.end():], qs
+
 def md_to_html(path):
-    if not os.path.exists(path): return None, []
+    if not os.path.exists(path): return None, [], []
     md, cards = split_cards(open(path, encoding='utf-8').read())
+    md, mcqs = split_mcqs(md)
     out = subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html5', '--wrap=none'], input=md, capture_output=True, text=True, check=True).stdout
     out = re.sub(r'^\s*<h1[^>]*>.*?</h1>', '', out, count=1, flags=re.S)
     out = re.sub(r'(<h2[^>]*>\s*(?:The )?gist[^<]*</h2>)(.*?)(?=<h2)', r'<div class="gist">\1\2</div>', out, count=1, flags=re.I | re.S)
-    return out, cards
+    return out, cards, mcqs
 
 def load():
     segs = []
@@ -55,7 +81,7 @@ def load():
             raw = json.load(open(os.path.join(ROOT, 'data', sg['id'], 'segments', t['src'] + '.json'), encoding='utf-8'))
             for s in raw: s['text'] = fix(s['text'])
             t['segs'] = raw; t['cut'] = recut(raw); t['dur'] = raw[-1]['end']
-            t['notes'], t['cards'] = md_to_html(os.path.join(ROOT, 'notes', sg['id'], t['src'] + '.md'))
+            t['notes'], t['cards'], t['mcqs'] = md_to_html(os.path.join(ROOT, 'notes', sg['id'], t['src'] + '.md'))
             t['segName'] = sg['name']; t['href'] = f"{sg['id']}/{t['slug']}.html"
             t['pdf'] = os.path.exists(os.path.join(ROOT, 'pdf', sg['id'], t['slug'] + '.pdf'))
             t['audio_url'] = sg['audio_base'] + t['audio'].replace(' ', '%20')
@@ -84,8 +110,8 @@ def qa_html(t):
     return ''.join(parts)
 
 def topnav(root, here=''):
-    segs = ''.join(f'<a href="{root}index.html#{s["id"]}" class="{ "on" if here == s["id"] else "" }">{E(s["name"].split()[0])}</a>' for s in CFG['segments'])
-    return (f'<nav class="topnav"><a class="brand" href="{root}index.html">🎧 Podcast</a><div class="tn-links">{segs}'
+    segs = ''.join(f'<a href="{root}{s["id"]}/index.html" class="{ "on" if here == s["id"] else "" }" style="--c:{s["accent"]}"><i class="segdot"></i>{E(s["name"].split()[0])}</a>' for s in CFG['segments'])
+    return (f'<nav class="topnav"><a class="brand" href="{root}index.html">🎧 Podcast</a><div class="tn-links"><a href="{root}index.html" class="{ "on" if here == "home" else "" }">Dashboard</a>{segs}'
             f'<a href="{root}study.html" class="{ "on" if here == "study" else "" }">Study</a></div>'
             f'<button id="btn-drawer" class="tn-btn" title="All topics (t)">☰ Topics</button><span class="sp"></span><span id="cd-mini"></span><span id="acct"></span></nav>')
 
@@ -114,7 +140,7 @@ def topic_page(sg, t, prev, nxt, idx):
 {topnav('../', sg['id'])}
 <header class="top">
   <div class="row1">
-    <div class="ttl"><div class="crumbs"><a href="../index.html#{sg["id"]}">{E(sg["name"])}</a> › {E(t["category"])} · {idx}/{len(sg["topics"])}</div><h1>{E(t["title"])}</h1></div>
+    <div class="ttl"><div class="crumbs"><a href="index.html">{E(sg["name"])}</a> › <a href="index.html#cat-{slugify(t["category"])}">{E(t["category"])}</a> · {idx}/{len(sg["topics"])}</div><h1>{E(t["title"])}</h1></div>
     <div class="chips"><span class="chip" title="Completed listens">🎧 <b id="st-listens">0</b>×</span><span class="chip" title="Revisions logged">📝 <b id="st-revs">0</b></span><span class="chip" title="Confidence">  <b id="st-conf">—</b></span><span class="chip" title="Next spaced-repetition review">🔁 <b id="st-due">—</b></span><span class="chip" title="Listening time">⏱ <b id="st-time">0 min</b></span>
       <span class="revwrap"><button class="pill" id="btn-rev">Log revision</button><div id="revpop" hidden><div class="rp-h">How confident are you on this topic now?</div><div class="rp-b">{conf}</div><div class="rp-f">Sets your next review: 1–2 → tomorrow · 3 → same gap · 4–5 → longer gap</div></div></span></div>
   </div>
@@ -140,68 +166,97 @@ def topic_page(sg, t, prev, nxt, idx):
       <div class="related"><b>More in {E(t["category"])}</b>{related}</div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span>{pdfbtns}</div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span>{pdfbtns}</div>
     <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html">{notes}</div>{pdf_frame}</div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
+    <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
   </section>
 </div>
 <footer class="foot">{f'<a class="fprev" href="{data["prev"]["href"]}"><small>Previous</small>← {E(prev["title"])}</a>' if prev else '<span></span>'}<div id="caption"></div>{f'<a class="fnext" href="{data["next"]["href"]}"><small>Next</small>{E(nxt["title"])} →</a>' if nxt else '<span></span>'}</footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={json.dumps(data, ensure_ascii=False)};window.CARDS={json.dumps(t["cards"], ensure_ascii=False)};</script>
+<script>window.ROOT='../';window.TOPIC={json.dumps(data, ensure_ascii=False)};window.CARDS={json.dumps(t["cards"], ensure_ascii=False)};window.MCQS={json.dumps(t["mcqs"], ensure_ascii=False)};</script>
 {scripts('../', 'topic.js')}
 </body></html>'''
 
+def topic_cards(sg, link):
+    cats = []
+    for t in sg['topics']:
+        if t['category'] not in cats: cats.append(t['category'])
+    blocks = []
+    for c in cats:
+        items = [t for t in sg['topics'] if t['category'] == c]
+        col = sg['colors'].get(c, sg['accent'])
+        cards = ''.join(
+            f'<a class="tc" data-id="{t["id"]}" href="{link(t)}"><span class="tt">{E(t["title"])}</span>'
+            f'<span class="meta"><span>{len(t["cut"]["qa"])} Qs</span><span>{fmt(t["dur"])}</span>{"<span>📄 notes</span>" if t["notes"] else ""}{f"<span>🃏 {len(t['cards'])}</span>" if t['cards'] else ""}{f"<span>✅ {len(t['mcqs'])} MCQ</span>" if t.get('mcqs') else ""}</span>'
+            f'<span class="badges"></span><span class="bar"><i></i></span></a>' for t in items)
+        blocks.append(f'<section class="cat" id="cat-{slugify(c)}" style="--c:{col}"><h3><span class="dot"></span>{E(c)} <span class="cnt"></span></h3><div class="grid">{cards}</div></section>')
+    return cats, ''.join(blocks)
+
+def slugify(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+
+def page_head(title, root, cls):
+    return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+            f'<title>{E(title)}</title>\n<link rel="stylesheet" href="{root}assets/site.css?v={V}">\n</head><body class="home {cls}">\n')
+
+def site_footer(root):
+    links = ' · '.join(f'<a href="{root}{s["id"]}/index.html">{E(s["name"])} topics</a>' for s in CFG['segments'])
+    return (f'<footer class="sitefoot"><div class="fl"><a href="{root}index.html">Dashboard</a> · {links} · <a href="{root}study.html">Study hub</a></div>'
+            f'<div>Progress is saved in this browser and synced to your account when you sign in. <button id="exp">Export progress</button><label>Import<input type="file" id="imp" accept="application/json" hidden></label><span id="bmsg"></span></div>'
+            f'<div class="keys">Keys on a topic page: <b>Space</b> play/pause · <b>← →</b> seek · <b>[ ]</b> speed · <b>/</b> search · <b>b</b> bookmark · <b>t</b> topics · <b>n p</b> next/previous</div></footer>')
+
 def home_page(segs):
-    tabs, panes = [], []
     total = sum(len(s['topics']) for s in segs); hours = sum(t['dur'] for s in segs for t in s['topics']) / 3600
+    segcards = []
     for sg in segs:
-        cats = []
-        for t in sg['topics']:
-            if t['category'] not in cats: cats.append(t['category'])
-        blocks = []
-        for c in cats:
-            items = [t for t in sg['topics'] if t['category'] == c]
-            col = sg['colors'].get(c, sg['accent'])
-            cards = ''.join(
-                f'<a class="tc" data-id="{t["id"]}" href="{t["href"]}"><span class="tt">{E(t["title"])}</span>'
-                f'<span class="meta"><span>{len(t["cut"]["qa"])} Qs</span><span>{fmt(t["dur"])}</span>{"<span>📄 notes</span>" if t["notes"] else ""}{f"<span>🃏 {len(t[chr(99)+chr(97)+chr(114)+chr(100)+chr(115)])}</span>" if t["cards"] else ""}</span>'
-                f'<span class="badges"></span><span class="bar"><i></i></span></a>' for t in items)
-            blocks.append(f'<section class="cat" style="--c:{col}"><h3><span class="dot"></span>{E(c)} <span class="cnt"></span></h3><div class="grid">{cards}</div></section>')
+        cats, _ = topic_cards(sg, lambda t: t['href'])
         segh = sum(t['dur'] for t in sg['topics']) / 3600
-        tabs.append(f'<button class="segtab" data-seg="{sg["id"]}" style="--c:{sg["accent"]}"><div class="t">{E(sg["name"])} podcasts</div><div class="s">{len(sg["topics"])} topics · {segh:.1f} h · <span class="segp"></span></div><div class="pb"><i></i></div></button>')
-        panes.append(f'<div class="segpane" id="pane-{sg["id"]}" data-seg="{sg["id"]}">{"".join(blocks)}</div>')
-    opts = [('all', 'All topics'), ('new', 'Not started'), ('prog', 'In progress'), ('heard', 'Listened'), ('unrev', 'Listened, not revised'), ('rev', 'Revised'), ('due', 'Review due'), ('weak', 'Low confidence (1–2★)'), ('notes', 'Has notes')]
-    return f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{E(CFG["name"])} · {E(CFG["subtitle"])}</title>
-<link rel="stylesheet" href="assets/site.css?v={V}">
-</head><body class="home">
-{topnav('', 'home')}
+        rows = ''.join(f'<a class="sc-cat" href="{sg["id"]}/index.html#cat-{slugify(c)}" data-cat="{E(c)}" style="--c:{sg["colors"].get(c, sg["accent"])}"><span>{E(c)}</span><em></em><div class="pb"><i></i></div></a>' for c in cats)
+        segcards.append(f'<section class="segcard" data-seg="{sg["id"]}" style="--c:{sg["accent"]}"><a class="sc-head" href="{sg["id"]}/index.html"><div class="t">{E(sg["name"])} podcasts</div><div class="s">{len(sg["topics"])} topics · {segh:.1f} h</div><div class="sc-n"><b class="sc-heard">0</b>/{len(sg["topics"])} listened · <b class="sc-rev">0</b> revised · <b class="sc-due">0</b> due</div><div class="pb"><i></i></div><span class="go">Open topics →</span></a><div class="sc-cats">{rows}</div></section>')
+    return page_head(f'Dashboard · {CFG["name"]}', '', 'dashpage') + f'''{topnav('', 'home')}
 <div class="wrap">
-<div class="hero"><div><h1>{E(CFG["subtitle"])}</h1><p>{total} topics · {hours:.0f} hours · live Q&amp;A transcript · revision notes · flashcards · viva self-test · spaced repetition</p></div></div>
+<div class="hero"><div><h1>Dashboard</h1><p>{total} topics · {hours:.0f} hours · {E(CFG["subtitle"])}</p></div></div>
 <div id="plan" class="plan"></div>
+<div class="quick"><a id="cont" href="#"></a><a id="next-new" href="#"></a></div>
 <div id="due" class="due" hidden></div>
 <div class="dash">
   <div class="stat"><div class="n" id="d-heard">0/{total}</div><div class="l">topics listened</div><div class="pb"><i id="d-heard-bar"></i></div></div>
   <div class="stat"><div class="n" id="d-listens">0</div><div class="l">total listens (incl. repeats)</div></div>
   <div class="stat"><div class="n" id="d-revised">0</div><div class="l">topics revised · <span id="d-revs">0</span> revisions</div></div>
   <div class="stat"><div class="n" id="d-time">0 min</div><div class="l">listening time</div></div>
-  <div class="stat"><div class="n" id="d-prog">0</div><div class="l">in progress</div></div>
+  <div class="stat"><div class="n" id="d-mcq">–</div><div class="l">MCQ score · <span id="d-mcqn">0</span> answered</div></div>
 </div>
-<div class="quick"><a id="cont" href="#"></a><a id="next-new" href="#"></a></div>
-<div class="segtabs">{"".join(tabs)}</div>
-<div class="tools"><input id="filter" type="search" placeholder="Filter topics…"><select id="show">{"".join(f'<option value="{v}">{l}</option>' for v, l in opts)}</select></div>
-{"".join(panes)}
-<footer class="sitefoot"><div>Progress is saved in this browser{" and synced to your account when you sign in" if True else ""}. <button id="exp">Export progress</button><label>Import<input type="file" id="imp" accept="application/json" hidden></label><span id="bmsg"></span></div>
-<div class="keys">Keys on a topic page: <b>Space</b> play/pause · <b>← →</b> seek · <b>[ ]</b> speed · <b>/</b> search · <b>b</b> bookmark · <b>t</b> topics · <b>n p</b> next/previous</div></footer>
+<h2 class="sec-h">Podcasts</h2>
+<div class="segcards">{"".join(segcards)}</div>
+{site_footer('')}
 </div>
 <script>window.ROOT='';</script>
 {scripts('', 'home.js')}
 </body></html>'''
 
+def seg_page(sg):
+    cats, blocks = topic_cards(sg, lambda t: t['slug'] + '.html')
+    segh = sum(t['dur'] for t in sg['topics']) / 3600
+    jump = ''.join(f'<a href="#cat-{slugify(c)}" style="--c:{sg["colors"].get(c, sg["accent"])}">{E(c)}</a>' for c in cats)
+    opts = [('all', 'All topics'), ('new', 'Not started'), ('prog', 'In progress'), ('heard', 'Listened'), ('unrev', 'Listened, not revised'), ('rev', 'Revised'), ('due', 'Review due'), ('weak', 'Low confidence (1–2★)'), ('notes', 'Has notes')]
+    other = [s for s in CFG['segments'] if s['id'] != sg['id']]
+    return page_head(f'{sg["name"]} podcasts · {CFG["name"]}', '../', 'segpage') + f'''{topnav('../', sg['id'])}
+<div class="wrap" style="--c:{sg["accent"]}">
+<div class="hero seghero"><div><div class="crumbs"><a href="../index.html">Dashboard</a> › {E(sg["name"])}</div><h1>{E(sg["name"])} podcasts</h1><p>{len(sg["topics"])} topics · {segh:.1f} hours · <span id="sg-heard">0</span> listened · <span id="sg-rev">0</span> revised</p><div class="pb big"><i id="sg-bar"></i></div></div><span class="sp"></span>{"".join(f'<a class="pill" href="../{o["id"]}/index.html">{E(o["name"])} →</a>' for o in other)}</div>
+<div class="quick"><a id="next-new" href="#"></a></div>
+<div class="catjump">{jump}</div>
+<div class="tools"><input id="filter" type="search" placeholder="Filter {E(sg["name"])} topics…"><select id="show">{"".join(f'<option value="{v}">{l}</option>' for v, l in opts)}</select></div>
+<div class="segpane" data-seg="{sg["id"]}">{blocks}</div>
+{site_footer('../')}
+</div>
+<script>window.ROOT='../';window.SEG='{sg["id"]}';</script>
+{scripts('../', 'home.js')}
+</body></html>'''
+
 def study_page():
-    tabs = [('due', '🔁 Due reviews'), ('cards', '🃏 Flashcards'), ('marks', '🔖 Bookmarks & highlights'), ('tests', '🎤 Self-test results'), ('conf', '★ Confidence map')]
+    tabs = [('due', '🔁 Due reviews'), ('cards', '🃏 Flashcards'), ('mcq', '✅ MCQ practice'), ('marks', '🔖 Bookmarks & highlights'), ('tests', '🎤 Self-test results'), ('conf', '★ Confidence map')]
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Study hub · Podcast</title><link rel="stylesheet" href="assets/site.css?v={V}"></head><body class="home study">
@@ -211,9 +266,21 @@ def study_page():
 {"".join(f'<section class="spane" id="{k}" hidden></section>' for k, _ in tabs)}
 </div>
 <script>window.ROOT='';</script>
-<script src="assets/cards.js?v={V}"></script>
+<script src="assets/cards.js?v={V}"></script><script src="assets/mcqs.js?v={V}"></script>
 {scripts('', 'study.js')}
 </body></html>'''
+
+def mcq_pdf(qs):
+    if not qs: return ''
+    out, key = ['<h2>MCQs</h2>'], ['<h3>Answers and explanations</h3>']
+    for n, q in enumerate(qs, 1):
+        if q['t'] == 'mtf':
+            out.append(f'<div class="mq"><b>{n}. {E(q["s"])}</b><ol type="a">' + ''.join(f'<li>{E(i["x"])}</li>' for i in q['i']) + '</ol></div>')
+            key.append(f'<div class="mq"><b>{n}.</b> ' + ' '.join(f'({chr(97+j)}) <b>{"T" if i["a"] else "F"}</b>{": " + E(i["e"]) if i["e"] else ""}' for j, i in enumerate(q['i'])) + '</div>')
+        else:
+            out.append(f'<div class="mq"><b>{n}. {E(q["s"])}</b> <i>(single best answer)</i><ol type="A">' + ''.join(f'<li>{E(o)}</li>' for o in q['o']) + '</ol></div>')
+            key.append(f'<div class="mq"><b>{n}. {"ABCDE"[q["a"]]}</b>{" · " + E(q["e"]) if q["e"] else ""}</div>')
+    return ''.join(out) + ''.join(key)
 
 def pdf_html(sg, t):
     cut = t['cut']; qa = []
@@ -221,7 +288,7 @@ def pdf_html(sg, t):
     for i, c in enumerate(cut['qa'], 1):
         a = ''.join('<p>' + ' '.join(E(u['text']) for u in p) + '</p>' for p in paragraphs(c['a']))
         qa.append(f'<div class="qa"><div class="q"><span>Q{i}</span> {" ".join(E(u["text"]) for u in c["q"])} <em>{fmt(c["q"][0]["start"])}</em></div><div class="a">{a}</div></div>')
-    return f'''<!DOCTYPE html><html><head><meta charset="utf-8"><title>{E(t["title"])}</title><style>
+    return f'''<!DOCTYPE html><html><head><meta charset="utf-8"><title>{E(t["title"])}</title><style>.mq{{margin:6px 0 10px;break-inside:avoid;font-size:10pt}}.mq ol{{margin:3px 0 0 24px}}
 @page{{size:A4;margin:15mm 14mm}}
 body{{font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:10.3pt;color:#1e293b;line-height:1.5}}
 .cover{{border-bottom:3px solid #0f766e;padding-bottom:8px;margin-bottom:14px}}.cover small{{color:#0f766e;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:8.5pt}}
@@ -241,6 +308,7 @@ blockquote{{background:#eff6ff;border-left:3px solid #3b82f6;margin:6px 0;paddin
 <div class="cover"><small>{E(sg["name"])} · {E(t["category"])}</small><h1>{E(t["title"])}</h1><p>{len(cut["qa"])} viva questions · {fmt(t["dur"])} audio · Part 1: revision notes · Part 2: complete podcast transcript</p></div>
 {t["notes"] or ""}
 {('<h2>Flashcards</h2><table><tr><th style="width:42%">Question</th><th>Answer</th></tr>' + ''.join(f'<tr><td>{E(c["f"])}</td><td>{E(c["b"])}</td></tr>' for c in t["cards"]) + '</table>') if t["cards"] else ""}
+{mcq_pdf(t["mcqs"])}
 <div class="part"><h2>Part 2 · Complete podcast transcript (viva Q&amp;A)</h2>{"".join(qa)}</div>
 </body></html>'''
 
@@ -273,10 +341,13 @@ def build(pdf=False, only=None):
             prev = flat[k - 1] if k > 0 else None; nxt = flat[k + 1] if k + 1 < len(flat) else None
             open(os.path.join(ROOT, sg['id'], t['slug'] + '.html'), 'w', encoding='utf-8').write(topic_page(sg, t, prev, nxt, i + 1))
     open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(home_page(segs))
+    for sg in segs:
+        open(os.path.join(ROOT, sg['id'], 'index.html'), 'w', encoding='utf-8').write(seg_page(sg))
     open(os.path.join(ROOT, 'study.html'), 'w', encoding='utf-8').write(study_page())
     cat = dict(segs=[dict(id=s['id'], name=s['name'], accent=s['accent']) for s in segs],
                topics=[dict(id=t['id'], seg=t['seg'], segName=t['segName'], cat=t['category'], title=t['title'], href=t['href'], dur=round(t['dur']), nq=len(t['cut']['qa']), notes=bool(t['notes']), color=t['color']) for t in flat])
     open(os.path.join(ROOT, 'assets', 'catalog.js'), 'w', encoding='utf-8').write('window.CATALOG=' + json.dumps(cat, ensure_ascii=False, separators=(',', ':')) + ';')
+    open(os.path.join(ROOT, 'assets', 'mcqs.js'), 'w', encoding='utf-8').write('window.ALLMCQS=' + json.dumps({t['id']: t['mcqs'] for t in flat if t['mcqs']}, ensure_ascii=False, separators=(',', ':')) + ';')
     open(os.path.join(ROOT, 'assets', 'cards.js'), 'w', encoding='utf-8').write('window.ALLCARDS=' + json.dumps({t['id']: t['cards'] for t in flat if t['cards']}, ensure_ascii=False, separators=(',', ':')) + ';')
     cfg = os.path.join(ROOT, 'assets', 'config.js')
     if not os.path.exists(cfg):

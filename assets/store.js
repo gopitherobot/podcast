@@ -30,6 +30,7 @@ window.PStore = (function () {
       const th = {}; [...(c.testHist || []), ...(t.testHist || [])].forEach(h => { th[h[0]] = h; });
       c.testHist = Object.values(th).sort((a, b) => a[0] - b[0]);
       if (t.tests) { c.tests = c.tests || {}; for (const [q, x] of Object.entries(t.tests)) if (!c.tests[q] || x.at > c.tests[q].at) c.tests[q] = x; }
+      if (t.mcq) { c.mcq = c.mcq || {}; for (const [q, x] of Object.entries(t.mcq)) if (!c.mcq[q] || x.at > c.mcq[q].at) c.mcq[q] = x; }
       // spaced repetition: keep the schedule from whichever side reviewed last
       const lastRev = a => Math.max(0, ...((a.revisions || [0])));
       if (t.due && (!c.due || lastRev(t) > lastRev(c) || (lastRev(t) === lastRev(c) && t.due < c.due))) { c.due = t.due; c.stage = t.stage; }

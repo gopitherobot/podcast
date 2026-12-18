@@ -1,8 +1,9 @@
-/* Home: exam plan, due reviews, dashboard, Primary/Final tabs, per-topic badges, filters, backup. */
+/* Dashboard (index.html: plan, due, totals, segment summaries) and segment topic pages (<seg>/index.html: badges, filters). */
 (function () {
   const P = window.PStore, A = window.PApp, C = window.CATALOG;
   const $ = s => document.querySelector(s);
   const byId = Object.fromEntries(C.topics.map(t => [t.id, t]));
+  const R = window.ROOT || '';
   const cards = Array.from(document.querySelectorAll('.tc'));
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const status = id => {
@@ -34,23 +35,21 @@
     const due = A.srs.dueList(), box = $('#due');
     if (!due.length) { box.innerHTML = ''; box.hidden = true; return; }
     box.hidden = false;
-    box.innerHTML = `<div class="due-h">🔁 Due for review today <span>${due.length}</span><a href="study.html">Open study hub →</a></div><div class="due-list">` +
-      due.slice(0, 12).map(d => { const t = byId[d.id]; if (!t) return ''; return `<a href="${t.href}" class="due-i" style="--c:${t.color}"><span>${esc(t.title)}</span><em>${t.segName} · ${d.overdue > 0 ? d.overdue + 'd overdue' : 'today'}${d.r.conf ? ' · ' + '★'.repeat(d.r.conf) : ''}</em></a>`; }).join('') +
-      (due.length > 12 ? `<a href="study.html" class="due-i more">+${due.length - 12} more</a>` : '') + '</div>';
+    box.innerHTML = `<div class="due-h">🔁 Due for review today <span>${due.length}</span><a href="${R}study.html">Open study hub →</a></div><div class="due-list">` +
+      due.slice(0, 12).map(d => { const t = byId[d.id]; if (!t) return ''; return `<a href="${R}${t.href}" class="due-i" style="--c:${t.color}"><span>${esc(t.title)}</span><em>${t.segName} · ${d.overdue > 0 ? d.overdue + 'd overdue' : 'today'}${d.r.conf ? ' · ' + '★'.repeat(d.r.conf) : ''}</em></a>`; }).join('') +
+      (due.length > 12 ? `<a href="${R}study.html" class="due-i more">+${due.length - 12} more</a>` : '') + '</div>';
   }
 
-  function paint() {
-    let heard = 0, listens = 0, revised = 0, revs = 0, secs = 0, prog = 0;
-    const segStats = {};
+  function paintSegCards() {   // segment topic page: badges + filters
+    let heard = 0, revised = 0;
     cards.forEach(c => {
-      const id = c.dataset.id, s = status(id), seg = byId[id].seg;
-      const ss = segStats[seg] = segStats[seg] || { n: 0, heard: 0 };
-      ss.n++; if (s.listened) { heard++; ss.heard++; }
-      listens += s.r.listens || 0; revs += s.revs; if (s.revs) revised++; secs += s.r.secs || 0; if (s.prog) prog++;
+      const id = c.dataset.id, s = status(id);
+      if (s.listened) heard++; if (s.revs) revised++;
       const b = [];
       if (s.r.listens) b.push(`<span class="b l">🎧 ${s.r.listens}×</span>`); else if (s.prog) b.push('<span class="b n">▶ in progress</span>');
       if (s.revs) b.push(`<span class="b r">📝 ${s.revs}</span>`);
       if (s.r.conf) b.push(`<span class="b c" title="Confidence">${'★'.repeat(s.r.conf)}</span>`);
+      const mq = Object.values(s.r.mcq || {}).filter(x => !x.cleared); if (mq.length) { const sc = mq.reduce((a, x) => a + x.s, 0), mx = mq.reduce((a, x) => a + x.m, 0); b.push(`<span class="b" title="MCQ score">✅ ${Math.round(sc / mx * 100)}%</span>`); }
       const lbl = A.srs.label(s.r); if (lbl) b.push(`<span class="b ${/overdue|today/.test(lbl) ? 'd' : ''}">${lbl.replace('review ', '🔁 ')}</span>`);
       c.querySelector('.badges').innerHTML = b.join('');
       c.querySelector('.bar i').style.width = (s.listened ? 100 : s.frac * 100) + '%';
@@ -61,46 +60,65 @@
       if (byId[id].notes) tags.push('notes');
       c.dataset.st = tags.join(' ');
     });
-    const N = cards.length;
+    $('#sg-heard').textContent = heard + '/' + cards.length; $('#sg-rev').textContent = revised; $('#sg-bar').style.width = (heard / cards.length * 100) + '%';
+    document.querySelectorAll('.cat').forEach(sec => { const cs = Array.from(sec.querySelectorAll('.tc')); sec.querySelector('.cnt').textContent = cs.filter(c => c.dataset.st.includes('heard')).length + '/' + cs.length; });
+    nextNew(window.SEG); apply();
+  }
+  function nextNew(seg) {
+    const nx = C.topics.find(t => (!seg || t.seg === seg) && !P.peek(t.id).listens && !(P.peek(t.id).pos > 5)) || C.topics.find(t => (!seg || t.seg === seg) && !P.peek(t.id).listens);
+    const nb = $('#next-new'); if (!nb) return;
+    if (nx) { nb.style.display = 'block'; nb.href = R + nx.href; nb.innerHTML = '🆕 Next new topic: <b></b>'; nb.querySelector('b').textContent = nx.title + (seg ? '' : ' (' + nx.segName + ')'); } else nb.style.display = 'none';
+  }
+  function paintDash() {        // dashboard: totals across both segments
+    let heard = 0, listens = 0, revised = 0, revs = 0, secs = 0, sc = 0, mx = 0, mn = 0;
+    const seg = {}, cat = {};
+    const due = new Set(A.srs.dueList().map(d => d.id));
+    C.topics.forEach(t => {
+      const s = status(t.id), g = seg[t.seg] = seg[t.seg] || { n: 0, heard: 0, rev: 0, due: 0 }, k = t.seg + '|' + t.cat, c = cat[k] = cat[k] || { n: 0, heard: 0 };
+      g.n++; c.n++;
+      if (s.listened) { heard++; g.heard++; c.heard++; }
+      listens += s.r.listens || 0; revs += s.revs; if (s.revs) { revised++; g.rev++; } secs += s.r.secs || 0; if (due.has(t.id)) g.due++;
+      Object.values(s.r.mcq || {}).forEach(x => { if (!x.cleared) { sc += x.s; mx += x.m; mn++; } });
+    });
+    const N = C.topics.length;
     $('#d-heard').textContent = heard + '/' + N; $('#d-heard-bar').style.width = (heard / N * 100) + '%';
     $('#d-listens').textContent = listens; $('#d-revised').textContent = revised; $('#d-revs').textContent = revs;
-    $('#d-time').textContent = P.fmtDur(secs); $('#d-prog').textContent = prog;
-    document.querySelectorAll('.segtab').forEach(t => { const s = segStats[t.dataset.seg] || { n: 1, heard: 0 }; t.querySelector('.segp').textContent = s.heard + '/' + s.n + ' listened'; t.querySelector('.pb i').style.width = (s.heard / s.n * 100) + '%'; });
-    document.querySelectorAll('.cat').forEach(sec => { const cs = Array.from(sec.querySelectorAll('.tc')); sec.querySelector('.cnt').textContent = cs.filter(c => c.dataset.st.includes('heard')).length + '/' + cs.length; });
+    $('#d-time').textContent = P.fmtDur(secs); $('#d-mcq').textContent = mx ? Math.round(sc / mx * 100) + '%' : '–'; $('#d-mcqn').textContent = mn;
+    document.querySelectorAll('.segcard').forEach(el => {
+      const g = seg[el.dataset.seg] || { n: 1, heard: 0, rev: 0, due: 0 };
+      el.querySelector('.sc-heard').textContent = g.heard; el.querySelector('.sc-rev').textContent = g.rev; el.querySelector('.sc-due').textContent = g.due;
+      el.querySelector('.sc-head .pb i').style.width = (g.heard / g.n * 100) + '%';
+      el.querySelectorAll('.sc-cat').forEach(a => { const c = cat[el.dataset.seg + '|' + a.dataset.cat] || { n: 1, heard: 0 }; a.querySelector('em').textContent = c.heard + '/' + c.n; a.querySelector('.pb i').style.width = (c.heard / c.n * 100) + '%'; });
+    });
     const last = P.state.last, a = $('#cont');
     if (last && last.href && byId[last.id]) { a.style.display = 'block'; a.href = last.href; a.innerHTML = '▶ Continue: <b></b> <span style="opacity:.75"></span>'; a.querySelector('b').textContent = last.title; a.querySelector('span').textContent = '· ' + last.seg + ' · at ' + Math.floor(last.t / 60) + ':' + String(Math.floor(last.t % 60)).padStart(2, '0'); }
     else a.style.display = 'none';
-    const nx = C.topics.find(t => !(P.peek(t.id).listens) && !(P.peek(t.id).pos > 5) && t.seg === curSeg()) || C.topics.find(t => !P.peek(t.id).listens);
-    const nb = $('#next-new'); if (nx) { nb.style.display = 'block'; nb.href = nx.href; nb.innerHTML = '🆕 Next new topic: <b></b>'; nb.querySelector('b').textContent = nx.title + ' (' + nx.segName + ')'; } else nb.style.display = 'none';
-    paintPlan(); paintDue(); apply();
+    nextNew(null); paintPlan(); paintDue();
   }
-  function showSeg(id) {
-    document.querySelectorAll('.segtab').forEach(t => t.classList.toggle('on', t.dataset.seg === id));
-    document.querySelectorAll('.segpane').forEach(p => p.classList.toggle('hidden', p.dataset.seg !== id));
-    P.setPref('homeSeg', id); if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
-  }
-  const curSeg = () => { const h = (location.hash || '').slice(1); return C.segs.some(s => s.id === h) ? h : P.pref('homeSeg', C.segs[0].id); };
-  document.querySelectorAll('.segtab').forEach(t => t.addEventListener('click', () => { showSeg(t.dataset.seg); apply(); }));
   const f = $('#filter'), sh = $('#show');
   function apply() {
+    if (!f) return;
     const q = f.value.trim().toLowerCase(), m = sh.value;
     cards.forEach(c => {
       const txt = (c.textContent + ' ' + c.closest('.cat').querySelector('h3').textContent).toLowerCase();
       c.classList.toggle('hidden', !((!q || txt.includes(q)) && (m === 'all' || (c.dataset.st || '').split(' ').includes(m))));
     });
     document.querySelectorAll('.cat').forEach(s => s.classList.toggle('hidden', !s.querySelector('.tc:not(.hidden)')));
-    if (q || m !== 'all') document.querySelectorAll('.segpane').forEach(p => p.classList.remove('hidden')); else showSeg(curSeg());
   }
-  f.addEventListener('input', apply); sh.addEventListener('change', apply);
-  $('#exp').addEventListener('click', () => {
+  if (f) { f.addEventListener('input', apply); sh.addEventListener('change', apply); }
+  const exp = $('#exp'); if (exp) exp.addEventListener('click', () => {
     const blob = new Blob([P.exportJSON()], { type: 'application/json' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'podcast-progress-' + new Date().toISOString().slice(0, 10) + '.json'; a.click();
   });
-  $('#imp').addEventListener('change', async e => {
+  const imp = $('#imp'); if (imp) imp.addEventListener('change', async e => {
     const file = e.target.files[0]; if (!file) return;
     try { P.importJSON(await file.text()); $('#bmsg').textContent = 'Imported and merged.'; paint(); } catch (err) { $('#bmsg').textContent = 'Could not import: ' + err.message; }
   });
+  const isDash = !!$('#plan');
+  // old links like index.html#final now go to the segment page
+  if (isDash) { const h = (location.hash || '').slice(1); if (C.segs.some(s => s.id === h)) location.replace(h + '/index.html'); }
+  const paint = () => isDash ? paintDash() : paintSegCards();
   window.addEventListener('pageshow', () => { P.reload(); paint(); });
   document.addEventListener('podcast:synced', paint);
-  showSeg(curSeg()); paint();
+  paint();
 })();

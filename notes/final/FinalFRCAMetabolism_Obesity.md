@@ -153,6 +153,45 @@ Per the Association of Anaesthetists 2015 guideline:
 - GI: reflux, hiatus hernia, NASH. Metabolic: insulin resistance, diabetes, hyperlipidaemia.
 - Plan: senior, antacid, RSI if reflux, head-up, preoxygenate, PCV + PEEP, BIS, awake extubation sitting up, CPAP in recovery, multimodal analgesia, no IM, VTE prophylaxis, HDU.
 
+## MCQs
+
+### 1. Regarding obesity and the respiratory system:
+- T :: Functional residual capacity falls exponentially as BMI rises :: FRC falls exponentially with increasing BMI; closing capacity may then exceed FRC in tidal breathing.
+- F :: Lung compliance is increased :: Compliance falls (chest wall and lung), so work of breathing rises.
+- T :: Oxygen consumption is increased :: Larger metabolic mass and work of breathing increase VO2 and CO2 production.
+- F :: Time to desaturation after pre-oxygenation is prolonged :: It is shortened, because FRC (the O2 store) is smaller and VO2 is higher.
+- T :: Head-up positioning improves the safe apnoea time :: 25–30° head-up increases FRC and prolongs safe apnoea.
+
+### 2. In obstructive sleep apnoea:
+- T :: STOP-BANG ≥5 indicates high risk of moderate to severe OSA :: Scores of 5–8 are high risk.
+- F :: Opioids reduce the frequency of post-operative apnoeas :: Opioids and sedatives worsen obstruction; favour multimodal opioid-sparing analgesia.
+- T :: Patients should bring their CPAP machine for post-operative use :: Continue home CPAP post-operatively.
+- T :: Untreated severe OSA can cause pulmonary hypertension :: Chronic hypoxaemia leads to pulmonary vasoconstriction, then RV strain.
+- F :: Obesity hypoventilation syndrome is defined by a daytime PaCO2 below 6 kPa :: OHS needs BMI >30 with daytime PaCO2 >6 kPa (45 mmHg), with no other cause.
+
+### 3. Drug dosing in the morbidly obese:
+- T :: Propofol induction can be dosed on lean body weight :: LBW for induction; TBW is often used for maintenance infusions.
+- F :: Suxamethonium should be dosed on ideal body weight :: Suxamethonium is dosed on total body weight (plasma cholinesterase activity rises).
+- T :: Rocuronium is dosed on ideal body weight :: IBW avoids prolonged block.
+- T :: Low molecular weight heparin prophylaxis usually needs a higher dose :: Weight-adjusted (e.g. enoxaparin 40 mg twice daily if BMI >40, per local protocol).
+- F :: Body mass index is weight in kg divided by height in metres :: It is kg divided by height in metres squared.
+
+### SBA: A patient with BMI 52 is listed for laparoscopic cholecystectomy. What is the most effective way to extend safe apnoea time at induction?
+- A :: Pre-oxygenate supine with a tight-fitting mask for 3 minutes
+- B :: Pre-oxygenate 25° head-up with CPAP or high-flow nasal oxygen
+- C :: Give a larger dose of suxamethonium
+- D :: Use bag-mask ventilation before intubation in every case
+- E :: Reduce the FiO2 to prevent absorption atelectasis
+- Answer :: B :: Head-up positioning increases FRC, and CPAP/HFNO (apnoeic oxygenation) extends the time to desaturation.
+
+### SBA: Which weight should be used to dose rocuronium for rapid sequence induction in a morbidly obese patient?
+- A :: Total body weight
+- B :: Ideal body weight
+- C :: Adjusted body weight
+- D :: Lean body weight
+- E :: Body surface area
+- Answer :: B :: Rocuronium is dosed on IBW (some guidance accepts LBW for RSI). TBW prolongs the block.
+
 ## Flashcards
 
 - BMI formula and the viva case's BMI (150 cm, 120 kg)? :: Weight (kg) / height (m)². 120 / 2.25 = 53 kg/m², morbidly obese and close to super-morbid
