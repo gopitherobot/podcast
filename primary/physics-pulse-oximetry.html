@@ -32,8 +32,234 @@
       <div class="related"><b>More in Physics</b><a href="../primary/physics-biological-signals.html">Biological Signals</a><a href="../primary/physics-blood-pressure-measurement.html">Blood Pressure Measurement</a><a href="../primary/physics-breathing-systems.html">Breathing Systems</a><a href="../primary/physics-capnography.html">Capnography</a><a href="../primary/physics-cardiac-output-measurement.html">Cardiac Output Measurement</a><a href="../primary/physics-cylinders-and-gas-supply.html">Cylinders and Gas Supply</a><a href="../primary/physics-defibrilators.html">Defibrillators</a><a href="../primary/physics-electrical-safety.html">Electrical Safety</a></div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span></div>
-    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Pulse Oximetry</h1></div><div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article></div></div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span><a class="pill" href="../pdf/primary/physics-pulse-oximetry.pdf" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button></div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Pulse Oximetry</h1></div>
+<div class="gist"><h2 id="gist">Gist</h2>
+<p>A <strong>pulse oximeter</strong> estimates <strong>arterial haemoglobin O₂ saturation (SpO₂)</strong> non-invasively. A probe has <strong>two LEDs</strong>, <strong>red (660 nm)</strong> and <strong>infrared (940 nm)</strong>, and a <strong>photodetector</strong>. <strong>Deoxyhaemoglobin</strong> absorbs more <strong>red</strong> light; <strong>oxyhaemoglobin</strong> absorbs more <strong>infrared</strong>. The oximeter isolates the <strong>pulsatile (AC, arterial)</strong> component from the <strong>non-pulsatile (DC: tissue, venous, capillary)</strong> component and calculates the <strong>ratio of ratios</strong> <strong>R = (AC₆₆₀/DC₆₆₀)/(AC₉₄₀/DC₉₄₀)</strong>. It converts R to SpO₂ using an <strong>empirical calibration curve</strong> from <strong>healthy volunteers</strong> (R ≈ 0.4 → 100%; R = 1 → ~85%). Accuracy is about <strong>±2–3% between 70 and 100%</strong>. Important errors: <strong>poor perfusion and motion</strong>, <strong>dyshaemoglobins</strong> (<strong>COHb over-reads</strong>; <strong>MetHb drives SpO₂ to ~85%</strong>), <strong>dyes</strong> (<strong>methylene blue</strong>), <strong>venous pulsation</strong>, <strong>ambient light</strong>, nail varnish, and <strong>skin pigmentation</strong> (SpO₂ <strong>over-estimates</strong> SaO₂ in darker skin, causing <strong>occult hypoxaemia</strong>; podcast's "skin colour has no effect" is outdated). Pulse oximetry is a <strong>mandatory</strong> monitor for anaesthesia, sedation and recovery.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>Effect on SpO₂</th>
+<th>Mechanism</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Carbon monoxide (COHb)</strong></td>
+<td><strong>Falsely high</strong> (reads COHb as O₂Hb)</td>
+<td>COHb absorbs red light like O₂Hb</td>
+</tr>
+<tr class="even">
+<td><strong>Methaemoglobin (MetHb)</strong></td>
+<td><strong>Tends towards 85%</strong> (falsely low when SaO₂ high, high when SaO₂ low)</td>
+<td>MetHb absorbs equally at 660 and 940 nm (R → 1)</td>
+</tr>
+<tr class="odd">
+<td><strong>Methylene blue</strong></td>
+<td><strong>Falsely low</strong> (marked, transient)</td>
+<td>Absorbs strongly at ~660 nm</td>
+</tr>
+<tr class="even">
+<td><strong>Indocyanine green, indigo carmine, isosulfan/patent blue</strong></td>
+<td>Falsely low (less than methylene blue)</td>
+<td>Absorb near 660–805 nm</td>
+</tr>
+<tr class="odd">
+<td><strong>Skin pigmentation (darker skin)</strong></td>
+<td><strong>Over-estimates</strong> (occult hypoxaemia, especially SaO₂ &lt; 88–90%)</td>
+<td>Calibration on lighter-skinned volunteers, melanin absorption</td>
+</tr>
+<tr class="even">
+<td><strong>Nail varnish (blue, green, black)</strong></td>
+<td>Falsely low (or failure)</td>
+<td>Absorbs at 660 nm; place probe sideways or remove</td>
+</tr>
+<tr class="odd">
+<td><strong>Venous pulsation</strong> (TR, high PEEP, tight probe, dependent limb)</td>
+<td><strong>Falsely low</strong></td>
+<td>Venous blood detected as pulsatile</td>
+</tr>
+<tr class="even">
+<td><strong>Low perfusion, vasoconstriction, cold, hypotension</strong></td>
+<td>Unreliable/no signal</td>
+<td>Small AC component (normally 1–5% of total)</td>
+</tr>
+<tr class="odd">
+<td><strong>Motion, shivering</strong></td>
+<td>Artefact (false low)</td>
+<td>Noise in AC signal</td>
+</tr>
+<tr class="even">
+<td><strong>Ambient light</strong> (fluorescent, xenon, infrared heaters)</td>
+<td>Artefact</td>
+<td>Detector saturation (corrected by off-phase measurement)</td>
+</tr>
+<tr class="odd">
+<td><strong>Diathermy</strong></td>
+<td>Interference</td>
+<td>Electromagnetic noise</td>
+</tr>
+<tr class="even">
+<td><strong>Severe anaemia (Hb &lt; ~5 g/dL)</strong></td>
+<td>Less accurate at low SaO₂</td>
+<td>Low signal</td>
+</tr>
+<tr class="odd">
+<td><strong>Bilirubin, HbF, polycythaemia, sickle cell (HbS)</strong></td>
+<td><strong>No significant effect</strong></td>
+<td>Similar absorbance at 660/940 nm</td>
+</tr>
+<tr class="even">
+<td><strong>Arrhythmias (AF)</strong></td>
+<td>Irregular signal; may under-read or fail</td>
+<td>Variable pulse amplitude</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="1-components">1. Components</h2>
+<ul>
+<li><strong>Probe</strong> (finger, toe, ear lobe, nose, forehead reflectance probes; neonatal wrap probes):
+<ul>
+<li><strong>Two LEDs</strong> emitting <strong>660 nm (red)</strong> and <strong>940 nm (infrared)</strong> (narrow bandwidth, not strictly monochromatic).</li>
+<li><strong>Photodetector</strong> (photodiode) on the opposite side (<strong>transmission</strong>) or same side (<strong>reflectance</strong>, forehead).</li>
+</ul></li>
+<li><strong>Microprocessor</strong>: sequences the LEDs, separates AC/DC components, filters noise, calculates SpO₂ and pulse rate; displays a <strong>plethysmographic waveform</strong>, <strong>SpO₂</strong>, <strong>pulse rate</strong>, often <strong>perfusion index (PI)</strong>.</li>
+<li><strong>LED sequence</strong>: <strong>red on → infrared on → both off</strong> (ambient light measurement), repeated <strong>hundreds of times per second</strong> (~<strong>480 Hz–1 kHz</strong>) so the signal tracks arterial pulsation and subtracts ambient light.</li>
+</ul>
+<h2 id="2-beerlambert-law">2. Beer–Lambert law</h2>
+<ul>
+<li><strong>Beer's law</strong>: absorbance is <strong>proportional to the concentration</strong> of the absorbing substance (transmitted intensity <strong>falls exponentially</strong> as concentration increases). (The podcast's phrasing "absorption decreases exponentially as concentration increases" is incorrect: <strong>transmitted light</strong> decreases.)</li>
+<li><strong>Lambert's law</strong>: absorbance is <strong>proportional to path length</strong> (transmitted intensity falls exponentially with distance travelled).</li>
+<li><strong>Combined</strong>: <strong>I = I₀ e^(−εcd)</strong>; <strong>absorbance A = log(I₀/I) = εcd</strong> (ε = extinction coefficient at that wavelength, c = concentration, d = path length).</li>
+<li>In tissue, light is also <strong>scattered</strong>, so the law is not obeyed exactly. That is why oximeters use <strong>empirical calibration</strong>, not pure Beer–Lambert calculation.</li>
+</ul>
+<h2 id="3-absorption-spectra-and-isosbestic-points">3. Absorption spectra and isosbestic points</h2>
+<ul>
+<li><strong>At 660 nm (red)</strong>: <strong>deoxyhaemoglobin (HHb) absorbs ~10× more</strong> than oxyhaemoglobin (O₂Hb). Oxygenated blood looks red because it transmits red light.</li>
+<li><strong>At 940 nm (infrared)</strong>: <strong>O₂Hb absorbs more</strong> than HHb.</li>
+<li><strong>Isosbestic point</strong>: wavelength at which two substances have the <strong>same absorbance</strong>. For O₂Hb and HHb: <strong>805 nm</strong> (near-infrared; the main one quoted) and several in the visible range (~<strong>506, 522, 548, 569, 586–590 nm</strong>). (The podcast states 519 nm is "in the red spectrum": wavelengths around 520 nm are <strong>green</strong>.)</li>
+<li><strong>Use</strong>: absorbance at an isosbestic point is <strong>independent of saturation</strong> and depends only on <strong>total Hb</strong>. It was used as a reference in <strong>older oximeters</strong> and in <strong>dye dilution</strong> (indocyanine green at 805 nm), and for total Hb measurement.</li>
+</ul>
+<h2 id="4-how-spo₂-is-calculated">4. How SpO₂ is calculated</h2>
+<ul>
+<li>Total absorbance = <strong>DC</strong> (constant: tissue, bone, venous and capillary blood, non-pulsatile arterial blood) + <strong>AC</strong> (pulsatile arterial blood, ~<strong>1–5%</strong> of signal).</li>
+<li>The oximeter computes the <strong>ratio of ratios</strong>: <strong>R = (AC₆₆₀/DC₆₆₀) / (AC₉₄₀/DC₉₄₀)</strong>. Normalising by DC cancels skin, tissue and path-length effects.</li>
+<li><strong>Calibration</strong>: R is converted to SpO₂ with a <strong>lookup table</strong> derived from <strong>healthy volunteers</strong> breathing hypoxic mixtures down to <strong>SaO₂ ~70–75%</strong> (co-oximetry reference). <strong>R ≈ 0.4–0.5 → ~100%</strong>, <strong>R = 1.0 → ~85%</strong>, <strong>R ≈ 2.0 → ~50%</strong> (extrapolated).</li>
+<li><strong>Functional saturation</strong> (what pulse oximeters estimate) = O₂Hb / (O₂Hb + HHb). <strong>Fractional saturation</strong> (co-oximetry) = O₂Hb / total Hb including COHb and MetHb.</li>
+<li><strong>Averaging</strong>: readings averaged over <strong>~3–15 s</strong> (configurable).</li>
+</ul>
+<h2 id="5-advantages">5. Advantages</h2>
+<ul>
+<li><strong>Non-invasive</strong>, <strong>continuous</strong>, <strong>simple</strong>, cheap, portable, no calibration by user, <strong>pulse rate</strong> and <strong>perfusion</strong> information (waveform).</li>
+<li>Detects <strong>hypoxaemia</strong> before cyanosis (cyanosis needs ~<strong>50 g/L deoxygenated Hb</strong>, i.e. SaO₂ ~80–85% at normal Hb).</li>
+<li><strong>Mandatory</strong> monitoring: <strong>Association of Anaesthetists 2021</strong> (anaesthesia, sedation, recovery, transfer); <strong>WHO Surgical Safety Checklist</strong> (Lifebox).</li>
+<li><strong>Plethysmographic variability</strong> (PVI) can indicate fluid responsiveness in ventilated patients.</li>
+</ul>
+<h2 id="6-limitations">6. Limitations</h2>
+<ul>
+<li><strong>Accuracy</strong>: <strong>±2–3%</strong> (1 standard deviation; ISO 80601-2-61 requires A_rms ≤ 4%) for <strong>SaO₂ 70–100%</strong>; <strong>unreliable below ~70%</strong> because calibration is extrapolated.</li>
+<li><strong>Measures saturation, not oxygenation or delivery</strong>: no information about <strong>PaO₂</strong> on the flat part of the ODC (PaO₂ can fall from 60 to 12 kPa with SpO₂ still ~97%), <strong>Hb concentration</strong>, <strong>cardiac output</strong> or <strong>tissue O₂ delivery</strong>; does not detect <strong>hypoventilation</strong> when receiving supplemental O₂ (use capnography).</li>
+<li><strong>Lag</strong>: response time depends on site and averaging: <strong>ear lobe ~10–20 s</strong>, <strong>finger ~30–60 s</strong> or longer with vasoconstriction (podcast: &gt; 60 s). Reflects <strong>central</strong> desaturation late.</li>
+<li><strong>Signal problems</strong>: low perfusion, <strong>motion</strong>, <strong>arrhythmia</strong>, <strong>venous pulsation</strong>, ambient light, <strong>diathermy</strong>, <strong>MRI</strong> (special probes).</li>
+<li><strong>Dyshaemoglobins and dyes</strong>: see table. <strong>CO poisoning</strong>: SpO₂ normal or high despite severe hypoxia; use <strong>co-oximetry</strong> or <strong>multiwavelength SpCO</strong> devices.</li>
+<li><strong>Skin pigmentation</strong>: <strong>over-estimation</strong> in patients with darker skin, more marked in <strong>hypoxaemia</strong> (<strong>Sjoding et al., NEJM 2020</strong>: occult hypoxaemia ~3× more frequent in Black patients). <strong>UK Independent Review of Equity in Medical Devices (2024)</strong>, <strong>NHS Race and Health Observatory</strong>, <strong>MHRA</strong> and <strong>FDA</strong> guidance: be aware, check <strong>arterial blood gases</strong> when decisions depend on SpO₂ (e.g. targeted O₂ therapy, ICU admission), and use <strong>trends</strong>.</li>
+<li><strong>Probe hazards</strong>: <strong>pressure injury</strong>, <strong>burns</strong> (especially neonates, poor perfusion, MRI with non-compatible probes); rotate sites regularly.</li>
+<li><strong>Severe anaemia</strong> reduces accuracy at low saturations.</li>
+</ul>
+<h2 id="7-advanced-and-multi-wavelength-oximetry">7. Advanced and multi-wavelength oximetry</h2>
+<ul>
+<li><strong>Signal extraction technology (Masimo SET)</strong>: adaptive filtering to reduce motion and low-perfusion artefact.</li>
+<li><strong>Multi-wavelength (Rainbow) pulse co-oximetry</strong>: <strong>SpCO</strong>, <strong>SpMet</strong>, <strong>SpHb</strong> (total Hb; limited accuracy).</li>
+<li><strong>Perfusion index (PI)</strong>: AC/DC × 100 (normal ~0.2–20%); rises with <strong>sympathectomy</strong> (successful regional block).</li>
+<li><strong>Pleth variability index (PVI)</strong>: respiratory variation in pleth amplitude (fluid responsiveness).</li>
+<li><strong>Reflectance oximetry</strong> (forehead): less affected by peripheral vasoconstriction.</li>
+<li><strong>Cerebral oximetry (NIRS)</strong>: regional saturation (venous-weighted), different principle (spatial resolution).</li>
+</ul>
+<h2 id="8-compare-and-contrast-pulse-oximetry-vs-co-oximetry">8. Compare and contrast: pulse oximetry vs co-oximetry</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>Pulse oximetry</th>
+<th>Co-oximetry (blood gas analyser)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Invasive</td>
+<td>No</td>
+<td>Yes (blood sample)</td>
+</tr>
+<tr class="even">
+<td>Continuous</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Wavelengths</td>
+<td>2 (660, 940 nm)</td>
+<td>4–128</td>
+</tr>
+<tr class="even">
+<td>Measures</td>
+<td><strong>Functional</strong> SpO₂</td>
+<td><strong>Fractional</strong> SaO₂, O₂Hb, HHb, COHb, MetHb</td>
+</tr>
+<tr class="odd">
+<td>COHb</td>
+<td>Reads as O₂Hb (over-reads)</td>
+<td>Measured accurately</td>
+</tr>
+<tr class="even">
+<td>MetHb</td>
+<td>Drives reading to ~85%</td>
+<td>Measured</td>
+</tr>
+<tr class="odd">
+<td>Skin pigmentation</td>
+<td>Over-estimates in dark skin</td>
+<td>Not affected</td>
+</tr>
+<tr class="even">
+<td>Use</td>
+<td>Monitoring</td>
+<td>Diagnosis, gold standard</td>
+</tr>
+</tbody>
+</table>
+<h2 id="9-viva-practice">9. Viva practice</h2>
+<ul>
+<li><strong>Q:</strong> What are the components of a pulse oximeter? <strong>A:</strong> A probe with two LEDs (660 nm red, 940 nm infrared) and a photodetector, plus a microprocessor and display.</li>
+<li><strong>Q:</strong> State Beer's and Lambert's laws. <strong>A:</strong> Beer: absorbance ∝ concentration; Lambert: absorbance ∝ path length; combined A = εcd (transmitted intensity falls exponentially).</li>
+<li><strong>Q:</strong> How does the oximeter calculate saturation? <strong>A:</strong> It sequences the LEDs, measures pulsatile (AC) and non-pulsatile (DC) absorbance at each wavelength, computes R = (AC/DC)₆₆₀/(AC/DC)₉₄₀ and converts it to SpO₂ with an empirical calibration curve.</li>
+<li><strong>Q:</strong> What is an isosbestic point? <strong>A:</strong> A wavelength at which O₂Hb and HHb absorb equally (805 nm and several visible points ~590 nm); absorbance there is independent of saturation.</li>
+<li><strong>Q:</strong> What are the limitations? <strong>A:</strong> Accuracy only ±2–3% above 70%; poor perfusion, motion, arrhythmia; dyshaemoglobins and dyes; venous pulsation; ambient light; skin pigmentation over-estimation; lag; does not measure PaO₂, content or delivery; probe burns.</li>
+<li><strong>Q:</strong> What happens with CO poisoning and methaemoglobinaemia? <strong>A:</strong> COHb reads as O₂Hb, so SpO₂ is falsely high. MetHb absorbs equally at both wavelengths (R ≈ 1), so SpO₂ tends towards 85%.</li>
+<li><strong>Q:</strong> Is it a fast monitor? <strong>A:</strong> No: averaging and circulation time mean finger probes lag 30–60 s or more behind central desaturation; ear probes respond faster.</li>
+</ul>
+<h2 id="10-traps">10. Traps</h2>
+<ul>
+<li>Podcast errors: "isobestic" is <strong>isosbestic</strong>; "519 nm in the red spectrum" (green light); "Hypopofusion" is <strong>hypoperfusion</strong>; "pores with both diodes off" is <strong>pause</strong>; "crackly" is <strong>quickly</strong>; "pressure source" is <strong>pressure sores</strong>.</li>
+<li><strong>Skin colour does affect accuracy</strong> (over-estimation in darker skin): the podcast's statement is outdated.</li>
+<li><strong>Beer's law</strong>: transmitted intensity, not absorbance, decreases exponentially with concentration.</li>
+<li><strong>MetHb</strong> gives SpO₂ ~<strong>85%</strong>, not simply "falsely low".</li>
+<li><strong>Bilirubin, HbF, sickle cell</strong> do not significantly affect SpO₂.</li>
+<li><strong>Normal SpO₂ with supplemental O₂ does not exclude hypoventilation</strong>.</li>
+</ul>
+<h2 id="11-rapid-recall">11. Rapid recall</h2>
+<ul>
+<li>LEDs <strong>660 nm (red)</strong> and <strong>940 nm (IR)</strong>.</li>
+<li>HHb absorbs more at <strong>660</strong>; O₂Hb more at <strong>940</strong>.</li>
+<li>Isosbestic <strong>805 nm</strong> (also ~590 nm and others in visible).</li>
+<li>R ≈ <strong>0.4 → 100%</strong>; <strong>R = 1 → 85%</strong>.</li>
+<li>Accuracy <strong>±2–3%</strong> for <strong>70–100%</strong>.</li>
+<li>AC component <strong>1–5%</strong> of signal.</li>
+<li>Finger lag <strong>30–60 s</strong>; ear <strong>10–20 s</strong>.</li>
+<li>COHb → falsely <strong>high</strong>; MetHb → <strong>85%</strong>; methylene blue → falsely <strong>low</strong>.</li>
+<li>Cyanosis at ~<strong>50 g/L</strong> deoxy-Hb.</li>
+</ul>
+</article></div><iframe id="notes-pdf" hidden data-src="../pdf/primary/physics-pulse-oximetry.pdf#view=FitH" title="PDF"></iframe></div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
     <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
@@ -41,6 +267,6 @@
 </div>
 <footer class="foot"><a class="fprev" href="../primary/physics-pressure-measurement.html"><small>Previous</small>← Pressure Measurement</a><div id="caption"></div><a class="fnext" href="../primary/physics-resonance-and-damping.html"><small>Next</small>Resonance and Damping →</a></footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-pulse-oximetry", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-pulse-oximetry", "title": "Pulse Oximetry", "category": "Physics", "prev": {"href": "../primary/physics-pressure-measurement.html", "title": "Pressure Measurement"}, "next": {"href": "../primary/physics-resonance-and-damping.html", "title": "Resonance and Damping"}};window.CARDS=[];window.MCQS=[];</script>
+<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-pulse-oximetry", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-pulse-oximetry", "title": "Pulse Oximetry", "category": "Physics", "prev": {"href": "../primary/physics-pressure-measurement.html", "title": "Pressure Measurement"}, "next": {"href": "../primary/physics-resonance-and-damping.html", "title": "Resonance and Damping"}};window.CARDS=[{"f": "Pulse oximeter wavelengths", "b": "660 nm (red) and 940 nm (infrared)."}, {"f": "Which Hb absorbs more at 660 nm?", "b": "Deoxyhaemoglobin."}, {"f": "Which Hb absorbs more at 940 nm?", "b": "Oxyhaemoglobin."}, {"f": "Beer–Lambert law", "b": "A = εcd; transmitted light falls exponentially with concentration and path length."}, {"f": "Ratio of ratios", "b": "R = (AC/DC)₆₆₀ / (AC/DC)₉₄₀; R ≈ 0.4 → 100%, R = 1 → 85%."}, {"f": "Isosbestic point", "b": "Wavelength of equal absorbance (805 nm; ~590 nm)."}, {"f": "Accuracy", "b": "±2–3% for SaO₂ 70–100%."}, {"f": "Pulsatile component", "b": "~1–5% of total signal."}, {"f": "Both LEDs off phase", "b": "Measures and subtracts ambient light."}, {"f": "COHb effect", "b": "Falsely high SpO₂."}, {"f": "MetHb effect", "b": "SpO₂ → ~85%."}, {"f": "Methylene blue", "b": "Falsely low SpO₂."}, {"f": "Skin pigmentation", "b": "Over-estimates SpO₂ (occult hypoxaemia; Sjoding 2020)."}, {"f": "No effect on SpO₂", "b": "Bilirubin, HbF, HbS, polycythaemia."}, {"f": "Functional vs fractional saturation", "b": "O₂Hb/(O₂Hb + HHb) vs O₂Hb/total Hb."}, {"f": "Response time", "b": "Ear 10–20 s; finger 30–60 s or more."}, {"f": "Cyanosis threshold", "b": "~50 g/L deoxygenated Hb."}];window.MCQS=[{"t": "mtf", "s": "Pulse oximetry:", "i": [{"a": true, "x": "Uses light at 660 nm and 940 nm", "e": "Red and infrared LEDs."}, {"a": true, "x": "Deoxyhaemoglobin absorbs more red light than oxyhaemoglobin", "e": "About ten times more at 660 nm."}, {"a": false, "x": "Measures fractional saturation", "e": "It estimates functional saturation; co-oximetry measures fractional saturation."}, {"a": true, "x": "Uses an empirically derived calibration curve", "e": "From healthy volunteers."}, {"a": false, "x": "Is accurate down to 30% saturation", "e": "Accuracy is poor below about 70%."}]}, {"t": "mtf", "s": "Causes of a falsely high or misleading SpO₂ include:", "i": [{"a": true, "x": "Carbon monoxide poisoning", "e": "COHb is read as oxyhaemoglobin."}, {"a": true, "x": "Darker skin pigmentation", "e": "SpO₂ over-estimates SaO₂, causing occult hypoxaemia."}, {"a": false, "x": "Methylene blue", "e": "It causes a falsely low reading."}, {"a": false, "x": "Hyperbilirubinaemia", "e": "Bilirubin does not significantly affect SpO₂."}, {"a": true, "x": "Methaemoglobinaemia when true saturation is low", "e": "SpO₂ tends towards 85% whatever the true value."}]}, {"t": "mtf", "s": "The Beer–Lambert law:", "i": [{"a": true, "x": "States that absorbance is proportional to concentration", "e": "Beer's law."}, {"a": true, "x": "States that absorbance is proportional to path length", "e": "Lambert's law."}, {"a": false, "x": "Is followed exactly in tissue", "e": "Scattering means empirical calibration is required."}, {"a": true, "x": "Implies transmitted intensity falls exponentially", "e": "I = I₀e^(−εcd)."}, {"a": false, "x": "Means absorbance is independent of wavelength", "e": "The extinction coefficient depends on wavelength."}]}, {"t": "mtf", "s": "Isosbestic points:", "i": [{"a": true, "x": "Are wavelengths where oxy- and deoxyhaemoglobin absorb equally", "e": "Definition."}, {"a": true, "x": "Include 805 nm", "e": "Near-infrared isosbestic point."}, {"a": false, "x": "Are used as the main measuring wavelengths in modern pulse oximeters", "e": "Modern devices use 660 and 940 nm; isosbestic points served as references in older devices."}, {"a": true, "x": "Absorbance at an isosbestic point depends on total haemoglobin", "e": "Independent of saturation."}, {"a": false, "x": "Occur only in the ultraviolet spectrum", "e": "They occur in the visible and near-infrared ranges."}]}, {"t": "sba", "s": "A patient rescued from a house fire has SpO₂ 99% on air but is confused. What is the most appropriate next investigation?", "o": ["Repeat pulse oximetry on the ear", "Arterial blood gas with co-oximetry", "Chest X-ray", "CT head", "Capnography"], "a": 1, "e": "COHb is read as O₂Hb; co-oximetry measures COHb and true O₂Hb."}, {"t": "sba", "s": "After methylene blue is given during parathyroid surgery, SpO₂ falls from 99% to 88% with normal capnography and airway pressures. What is the most likely explanation?", "o": ["Bronchospasm", "Pulmonary embolism", "Dye interference with the oximeter", "Methaemoglobinaemia from local anaesthetic", "Oesophageal intubation"], "a": 2, "e": "Methylene blue absorbs at 660 nm, transiently giving a falsely low SpO₂."}, {"t": "sba", "s": "A patient with dapsone-induced methaemoglobinaemia (MetHb 30%) has SpO₂ of about:", "o": ["100%", "95%", "85%", "70%", "50%"], "a": 2, "e": "MetHb absorbs equally at 660 and 940 nm, driving R towards 1 and SpO₂ towards 85%."}];</script>
 <script src="../assets/config.js?v=5"></script><script src="../assets/catalog.js?v=5"></script><script src="../assets/store.js?v=5"></script><script src="../assets/auth.js?v=5"></script><script src="../assets/app.js?v=5"></script><script src="../assets/topic.js?v=5"></script>
 </body></html>

@@ -32,8 +32,203 @@
       <div class="related"><b>More in Physics</b><a href="../primary/physics-biological-signals.html">Biological Signals</a><a href="../primary/physics-blood-pressure-measurement.html">Blood Pressure Measurement</a><a href="../primary/physics-breathing-systems.html">Breathing Systems</a><a href="../primary/physics-capnography.html">Capnography</a><a href="../primary/physics-cardiac-output-measurement.html">Cardiac Output Measurement</a><a href="../primary/physics-cylinders-and-gas-supply.html">Cylinders and Gas Supply</a><a href="../primary/physics-defibrilators.html">Defibrillators</a><a href="../primary/physics-electrical-safety.html">Electrical Safety</a></div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span></div>
-    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Resonance and Damping</h1></div><div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article></div></div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span><a class="pill" href="../pdf/primary/physics-resonance-and-damping.pdf" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button></div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Resonance and Damping</h1></div>
+<div class="gist"><h2 id="gist">Gist</h2>
+<p>Every measuring system (e.g. an <strong>arterial line: cannula, fluid-filled tubing, transducer diaphragm</strong>) has a <strong>natural (resonant) frequency (fn)</strong>: the frequency at which it oscillates when disturbed. The arterial waveform is a sum of <strong>sine waves (Fourier analysis)</strong>: a <strong>fundamental</strong> at the <strong>heart rate</strong> (~1–2 Hz) plus <strong>harmonics</strong>. Accurate reproduction needs the first **~8–10 harmonics** (up to ~20–30 Hz). If fn is <strong>too low</strong>, harmonics near fn are <strong>amplified (resonance)</strong>, producing <strong>overshoot</strong> (<strong>systolic over-reading</strong>). <strong>Damping</strong> dissipates energy and reduces oscillation. <strong>Under-damping</strong> exaggerates systolic and lowers diastolic readings. <strong>Over-damping</strong> flattens the trace: <strong>systolic under-reads, diastolic over-reads</strong>. <strong>MAP is relatively preserved</strong> in both. Ideal systems have a <strong>high natural frequency (&gt; 40 Hz, ideally ≥ 8–10× the fundamental frequency)</strong> and <strong>optimal damping (damping coefficient ζ ≈ 0.64)</strong>. Check with the <strong>fast-flush (square-wave) test</strong>: <strong>1–2 oscillations</strong> before returning to baseline.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Damping state</th>
+<th>ζ (damping coefficient)</th>
+<th>Fast-flush response</th>
+<th>Waveform</th>
+<th>Systolic</th>
+<th>Diastolic</th>
+<th>MAP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Under-damped</strong></td>
+<td><strong>&lt; 0.64</strong> (e.g. 0.1–0.3)</td>
+<td><strong>&gt; 2 oscillations</strong>, slow to settle</td>
+<td>Tall, peaked, "ringing", spiky overshoot</td>
+<td><strong>Over-reads</strong></td>
+<td><strong>Under-reads</strong></td>
+<td>~Unchanged</td>
+</tr>
+<tr class="even">
+<td><strong>Optimally damped</strong></td>
+<td><strong>0.64</strong></td>
+<td><strong>1–2 oscillations</strong> then baseline</td>
+<td>Clear dicrotic notch</td>
+<td>Accurate</td>
+<td>Accurate</td>
+<td>Accurate</td>
+</tr>
+<tr class="odd">
+<td><strong>Critically damped</strong></td>
+<td><strong>1.0</strong></td>
+<td><strong>No oscillation</strong>, fastest return without overshoot</td>
+<td>Slightly flattened</td>
+<td>Under-reads slightly</td>
+<td>Over-reads slightly</td>
+<td>~Unchanged</td>
+</tr>
+<tr class="even">
+<td><strong>Over-damped</strong></td>
+<td><strong>&gt; 1</strong></td>
+<td>Slow return, no oscillation</td>
+<td>Flattened, slurred, loss of dicrotic notch</td>
+<td><strong>Under-reads</strong></td>
+<td><strong>Over-reads</strong></td>
+<td>~Unchanged</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="1-definitions">1. Definitions</h2>
+<ul>
+<li><strong>Natural (resonant) frequency (fn)</strong>: the frequency at which a system oscillates <strong>freely</strong> after a disturbance. When driven at this frequency, the amplitude of oscillation is <strong>maximal</strong> (<strong>resonance</strong>).</li>
+<li><strong>Resonance</strong>: the tendency of a system to oscillate with <strong>increasing amplitude</strong> when driven at (or near) its natural frequency.</li>
+<li><strong>Damping</strong>: the <strong>dissipation of stored energy</strong> (friction, viscosity) which <strong>reduces the amplitude</strong> of oscillations and makes the system return to rest.</li>
+<li><strong>Damping coefficient (ζ, zeta)</strong>: describes how quickly oscillations decay; <strong>0 = undamped</strong> (oscillates forever), <strong>1 = critically damped</strong>.</li>
+<li><strong>Fourier analysis</strong>: any periodic waveform can be broken into a <strong>fundamental sine wave</strong> (frequency = heart rate) plus <strong>harmonics</strong> (integer multiples). The arterial pressure wave needs <strong>~8–10 harmonics</strong> for faithful reproduction.</li>
+<li><strong>Analogy (podcast's jelly)</strong>: a jelly wobbles at its own natural frequency; shaking the plate at that frequency makes it wobble more (<strong>resonance</strong>); steadying the plate (<strong>damping</strong>) dissipates the energy and the jelly settles quickly.</li>
+</ul>
+<h2 id="2-natural-frequency-of-a-cathetertransducer-system">2. Natural frequency of a catheter–transducer system</h2>
+<ul>
+<li><strong>Determinants</strong> (from the physics of a fluid column on a compliant diaphragm):
+<ul>
+<li><strong>fn ∝ catheter diameter (radius)</strong>: wider → higher fn.</li>
+<li><strong>fn ∝ 1/√(length)</strong>: shorter → higher fn.</li>
+<li><strong>fn ∝ 1/√(compliance)</strong> of tubing and diaphragm: stiffer → higher fn.</li>
+<li><strong>fn ∝ 1/√(density)</strong> of fluid: denser fluid → lower fn.</li>
+</ul></li>
+<li><strong>Design</strong>: <strong>short (≤ 120 cm), wide (1.5–3 mm internal diameter), non-compliant (stiff) tubing</strong>, <strong>stiff transducer diaphragm</strong>, <strong>few connections/taps</strong>, <strong>no air bubbles</strong> (air is very compliant).</li>
+<li><strong>Target</strong>: <strong>fn &gt; ~40 Hz</strong>, or at least <strong>8–10× the fundamental frequency</strong> (at HR 120/min, fundamental = 2 Hz, harmonics to ~20 Hz). Typical clinical systems are only **~10–25 Hz**, so they are often <strong>under-damped</strong> and need adequate damping to avoid distortion.</li>
+<li><strong>Tachycardia</strong> raises the fundamental frequency and brings harmonics closer to fn, worsening resonance.</li>
+<li>(The podcast says "fn directly proportional to diameter and inversely proportional to the square root of length": correct.)</li>
+</ul>
+<h2 id="3-causes-of-damping">3. Causes of damping</h2>
+<ul>
+<li><strong>Over-damping</strong>: <strong>air bubbles</strong> (most common; also lower fn), <strong>blood clots</strong>, <strong>kinked or narrow cannula</strong>, <strong>cannula against the vessel wall</strong>, <strong>compliant (soft) tubing</strong>, <strong>long tubing</strong>, too many <strong>three-way taps</strong>, <strong>loose connections</strong>, <strong>low flush bag pressure</strong>, vasospasm.</li>
+<li><strong>Under-damping</strong>: <strong>stiff, long tubing</strong> with a low fn (resonance), <strong>tachycardia</strong>, <strong>hypertension</strong> with stiff arteries (atherosclerosis, elderly, <strong>peripheral amplification</strong>), small air bubbles in some systems can paradoxically lower fn and cause resonance.</li>
+<li><strong>Remedies</strong>: flush, remove air, shorten tubing, reposition, <strong>add a damping device</strong> (e.g. ROSE, Accudynamic: adjustable resistance) or a tiny bubble in specific devices; use the <strong>MAP</strong> for decisions when uncertain.</li>
+</ul>
+<h2 id="4-the-fast-flush-square-wave-test">4. The fast-flush (square-wave) test</h2>
+<ul>
+<li>Activate the <strong>flush device</strong> (bag at <strong>300 mmHg</strong>, continuous flush ~<strong>3 mL/h</strong>) briefly and release: a <strong>square wave</strong> appears, followed by oscillations as the pressure returns to baseline.</li>
+<li><strong>Count oscillations and measure their amplitudes</strong>:
+<ul>
+<li><strong>Optimal</strong>: <strong>1–2 oscillations</strong> (the podcast says 2–3) then returns to the waveform; small undershoot.</li>
+<li><strong>Under-damped</strong>: <strong>multiple (&gt; 2–3) oscillations</strong> before settling.</li>
+<li><strong>Over-damped</strong>: slow return <strong>without oscillation</strong>.</li>
+</ul></li>
+<li><strong>Calculating</strong>:
+<ul>
+<li><strong>Natural frequency</strong> = <strong>paper speed ÷ distance between successive oscillation peaks</strong> (e.g. 25 mm/s ÷ 1 mm = 25 Hz).</li>
+<li><strong>Damping coefficient</strong> from the <strong>amplitude ratio</strong> of successive peaks (A2/A1): e.g. ratio ~0.1–0.2 → ζ ~0.5–0.6; then read the <strong>dynamic response chart</strong> (fn vs ζ) to check whether the system is "adequate" or "optimal".</li>
+</ul></li>
+<li><strong>Dynamic response</strong>: a system with <strong>ζ ≈ 0.64</strong> reproduces amplitudes accurately (within ~2%) up to ~<strong>66% of fn</strong>, giving the best compromise between <strong>speed of response</strong> and **overshoot (~7%)**.</li>
+</ul>
+<h2 id="5-optimal-vs-critical-damping">5. Optimal vs critical damping</h2>
+<ul>
+<li><strong>Critical damping (ζ = 1)</strong>: the <strong>fastest return to baseline without any overshoot</strong>. It <strong>reduces the amplitude</strong> of higher harmonics and so slightly <strong>under-estimates systolic</strong>. (The podcast calls critical damping the "extreme of overdamping" and links it to switching the transducer off: <strong>over-damping is ζ &gt; 1</strong>; switching the tap off gives a flat line because there is no signal, not because of critical damping.)</li>
+<li><strong>Optimal damping (ζ = 0.64)</strong>: allows a <strong>small overshoot (~7%)</strong> but <strong>faster response</strong> and <strong>most accurate reproduction</strong> of the waveform's frequency content, giving the <strong>best fidelity</strong>.</li>
+<li><strong>Response time</strong>: time taken to reach 90% of the final value; optimal damping minimises this with acceptable overshoot.</li>
+</ul>
+<h2 id="6-clinical-applications">6. Clinical applications</h2>
+<ul>
+<li><strong>Invasive arterial pressure</strong>: diagnose damping before trusting <strong>systolic/diastolic</strong> values; <strong>MAP</strong> is most robust; <strong>pulse pressure variation</strong> and <strong>pulse contour cardiac output</strong> are distorted by damping problems.</li>
+<li><strong>CVP and PA catheters</strong>: long, narrow, compliant lines; low fn; artefacts ("catheter whip" in PAC from cardiac motion: under-damping).</li>
+<li><strong>ICP, intracardiac and other fluid-filled monitoring</strong>.</li>
+<li><strong>Electronic filters</strong> in monitors also act as damping (filtering frequencies) and affect reproduction.</li>
+<li><strong>Other examples of resonance</strong>: <strong>high-frequency oscillatory ventilation</strong> uses lung resonance; <strong>tuning forks</strong>, <strong>MRI</strong> (nuclear magnetic resonance); <strong>ultrasound</strong> crystals at resonant frequency; <strong>resonance in electrical circuits (LC)</strong>.</li>
+</ul>
+<h2 id="7-compare-and-contrast-under--vs-over-damped">7. Compare and contrast: under- vs over-damped</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>Under-damped</th>
+<th>Over-damped</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fast-flush</td>
+<td>Many oscillations</td>
+<td>No oscillation, slow return</td>
+</tr>
+<tr class="even">
+<td>Systolic</td>
+<td>Over-reads</td>
+<td>Under-reads</td>
+</tr>
+<tr class="odd">
+<td>Diastolic</td>
+<td>Under-reads</td>
+<td>Over-reads</td>
+</tr>
+<tr class="even">
+<td>Pulse pressure</td>
+<td>Widened</td>
+<td>Narrowed</td>
+</tr>
+<tr class="odd">
+<td>MAP</td>
+<td>~Accurate</td>
+<td>~Accurate</td>
+</tr>
+<tr class="even">
+<td>Dicrotic notch</td>
+<td>Exaggerated, ringing</td>
+<td>Lost</td>
+</tr>
+<tr class="odd">
+<td>Causes</td>
+<td>Stiff long tubing, low fn, tachycardia, stiff arteries</td>
+<td>Air, clot, kink, soft tubing, cannula against wall</td>
+</tr>
+<tr class="even">
+<td>Fix</td>
+<td>Damping device, shorten tubing</td>
+<td>Flush, remove air, reposition</td>
+</tr>
+</tbody>
+</table>
+<h2 id="8-viva-practice">8. Viva practice</h2>
+<ul>
+<li><strong>Q:</strong> What is natural frequency? <strong>A:</strong> The frequency at which a system oscillates freely when disturbed; driving it at this frequency produces resonance.</li>
+<li><strong>Q:</strong> What determines the natural frequency of an arterial line? <strong>A:</strong> Directly proportional to catheter radius, inversely proportional to the square root of tubing length, compliance and fluid density.</li>
+<li><strong>Q:</strong> Why should fn be high? <strong>A:</strong> The arterial waveform contains harmonics up to ~8–10× heart rate; if fn is close to these, they are amplified (resonance) and the trace overshoots.</li>
+<li><strong>Q:</strong> Define damping and describe under- and over-damping. <strong>A:</strong> Damping is dissipation of energy reducing oscillation. Under-damping: overshoot, systolic over-read, diastolic under-read. Over-damping: flattened trace, systolic under-read, diastolic over-read; MAP similar in both.</li>
+<li><strong>Q:</strong> How do you check damping? <strong>A:</strong> Fast-flush test: optimal 1–2 oscillations; calculate fn from the oscillation period and ζ from the amplitude ratio.</li>
+<li><strong>Q:</strong> What is optimal damping? <strong>A:</strong> ζ = 0.64: fastest response with ~7% overshoot and accurate amplitude reproduction up to ~2/3 fn.</li>
+<li><strong>Q:</strong> What is critical damping? <strong>A:</strong> ζ = 1: fastest return to baseline without overshoot, but it attenuates higher harmonics.</li>
+<li><strong>Q:</strong> What are common causes of over-damping? <strong>A:</strong> Air bubbles, clots, kinks, compliant tubing, cannula against the vessel wall, loose connections.</li>
+</ul>
+<h2 id="9-traps">9. Traps</h2>
+<ul>
+<li>Podcast spellings: "undidamped" is <strong>under-damped</strong>; "overdampling" is <strong>over-damping</strong>; "cannuli" is <strong>cannulae</strong>.</li>
+<li><strong>Critical damping (ζ = 1)</strong> is <strong>not</strong> "maximal over-damping"; over-damping is <strong>ζ &gt; 1</strong>.</li>
+<li><strong>Optimal damping (ζ = 0.64)</strong> allows slight overshoot.</li>
+<li><strong>MAP</strong> is the most reliable value in a poorly damped system.</li>
+<li><strong>Air bubbles</strong> both <strong>increase damping</strong> and <strong>lower natural frequency</strong>.</li>
+<li>The flush bag at <strong>300 mmHg</strong> delivers ~<strong>3 mL/h</strong>; the fast-flush test uses the same device.</li>
+</ul>
+<h2 id="10-rapid-recall">10. Rapid recall</h2>
+<ul>
+<li>Fundamental frequency = <strong>heart rate</strong> (1–2 Hz).</li>
+<li>Need <strong>8–10 harmonics</strong> → fn <strong>&gt; 40 Hz</strong> ideally (≥ 8–10× fundamental).</li>
+<li><strong>fn ∝ r</strong>, <strong>∝ 1/√L</strong>, <strong>∝ 1/√compliance</strong>, <strong>∝ 1/√density</strong>.</li>
+<li>Optimal ζ <strong>0.64</strong>; critical ζ <strong>1.0</strong>.</li>
+<li>Fast flush: optimal <strong>1–2 oscillations</strong>.</li>
+<li>Tubing <strong>≤ 120 cm</strong>, ID <strong>1.5–3 mm</strong>, stiff.</li>
+<li>Flush bag <strong>300 mmHg</strong>, ~<strong>3 mL/h</strong>.</li>
+</ul>
+</article></div><iframe id="notes-pdf" hidden data-src="../pdf/primary/physics-resonance-and-damping.pdf#view=FitH" title="PDF"></iframe></div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
     <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
@@ -41,6 +236,6 @@
 </div>
 <footer class="foot"><a class="fprev" href="../primary/physics-pulse-oximetry.html"><small>Previous</small>← Pulse Oximetry</a><div id="caption"></div><a class="fnext" href="../primary/physics-scavenging.html"><small>Next</small>Scavenging →</a></footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-resonance-and-damping", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-resonance-and-damping", "title": "Resonance and Damping", "category": "Physics", "prev": {"href": "../primary/physics-pulse-oximetry.html", "title": "Pulse Oximetry"}, "next": {"href": "../primary/physics-scavenging.html", "title": "Scavenging"}};window.CARDS=[];window.MCQS=[];</script>
+<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-resonance-and-damping", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-resonance-and-damping", "title": "Resonance and Damping", "category": "Physics", "prev": {"href": "../primary/physics-pulse-oximetry.html", "title": "Pulse Oximetry"}, "next": {"href": "../primary/physics-scavenging.html", "title": "Scavenging"}};window.CARDS=[{"f": "Natural frequency", "b": "Frequency of free oscillation after a disturbance."}, {"f": "Resonance", "b": "Amplitude amplification when driven near fn."}, {"f": "Damping", "b": "Energy dissipation reducing oscillation."}, {"f": "Damping coefficient", "b": "ζ; 0 undamped, 0.64 optimal, 1 critical, > 1 over-damped."}, {"f": "Fourier analysis of arterial wave", "b": "Fundamental (HR) + harmonics; need ~8–10 harmonics."}, {"f": "Ideal fn", "b": "> 40 Hz (≥ 8–10× fundamental)."}, {"f": "fn determinants", "b": "∝ radius; ∝ 1/√length, 1/√compliance, 1/√density."}, {"f": "Under-damped", "b": "Systolic ↑, diastolic ↓, many flush oscillations."}, {"f": "Over-damped", "b": "Systolic ↓, diastolic ↑, no oscillation, lost dicrotic notch."}, {"f": "MAP in damping errors", "b": "Relatively preserved."}, {"f": "Fast-flush optimal", "b": "1–2 oscillations."}, {"f": "fn from flush test", "b": "Paper speed ÷ distance between peaks."}, {"f": "Optimal damping overshoot", "b": "~7%; accurate to ~2/3 fn."}, {"f": "Causes of over-damping", "b": "Air, clot, kink, compliant tubing, cannula against wall."}, {"f": "Tubing specification", "b": "≤ 120 cm, 1.5–3 mm ID, stiff."}];window.MCQS=[{"t": "mtf", "s": "Natural frequency of an arterial pressure monitoring system:", "i": [{"a": true, "x": "Increases with catheter diameter", "e": "Directly proportional to radius."}, {"a": true, "x": "Decreases as tubing length increases", "e": "Inversely proportional to √length."}, {"a": false, "x": "Increases with more compliant tubing", "e": "Compliance lowers natural frequency."}, {"a": true, "x": "Should be well above the frequencies of the significant harmonics", "e": "Ideally > 40 Hz."}, {"a": false, "x": "Is unaffected by air bubbles", "e": "Air increases compliance and lowers fn."}]}, {"t": "mtf", "s": "An under-damped arterial trace:", "i": [{"a": true, "x": "Over-estimates systolic pressure", "e": "Resonant overshoot."}, {"a": true, "x": "Under-estimates diastolic pressure", "e": "Undershoot."}, {"a": false, "x": "Shows no oscillations after a fast flush", "e": "It shows multiple oscillations."}, {"a": true, "x": "Has a mean arterial pressure close to the true value", "e": "Errors largely cancel."}, {"a": false, "x": "Is typically caused by air bubbles and clots", "e": "These cause over-damping."}]}, {"t": "mtf", "s": "Damping:", "i": [{"a": true, "x": "Optimal damping has a coefficient of about 0.64", "e": "Best compromise between speed and overshoot."}, {"a": true, "x": "Critical damping has a coefficient of 1", "e": "Fastest return without overshoot."}, {"a": false, "x": "Critical damping produces the most accurate arterial waveform", "e": "Optimal damping (0.64) is more accurate."}, {"a": true, "x": "Over-damping narrows the displayed pulse pressure", "e": "Systolic under-read and diastolic over-read."}, {"a": false, "x": "An over-damped system oscillates many times after a flush", "e": "It returns slowly without oscillation."}]}, {"t": "mtf", "s": "The fast-flush test:", "i": [{"a": true, "x": "Produces a square wave followed by oscillations", "e": "The response reveals fn and damping."}, {"a": true, "x": "Natural frequency can be calculated from the time between oscillation peaks", "e": "fn = 1/period (paper speed/distance)."}, {"a": false, "x": "An optimally damped system shows no oscillations", "e": "Optimal damping shows 1–2 oscillations."}, {"a": true, "x": "The damping coefficient can be estimated from the amplitude ratio of successive peaks", "e": "Used with a dynamic response chart."}, {"a": false, "x": "The flush bag should be pressurised to 100 mmHg", "e": "It is pressurised to 300 mmHg."}]}, {"t": "sba", "s": "An arterial line shows BP 190/45 mmHg (MAP 85) while NIBP is 135/70 (MAP 88). A fast flush produces 4 oscillations. What is the problem?", "o": ["Over-damping from an air bubble", "Under-damping with resonance", "Transducer below the heart", "Incorrect zeroing", "Catheter against the vessel wall"], "a": 1, "e": "Exaggerated systolic and low diastolic with preserved MAP and many oscillations indicate under-damping."}, {"t": "sba", "s": "An arterial trace becomes flattened with loss of the dicrotic notch; systolic falls but MAP is unchanged. What is the most likely cause?", "o": ["Tachycardia", "Stiff, short tubing", "Air bubble or clot in the line", "Transducer raised 20 cm", "Atherosclerotic arteries"], "a": 2, "e": "Air or clot over-damps the system, under-reading systolic and over-reading diastolic."}, {"t": "sba", "s": "During a fast-flush test recorded at 25 mm/s, successive oscillation peaks are 1.25 mm apart. What is the natural frequency of the system?", "o": ["5 Hz", "12.5 Hz", "20 Hz", "31 Hz", "40 Hz"], "a": 2, "e": "fn = paper speed / distance = 25 / 1.25 = 20 Hz."}];</script>
 <script src="../assets/config.js?v=5"></script><script src="../assets/catalog.js?v=5"></script><script src="../assets/store.js?v=5"></script><script src="../assets/auth.js?v=5"></script><script src="../assets/app.js?v=5"></script><script src="../assets/topic.js?v=5"></script>
 </body></html>
