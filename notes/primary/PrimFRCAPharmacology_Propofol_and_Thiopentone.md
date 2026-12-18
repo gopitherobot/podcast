@@ -140,6 +140,38 @@ For a weak acid: pH = pKa + log([ionised] / [un-ionised])
 - Thiopentone: MW 264; pKa 7.6; 61% un-ionised; 2.5% solution, pH 11; 6% Na₂CO₃ + N₂; Vd 2.5 L/kg; Cl 3.5 mL/kg/min; t½β 6–15 h; dose 4–6 mg/kg.
 - Thiopentone acts by **longer** GABA-A Cl⁻ channel opening. Offset after a bolus for both is by **redistribution**.
 
+## MCQs
+
+### 1. Propofol:
+- T :: Propofol is 2,6-di-isopropylphenol :: An alkylphenol presented as a lipid emulsion.
+- F :: Propofol is mainly metabolised by oxidation in the kidney :: It is mainly conjugated (glucuronide and sulphate) in the liver, with some extrahepatic metabolism.
+- T :: Propofol clearance exceeds hepatic blood flow :: Implies extrahepatic (lung, kidney) metabolism.
+- T :: Propofol is safe in acute porphyria :: Thiopentone is contraindicated.
+- F :: Propofol increases cerebral metabolic rate :: It reduces CMRO₂, CBF and ICP with preserved autoregulation.
+
+### 2. Thiopentone:
+- T :: Thiopentone has a pKa of about 7.6 :: So ~61% is un-ionised at pH 7.4.
+- T :: The reconstituted 2.5% solution has a pH of about 10.5–11 :: Due to sodium carbonate.
+- F :: Thiopentone has a high hepatic extraction ratio :: Low extraction (clearance ~3.5 mL/kg/min), capacity-limited.
+- T :: Recovery from a single bolus of thiopentone is due to redistribution :: Brain → muscle → fat.
+- F :: Thiopentone typically causes bradycardia at induction :: It causes a compensatory tachycardia.
+
+### SBA: Which property best explains why propofol is preferred to thiopentone for prolonged infusion?
+- A :: Higher lipid solubility
+- B :: Lower protein binding
+- C :: Shorter context-sensitive half-time due to high clearance
+- D :: Smaller volume of distribution
+- E :: Faster arm–brain circulation time
+- Answer :: C :: High clearance keeps the context-sensitive half-time short; thiopentone accumulates.
+
+### SBA: Thiopentone is accidentally injected into the brachial artery. What is the most appropriate immediate action?
+- A :: Remove the cannula immediately
+- B :: Leave the cannula in place and inject saline, heparin and a vasodilator through it
+- C :: Apply a tourniquet above the injection
+- D :: Give IV naloxone
+- E :: Elevate and cool the limb only
+- Answer :: B :: Keep the cannula to dilute and give papaverine/heparin; consider sympathetic block (stellate or brachial plexus).
+
 ## Flashcards
 
 - Chemical name of propofol? :: 2,6-di-isopropylphenol (an alkylphenol)
