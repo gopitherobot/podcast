@@ -32,8 +32,330 @@
       <div class="related"><b>More in Physiology</b><a href="../primary/physiology-acid-base-physiology.html">Acid Base Physiology</a><a href="../primary/physiology-adrenals.html">Adrenals</a><a href="../primary/physiology-altitude-physiology.html">Altitude Physiology</a><a href="../primary/physiology-alveolar-gas-equation-and-shunt.html">Alveolar Gas Equation and Shunt</a><a href="../primary/physiology-cardiac-cycle.html">Cardiac Cycle</a><a href="../primary/physiology-cerebral-circulation.html">Cerebral Circulation</a><a href="../primary/physiology-coronary-circulation.html">Coronary Circulation</a><a href="../primary/physiology-csf.html">CSF</a></div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span></div>
-    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physiology</small><h1>Action Potentials</h1></div><div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article></div></div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span><a class="pill" href="../pdf/primary/physiology-action-potentials.pdf" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button></div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physiology</small><h1>Action Potentials</h1></div>
+<div class="gist"><h2 id="gist">Gist</h2>
+<p>All cells have a <strong>resting membrane potential (RMP)</strong>, inside <strong>negative</strong> relative to outside, created by <strong>ion concentration gradients</strong> (maintained by the <strong>Na⁺/K⁺-ATPase</strong>, 3 Na⁺ out : 2 K⁺ in) and <strong>selective permeability</strong> (at rest mainly to <strong>K⁺</strong> via leak channels). The <strong>Nernst equation</strong> gives the <strong>equilibrium potential</strong> for a single ion; the <strong>Goldman–Hodgkin–Katz (GHK)</strong> equation gives the membrane potential from the permeabilities of several ions. An <strong>action potential (AP)</strong> is a rapid, <strong>all-or-none</strong>, self-propagating reversal of membrane potential in <strong>excitable cells</strong> (nerve, muscle, some endocrine). In <strong>nerve</strong>, reaching <strong>threshold (~−55 mV)</strong> opens <strong>voltage-gated Na⁺ channels</strong> (positive feedback) → <strong>overshoot to ~+30–40 mV</strong>; then <strong>Na⁺ channel inactivation</strong> and <strong>delayed rectifier K⁺</strong> efflux repolarise, with an <strong>after-hyperpolarisation</strong>. <strong>Refractory periods</strong> ensure <strong>one-way propagation</strong> and limit firing frequency. <strong>Ventricular myocytes</strong> have a long AP with a <strong>Ca²⁺ plateau</strong> (prevents tetany); <strong>pacemaker cells</strong> have an unstable phase 4 (<strong>funny current</strong>, I_f) and a <strong>Ca²⁺-driven upstroke</strong>. Conduction is faster in <strong>large, myelinated</strong> fibres (<strong>saltatory conduction</strong>). Local anaesthetics, antiarrhythmics and electrolyte changes act on these mechanisms.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Value</th>
+<th>Nerve</th>
+<th>Ventricular myocyte</th>
+<th>SA node</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Resting / maximum diastolic potential</strong></td>
+<td><strong>−70 mV</strong></td>
+<td><strong>−90 mV</strong></td>
+<td><strong>−60 mV</strong> (unstable)</td>
+</tr>
+<tr class="even">
+<td><strong>Threshold</strong></td>
+<td><strong>−55 mV</strong></td>
+<td><strong>~−70 mV</strong></td>
+<td><strong>−40 mV</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Upstroke current</strong></td>
+<td>Fast <strong>Na⁺</strong></td>
+<td>Fast <strong>Na⁺</strong> (I_Na)</td>
+<td><strong>L-type Ca²⁺</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Peak</strong></td>
+<td>~+35 mV</td>
+<td>~+20–30 mV</td>
+<td>~+10 mV</td>
+</tr>
+<tr class="odd">
+<td><strong>Duration</strong></td>
+<td><strong>~1–2 ms</strong></td>
+<td><strong>~250–300 ms</strong></td>
+<td>~150 ms</td>
+</tr>
+<tr class="even">
+<td><strong>Absolute refractory period</strong></td>
+<td>~1 ms</td>
+<td><strong>~250 ms</strong></td>
+<td>Long</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="1-ion-distribution-typical-mammalian-values">1. Ion distribution (typical mammalian values)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Ion</th>
+<th>Intracellular (mmol/L)</th>
+<th>Extracellular (mmol/L)</th>
+<th>Equilibrium potential (37 °C)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>K⁺</strong></td>
+<td><strong>140–150</strong></td>
+<td><strong>4–5</strong></td>
+<td><strong>~−90 to −94 mV</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Na⁺</strong></td>
+<td><strong>10–15</strong></td>
+<td><strong>140–145</strong></td>
+<td><strong>~+60 to +67 mV</strong> (podcast: +80)</td>
+</tr>
+<tr class="odd">
+<td><strong>Cl⁻</strong></td>
+<td><strong>~5–10</strong></td>
+<td><strong>~105–110</strong></td>
+<td><strong>~−70 to −90 mV</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Ca²⁺</strong> (free)</td>
+<td><strong>~0.0001 (100 nM)</strong></td>
+<td><strong>~1.2 (ionised)</strong></td>
+<td><strong>~+120 to +130 mV</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Intracellular anions</strong>: proteins, phosphates, sulphates (impermeant) contribute via the <strong>Gibbs–Donnan effect</strong>.</li>
+</ul>
+<h2 id="2-the-resting-membrane-potential">2. The resting membrane potential</h2>
+<ul>
+<li><strong>Generated by</strong>:
+<ol type="1">
+<li><strong>K⁺ diffusion</strong> out through <strong>leak channels</strong> (K2P, inward rectifier) down its concentration gradient until the <strong>electrical gradient</strong> (inside negative) balances the <strong>chemical gradient</strong>: the main determinant.</li>
+<li><strong>Low Na⁺ permeability</strong> (P_K : P_Na ≈ <strong>100 : 1</strong> at rest), so RMP lies close to <strong>E_K</strong> but slightly less negative.</li>
+<li><strong>Na⁺/K⁺-ATPase</strong>: <strong>3 Na⁺ out, 2 K⁺ in</strong> per ATP; maintains gradients and is <strong>electrogenic</strong> (contributes only <strong>~−3 to −5 mV</strong> directly).</li>
+<li><strong>Impermeant intracellular anions</strong> (Gibbs–Donnan).</li>
+</ol></li>
+<li><strong>Hyperkalaemia</strong> → <strong>less negative E_K</strong> → RMP <strong>depolarised</strong> → initially more excitable, then <strong>Na⁺ channel inactivation</strong> → <strong>reduced excitability</strong>, conduction block, arrhythmias. <strong>Hypokalaemia</strong> → <strong>hyperpolarised</strong> RMP (but paradoxically delayed repolarisation in the heart).</li>
+</ul>
+<h2 id="3-the-nernst-equation-derivation-idea">3. The Nernst equation (derivation idea)</h2>
+<ul>
+<li>At equilibrium, the <strong>electrical work</strong> to move one mole of ion across the membrane (<strong>zFE</strong>) equals the <strong>chemical work</strong> from the concentration gradient (<strong>RT ln(C_o/C_i)</strong>).</li>
+<li><strong>E_ion = (RT / zF) × ln([ion]_out / [ion]_in)</strong>.
+<ul>
+<li>R = gas constant (<strong>8.314 J/K/mol</strong>); T = absolute temperature (K); z = valency; F = Faraday constant (<strong>96,485 C/mol</strong>).</li>
+</ul></li>
+<li>At <strong>37 °C</strong> for a monovalent ion: <strong>E = 61.5 × log₁₀([out]/[in]) mV</strong>.</li>
+<li>Example: K⁺ (out 4, in 140): E_K = 61.5 × log(4/140) = 61.5 × (−1.54) ≈ <strong>−95 mV</strong>.</li>
+<li><strong>Goldman–Hodgkin–Katz equation</strong>: <strong>V_m = 61.5 log₁₀ [(P_K[K⁺]o + P_Na[Na⁺]o + P_Cl[Cl⁻]i) / (P_K[K⁺]i + P_Na[Na⁺]i + P_Cl[Cl⁻]o)]</strong>. Membrane potential is a <strong>permeability-weighted</strong> average of equilibrium potentials (Cl⁻ inverted because it is an anion).</li>
+</ul>
+<h2 id="4-the-nerve-action-potential">4. The nerve action potential</h2>
+<ol type="1">
+<li><strong>Stimulus</strong> (receptor/generator potential, synaptic input or electrical) <strong>depolarises</strong> the membrane locally.</li>
+<li>At <strong>threshold (~−55 mV)</strong>, <strong>voltage-gated Na⁺ channels (Na_v)</strong> open (<strong>m gates</strong>): <strong>Na⁺ influx</strong> further depolarises (<strong>Hodgkin cycle</strong>, positive feedback).</li>
+<li><strong>Upstroke</strong> to <strong>~+35 mV</strong> (overshoot); never reaches E_Na because Na⁺ channels <strong>inactivate</strong> (<strong>h gates</strong>, "ball and chain") within ~1 ms and <strong>K⁺ channels</strong> open.</li>
+<li><strong>Repolarisation</strong>: <strong>voltage-gated delayed-rectifier K⁺ channels</strong> open slowly → <strong>K⁺ efflux</strong>.</li>
+<li><strong>After-hyperpolarisation</strong>: K⁺ channels close slowly so membrane overshoots towards <strong>E_K</strong> (more negative than RMP).</li>
+<li><strong>Restoration</strong>: Na⁺/K⁺-ATPase restores ionic gradients (very few ions actually move per AP).</li>
+</ol>
+<ul>
+<li><strong>All-or-none</strong>: once threshold is reached, the AP amplitude is fixed; <strong>stimulus intensity</strong> is coded by <strong>frequency</strong> of firing and <strong>number of fibres</strong> recruited.</li>
+<li><strong>Accommodation</strong>: slow depolarisation inactivates Na⁺ channels without firing (threshold rises).</li>
+</ul>
+<h2 id="5-refractory-periods">5. Refractory periods</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Period</th>
+<th>Timing</th>
+<th>Mechanism</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Absolute</strong></td>
+<td>From threshold until repolarisation ~<strong>one-third</strong> complete (~<strong>1 ms</strong> in nerve)</td>
+<td>Na⁺ channels <strong>open or inactivated</strong></td>
+<td><strong>No</strong> stimulus can trigger an AP</td>
+</tr>
+<tr class="even">
+<td><strong>Relative</strong></td>
+<td>Following ARP (~<strong>2–3 ms</strong>) until RMP restored</td>
+<td>Some Na⁺ channels recovered; <strong>K⁺ conductance still high</strong> (after-hyperpolarisation)</td>
+<td><strong>Supramaximal</strong> stimulus needed</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Functions</strong>: <strong>unidirectional propagation</strong>; limits <strong>maximum firing frequency</strong> (~<strong>500–1000 Hz</strong> in nerve); in heart prevents <strong>tetany</strong> and re-entry.</li>
+</ul>
+<h2 id="6-propagation-and-conduction-velocity">6. Propagation and conduction velocity</h2>
+<ul>
+<li><strong>Local circuit currents</strong> depolarise adjacent membrane to threshold.</li>
+<li><strong>Unmyelinated fibres</strong>: continuous propagation; velocity ∝ <strong>√diameter</strong>; slow (<strong>0.5–2 m/s</strong>, C fibres).</li>
+<li><strong>Myelinated fibres</strong>: <strong>saltatory conduction</strong> between <strong>nodes of Ranvier</strong> (Na⁺ channels concentrated at nodes); velocity ∝ <strong>diameter</strong> (~<strong>6 m/s per µm</strong> diameter); up to **~120 m/s** (Aα). Myelin <strong>increases membrane resistance</strong> and <strong>reduces capacitance</strong>.</li>
+<li><strong>Factors</strong>: diameter, myelination, <strong>temperature</strong> (cooling slows conduction), length and space constants.</li>
+<li><strong>Erlanger–Gasser classification</strong>: | Fibre | Myelin | Diameter (µm) | Velocity (m/s) | Function | |---|---|---|---|---| | <strong>Aα</strong> | Yes | 12–20 | 70–120 | Motor (extrafusal), proprioception (Ia, Ib) | | <strong>Aβ</strong> | Yes | 5–12 | 30–70 | Touch, pressure | | <strong>Aγ</strong> | Yes | 3–6 | 15–30 | Motor to muscle spindles | | <strong>Aδ</strong> | Yes | 2–5 | 12–30 | <strong>Fast pain</strong>, cold, temperature | | <strong>B</strong> | Yes (thin) | &lt; 3 | 3–15 | <strong>Preganglionic autonomic</strong> | | <strong>C</strong> | <strong>No</strong> | 0.4–1.2 | <strong>0.5–2</strong> | <strong>Slow pain</strong>, warmth, <strong>postganglionic</strong> sympathetic |</li>
+<li><strong>Differential block</strong> by local anaesthetics: small and myelinated fibres (B, Aδ) are blocked before large motor fibres (Aα); C fibres variably. Sympathetic block (B) usually extends <strong>higher</strong> than sensory, then motor (lowest).</li>
+</ul>
+<h2 id="7-the-ventricular-myocyte-action-potential">7. The ventricular myocyte action potential</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Name</th>
+<th>Main current</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>4</strong></td>
+<td>Resting</td>
+<td><strong>I_K1</strong> (inward rectifier K⁺)</td>
+<td>Stable at <strong>−90 mV</strong></td>
+</tr>
+<tr class="even">
+<td><strong>0</strong></td>
+<td>Rapid depolarisation</td>
+<td><strong>Fast Na⁺ (I_Na, Na_v1.5)</strong></td>
+<td>Triggered by spread from neighbouring cells via <strong>gap junctions</strong>; threshold ~−70 mV</td>
+</tr>
+<tr class="odd">
+<td><strong>1</strong></td>
+<td>Early partial repolarisation</td>
+<td><strong>Transient outward K⁺ (I_to)</strong>; Na⁺ inactivation</td>
+<td>Notch</td>
+</tr>
+<tr class="even">
+<td><strong>2</strong></td>
+<td><strong>Plateau</strong> (~200 ms)</td>
+<td><strong>L-type Ca²⁺ (I_Ca,L)</strong> in, balanced by <strong>delayed rectifier K⁺</strong> out</td>
+<td>Ca²⁺ triggers <strong>calcium-induced calcium release</strong> from SR → contraction</td>
+</tr>
+<tr class="odd">
+<td><strong>3</strong></td>
+<td>Repolarisation</td>
+<td><strong>I_Kr</strong> (hERG) and <strong>I_Ks</strong></td>
+<td>Drugs blocking I_Kr prolong <strong>QT</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Absolute refractory period</strong> ~<strong>250 ms</strong>, <strong>relative</strong> ~<strong>50 ms</strong>: the AP lasts almost as long as contraction, so <strong>summation and tetany cannot occur</strong> (unlike skeletal muscle).</li>
+<li>ECG correlation: phase 0 = QRS; phase 2 = ST segment; phase 3 = T wave.</li>
+</ul>
+<h2 id="8-pacemaker-sa-node-action-potential">8. Pacemaker (SA node) action potential</h2>
+<ul>
+<li><strong>Phase 4</strong> (pacemaker potential): slow spontaneous depolarisation from <strong>maximum diastolic potential ~−60 mV</strong>:
+<ul>
+<li><strong>Funny current (I_f)</strong>: <strong>HCN channels</strong> opened by <strong>hyperpolarisation</strong>, carrying mainly <strong>Na⁺</strong> inward (the podcast's "sodium leak").</li>
+<li><strong>T-type Ca²⁺</strong> current late in phase 4.</li>
+<li><strong>Declining K⁺ efflux</strong>.</li>
+</ul></li>
+<li><strong>Phase 0</strong>: <strong>slow upstroke</strong> at threshold <strong>~−40 mV</strong> via <strong>L-type Ca²⁺ channels</strong> (no functional fast Na⁺ channels).</li>
+<li><strong>Phase 3</strong>: repolarisation by <strong>K⁺ efflux</strong>.</li>
+<li><strong>Autonomic control</strong>:
+<ul>
+<li><strong>Sympathetic (noradrenaline, β₁)</strong>: ↑ cAMP → ↑ <strong>I_f</strong> and ↑ Ca²⁺ currents → <strong>steeper phase 4</strong>, lower threshold → ↑ HR.</li>
+<li><strong>Parasympathetic (ACh, M₂)</strong>: opens <strong>I_K,ACh</strong> (GIRK) → <strong>hyperpolarisation</strong>, ↓ I_f → <strong>flatter phase 4</strong> → ↓ HR.</li>
+</ul></li>
+<li><strong>Ivabradine</strong> blocks I_f (HCN) → slows HR without negative inotropy.</li>
+<li>(See also the Pacemaker Cells and Cardiac Cycle topics.)</li>
+</ul>
+<h2 id="9-cardiac-conduction-pathway">9. Cardiac conduction pathway</h2>
+<ul>
+<li><strong>SA node</strong> → atrial muscle and <strong>internodal pathways</strong> (anterior, middle/Wenckebach, posterior/Thorel); <strong>Bachmann's bundle</strong> conducts to the <strong>left atrium</strong> → <strong>AV node</strong> (slow conduction, ~<strong>0.1 s delay</strong>, allows ventricular filling; L-type Ca²⁺ dependent) → <strong>bundle of His</strong> → <strong>right and left bundle branches</strong> → <strong>Purkinje fibres</strong> (fastest, ~<strong>4 m/s</strong>) → ventricular myocardium (endocardium to epicardium).</li>
+<li><strong>Intrinsic rates</strong>: SA <strong>60–100</strong>, AV junction <strong>40–60</strong>, Purkinje/ventricular <strong>20–40</strong> bpm.</li>
+</ul>
+<h2 id="10-compare-and-contrast-nerve-vs-skeletal-vs-cardiac-ap">10. Compare and contrast: nerve vs skeletal vs cardiac AP</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>Nerve</th>
+<th>Skeletal muscle</th>
+<th>Cardiac ventricular</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RMP</td>
+<td>−70 mV</td>
+<td>−90 mV</td>
+<td>−90 mV</td>
+</tr>
+<tr class="even">
+<td>Duration</td>
+<td>1–2 ms</td>
+<td>2–5 ms</td>
+<td><strong>250–300 ms</strong></td>
+</tr>
+<tr class="odd">
+<td>Plateau</td>
+<td>No</td>
+<td>No</td>
+<td><strong>Yes (Ca²⁺)</strong></td>
+</tr>
+<tr class="even">
+<td>Refractory period vs contraction</td>
+<td>—</td>
+<td>Short: <strong>tetany possible</strong></td>
+<td>Long: <strong>no tetany</strong></td>
+</tr>
+<tr class="odd">
+<td>Initiation</td>
+<td>Synaptic/receptor potentials</td>
+<td><strong>NMJ</strong> (ACh, nicotinic)</td>
+<td>Spread via <strong>gap junctions</strong></td>
+</tr>
+<tr class="even">
+<td>Ca²⁺ source for contraction</td>
+<td>—</td>
+<td><strong>SR</strong> via DHPR–RyR1 mechanical coupling</td>
+<td><strong>Extracellular Ca²⁺ triggers SR release (CICR)</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="11-clinical-relevance">11. Clinical relevance</h2>
+<ul>
+<li><strong>Local anaesthetics</strong>: block <strong>Na_v</strong> from the <strong>inside</strong> (unionised form crosses membrane; ionised form binds); <strong>use-dependent</strong> (open/inactivated state) block.</li>
+<li><strong>Hyperkalaemia</strong>: tall T waves, broad QRS, sine wave, VF; treat with <strong>calcium</strong> (stabilises membrane by raising threshold), insulin–glucose, salbutamol.</li>
+<li><strong>Hypocalcaemia</strong>: lowers threshold → <strong>tetany</strong>, paraesthesia; prolonged QT.</li>
+<li><strong>Class I antiarrhythmics</strong> (Na⁺ block), <strong>class III</strong> (K⁺ block, prolong APD and refractoriness), <strong>class IV</strong> (Ca²⁺ block, slow SA/AV nodes).</li>
+<li><strong>Long QT</strong> (I_Kr blockers: ondansetron, haloperidol, macrolides, methadone) → <strong>torsades de pointes</strong>.</li>
+<li><strong>Temperature</strong>: hypothermia slows conduction; <strong>Osborn (J) waves</strong>.</li>
+<li><strong>Demyelination</strong> (MS, Guillain–Barré) slows or blocks conduction.</li>
+</ul>
+<h2 id="12-viva-practice">12. Viva practice</h2>
+<ul>
+<li><strong>Q:</strong> What is the resting membrane potential and how is it generated? <strong>A:</strong> About −70 mV in nerve; set mainly by K⁺ leak down its gradient through K⁺-selective channels, with low Na⁺ permeability, impermeant anions and the electrogenic Na⁺/K⁺-ATPase.</li>
+<li><strong>Q:</strong> State the Nernst equation. <strong>A:</strong> E = (RT/zF) ln([out]/[in]); at 37 °C ~61.5 log₁₀ ratio for a monovalent ion; E_K ≈ −94 mV.</li>
+<li><strong>Q:</strong> Why does the AP not reach E_Na? <strong>A:</strong> Na⁺ channels inactivate rapidly and K⁺ channels open, so permeability never becomes purely Na⁺.</li>
+<li><strong>Q:</strong> Explain refractory periods. <strong>A:</strong> Absolute: Na⁺ channels open or inactivated, no AP possible; relative: some recovered and K⁺ conductance high, supramaximal stimulus needed; give one-way conduction and limit frequency.</li>
+<li><strong>Q:</strong> Describe the ventricular AP. <strong>A:</strong> Phases 0 (fast Na⁺), 1 (I_to), 2 (L-type Ca²⁺ plateau), 3 (K⁺ repolarisation), 4 (I_K1 resting at −90 mV); long refractory period prevents tetany.</li>
+<li><strong>Q:</strong> How does the SA node AP differ? <strong>A:</strong> Unstable phase 4 (I_f, T-type Ca²⁺), threshold −40 mV, slow Ca²⁺ upstroke, no stable RMP; autonomic modulation of phase 4 slope.</li>
+<li><strong>Q:</strong> What determines conduction velocity? <strong>A:</strong> Diameter, myelination (saltatory conduction), temperature.</li>
+</ul>
+<h2 id="13-traps">13. Traps</h2>
+<ul>
+<li>Podcast transcription errors: "ATPA's" is <strong>ATPase</strong>, "denosine" is <strong>adenosine</strong>, "hiss" is <strong>His</strong>, "perkinji" is <strong>Purkinje</strong>, "barkman bundles" is <strong>Bachmann's bundle</strong>, "hypermyability" is <strong>hyperpermeability</strong>, "hypopolarization" is <strong>hyperpolarisation</strong>.</li>
+<li>The pacemaker upstroke is via <strong>L-type</strong> Ca²⁺ channels; <strong>T-type</strong> contribute to <strong>late phase 4</strong>.</li>
+<li><strong>Bachmann's bundle</strong> is the <strong>interatrial</strong> pathway to the left atrium, not the internodal tracts.</li>
+<li>Nerve APs are usually triggered by graded <strong>generator or synaptic potentials</strong>, not necessarily ligand-gated channels on the axon itself.</li>
+<li>The Na⁺/K⁺-ATPase contributes only a <strong>few mV</strong> directly; the RMP is mainly a <strong>K⁺ diffusion potential</strong>.</li>
+<li><strong>Hyperkalaemia depolarises</strong> the RMP but <strong>reduces excitability</strong> (Na⁺ channel inactivation).</li>
+<li><strong>E_Na</strong> is commonly quoted as <strong>+60 to +67 mV</strong>; the podcast's +80 mV is at the high end.</li>
+</ul>
+<h2 id="14-rapid-recall">14. Rapid recall</h2>
+<ul>
+<li>Nernst at 37 °C: <strong>61.5 log₁₀([o]/[i])</strong> mV.</li>
+<li>E_K <strong>−94</strong>, E_Na <strong>+60 to +67</strong>, E_Ca <strong>~+120 mV</strong>.</li>
+<li>Nerve: RMP <strong>−70</strong>, threshold <strong>−55</strong>, peak <strong>+35</strong> mV; ARP <strong>~1 ms</strong>.</li>
+<li>Ventricle: RMP <strong>−90</strong>; plateau <strong>~200 ms</strong>; ARP <strong>~250 ms</strong>.</li>
+<li>SA node: MDP <strong>−60</strong>, threshold <strong>−40</strong> mV; I_f via <strong>HCN</strong>.</li>
+<li>Na⁺/K⁺-ATPase: <strong>3 Na⁺ out, 2 K⁺ in</strong> per ATP.</li>
+<li>Aα <strong>70–120 m/s</strong>; C <strong>0.5–2 m/s</strong>.</li>
+</ul>
+</article></div><iframe id="notes-pdf" hidden data-src="../pdf/primary/physiology-action-potentials.pdf#view=FitH" title="PDF"></iframe></div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
     <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
@@ -41,6 +363,6 @@
 </div>
 <footer class="foot"><a class="fprev" href="../primary/physiology-acid-base-physiology.html"><small>Previous</small>← Acid Base Physiology</a><div id="caption"></div><a class="fnext" href="../primary/physiology-adrenals.html"><small>Next</small>Adrenals →</a></footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={"id": "primary/physiology-action-potentials", "seg": "primary", "segName": "Primary FRCA", "slug": "physiology-action-potentials", "title": "Action Potentials", "category": "Physiology", "prev": {"href": "../primary/physiology-acid-base-physiology.html", "title": "Acid Base Physiology"}, "next": {"href": "../primary/physiology-adrenals.html", "title": "Adrenals"}};window.CARDS=[];window.MCQS=[];</script>
+<script>window.ROOT='../';window.TOPIC={"id": "primary/physiology-action-potentials", "seg": "primary", "segName": "Primary FRCA", "slug": "physiology-action-potentials", "title": "Action Potentials", "category": "Physiology", "prev": {"href": "../primary/physiology-acid-base-physiology.html", "title": "Acid Base Physiology"}, "next": {"href": "../primary/physiology-adrenals.html", "title": "Adrenals"}};window.CARDS=[{"f": "Nerve RMP", "b": "−70 mV"}, {"f": "Main determinant of RMP", "b": "K⁺ permeability (leak channels)"}, {"f": "Na⁺/K⁺-ATPase stoichiometry", "b": "3 Na⁺ out, 2 K⁺ in per ATP"}, {"f": "Nernst equation", "b": "E = (RT/zF) ln([out]/[in]); 61.5 log₁₀ at 37 °C"}, {"f": "E_K", "b": "About −94 mV"}, {"f": "E_Na", "b": "About +60 to +67 mV"}, {"f": "GHK equation", "b": "Membrane potential from permeability-weighted ion concentrations"}, {"f": "Nerve threshold", "b": "About −55 mV"}, {"f": "Why AP peak < E_Na", "b": "Na⁺ channel inactivation and K⁺ channel opening"}, {"f": "Absolute refractory period", "b": "No AP possible; Na⁺ channels open/inactivated"}, {"f": "Relative refractory period", "b": "Supramaximal stimulus needed"}, {"f": "Ventricular AP phases", "b": "0 Na⁺; 1 I_to; 2 Ca²⁺ plateau; 3 K⁺; 4 rest (I_K1)"}, {"f": "Why the heart cannot tetanise", "b": "Refractory period lasts nearly as long as contraction"}, {"f": "SA node phase 4 currents", "b": "I_f (HCN), T-type Ca²⁺, declining K⁺"}, {"f": "SA node phase 0 current", "b": "L-type Ca²⁺"}, {"f": "Saltatory conduction", "b": "AP jumps node to node in myelinated fibres"}, {"f": "Fastest fibre", "b": "Aα, 70–120 m/s"}, {"f": "Slowest fibre", "b": "C, unmyelinated, 0.5–2 m/s"}, {"f": "Bachmann's bundle", "b": "Interatrial conduction to left atrium"}, {"f": "Ivabradine", "b": "Blocks I_f; slows HR"}];window.MCQS=[{"t": "mtf", "s": "The resting membrane potential of a nerve:", "i": [{"a": true, "x": "Is about −70 mV", "e": "Inside negative."}, {"a": true, "x": "Is determined mainly by potassium permeability", "e": "Close to E_K."}, {"a": false, "x": "Equals the sodium equilibrium potential", "e": "E_Na is positive."}, {"a": true, "x": "Is partly maintained by the Na⁺/K⁺-ATPase", "e": "3 Na⁺ out for 2 K⁺ in."}, {"a": false, "x": "Becomes more negative in hyperkalaemia", "e": "It becomes less negative (depolarised)."}]}, {"t": "mtf", "s": "The Nernst equation:", "i": [{"a": true, "x": "Calculates the equilibrium potential for a single ion", "e": "Electrical and chemical gradients balance."}, {"a": true, "x": "Includes the Faraday constant", "e": "E = RT/zF × ln([o]/[i])."}, {"a": false, "x": "Accounts for the permeability of several ions", "e": "That is the GHK equation."}, {"a": true, "x": "Gives about −94 mV for potassium", "e": "With normal concentrations."}, {"a": true, "x": "Includes ionic valency", "e": "z."}]}, {"t": "mtf", "s": "During a nerve action potential:", "i": [{"a": true, "x": "Voltage-gated Na⁺ channels open at threshold", "e": "Positive feedback."}, {"a": false, "x": "The membrane potential reaches E_Na", "e": "Na⁺ channels inactivate first."}, {"a": true, "x": "Repolarisation is due to K⁺ efflux", "e": "Delayed rectifier channels."}, {"a": true, "x": "After-hyperpolarisation occurs", "e": "Slow closure of K⁺ channels."}, {"a": false, "x": "Amplitude increases with stimulus strength", "e": "All-or-none."}]}, {"t": "mtf", "s": "The ventricular myocyte action potential:", "i": [{"a": true, "x": "Has a plateau phase maintained by L-type calcium channels", "e": "Phase 2."}, {"a": true, "x": "Has a resting potential of about −90 mV", "e": "Phase 4."}, {"a": false, "x": "Has an absolute refractory period of about 1 ms", "e": "About 250 ms."}, {"a": true, "x": "Cannot be tetanised", "e": "Long refractory period."}, {"a": true, "x": "Phase 3 repolarisation involves I_Kr", "e": "hERG channels; drug-induced long QT."}]}, {"t": "mtf", "s": "SA node pacemaker cells:", "i": [{"a": true, "x": "Have no stable resting membrane potential", "e": "Spontaneous phase 4 depolarisation."}, {"a": true, "x": "Depend on the funny current through HCN channels", "e": "Mainly Na⁺ inward."}, {"a": false, "x": "Use fast sodium channels for phase 0", "e": "L-type Ca²⁺ channels."}, {"a": true, "x": "Are slowed by acetylcholine via increased K⁺ conductance", "e": "Hyperpolarisation."}, {"a": true, "x": "Are blocked selectively by ivabradine", "e": "I_f inhibitor."}]}, {"t": "sba", "s": "Which fibre type conducts most slowly?", "o": ["Aα", "Aβ", "Aδ", "B", "C"], "a": 4, "e": "Unmyelinated, 0.5–2 m/s."}, {"t": "sba", "s": "Using the Nernst equation at 37 °C, if extracellular K⁺ rises from 4 to 8 mmol/L (intracellular 140), what happens to E_K?", "o": ["It becomes about 18 mV less negative", "It becomes about 18 mV more negative", "It doubles", "It halves", "It is unchanged"], "a": 0, "e": "61.5 × log 2 ≈ 18.5 mV depolarisation (from about −95 to about −77 mV)."}, {"t": "sba", "s": "Why is intravenous calcium given in severe hyperkalaemia?", "o": ["It shifts K⁺ into cells", "It increases renal K⁺ excretion", "It raises the threshold potential, restoring the gap between RMP and threshold", "It hyperpolarises the RMP", "It blocks Na⁺/K⁺-ATPase"], "a": 2, "e": "Membrane stabilisation; it does not lower K⁺."}, {"t": "sba", "s": "Saltatory conduction occurs because:", "o": ["Na⁺ channels are uniformly distributed along the axon", "Myelin increases membrane capacitance", "Depolarisation jumps between nodes of Ranvier where Na⁺ channels cluster", "Unmyelinated fibres have larger diameters", "K⁺ channels are absent from nodes"], "a": 2, "e": "Myelin raises resistance and lowers capacitance between nodes."}];</script>
 <script src="../assets/config.js?v=5"></script><script src="../assets/catalog.js?v=5"></script><script src="../assets/store.js?v=5"></script><script src="../assets/auth.js?v=5"></script><script src="../assets/app.js?v=5"></script><script src="../assets/topic.js?v=5"></script>
 </body></html>
