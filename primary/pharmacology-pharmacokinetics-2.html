@@ -32,8 +32,512 @@
       <div class="related"><b>More in Pharmacology</b><a href="../primary/pharmacology-agonists-and-antogonists.html">Agonists and Antagonists</a><a href="../primary/pharmacology-analgesics.html">Analgesics</a><a href="../primary/pharmacology-ans-and-adrenergic-receptors.html">ANS and Adrenergic Receptors</a><a href="../primary/pharmacology-anti-convulsant-agents.html">Anticonvulsant Agents</a><a href="../primary/pharmacology-anti-emetic-agents.html">Antiemetic Agents</a><a href="../primary/pharmacology-anti-hypertensive-agents.html">Antihypertensive Agents</a><a href="../primary/pharmacology-antiarhthymics-agents.html">Antiarrhythmic Agents</a><a href="../primary/pharmacology-antibiotics.html">Antibiotics</a></div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span></div>
-    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Pharmacology</small><h1>Pharmacokinetics 2</h1></div><div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article></div></div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span><a class="pill" href="../pdf/primary/pharmacology-pharmacokinetics-2.pdf" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button></div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Pharmacology</small><h1>Pharmacokinetics 2</h1></div>
+<div class="gist"><h2 id="gist">Gist</h2>
+<p>Pharmacokinetic <strong>compartment models</strong> are <strong>mathematical abstractions</strong>: hypothetical volumes with first-order transfer rate constants that <strong>describe how plasma concentration changes with time</strong>. They do not correspond to anatomical spaces.</p>
+<ul>
+<li><strong>One-compartment model</strong>: instant mixing then <strong>mono-exponential decay</strong>, <strong>C = C₀e^(−kt)</strong>.</li>
+<li><strong>Two-compartment model</strong> (central + peripheral): <strong>bi-exponential</strong> curve with a fast <strong>distribution (α)</strong> phase and a slow <strong>elimination (β)</strong> phase.</li>
+<li><strong>Three-compartment model</strong> (central, fast and slow peripheral): <strong>tri-exponential</strong> curve. It describes <strong>propofol, fentanyl</strong> and most IV anaesthetics, and is built into <strong>TCI pumps</strong>.</li>
+</ul>
+<p><strong>Core equations</strong> (memorise):</p>
+<table>
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Equation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Volume of distribution</strong></td>
+<td><strong>Vd = Dose / C₀</strong> (one compartment, C₀ by back-extrapolation of the log–linear plot)</td>
+</tr>
+<tr class="even">
+<td><strong>Clearance</strong></td>
+<td><strong>Cl = Dose / AUC</strong>; units mL/min (or mL/kg/min)</td>
+</tr>
+<tr class="odd">
+<td><strong>Rate of elimination</strong></td>
+<td><strong>= Cl × Cp</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Elimination rate constant</strong></td>
+<td><strong>k = Cl / Vd</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Time constant</strong></td>
+<td><strong>τ = 1/k = Vd / Cl</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Half-life</strong></td>
+<td><strong>t½ = 0.693 × τ = 0.693 × Vd / Cl</strong> (= ln 2 / k)</td>
+</tr>
+<tr class="odd">
+<td><strong>Loading dose</strong></td>
+<td><strong>= Cp (target) × Vd</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Maintenance rate</strong></td>
+<td><strong>= Cp (target) × Cl</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Steady state without loading</strong></td>
+<td><strong>~4–5 half-lives</strong> (94–97%)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>First-order kinetics</strong>: a <strong>constant proportion</strong> is eliminated per unit time (rate ∝ concentration); this applies to most drugs. <strong>Zero-order kinetics</strong>: a <strong>constant amount</strong> is eliminated per unit time because enzymes are <strong>saturated</strong>. Examples are <strong>ethanol</strong>, and <strong>phenytoin, salicylate, theophylline and thiopentone at high doses</strong>. Together these are <strong>Michaelis–Menten kinetics</strong>.</p>
+<p><strong>Context-sensitive half-time (CSHT)</strong>: the time for plasma concentration to fall by <strong>50%</strong> after stopping an infusion that maintained a <strong>constant concentration</strong>, as a function of <strong>infusion duration</strong> (the "context"). It reflects <strong>redistribution from peripheral compartments</strong>:</p>
+<ul>
+<li><strong>remifentanil</strong>: ~3–4 min regardless of duration;</li>
+<li><strong>propofol</strong>: &lt; 20 min even after 8 h;</li>
+<li><strong>fentanyl</strong>: rises steeply, &gt; 4 h after 8 h;</li>
+<li><strong>thiopentone</strong>: very long, so it is unsuitable for infusion;</li>
+<li><strong>alfentanil</strong>: plateaus at ~50–60 min.</li>
+</ul>
+</div><h2 id="1-exponential-processes">1. Exponential processes</h2>
+<ul>
+<li><strong>Exponential function</strong>: a process whose <strong>rate of change is proportional to its current value</strong>: dy/dt = ±ky.</li>
+<li><strong>Growth</strong>: y = e^(kt) (early bacterial growth, compound interest, uncontrolled chain reactions; ends when resources limit it).</li>
+<li><strong>Decay (wash-out)</strong>: <strong>y = y₀ e^(−kt)</strong>; gradient ∝ height; never reaches zero; <strong>drug elimination (first order)</strong>, <strong>capacitor discharge</strong>, <strong>lung wash-out of N₂</strong>, <strong>radioactive decay</strong>.</li>
+<li><strong>Wash-in</strong>: y = y₀(1 − e^(−kt)) (infusion approaching steady state, pre-oxygenation, capacitor charging).</li>
+<li><strong>Log transformation</strong>: ln C vs t gives a <strong>straight line</strong> with slope −k (semi-log plot).</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Number of time constants (τ)</th>
+<th>% remaining (decay)</th>
+<th>% completed (wash-in)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 τ</td>
+<td><strong>37%</strong></td>
+<td>63%</td>
+</tr>
+<tr class="even">
+<td>2 τ</td>
+<td>13.5%</td>
+<td>86.5%</td>
+</tr>
+<tr class="odd">
+<td>3 τ</td>
+<td><strong>5%</strong></td>
+<td><strong>95%</strong></td>
+</tr>
+<tr class="even">
+<td>4 τ</td>
+<td>1.8%</td>
+<td>98.2%</td>
+</tr>
+<tr class="odd">
+<td>5 τ</td>
+<td>0.7%</td>
+<td>99.3%</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Number of half-lives</th>
+<th>% remaining</th>
+<th>% eliminated</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>50%</td>
+<td>50%</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>25%</td>
+<td>75%</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>12.5%</td>
+<td>87.5%</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>6.25%</td>
+<td><strong>93.75%</strong></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>3.125%</td>
+<td><strong>96.9%</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Time constant (τ)</strong>: the time it would take for the process to finish <strong>if the initial rate continued</strong>; in reality, after one τ the value has fallen to <strong>37%</strong> (1/e).</li>
+<li><strong>Relationship</strong>: <strong>t½ = ln 2 × τ = 0.693 τ</strong>; so <strong>1 τ ≈ 1.44 half-lives</strong>.</li>
+</ul>
+<h2 id="2-volume-of-distribution-vd">2. Volume of distribution (Vd)</h2>
+<ul>
+<li><strong>Definition</strong>: the <strong>apparent (theoretical) volume</strong> into which a drug would have to distribute to produce the observed plasma concentration: <strong>Vd = amount in body / plasma concentration</strong>.</li>
+<li><strong>One compartment</strong>: give an IV bolus, plot <strong>ln Cp vs t</strong>, extrapolate the line back to <strong>C₀</strong>: <strong>Vd = dose / C₀</strong>.</li>
+<li><strong>Multi-compartment</strong>: <strong>V₁</strong> (central, initial), <strong>Vss</strong> (volume at steady state = V₁ + V₂ + V₃: used for loading), <strong>Vβ / Varea</strong> (= Cl / β; terminal phase).</li>
+<li><strong>Determinants</strong>: <strong>lipid solubility</strong>, <strong>ionisation</strong>, <strong>plasma protein binding</strong> (↓ Vd), <strong>tissue binding</strong> (↑ Vd), molecular size, regional blood flow, patient factors (age, body composition, oedema, pregnancy, critical illness).</li>
+<li>Vd can <strong>far exceed total body water</strong> (e.g. <strong>amiodarone ~60 L/kg</strong>, <strong>fentanyl 4 L/kg</strong>, <strong>propofol 4–6 L/kg</strong>) because drug is <strong>concentrated in tissues</strong>, leaving little in plasma.</li>
+</ul>
+<h2 id="3-clearance">3. Clearance</h2>
+<ul>
+<li><strong>Definition</strong>: the <strong>volume of plasma completely cleared of drug per unit time</strong> (mL/min); a measure of the <strong>efficiency of elimination</strong>.</li>
+<li><strong>Calculation</strong>: <strong>Cl = Dose (IV) / AUC₀→∞</strong>; or <strong>Cl = k × Vd</strong>.</li>
+<li><strong>Total clearance = sum of organ clearances</strong>: Cl_total = Cl_hepatic + Cl_renal + Cl_other (lungs, plasma, tissues).</li>
+<li><strong>Organ clearance = Q × E</strong> (blood flow × extraction ratio).</li>
+<li><strong>Rate of elimination = Cl × Cp</strong> (first order: rate falls as Cp falls, but <strong>Cl is constant</strong>).</li>
+<li><strong>Clearance &gt; hepatic blood flow</strong> implies <strong>extrahepatic</strong> metabolism (<strong>propofol ~30 mL/kg/min</strong>: lungs, kidney; <strong>remifentanil ~40 mL/kg/min</strong>: tissue esterases).</li>
+<li><strong>Half-life is a dependent variable</strong>: <strong>t½ = 0.693 Vd / Cl</strong>: <strong>↑ Vd or ↓ Cl → longer t½</strong>.</li>
+</ul>
+<h2 id="4-dosing-equations">4. Dosing equations</h2>
+<ul>
+<li><strong>Loading dose = Cp_target × Vd</strong> (Vss for multi-compartment drugs; dividing by <strong>F</strong> for oral dosing).</li>
+<li><strong>Maintenance rate = Cp_target × Cl</strong> (÷ F for oral).</li>
+<li><strong>Without a loading dose</strong>, a constant infusion reaches <strong>~94% of steady state after 4 half-lives</strong> and <strong>~97% after 5</strong>; the time depends only on <strong>t½</strong> (not on infusion rate).</li>
+<li><strong>Intermittent dosing</strong>: suitable when the <strong>therapeutic index is wide</strong>; dose interval ≈ t½ allows concentrations to stay between the minimum effective and maximum safe levels; <strong>accumulation factor</strong> = 1 / (1 − e^(−kτ)) where τ = dosing interval.</li>
+<li><strong>Narrow therapeutic index</strong> or <strong>short t½</strong> → <strong>continuous infusion</strong> (and TDM): e.g. <strong>heparin, aminophylline</strong>, catecholamines, remifentanil.</li>
+</ul>
+<h2 id="5-compartment-models">5. Compartment models</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>Curve (ln Cp vs t)</th>
+<th>Equation</th>
+<th>Phases</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>One compartment</strong></td>
+<td>Straight line</td>
+<td><strong>C = C₀ e^(−kt)</strong></td>
+<td>Elimination only</td>
+</tr>
+<tr class="even">
+<td><strong>Two compartment</strong></td>
+<td>Bi-exponential: fast then slow</td>
+<td><strong>C = A e^(−αt) + B e^(−βt)</strong></td>
+<td><strong>α (distribution)</strong>, <strong>β (elimination)</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Three compartment</strong></td>
+<td>Tri-exponential</td>
+<td><strong>C = A e^(−αt) + B e^(−βt) + G e^(−γt)</strong> (some texts use π, α, β)</td>
+<td><strong>Rapid distribution</strong> (to vessel-rich/muscle), <strong>slow distribution</strong> (fat), <strong>terminal elimination</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Two-compartment model</strong>: drug is given into and <strong>eliminated only from the central compartment (V₁)</strong>; it moves to and from the <strong>peripheral compartment (V₂)</strong> with rate constants <strong>k₁₂</strong> and <strong>k₂₁</strong>; elimination constant <strong>k₁₀</strong>.
+<ul>
+<li>Early steep fall: <strong>distribution</strong> (and elimination).</li>
+<li>Later shallow fall: <strong>elimination</strong>, with drug returning from V₂.</li>
+<li><strong>Method of residuals</strong> ("curve stripping") separates the exponentials.</li>
+</ul></li>
+<li><strong>Three-compartment model</strong>: <strong>V₁</strong> (central: plasma + very well-perfused), <strong>V₂</strong> (<strong>fast peripheral</strong>: muscle, vessel-rich), <strong>V₃</strong> (<strong>slow peripheral</strong>: fat); rate constants k₁₂, k₂₁, k₁₃, k₃₁, k₁₀; <strong>effect-site compartment</strong> (tiny volume) linked by <strong>ke0</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Propofol (Marsh, 70 kg)</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>V₁</td>
+<td>~16 L (0.228 L/kg)</td>
+</tr>
+<tr class="even">
+<td>k₁₀</td>
+<td>0.119 min⁻¹</td>
+</tr>
+<tr class="odd">
+<td>k₁₂ / k₂₁</td>
+<td>0.112 / 0.055 min⁻¹</td>
+</tr>
+<tr class="even">
+<td>k₁₃ / k₃₁</td>
+<td>0.042 / 0.0033 min⁻¹</td>
+</tr>
+<tr class="odd">
+<td>ke0</td>
+<td>0.26 min⁻¹ (Marsh, modified 1.2 min⁻¹)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-effect-site-and-hysteresis">6. Effect site and hysteresis</h2>
+<ul>
+<li><strong>Effect site</strong>: the hypothetical site of action (brain/biophase) with negligible volume linked to the central compartment by first-order rate constant <strong>ke0</strong>.</li>
+<li><strong>t½ke0 = 0.693 / ke0</strong>: time for effect-site concentration to reach 50% of a step change in plasma concentration: <strong>remifentanil ~1 min</strong>, <strong>alfentanil ~1 min</strong>, <strong>propofol ~1–3 min</strong>, <strong>fentanyl ~5 min</strong>, <strong>morphine ~15–20 min</strong>.</li>
+<li><strong>Hysteresis</strong>: plotting effect vs plasma concentration gives a <strong>loop</strong> because effect lags plasma levels.</li>
+<li><strong>Relationship during an infusion</strong>:</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Induction</strong> (rising)</td>
+<td><strong>Cp &gt; Ce</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Steady state</strong></td>
+<td><strong>Cp ≈ Ce</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Emergence</strong> (falling)</td>
+<td><strong>Ce &gt; Cp</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-context-sensitive-half-time-csht-and-decrement-times">7. Context-sensitive half-time (CSHT) and decrement times</h2>
+<ul>
+<li><strong>Definition</strong> (Hughes 1992): the time for the <strong>plasma (central compartment) concentration to fall by 50%</strong> after <strong>stopping an infusion</strong> designed to <strong>maintain a constant plasma concentration</strong>; the <strong>context</strong> is the <strong>duration of the infusion</strong>.</li>
+<li><strong>Why it rises</strong>: during infusion, peripheral compartments fill; after stopping, drug <strong>returns from peripheral stores</strong> and slows the fall. The effect depends on the <strong>ratio of distribution to elimination clearance</strong> and the size of peripheral volumes, <strong>not simply on elimination t½</strong>.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Drug</th>
+<th>CSHT after 1 h</th>
+<th>After 4 h</th>
+<th>After 8 h</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Remifentanil</strong></td>
+<td><strong>~3 min</strong></td>
+<td>~3–4 min</td>
+<td>~3–4 min (context-insensitive: rapid ester hydrolysis, small Vd)</td>
+</tr>
+<tr class="even">
+<td><strong>Sufentanil</strong></td>
+<td>~10 min</td>
+<td>~30 min</td>
+<td>~60 min</td>
+</tr>
+<tr class="odd">
+<td><strong>Alfentanil</strong></td>
+<td>~45 min</td>
+<td>~55 min</td>
+<td><strong>~60 min</strong> (plateau: small Vd)</td>
+</tr>
+<tr class="even">
+<td><strong>Propofol</strong></td>
+<td>~10 min</td>
+<td>~20 min</td>
+<td><strong>&lt; 40 min</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Fentanyl</strong></td>
+<td>~20 min</td>
+<td><strong>~260 min</strong></td>
+<td>~300 min</td>
+</tr>
+<tr class="even">
+<td><strong>Thiopentone</strong></td>
+<td>~60 min</td>
+<td>~150 min</td>
+<td><strong>&gt; 300 min</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Midazolam</strong></td>
+<td>~30 min</td>
+<td>~60 min</td>
+<td>~80 min</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Decrement time</strong>: the time for a <strong>specified % fall</strong> (e.g. <strong>80% decrement</strong>) in plasma or <strong>effect-site</strong> concentration; more clinically useful (waking may need &gt; 50% fall); TCI pumps display <strong>predicted time to reach a set "wake-up" concentration</strong>.</li>
+<li><strong>CSHT ≠ elimination t½</strong>: fentanyl's elimination t½ (~4 h) is shorter than its 8-h CSHT; propofol's elimination t½ (hours) far exceeds its CSHT.</li>
+</ul>
+<h2 id="8-tiva-and-target-controlled-infusion-tci">8. TIVA and target-controlled infusion (TCI)</h2>
+<ul>
+<li><strong>TIVA</strong>: anaesthesia maintained with <strong>IV agents only</strong> (usually propofol + remifentanil).</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Advantages</th>
+<th>Disadvantages</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>↓ PONV</strong> (propofol antiemetic)</td>
+<td><strong>No end-tidal monitoring</strong> of concentration → ↑ <strong>awareness</strong> risk (<strong>NAP5</strong>: drug errors, disconnections, tissued cannula): use <strong>processed EEG (BIS)</strong> with NMBs (AAGBI/SIVA 2018 guidelines)</td>
+</tr>
+<tr class="even">
+<td><strong>No MH trigger</strong>, safe in myopathies</td>
+<td>Requires dedicated line, visible cannula, anti-siphon/anti-reflux valves</td>
+</tr>
+<tr class="odd">
+<td>Smoother, faster emergence (remifentanil), clear-headed recovery</td>
+<td><strong>Pharmacokinetic variability</strong> (obese, elderly, children)</td>
+</tr>
+<tr class="even">
+<td><strong>Airway procedures</strong> (bronchoscopy, jet ventilation, laryngeal surgery, shared airway)</td>
+<td><strong>Propofol infusion syndrome</strong> (prolonged high doses)</td>
+</tr>
+<tr class="odd">
+<td><strong>Neuroanaesthesia</strong>: ↓ CMRO₂ and ICP, preserved autoregulation, compatible with <strong>evoked potential monitoring</strong> (SSEP/MEP)</td>
+<td>Remifentanil <strong>hyperalgesia</strong>, rebound pain (plan analgesia)</td>
+</tr>
+<tr class="even">
+<td><strong>No pollution</strong> (environment; no volatile GWP), no theatre exposure</td>
+<td>Cost, waste propofol (environmental via water)</td>
+</tr>
+<tr class="odd">
+<td>Transfers, MRI, remote sites, <strong>possibly ↓ cancer recurrence</strong> (observational; CAN, VAPOR-C trials pending)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>TCI</strong>: a <strong>microprocessor-controlled syringe driver</strong> programmed with a <strong>population PK model</strong> that calculates the infusion rates needed to <strong>achieve and maintain a chosen target concentration</strong> in <strong>plasma (Cpt)</strong> or <strong>effect site (Cet)</strong> (<strong>BET</strong>: <strong>B</strong>olus to fill V₁, <strong>E</strong>limination replacement, <strong>T</strong>ransfer to peripheral compartments).</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Drug</th>
+<th>Models</th>
+<th>Covariates</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Propofol</strong></td>
+<td><strong>Marsh</strong> (weight only; plasma targeting usual), <strong>Schnider</strong> (age, weight, height, sex (LBM); effect-site targeting; poor in obesity: LBM formula fails &gt; BMI 35–40), <strong>Eleveld</strong> (2018: universal model for children to elderly and obese), <strong>Paedfusor</strong>, <strong>Kataria</strong> (children)</td>
+<td>Weight, age, height, sex</td>
+</tr>
+<tr class="even">
+<td><strong>Remifentanil</strong></td>
+<td><strong>Minto</strong> (age, LBM); <strong>Eleveld</strong> remifentanil</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><strong>Others</strong></td>
+<td>Sufentanil (Gepts), alfentanil (Maitre), dexmedetomidine (Hannivoort), ketamine (Domino)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Increasing target</strong>: pump gives a <strong>rapid bolus</strong> (overshoot of Cp for effect-site targeting) then a higher maintenance rate.</li>
+<li><strong>Decreasing target</strong>: pump <strong>stops</strong> until the model predicts the new concentration, then restarts at a lower rate.</li>
+<li><strong>Typical targets</strong>: propofol <strong>Ce 2–6 µg/mL</strong> (with remifentanil 2–6 ng/mL); sedation 0.5–1.5 µg/mL.</li>
+</ul>
+<h2 id="9-first--and-zero-order-kinetics">9. First- and zero-order kinetics</h2>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th><strong>First order</strong></th>
+<th><strong>Zero order</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Definition</td>
+<td><strong>Constant proportion</strong> eliminated per unit time</td>
+<td><strong>Constant amount</strong> eliminated per unit time</td>
+</tr>
+<tr class="even">
+<td>Rate</td>
+<td>∝ concentration</td>
+<td>Independent of concentration (maximal)</td>
+</tr>
+<tr class="odd">
+<td>Mechanism</td>
+<td>Enzymes/transporters <strong>not saturated</strong> (substrate ≪ Km)</td>
+<td><strong>Saturated</strong> (substrate ≫ Km)</td>
+</tr>
+<tr class="even">
+<td>Plot Cp vs t</td>
+<td><strong>Exponential decay</strong></td>
+<td><strong>Straight line</strong></td>
+</tr>
+<tr class="odd">
+<td>Plot ln Cp vs t</td>
+<td><strong>Straight line</strong></td>
+<td>Curve (concave down)</td>
+</tr>
+<tr class="even">
+<td>Half-life</td>
+<td><strong>Constant</strong></td>
+<td><strong>Increases with dose</strong> (not constant)</td>
+</tr>
+<tr class="odd">
+<td>Dose–level relationship</td>
+<td>Proportional (linear kinetics)</td>
+<td>Disproportionate ↑ with dose (risk of toxicity)</td>
+</tr>
+<tr class="even">
+<td>Examples</td>
+<td><strong>Most drugs</strong></td>
+<td><strong>Ethanol</strong> (~10 g/h), <strong>phenytoin</strong> (within therapeutic range), <strong>aspirin/salicylate</strong> (high dose), <strong>theophylline</strong>, <strong>thiopentone</strong> (large/infusion doses), heparin (partly)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Michaelis–Menten</strong>: <strong>rate = Vmax × C / (Km + C)</strong>: first order when C ≪ Km, zero order when C ≫ Km; <strong>mixed (saturable) kinetics</strong> in between (phenytoin: small dose increases cause large level rises).</li>
+</ul>
+<h2 id="10-viva-practice">10. Viva practice</h2>
+<ul>
+<li><strong>Q:</strong> What is a compartment model? <strong>A:</strong> A mathematical model dividing the body into hypothetical compartments with first-order transfer rates to describe plasma concentration over time.</li>
+<li><strong>Q:</strong> Describe a one-compartment model. <strong>A:</strong> Instant uniform distribution into one volume with first-order elimination: C = C₀e^(−kt); never truly occurs.</li>
+<li><strong>Q:</strong> Define an exponential process. <strong>A:</strong> One whose rate of change is proportional to its current value.</li>
+<li><strong>Q:</strong> Define and calculate Vd. <strong>A:</strong> The apparent volume relating amount in body to plasma concentration; Vd = dose/C₀ from back-extrapolation.</li>
+<li><strong>Q:</strong> Define clearance. <strong>A:</strong> Volume of plasma completely cleared of drug per unit time; Cl = dose/AUC; rate of elimination = Cl × Cp.</li>
+<li><strong>Q:</strong> Define half-life and time constant. <strong>A:</strong> t½: time for concentration to halve; τ: time to fall to 37% (time to completion if the initial rate continued); t½ = 0.693τ = 0.693 Vd/Cl.</li>
+<li><strong>Q:</strong> How do you calculate loading and maintenance doses? <strong>A:</strong> Loading = Cp × Vd; maintenance = Cp × Cl.</li>
+<li><strong>Q:</strong> How long to reach steady state without a loading dose? <strong>A:</strong> 4–5 half-lives.</li>
+<li><strong>Q:</strong> Describe the two- and three-compartment models. <strong>A:</strong> Central compartment exchanges with one or two peripheral compartments; elimination only from central; bi- or tri-exponential decay curves (α, β, γ phases).</li>
+<li><strong>Q:</strong> Define context-sensitive half-time. <strong>A:</strong> Time for plasma concentration to fall 50% after stopping an infusion that maintained a constant concentration, as a function of infusion duration.</li>
+<li><strong>Q:</strong> Why is remifentanil context-insensitive? <strong>A:</strong> Rapid hydrolysis by non-specific tissue and plasma esterases (high clearance) and small Vd; little peripheral accumulation.</li>
+<li><strong>Q:</strong> What is TCI? <strong>A:</strong> A computer-controlled pump using a PK model to achieve a target plasma or effect-site concentration, adjusting rates automatically.</li>
+<li><strong>Q:</strong> Compare first- and zero-order kinetics. <strong>A:</strong> Constant proportion vs constant amount eliminated; exponential vs linear decline; constant vs dose-dependent t½; examples: most drugs vs ethanol, phenytoin, high-dose salicylate.</li>
+</ul>
+<h2 id="11-traps">11. Traps</h2>
+<ul>
+<li><strong>Clearance is constant in first-order kinetics</strong>; the <strong>amount</strong> removed per minute falls as concentration falls.</li>
+<li><strong>Half-life depends on both Vd and clearance</strong>: a drug can have a long t½ despite high clearance if Vd is huge.</li>
+<li><strong>CSHT is not the same as elimination half-life</strong>, and is about plasma concentration falling <strong>50%</strong> (waking may need more).</li>
+<li><strong>Steady-state time depends on t½ only</strong>, not on infusion rate.</li>
+<li><strong>At induction Cp &gt; Ce</strong>; at emergence <strong>Ce &gt; Cp</strong>.</li>
+<li><strong>The Marsh model</strong> uses weight only; <strong>Schnider</strong> fails in morbid obesity (LBM formula); <strong>Eleveld</strong> handles a wider population.</li>
+<li><strong>Thiopentone becomes zero order</strong> at high doses (infusions for status/ICP), so recovery is very prolonged.</li>
+<li>After <strong>4 half-lives, 93.75%</strong> has been eliminated (the podcast rounds to 94%).</li>
+</ul>
+<h2 id="12-rapid-recall">12. Rapid recall</h2>
+<ul>
+<li><strong>Vd = Dose/C₀; Cl = Dose/AUC; t½ = 0.693 Vd/Cl; τ = Vd/Cl</strong>.</li>
+<li><strong>1 τ → 37% left; 3 τ → 5% left</strong>.</li>
+<li><strong>Loading = Cp × Vd; maintenance = Cp × Cl</strong>.</li>
+<li><strong>Steady state ≈ 5 half-lives</strong>.</li>
+<li><strong>CSHT</strong> (8 h): remifentanil ~4 min, propofol &lt; 40 min, alfentanil ~60 min, fentanyl ~5 h, thiopentone &gt; 5 h.</li>
+<li><strong>TCI models</strong>: propofol Marsh, Schnider, Eleveld; remifentanil Minto.</li>
+<li><strong>Zero order</strong>: ethanol, phenytoin, salicylate, theophylline, thiopentone (high dose).</li>
+</ul>
+</article></div><iframe id="notes-pdf" hidden data-src="../pdf/primary/pharmacology-pharmacokinetics-2.pdf#view=FitH" title="PDF"></iframe></div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
     <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
@@ -41,6 +545,6 @@
 </div>
 <footer class="foot"><a class="fprev" href="../primary/pharmacology-pharmacokinetics-1.html"><small>Previous</small>← Pharmacokinetics 1</a><div id="caption"></div><a class="fnext" href="../primary/pharmacology-propofol-and-thiopentone.html"><small>Next</small>Propofol and Thiopentone →</a></footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={"id": "primary/pharmacology-pharmacokinetics-2", "seg": "primary", "segName": "Primary FRCA", "slug": "pharmacology-pharmacokinetics-2", "title": "Pharmacokinetics 2", "category": "Pharmacology", "prev": {"href": "../primary/pharmacology-pharmacokinetics-1.html", "title": "Pharmacokinetics 1"}, "next": {"href": "../primary/pharmacology-propofol-and-thiopentone.html", "title": "Propofol and Thiopentone"}};window.CARDS=[];window.MCQS=[];</script>
+<script>window.ROOT='../';window.TOPIC={"id": "primary/pharmacology-pharmacokinetics-2", "seg": "primary", "segName": "Primary FRCA", "slug": "pharmacology-pharmacokinetics-2", "title": "Pharmacokinetics 2", "category": "Pharmacology", "prev": {"href": "../primary/pharmacology-pharmacokinetics-1.html", "title": "Pharmacokinetics 1"}, "next": {"href": "../primary/pharmacology-propofol-and-thiopentone.html", "title": "Propofol and Thiopentone"}};window.CARDS=[{"f": "Compartment model?", "b": "Mathematical hypothetical volumes describing Cp vs time."}, {"f": "One-compartment equation?", "b": "C = C₀e^(−kt)."}, {"f": "Two-compartment equation?", "b": "C = Ae^(−αt) + Be^(−βt)."}, {"f": "Exponential definition?", "b": "Rate of change ∝ current value."}, {"f": "Vd equation?", "b": "Dose / C₀."}, {"f": "Clearance equation?", "b": "Dose / AUC."}, {"f": "Rate of elimination?", "b": "Cl × Cp."}, {"f": "Time constant?", "b": "Vd/Cl; time to fall to 37%."}, {"f": "Half-life equation?", "b": "0.693 × Vd/Cl."}, {"f": "% remaining after 3 τ?", "b": "5%."}, {"f": "% eliminated after 5 half-lives?", "b": "~97%."}, {"f": "Loading dose?", "b": "Cp × Vd."}, {"f": "Maintenance rate?", "b": "Cp × Cl."}, {"f": "Time to steady state?", "b": "4–5 half-lives."}, {"f": "CSHT definition?", "b": "Time for 50% fall in Cp after stopping constant-concentration infusion."}, {"f": "Remifentanil CSHT?", "b": "~3–4 min, context-insensitive."}, {"f": "Propofol CSHT 8 h?", "b": "< 40 min."}, {"f": "Fentanyl CSHT 4 h?", "b": "~260 min."}, {"f": "ke0?", "b": "Rate constant linking plasma to effect site."}, {"f": "Cp vs Ce at induction?", "b": "Cp > Ce."}, {"f": "Propofol TCI models?", "b": "Marsh, Schnider, Eleveld."}, {"f": "Remifentanil TCI model?", "b": "Minto."}, {"f": "Zero-order drugs?", "b": "Ethanol, phenytoin, salicylate, theophylline, thiopentone (high dose)."}, {"f": "Michaelis–Menten equation?", "b": "Rate = Vmax·C/(Km + C)."}];window.MCQS=[{"t": "mtf", "s": "Regarding pharmacokinetic parameters:", "i": [{"a": true, "x": "Half-life equals 0.693 multiplied by the time constant", "e": "t½ = ln2 × τ."}, {"a": true, "x": "After one time constant, concentration falls to about 37% of its initial value", "e": "e⁻¹ = 0.37."}, {"a": false, "x": "A larger volume of distribution shortens elimination half-life", "e": "t½ = 0.693 Vd/Cl, so larger Vd prolongs t½."}, {"a": true, "x": "Loading dose equals target concentration multiplied by volume of distribution", "e": "Divided by F for oral dosing."}, {"a": false, "x": "Time to reach steady state depends on infusion rate", "e": "It depends on half-life only (~4–5 half-lives)."}]}, {"t": "mtf", "s": "Context-sensitive half-time:", "i": [{"a": true, "x": "Is the time for plasma concentration to fall by 50% after stopping a constant-concentration infusion", "e": "The context is infusion duration."}, {"a": false, "x": "Is identical to the elimination half-life", "e": "It also reflects redistribution from peripheral compartments."}, {"a": true, "x": "For remifentanil is about 3–4 min regardless of infusion duration", "e": "Due to rapid esterase metabolism."}, {"a": true, "x": "For fentanyl increases markedly with infusion duration", "e": "Large peripheral compartment refills plasma."}, {"a": false, "x": "For alfentanil keeps rising indefinitely with infusion duration", "e": "It plateaus at about 60 min owing to its small Vd."}]}, {"t": "mtf", "s": "Zero-order kinetics:", "i": [{"a": true, "x": "Describe elimination of a constant amount of drug per unit time", "e": "Enzymes are saturated."}, {"a": true, "x": "Apply to ethanol at most blood concentrations", "e": "Alcohol dehydrogenase saturates at low levels."}, {"a": false, "x": "Produce a straight line on a plot of log concentration against time", "e": "The linear plot is concentration vs time."}, {"a": true, "x": "Can apply to phenytoin within its therapeutic range", "e": "Small dose increases cause large rises in level."}, {"a": false, "x": "Have a constant half-life", "e": "Apparent half-life increases with concentration."}]}, {"t": "sba", "s": "A drug has Vd 70 L and clearance 700 mL/min. What is its elimination half-life?", "o": ["10 min", "69 min", "100 min", "144 min", "7 min"], "a": 1, "e": "τ = Vd/Cl = 70,000/700 = 100 min; t½ = 0.693 × 100 ≈ 69 min."}, {"t": "sba", "s": "During a TCI propofol anaesthetic, how do plasma and effect-site concentrations relate as the patient is waking?", "o": ["Plasma greater than effect site", "Effect site greater than plasma", "Always equal", "Effect site zero", "Plasma equals twice effect site"], "a": 1, "e": "The effect site lags the falling plasma concentration, so Ce > Cp during emergence."}];</script>
 <script src="../assets/config.js?v=5"></script><script src="../assets/catalog.js?v=5"></script><script src="../assets/store.js?v=5"></script><script src="../assets/auth.js?v=5"></script><script src="../assets/app.js?v=5"></script><script src="../assets/topic.js?v=5"></script>
 </body></html>

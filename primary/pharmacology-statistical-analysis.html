@@ -32,8 +32,346 @@
       <div class="related"><b>More in Pharmacology</b><a href="../primary/pharmacology-agonists-and-antogonists.html">Agonists and Antagonists</a><a href="../primary/pharmacology-analgesics.html">Analgesics</a><a href="../primary/pharmacology-ans-and-adrenergic-receptors.html">ANS and Adrenergic Receptors</a><a href="../primary/pharmacology-anti-convulsant-agents.html">Anticonvulsant Agents</a><a href="../primary/pharmacology-anti-emetic-agents.html">Antiemetic Agents</a><a href="../primary/pharmacology-anti-hypertensive-agents.html">Antihypertensive Agents</a><a href="../primary/pharmacology-antiarhthymics-agents.html">Antiarrhythmic Agents</a><a href="../primary/pharmacology-antibiotics.html">Antibiotics</a></div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span></div>
-    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Pharmacology</small><h1>Statistical Analysis</h1></div><div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article></div></div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span><a class="pill" href="../pdf/primary/pharmacology-statistical-analysis.pdf" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button></div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Pharmacology</small><h1>Statistical Analysis</h1></div>
+<div class="gist"><h2 id="gist">Gist</h2>
+<p>Statistical testing asks whether a difference seen between <strong>samples</strong> is likely to reflect a real difference in the <strong>populations</strong> they came from, or could plausibly be due to <strong>chance (sampling error)</strong>.</p>
+<ol type="1">
+<li>Start with the <strong>null hypothesis (H₀)</strong>: there is <strong>no difference</strong> (the samples come from the same population).</li>
+<li>Calculate a <strong>test statistic</strong> and its <strong>P value</strong>: the <strong>probability of obtaining a result at least as extreme as the one observed if H₀ were true</strong>. This is <strong>not</strong> the probability that H₀ is true, and it says nothing about effect size.</li>
+<li>If <strong>P &lt; α</strong> (conventionally <strong>0.05</strong>), <strong>reject H₀</strong>: the result is "statistically significant".</li>
+</ol>
+<p><strong>Errors</strong>:</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>H₀ actually true (no difference)</th>
+<th>H₀ actually false (real difference)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Reject H₀</strong></td>
+<td><strong>Type I (α) error: false positive</strong></td>
+<td>Correct (<strong>power, 1 − β</strong>)</td>
+</tr>
+<tr class="even">
+<td><strong>Accept (fail to reject) H₀</strong></td>
+<td>Correct</td>
+<td><strong>Type II (β) error: false negative</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>α</strong> is conventionally <strong>0.05</strong> and <strong>β</strong> <strong>0.2</strong>, so <strong>power = 1 − β ≥ 0.8</strong> (80%). (The podcast's "power ≤ 0.2" means <strong>β ≤ 0.2</strong>.)</li>
+<li><strong>Sample size (power) calculation</strong> must be done <strong>before</strong> the study. It depends on <strong>α, power, the minimum clinically important difference</strong> and the <strong>variability (SD)</strong> of the outcome, or the baseline event rate.</li>
+</ul>
+<p><strong>Choosing a test</strong> depends on four questions:</p>
+<ol type="1">
+<li><strong>Type of data</strong>: categorical (nominal or ordinal) vs numerical (discrete or continuous).</li>
+<li><strong>Distribution</strong>: parametric (normal) vs non-parametric.</li>
+<li><strong>Number of groups</strong>: two vs more than two.</li>
+<li><strong>Paired or unpaired</strong>.</li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th><strong>Two groups, unpaired</strong></th>
+<th><strong>Two groups, paired</strong></th>
+<th><strong>&gt; 2 groups, unpaired</strong></th>
+<th><strong>&gt; 2 groups, paired</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Parametric</strong> (normal, interval/ratio)</td>
+<td><strong>Unpaired (Student's) t-test</strong></td>
+<td><strong>Paired t-test</strong></td>
+<td><strong>One-way ANOVA</strong></td>
+<td><strong>Repeated-measures ANOVA</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Non-parametric</strong> (skewed, ordinal)</td>
+<td><strong>Mann–Whitney U</strong> (Wilcoxon rank-sum)</td>
+<td><strong>Wilcoxon signed-rank</strong></td>
+<td><strong>Kruskal–Wallis</strong></td>
+<td><strong>Friedman</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Categorical (nominal)</strong></td>
+<td><strong>χ² test</strong> / <strong>Fisher's exact</strong> (small expected counts)</td>
+<td><strong>McNemar's test</strong></td>
+<td><strong>χ² test</strong> (r × c)</td>
+<td>Cochran's Q</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="1-hypotheses-and-p-values">1. Hypotheses and P values</h2>
+<ul>
+<li><strong>Null hypothesis (H₀)</strong>: no difference between groups (or no association); any observed difference is due to <strong>sampling variation</strong>.</li>
+<li><strong>Alternative hypothesis (H₁)</strong>: there is a difference (two-tailed: either direction; one-tailed: one direction only, needs justification beforehand).</li>
+<li><strong>P value</strong>: probability of observing the data (or more extreme) <strong>assuming H₀ is true</strong>.
+<ul>
+<li>P &lt; 0.05: <strong>reject H₀</strong>: "statistically significant"; <strong>not</strong> proof of a real or important effect.</li>
+<li>P ≥ 0.05: <strong>fail to reject H₀</strong>: <strong>not</strong> proof of no difference ("absence of evidence is not evidence of absence"), especially if <strong>underpowered</strong>.</li>
+</ul></li>
+<li><strong>Podcast corrections</strong>: P is not "the probability of an event occurring", nor "the probability that the difference occurred by chance"; it is conditional on H₀.</li>
+<li><strong>Statistical vs clinical significance</strong>: a tiny, clinically trivial difference can be "significant" in a huge study; always look at <strong>effect size</strong> and its <strong>confidence interval</strong>.</li>
+<li><strong>Confidence interval (95% CI)</strong>: the range within which the <strong>true population value</strong> would lie in 95% of repeated samples; for a difference, a <strong>95% CI that excludes 0</strong> (or 1 for ratios: RR/OR) corresponds to <strong>P &lt; 0.05</strong>; CIs show <strong>precision</strong> and <strong>magnitude</strong>.</li>
+<li><strong>Multiple comparisons</strong>: testing many outcomes inflates <strong>type I error</strong> (with 20 tests, ~1 false positive expected at α 0.05) → <strong>Bonferroni correction</strong> (α / number of tests), pre-specified primary outcome, ANOVA with post-hoc tests rather than multiple t-tests.</li>
+</ul>
+<h2 id="2-type-i-and-ii-errors-power-and-sample-size">2. Type I and II errors, power and sample size</h2>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th><strong>Type I (α)</strong></th>
+<th><strong>Type II (β)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Also called</td>
+<td><strong>False positive</strong></td>
+<td><strong>False negative</strong></td>
+</tr>
+<tr class="even">
+<td>Definition</td>
+<td><strong>Rejecting H₀ when it is true</strong></td>
+<td><strong>Accepting H₀ when it is false</strong></td>
+</tr>
+<tr class="odd">
+<td>Conventional level</td>
+<td><strong>0.05</strong> (5%)</td>
+<td><strong>0.1–0.2</strong> (10–20%)</td>
+</tr>
+<tr class="even">
+<td>Reduced by</td>
+<td>Lower α (0.01), correcting for multiple testing, avoiding data dredging</td>
+<td><strong>Larger sample size</strong>, larger effect sought, less variability (precise measurement, homogeneous sample), higher α</td>
+</tr>
+<tr class="odd">
+<td>Analogy</td>
+<td>Convicting an innocent person</td>
+<td>Acquitting a guilty person</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Power (1 − β)</strong>: the <strong>probability of detecting a true difference</strong> of a specified size if it exists (usually <strong>80–90%</strong>).</li>
+<li><strong>Determinants of sample size</strong>: <strong>α</strong> (↓ α → ↑ n), <strong>power</strong> (↑ power → ↑ n), <strong>minimum clinically important difference (δ)</strong> (↓ δ → ↑ n; n ∝ 1/δ²), <strong>variability (SD)</strong> (↑ SD → ↑ n; n ∝ SD²), <strong>baseline event rate</strong> (rare events → ↑ n), <strong>expected drop-out</strong> (inflate n).</li>
+<li><strong>Formula (two-group means, approx.)</strong>: <strong>n per group ≈ 2 × (z_α/2 + z_β)² × SD² / δ²</strong> (≈ <strong>16 × SD²/δ²</strong> for α 0.05 and power 80%: Lehr's formula).</li>
+<li><strong>Underpowered negative studies</strong> can only conclude that the sample was too small to detect the difference.</li>
+</ul>
+<h2 id="3-types-of-data">3. Types of data</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Subtype</th>
+<th>Description</th>
+<th>Examples</th>
+<th>Summary statistics</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Categorical (qualitative)</strong></td>
+<td><strong>Nominal</strong></td>
+<td>Named categories, no order</td>
+<td>Sex, blood group, hair colour, PONV yes/no</td>
+<td>Counts, proportions, <strong>mode</strong></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>Ordinal</strong></td>
+<td>Ordered categories, unequal intervals</td>
+<td><strong>ASA grade</strong>, <strong>pain score (VAS/NRS)</strong>, Mallampati, GCS, Likert scale</td>
+<td><strong>Median</strong>, IQR (non-parametric tests)</td>
+</tr>
+<tr class="odd">
+<td><strong>Numerical (quantitative)</strong></td>
+<td><strong>Discrete</strong></td>
+<td>Whole-number counts</td>
+<td>Number of attempts, children</td>
+<td>Mean/median</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>Continuous</strong>: <strong>interval</strong></td>
+<td>Equal intervals, <strong>no true zero</strong></td>
+<td><strong>Temperature in °C</strong>, pH (log), dates</td>
+<td>Mean, SD</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>Continuous</strong>: <strong>ratio</strong></td>
+<td>Equal intervals, <strong>true zero</strong></td>
+<td><strong>Weight, BP, HR, temperature in K</strong>, drug dose</td>
+<td>Mean, SD; ratios meaningful</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Parametric data</strong>: continuous, <strong>normally distributed</strong> (check by histogram, Q–Q plot, Shapiro–Wilk or Kolmogorov–Smirnov), similar variances → <strong>more powerful tests</strong> using means and SDs.</li>
+<li><strong>Non-parametric</strong>: ordinal, skewed, small samples → <strong>rank-based tests</strong> (fewer assumptions, slightly less power). Skewed data can sometimes be <strong>log-transformed</strong> to normality.</li>
+</ul>
+<h2 id="4-tests-for-categorical-data">4. Tests for categorical data</h2>
+<ul>
+<li><strong>χ² (chi-squared) test</strong>: compares <strong>observed (O)</strong> frequencies with those <strong>expected (E)</strong> if H₀ were true, in a <strong>contingency table</strong>.
+<ul>
+<li><strong>Expected count</strong> for each cell = (row total × column total) / grand total.</li>
+<li><strong>χ² = Σ (O − E)² / E</strong> across all cells.</li>
+<li><strong>Degrees of freedom</strong> = (rows − 1) × (columns − 1) (= 1 for a 2 × 2 table); P from χ² tables.</li>
+<li><strong>Assumptions</strong>: independent observations, <strong>expected counts ≥ 5</strong> in ≥ 80% of cells and none &lt; 1.</li>
+<li><strong>Yates' continuity correction</strong> for <strong>2 × 2 tables</strong> (makes the test more conservative); when <strong>expected counts &lt; 5</strong>, use <strong>Fisher's exact test</strong>.</li>
+</ul></li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Worked example (PONV)</th>
+<th>Vomited</th>
+<th>Not vomited</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Drug A</strong></td>
+<td>5 (E 15)</td>
+<td>45 (E 35)</td>
+<td>50</td>
+</tr>
+<tr class="even">
+<td><strong>Drug B</strong></td>
+<td>25 (E 15)</td>
+<td>25 (E 35)</td>
+<td>50</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td>30</td>
+<td>70</td>
+<td>100</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>χ² = (5 − 15)²/15 + (25 − 15)²/15 + (45 − 35)²/35 + (25 − 35)²/35 = 6.67 + 6.67 + 2.86 + 2.86 ≈ <strong>19.0</strong>; 1 df → <strong>P &lt; 0.001</strong> (critical value 3.84 at P = 0.05).</li>
+<li><strong>Fisher's exact test</strong>: calculates the <strong>exact probability</strong> of the observed table (and more extreme ones) given fixed margins (hypergeometric distribution); used for <strong>small samples/2 × 2 tables</strong>; computationally heavy (software).</li>
+<li><strong>McNemar's test</strong>: <strong>paired</strong> categorical data (same patients before/after).</li>
+</ul>
+<h2 id="5-tests-for-parametric-data">5. Tests for parametric data</h2>
+<ul>
+<li><strong>Student's t-test</strong> (W.S. Gosset, "Student", Guinness brewery):
+<ul>
+<li>Compares <strong>two means</strong>; <strong>t = difference between means / standard error of the difference</strong>.</li>
+<li><strong>Unpaired (independent)</strong>: two different groups; assumes normality and <strong>equal variances</strong> (otherwise <strong>Welch's t-test</strong>).</li>
+<li><strong>Paired</strong>: same subjects measured twice (before/after, crossover); analyses <strong>mean of the differences</strong> (more powerful: removes between-subject variation).</li>
+<li><strong>Degrees of freedom</strong>: n₁ + n₂ − 2 (unpaired), n − 1 (paired); P from <strong>t-distribution</strong> (approaches normal as n increases).</li>
+</ul></li>
+<li><strong>ANOVA (analysis of variance, Fisher)</strong>: compares <strong>≥ 3 group means</strong> in one test by comparing <strong>between-group variance</strong> with <strong>within-group variance</strong>: <strong>F ratio = between-group mean square / within-group mean square</strong>.
+<ul>
+<li>Significant F → at least one mean differs → <strong>post-hoc tests</strong> (Tukey, Bonferroni, Scheffé, Dunnett) to identify which.</li>
+<li><strong>Repeated-measures ANOVA</strong> for paired/serial measurements; <strong>two-way ANOVA</strong> for two factors.</li>
+<li><strong>Why not multiple t-tests?</strong> Inflates type I error (with 3 groups, 3 comparisons ≈ 14% chance of a false positive).</li>
+</ul></li>
+</ul>
+<h2 id="6-tests-for-non-parametric-data">6. Tests for non-parametric data</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Test</th>
+<th>Use</th>
+<th>Parametric equivalent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Mann–Whitney U</strong> (Wilcoxon rank-sum)</td>
+<td>2 <strong>unpaired</strong> groups (ranks all values, compares rank sums)</td>
+<td>Unpaired t-test</td>
+</tr>
+<tr class="even">
+<td><strong>Wilcoxon signed-rank</strong></td>
+<td>2 <strong>paired</strong> groups (ranks differences)</td>
+<td>Paired t-test</td>
+</tr>
+<tr class="odd">
+<td><strong>Kruskal–Wallis</strong></td>
+<td>&gt; 2 <strong>unpaired</strong> groups</td>
+<td>One-way ANOVA</td>
+</tr>
+<tr class="even">
+<td><strong>Friedman</strong></td>
+<td>&gt; 2 <strong>paired/repeated</strong> groups</td>
+<td>Repeated-measures ANOVA</td>
+</tr>
+<tr class="odd">
+<td><strong>Spearman's rank correlation (ρ)</strong></td>
+<td>Association between ordinal/skewed variables</td>
+<td>Pearson's r</td>
+</tr>
+<tr class="even">
+<td><strong>Sign test</strong></td>
+<td>Paired, direction only</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-correlation-and-regression-relationships">7. Correlation and regression (relationships)</h2>
+<ul>
+<li><strong>Correlation</strong>: strength and direction of a <strong>linear association</strong> between two variables: <strong>Pearson's r</strong> (parametric, −1 to +1), <strong>Spearman's ρ</strong> (ranks); <strong>r²</strong> = proportion of variance explained; <strong>correlation ≠ causation</strong>.</li>
+<li><strong>Regression</strong>: predicts one variable from another: <strong>linear</strong> (y = a + bx), <strong>multiple linear</strong>, <strong>logistic</strong> (binary outcome → <strong>odds ratios</strong>), <strong>Cox proportional hazards</strong> (time-to-event → <strong>hazard ratios</strong>); <strong>Kaplan–Meier</strong> curves with <strong>log-rank test</strong> for survival.</li>
+<li><strong>Bland–Altman plot</strong>: <strong>agreement</strong> between two measurement methods (difference vs mean; <strong>bias</strong> and <strong>limits of agreement</strong> = bias ± 1.96 SD); correlation is inappropriate for agreement (e.g. comparing cardiac output monitors).</li>
+</ul>
+<h2 id="8-flowchart-for-choosing-a-test-draw-it">8. Flowchart for choosing a test (draw it)</h2>
+<ol type="1">
+<li><strong>What is the question?</strong> Difference between groups, association, agreement, or survival?</li>
+<li><strong>Data type</strong>: categorical → χ²/Fisher/McNemar; numerical/ordinal → step 3.</li>
+<li><strong>Distribution</strong>: normal → parametric branch; skewed/ordinal → non-parametric branch.</li>
+<li><strong>Number of groups</strong>: 2 → t-test / Mann–Whitney / Wilcoxon; &gt; 2 → ANOVA / Kruskal–Wallis / Friedman.</li>
+<li><strong>Paired vs unpaired</strong>: choose the matching version.</li>
+</ol>
+<h2 id="9-viva-practice">9. Viva practice</h2>
+<ul>
+<li><strong>Q:</strong> What is a P value? <strong>A:</strong> The probability of obtaining results at least as extreme as those observed if the null hypothesis were true.</li>
+<li><strong>Q:</strong> What is the null hypothesis? <strong>A:</strong> The assumption that there is no difference between groups (they come from the same population).</li>
+<li><strong>Q:</strong> Define type I and type II errors. <strong>A:</strong> Type I: rejecting a true null hypothesis (false positive, α). Type II: failing to reject a false null hypothesis (false negative, β).</li>
+<li><strong>Q:</strong> What is power and what determines it? <strong>A:</strong> 1 − β: the probability of detecting a real difference; increased by larger sample, larger effect, less variability and higher α.</li>
+<li><strong>Q:</strong> What information do you need for a sample size calculation? <strong>A:</strong> α, power, minimum clinically important difference, outcome variability (or baseline event rate), expected drop-out.</li>
+<li><strong>Q:</strong> How do you choose a test? <strong>A:</strong> Data type, distribution, number of groups, paired vs unpaired.</li>
+<li><strong>Q:</strong> Explain the χ² test. <strong>A:</strong> Compares observed vs expected frequencies in a contingency table: χ² = Σ(O − E)²/E; df = (r − 1)(c − 1); use Fisher's exact test if expected counts &lt; 5.</li>
+<li><strong>Q:</strong> Explain the t-test. <strong>A:</strong> Compares two means using t = difference in means/standard error of the difference; paired or unpaired versions; assumes normal data.</li>
+<li><strong>Q:</strong> Why use ANOVA rather than multiple t-tests? <strong>A:</strong> Multiple t-tests inflate the type I error; ANOVA tests all groups at once, followed by post-hoc tests.</li>
+<li><strong>Q:</strong> Which tests for non-parametric data? <strong>A:</strong> Mann–Whitney U (2 unpaired), Wilcoxon signed-rank (2 paired), Kruskal–Wallis (&gt; 2 unpaired), Friedman (&gt; 2 paired).</li>
+<li><strong>Q:</strong> How would you compare a new cardiac output monitor with thermodilution? <strong>A:</strong> Bland–Altman analysis of bias and limits of agreement, not correlation.</li>
+</ul>
+<h2 id="10-traps">10. Traps</h2>
+<ul>
+<li><strong>P value is conditional on H₀</strong> and is not the probability that results are due to chance.</li>
+<li><strong>Power should be ≥ 0.8</strong> (β ≤ 0.2).</li>
+<li><strong>Pain scores are ordinal</strong>, so use non-parametric tests (often summarised as medians).</li>
+<li><strong>Fisher's exact test</strong> is for <strong>small expected frequencies</strong>; <strong>Yates' correction</strong> applies to 2 × 2 χ².</li>
+<li><strong>Correlation does not measure agreement</strong>.</li>
+<li><strong>"Not significant" ≠ "no difference"</strong> in an underpowered study.</li>
+<li>A <strong>paired t-test</strong> is more powerful than unpaired for the same data because between-subject variability is removed.</li>
+</ul>
+<h2 id="11-rapid-recall">11. Rapid recall</h2>
+<ul>
+<li><strong>α 0.05, β 0.2, power 0.8</strong>.</li>
+<li><strong>Type I</strong> false positive; <strong>type II</strong> false negative.</li>
+<li><strong>Sample size</strong>: α, power, δ, SD, drop-out.</li>
+<li><strong>Parametric</strong>: t-test (paired/unpaired), ANOVA (one-way/repeated).</li>
+<li><strong>Non-parametric</strong>: Mann–Whitney, Wilcoxon, Kruskal–Wallis, Friedman.</li>
+<li><strong>Categorical</strong>: χ², Fisher's, McNemar.</li>
+<li><strong>χ² = Σ(O − E)²/E; df = (r − 1)(c − 1)</strong>.</li>
+<li><strong>Agreement</strong>: Bland–Altman.</li>
+</ul>
+</article></div><iframe id="notes-pdf" hidden data-src="../pdf/primary/pharmacology-statistical-analysis.pdf#view=FitH" title="PDF"></iframe></div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
     <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
@@ -41,6 +379,6 @@
 </div>
 <footer class="foot"><a class="fprev" href="../primary/pharmacology-propofol-and-thiopentone.html"><small>Previous</small>← Propofol and Thiopentone</a><div id="caption"></div><a class="fnext" href="../primary/pharmacology-statistical-data.html"><small>Next</small>Statistical Data →</a></footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={"id": "primary/pharmacology-statistical-analysis", "seg": "primary", "segName": "Primary FRCA", "slug": "pharmacology-statistical-analysis", "title": "Statistical Analysis", "category": "Pharmacology", "prev": {"href": "../primary/pharmacology-propofol-and-thiopentone.html", "title": "Propofol and Thiopentone"}, "next": {"href": "../primary/pharmacology-statistical-data.html", "title": "Statistical Data"}};window.CARDS=[];window.MCQS=[];</script>
+<script>window.ROOT='../';window.TOPIC={"id": "primary/pharmacology-statistical-analysis", "seg": "primary", "segName": "Primary FRCA", "slug": "pharmacology-statistical-analysis", "title": "Statistical Analysis", "category": "Pharmacology", "prev": {"href": "../primary/pharmacology-propofol-and-thiopentone.html", "title": "Propofol and Thiopentone"}, "next": {"href": "../primary/pharmacology-statistical-data.html", "title": "Statistical Data"}};window.CARDS=[{"f": "P value?", "b": "Probability of result at least as extreme if H₀ true."}, {"f": "Null hypothesis?", "b": "No difference between groups."}, {"f": "Type I error?", "b": "False positive; rejecting true H₀ (α)."}, {"f": "Type II error?", "b": "False negative; accepting false H₀ (β)."}, {"f": "Conventional α and β?", "b": "0.05 and 0.2."}, {"f": "Power?", "b": "1 − β (≥ 0.8)."}, {"f": "Sample size depends on?", "b": "α, power, δ, SD, drop-out."}, {"f": "Four questions to choose a test?", "b": "Data type, distribution, groups, paired."}, {"f": "Nominal data example?", "b": "Sex, PONV yes/no."}, {"f": "Ordinal data example?", "b": "ASA, pain score."}, {"f": "Interval vs ratio?", "b": "Ratio has true zero."}, {"f": "Two unpaired parametric groups?", "b": "Unpaired t-test."}, {"f": "Two paired parametric groups?", "b": "Paired t-test."}, {"f": "> 2 parametric groups?", "b": "ANOVA."}, {"f": "Two unpaired non-parametric?", "b": "Mann–Whitney U."}, {"f": "Two paired non-parametric?", "b": "Wilcoxon signed-rank."}, {"f": "> 2 unpaired non-parametric?", "b": "Kruskal–Wallis."}, {"f": "> 2 paired non-parametric?", "b": "Friedman."}, {"f": "Categorical unpaired?", "b": "χ² or Fisher's exact."}, {"f": "Categorical paired?", "b": "McNemar's."}, {"f": "χ² formula?", "b": "Σ(O − E)²/E."}, {"f": "χ² df?", "b": "(rows − 1)(columns − 1)."}, {"f": "t statistic?", "b": "Difference in means / SE of difference."}, {"f": "Why not multiple t-tests?", "b": "Inflates type I error."}, {"f": "Agreement between methods?", "b": "Bland–Altman plot."}];window.MCQS=[{"t": "mtf", "s": "Regarding hypothesis testing:", "i": [{"a": true, "x": "A type I error is rejecting a true null hypothesis", "e": "A false positive, with probability α."}, {"a": false, "x": "The power of a study is the probability of a type II error", "e": "Power = 1 − β, the probability of avoiding a type II error."}, {"a": true, "x": "Increasing sample size increases power", "e": "Smaller standard error makes real differences easier to detect."}, {"a": false, "x": "A P value of 0.03 means there is a 3% chance the null hypothesis is true", "e": "It is the probability of the data (or more extreme) if H₀ were true."}, {"a": true, "x": "A 95% confidence interval for a difference that excludes zero indicates P < 0.05", "e": "The two are mathematically linked."}]}, {"t": "mtf", "s": "The appropriate test is:", "i": [{"a": true, "x": "Mann–Whitney U for comparing pain scores between two independent groups", "e": "Pain scores are ordinal and non-parametric."}, {"a": false, "x": "Paired t-test for comparing PONV incidence (yes/no) between two drugs in different patients", "e": "Categorical unpaired data need χ² or Fisher's exact test."}, {"a": true, "x": "One-way ANOVA for comparing normally distributed blood loss in three groups", "e": "Parametric, > 2 unpaired groups."}, {"a": true, "x": "Wilcoxon signed-rank for paired ordinal data", "e": "Non-parametric equivalent of the paired t-test."}, {"a": false, "x": "Pearson's correlation coefficient to assess agreement between two monitors", "e": "Agreement requires Bland–Altman analysis."}]}, {"t": "mtf", "s": "Sample size requirements increase with:", "i": [{"a": true, "x": "A smaller minimum clinically important difference", "e": "n ∝ 1/δ²."}, {"a": true, "x": "Greater variability of the outcome", "e": "n ∝ SD²."}, {"a": false, "x": "A larger α (for example 0.1 instead of 0.05)", "e": "A larger α reduces the required sample size."}, {"a": true, "x": "Higher desired power", "e": "90% power needs more patients than 80%."}, {"a": false, "x": "A higher expected baseline event rate (for a binary outcome near 50%)", "e": "Common events require fewer patients than rare events."}]}, {"t": "sba", "s": "Which test is most appropriate to compare the proportion of patients with a sore throat (yes/no) after LMA versus ETT, with 8 patients in each group?", "o": ["Unpaired t-test", "Chi-squared test without correction", "Fisher's exact test", "Mann–Whitney U test", "Paired t-test"], "a": 2, "e": "Small expected frequencies in a 2 × 2 table call for Fisher's exact test."}, {"t": "sba", "s": "A study finds no significant difference between two antiemetics (P = 0.4) but enrolled only 30 patients when the power calculation required 300. What is the correct conclusion?", "o": ["The drugs are equivalent", "The null hypothesis is proven true", "A type I error has occurred", "The study may have made a type II error and cannot exclude a clinically important difference", "The drugs differ but not significantly"], "a": 3, "e": "An underpowered negative study cannot conclude no difference."}];</script>
 <script src="../assets/config.js?v=5"></script><script src="../assets/catalog.js?v=5"></script><script src="../assets/store.js?v=5"></script><script src="../assets/auth.js?v=5"></script><script src="../assets/app.js?v=5"></script><script src="../assets/topic.js?v=5"></script>
 </body></html>
