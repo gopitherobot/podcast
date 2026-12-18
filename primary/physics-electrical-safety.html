@@ -32,8 +32,328 @@
       <div class="related"><b>More in Physics</b><a href="../primary/physics-biological-signals.html">Biological Signals</a><a href="../primary/physics-blood-pressure-measurement.html">Blood Pressure Measurement</a><a href="../primary/physics-breathing-systems.html">Breathing Systems</a><a href="../primary/physics-capnography.html">Capnography</a><a href="../primary/physics-cardiac-output-measurement.html">Cardiac Output Measurement</a><a href="../primary/physics-cylinders-and-gas-supply.html">Cylinders and Gas Supply</a><a href="../primary/physics-defibrilators.html">Defibrillators</a><a href="../primary/physics-electricity.html">Electricity</a></div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span></div>
-    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Electrical Safety</h1></div><div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article></div></div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span><a class="pill" href="../pdf/primary/physics-electrical-safety.pdf" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button></div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Electrical Safety</h1></div>
+<div class="gist"><h2 id="gist">Gist</h2>
+<p>Electrical injury happens when a person <strong>completes a circuit</strong> between two points at <strong>different potentials</strong>, usually <strong>live mains (230 V, 50 Hz)</strong> and <strong>earth</strong>. Harm depends on the <strong>current</strong> (Ohm's law: <strong>I = V/Z</strong>), its <strong>pathway</strong>, <strong>current density</strong>, <strong>frequency</strong>, <strong>duration</strong> and whether it is <strong>AC or DC</strong>. <strong>Macroshock</strong> (current applied to the skin) causes VF at about <strong>100 mA</strong>. <strong>Microshock</strong> (current delivered <strong>directly to the heart</strong> via a catheter or pacing wire) can cause VF at <strong>50–100 µA</strong>. Protection comes from <strong>equipment design</strong> (<strong>Class I, II, III</strong>; <strong>Type B, BF, CF</strong> under <strong>IEC 60601-1</strong>), <strong>supply safeguards</strong> (<strong>fuses, RCDs, isolating transformers, line isolation monitors</strong>), <strong>patient isolation</strong> (floating circuits), and <strong>good practice</strong> (maintenance, no fluids on equipment, correct diathermy plate use).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Current (50 Hz AC, hand to hand, 1 s)</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>10 µA</strong></td>
+<td>Maximum allowable leakage for <strong>CF</strong> equipment (normal condition)</td>
+</tr>
+<tr class="even">
+<td><strong>50–100 µA</strong></td>
+<td><strong>Microshock VF</strong> if applied directly to the myocardium</td>
+</tr>
+<tr class="odd">
+<td><strong>1 mA</strong></td>
+<td><strong>Threshold of perception</strong> (tingling)</td>
+</tr>
+<tr class="even">
+<td><strong>5 mA</strong></td>
+<td>Pain; often quoted as the maximum "harmless" current</td>
+</tr>
+<tr class="odd">
+<td><strong>10–20 mA</strong></td>
+<td><strong>"Let-go" threshold</strong>: tonic contraction, cannot release the conductor</td>
+</tr>
+<tr class="even">
+<td><strong>50 mA</strong></td>
+<td>Severe pain, <strong>respiratory muscle paralysis</strong>, possible asphyxia, mechanical injury</td>
+</tr>
+<tr class="odd">
+<td><strong>100 mA</strong></td>
+<td><strong>Ventricular fibrillation</strong> (macroshock)</td>
+</tr>
+<tr class="even">
+<td><strong>&gt; 5–6 A</strong></td>
+<td>Sustained myocardial contraction (as in defibrillation), <strong>burns</strong>, tissue destruction</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="1-basic-definitions">1. Basic definitions</h2>
+<ul>
+<li><strong>Current (I)</strong>: rate of flow of <strong>charge</strong> past a point; <strong>ampere</strong> (1 A = 1 coulomb per second).</li>
+<li><strong>Potential difference (V)</strong>: work done per unit charge between two points; <strong>volt</strong>.</li>
+<li><strong>Resistance (R)</strong>: opposition to <strong>DC</strong> flow; <strong>ohm</strong>; <strong>independent of frequency</strong>.</li>
+<li><strong>Ohm's law</strong>: <strong>V = IR</strong>.</li>
+<li><strong>Impedance (Z)</strong>: total opposition to <strong>AC</strong> flow (resistance + <strong>reactance</strong>); <strong>ohm</strong>; <strong>frequency dependent</strong>.
+<ul>
+<li><strong>Capacitors</strong>: reactance <strong>Xc = 1/(2πfC)</strong> → pass <strong>high</strong> frequency easily.</li>
+<li><strong>Inductors</strong>: reactance <strong>XL = 2πfL</strong> → pass <strong>low</strong> frequency/DC easily.</li>
+</ul></li>
+<li><strong>Power</strong>: P = VI = I²R (watts). <strong>Energy</strong> = power × time (joules).</li>
+<li><strong>Current density</strong>: current per unit area (A/m²). Determines heating and burns.</li>
+</ul>
+<h2 id="2-mains-electricity-and-earthing">2. Mains electricity and earthing</h2>
+<ul>
+<li><strong>UK mains</strong>: <strong>230 V RMS</strong> (harmonised from 240 V in 1995; peak ~325 V), <strong>50 Hz</strong>.</li>
+<li><strong>Live</strong>: carries current at mains potential; <strong>neutral</strong>: connected to <strong>earth at the substation</strong>, so it is near zero potential.</li>
+<li><strong>Earth wire</strong> connects exposed metal casings to earth. Because neutral is earthed, <strong>anyone touching live and earth completes a circuit</strong>.</li>
+<li><strong>Fuses</strong> on live (in plug and equipment) melt if a fault sends large current to earth through the earth wire.</li>
+<li><strong>Equipotential earthing</strong>: all metalwork in a cardiac theatre or ICU bed space is bonded to a common earth point so no potential differences exist between touchable surfaces (important for microshock).</li>
+</ul>
+<h2 id="3-interference-in-biological-signals-link-to-biological-signals">3. Interference in biological signals (link to Biological Signals)</h2>
+<ul>
+<li><strong>External (mains)</strong>:
+<ul>
+<li><strong>Capacitive coupling</strong>: a live cable or lamp and the patient form capacitor plates separated by air; 50 Hz current is induced in the patient and seen on the ECG.</li>
+<li><strong>Inductive coupling</strong>: changing magnetic fields around mains cables/transformers induce currents in loops formed by ECG leads.</li>
+<li><strong>Reduction</strong>: distance; <strong>screened (shielded) leads</strong> with earthed mesh; <strong>twisted leads</strong>; <strong>differential amplifier</strong> with high <strong>common-mode rejection ratio (CMRR)</strong>; <strong>notch filters</strong> (50 Hz); high input impedance.</li>
+</ul></li>
+<li><strong>Patient</strong>: muscle activity (shivering, movement), <strong>diathermy</strong>, electrode problems (drying, poor skin prep).</li>
+</ul>
+<h2 id="4-factors-determining-injury">4. Factors determining injury</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>Explanation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Amount of current</strong></td>
+<td><strong>I = V/Z</strong>: depends on voltage and impedance</td>
+</tr>
+<tr class="even">
+<td><strong>Impedance</strong></td>
+<td><strong>Skin</strong> is the main resistance: <strong>dry ~100 kΩ–1 MΩ</strong>, <strong>wet</strong> only ~1 kΩ; mucosa and internal tissues ~500 Ω</td>
+</tr>
+<tr class="odd">
+<td><strong>Type and frequency</strong></td>
+<td><strong>AC 50–60 Hz</strong> is most dangerous: muscle tetany ("can't let go") and VF. <strong>DC</strong> VF threshold is higher (several hundred mA) but causes single contraction and electrolysis. Risk falls above ~<strong>1 kHz</strong>; <strong>diathermy (&gt; 300 kHz)</strong> does not excite tissue</td>
+</tr>
+<tr class="even">
+<td><strong>Pathway</strong></td>
+<td><strong>Hand to hand</strong> or <strong>hand to foot</strong> crosses the heart (most dangerous)</td>
+</tr>
+<tr class="odd">
+<td><strong>Current density</strong></td>
+<td>Small contact area → high density → burns; current concentrated through the heart → VF</td>
+</tr>
+<tr class="even">
+<td><strong>Duration</strong></td>
+<td>Longer contact increases VF risk and burns (VF threshold falls with duration &gt; one cardiac cycle)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Effects of current</strong>: <strong>electrical</strong> (depolarisation of nerves and muscle → tetany, VF, asystole, respiratory arrest), <strong>thermal</strong> (burns, I²R heating), <strong>chemical</strong> (electrolysis with DC), <strong>mechanical</strong> (falls, fractures from tetany).</li>
+<li>The podcast says "above 100 Hz there is no fibrillatory potential": this is wrong. <strong>Fibrillation risk persists into the low kHz range</strong>, falling progressively; tissue excitation stops at <strong>&gt; ~100 kHz</strong>.</li>
+</ul>
+<h2 id="5-macroshock-and-microshock">5. Macroshock and microshock</h2>
+<ul>
+<li><strong>Macroshock</strong>: current applied <strong>externally</strong>; only a small fraction reaches the heart; VF at <strong>~100 mA</strong>.</li>
+<li><strong>Microshock</strong>: current delivered <strong>directly to the myocardium</strong> via a <strong>low-resistance conducting path</strong>: <strong>pacing wires</strong>, <strong>saline-filled CVC/PAC</strong>, <strong>oesophageal temperature/ECG probes</strong> in the lower oesophagus, intracardiac catheters. Very high current density at a small area of endocardium → VF with <strong>50–100 µA</strong> (some sources say as little as <strong>10–60 µA</strong>).</li>
+<li><strong>Scenario</strong>: staff member touches <strong>faulty equipment with leakage current</strong> and simultaneously a <strong>pacing wire</strong>; the current flows through the heart to earth.</li>
+<li><strong>Prevention</strong>: <strong>CF equipment</strong> (≤ 10 µA leakage), <strong>equipotential earthing</strong>, <strong>insulate pacing wire ends</strong>, <strong>gloves</strong>, avoid touching patient leads and equipment at the same time, battery-powered devices, avoid conducting fluids in intracardiac lines where possible.</li>
+</ul>
+<h2 id="6-equipment-classification-iec-60601-1">6. Equipment classification (IEC 60601-1)</h2>
+<h3 id="class-protection-against-electric-shock">Class (protection against electric shock)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Class</th>
+<th>Protection</th>
+<th>Symbol</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Class I</strong></td>
+<td><strong>Basic insulation</strong> + <strong>protective earth</strong> to accessible metal casing; <strong>fuses</strong> on live (and neutral)</td>
+<td>None specific (earth symbol at terminal)</td>
+</tr>
+<tr class="even">
+<td><strong>Class II</strong></td>
+<td><strong>Double or reinforced insulation</strong>; <strong>no earth</strong> needed</td>
+<td><strong>Two concentric squares</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Class III</strong></td>
+<td><strong>Safety extra-low voltage (SELV)</strong>: <strong>≤ 24 V AC or 50 V DC</strong> (battery or isolating step-down transformer)</td>
+<td><strong>Diamond with III</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Class I</strong> relies on the earth: a fault connecting live to the casing sends a large current down the earth wire and <strong>blows the fuse</strong>. If the earth wire is broken, the casing becomes live.</li>
+<li><strong>Class III</strong> has no macroshock risk, but <strong>microshock</strong> is still possible if leakage reaches the heart.</li>
+</ul>
+<h3 id="type-degree-of-protection-of-patient-applied-parts">Type (degree of protection of patient-applied parts)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Description</th>
+<th>Max patient leakage (normal / single fault)</th>
+<th>Symbol</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>B</strong> (body)</td>
+<td>Applied part may be <strong>earthed</strong>; not for direct cardiac connection</td>
+<td><strong>100 µA / 500 µA</strong></td>
+<td><strong>Small figure (person)</strong></td>
+</tr>
+<tr class="even">
+<td><strong>BF</strong> (body floating)</td>
+<td>Applied part <strong>isolated (floating)</strong> from other parts and earth</td>
+<td><strong>100 µA / 500 µA</strong></td>
+<td><strong>Person in a square</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>CF</strong> (cardiac floating)</td>
+<td><strong>Floating</strong> applied part, <strong>safe for direct cardiac connection</strong></td>
+<td><strong>10 µA / 50 µA</strong></td>
+<td><strong>Heart in a square</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Defibrillator-proof</strong> applied parts have the symbol <strong>enclosed between capacitor plates</strong> (two short vertical bars either side): they withstand a defibrillator discharge without damage or passing hazardous energy to the operator.</li>
+<li>Examples: <strong>CF</strong>: ECG electrodes in many monitors, IBP transducers, PAC thermistors, pacing systems. <strong>BF</strong>: NIBP, pulse oximeters, temperature probes. <strong>B</strong>: operating tables, theatre lights.</li>
+</ul>
+<h2 id="7-safety-features-supply-and-patient">7. Safety features: supply and patient</h2>
+<h3 id="supply-mains-side">Supply (mains) side</h3>
+<ul>
+<li><strong>Fuses and circuit breakers</strong> (MCBs): protect against <strong>overload/short circuit</strong>; do not protect from shock at small currents.</li>
+<li><strong>Residual current device (RCD)</strong> / <strong>earth leakage circuit breaker</strong>: compares current in <strong>live and neutral</strong> (via the <strong>magnetic flux</strong> in a toroidal coil). Any imbalance (current leaking to earth, e.g. through a person) of <strong>≥ 30 mA</strong> trips within <strong>~30 ms</strong>. (The podcast separates "RCD" and "ELCB"; in modern UK usage these terms describe the same function.)</li>
+<li><strong>Isolating transformer</strong>: supply to theatre/equipment comes from a secondary coil that is <strong>not earthed</strong>, so touching one side does not complete a circuit to earth. Used in some theatres (IT systems), and within equipment to make applied parts floating.</li>
+<li><strong>Line isolation monitor</strong> (LIM): continuously measures impedance from each isolated line to earth and <strong>alarms</strong> if the potential for leakage rises (first fault), before a second fault makes the system dangerous.</li>
+<li><strong>Uninterruptible power supplies (UPS)</strong> and <strong>emergency generators</strong> maintain critical equipment (not a shock-protection measure, but part of electrical safety in theatre).</li>
+</ul>
+<h3 id="patient-side">Patient side</h3>
+<ul>
+<li><strong>Floating (isolated) patient circuits</strong> (BF, CF) with <strong>isolation transformers</strong> or <strong>optical isolation</strong> within monitors.</li>
+<li><strong>Patient not in contact with earthed metal</strong> (table, drip stands).</li>
+<li><strong>Battery-powered equipment</strong> where possible.</li>
+<li><strong>Diathermy</strong>: correctly applied <strong>patient return electrode</strong> (large area, good contact, over muscle, away from metal and bony prominences); <strong>isolated output</strong> with <strong>capacitor</strong> in the return circuit (high impedance at 50 Hz, low at ~0.5–1 MHz); <strong>bipolar</strong> preferred near pacemakers.</li>
+<li><strong>Equipotential earthing</strong> in cardiac areas.</li>
+</ul>
+<h2 id="8-prevention-of-electrical-incidents-in-theatre">8. Prevention of electrical incidents in theatre</h2>
+<ul>
+<li><strong>Equipment</strong>: CE/UKCA-marked; routine <strong>electrical safety testing</strong> and <strong>planned preventive maintenance</strong> (MHRA "Managing medical devices", 2021); remove faulty equipment; avoid multi-socket extension leads (cumulative leakage, overloading).</li>
+<li><strong>Environment</strong>: keep <strong>fluids off</strong> electrical equipment and cables off wet floors; dry hands; appropriate <strong>footwear</strong>.</li>
+<li><strong>Staff training</strong> and <strong>incident reporting</strong> (MHRA Yellow Card for devices).</li>
+<li><strong>Fire</strong>: electrical faults, diathermy and lasers in the presence of <strong>O₂/N₂O</strong> and <strong>alcohol skin prep</strong> (allow to dry).</li>
+</ul>
+<h2 id="9-static-electricity-and-anti-static-precautions">9. Static electricity and anti-static precautions</h2>
+<ul>
+<li><strong>Static charge</strong> builds up when insulating materials rub together; discharge causes <strong>sparks</strong> that historically ignited <strong>flammable agents</strong> (<strong>ether, cyclopropane</strong>) in oxygen.</li>
+<li><strong>Precautions</strong> (historical "zone of risk" within ~25 cm of the breathing system):
+<ul>
+<li><strong>Relative humidity &gt; 50%</strong>, temperature <strong>&gt; 20 °C</strong>.</li>
+<li><strong>Anti-static (carbon-impregnated) rubber</strong> for tubing and bags (<strong>black with yellow labels</strong>).</li>
+<li><strong>Conductive floors</strong> (e.g. <strong>terrazzo</strong>) of controlled resistance: low enough to leak charge, high enough to prevent mains electrocution via the floor (podcast: <strong>20 kΩ–5 MΩ</strong> between electrodes <strong>60 cm</strong> apart).</li>
+<li><strong>Conductive wheels</strong>, <strong>anti-static footwear</strong>, <strong>cotton</strong> rather than wool, nylon, silk.</li>
+</ul></li>
+<li><strong>Current view</strong>: flammable agents are no longer used, and modern ignition sources are <strong>diathermy and lasers</strong> rather than static. Many anti-static requirements have been relaxed, though theatre humidity control continues for other reasons.</li>
+</ul>
+<h2 id="10-compare-and-contrast">10. Compare and contrast</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>Macroshock</th>
+<th>Microshock</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Route</td>
+<td>Skin surface</td>
+<td>Direct to heart (catheter, pacing wire)</td>
+</tr>
+<tr class="even">
+<td>VF threshold</td>
+<td>~100 mA</td>
+<td>~50–100 µA</td>
+</tr>
+<tr class="odd">
+<td>Main protection</td>
+<td>Earthing, fuses, RCD, Class II/III, isolation</td>
+<td>CF equipment, equipotential earthing, insulating wires, gloves</td>
+</tr>
+<tr class="even">
+<td>Who is at risk</td>
+<td>Anyone</td>
+<td>Patients with intracardiac conductors</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Device</th>
+<th>What it detects</th>
+<th>Protects against</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fuse / MCB</td>
+<td>Excess current (overload, short)</td>
+<td>Fire, equipment damage; macroshock only via earthed Class I fault</td>
+</tr>
+<tr class="even">
+<td>RCD</td>
+<td>Live–neutral imbalance ≥ 30 mA</td>
+<td>Macroshock to earth</td>
+</tr>
+<tr class="odd">
+<td>Isolating transformer</td>
+<td>(none; removes earth reference)</td>
+<td>Shock by single contact with live</td>
+</tr>
+<tr class="even">
+<td>Line isolation monitor</td>
+<td>Rising leakage potential to earth</td>
+<td>Warns of first fault</td>
+</tr>
+</tbody>
+</table>
+<h2 id="11-viva-practice">11. Viva practice</h2>
+<ul>
+<li><strong>Q:</strong> Define impedance. <strong>A:</strong> Total opposition to AC flow, including resistance and reactance; measured in ohms; frequency dependent.</li>
+<li><strong>Q:</strong> What determines the severity of an electric shock? <strong>A:</strong> Current magnitude (voltage and impedance), AC vs DC and frequency, pathway, current density and duration.</li>
+<li><strong>Q:</strong> What is microshock? <strong>A:</strong> VF caused by small currents (50–100 µA) applied directly to the heart via a low-resistance path such as a pacing wire or saline-filled catheter.</li>
+<li><strong>Q:</strong> Classify electrical equipment. <strong>A:</strong> By class (I earthed casing and fuses; II double insulated; III SELV) and by type (B, BF, CF with leakage limits 100, 100, 10 µA).</li>
+<li><strong>Q:</strong> How does an RCD work? <strong>A:</strong> Live and neutral pass through a toroidal coil; normally the currents cancel. Leakage to earth creates an imbalance, induces current in a sensing coil, and trips the supply at ~30 mA within ~30 ms.</li>
+<li><strong>Q:</strong> What does the CF symbol between capacitor plates mean? <strong>A:</strong> Cardiac floating applied part that is defibrillator-proof.</li>
+<li><strong>Q:</strong> How do you prevent electrical injury in theatre? <strong>A:</strong> Maintained, tested equipment; correct class/type for use; floating patient circuits; no patient contact with earthed metal; correct diathermy plate; fluids away; RCDs and isolation; equipotential earthing; training and reporting.</li>
+<li><strong>Q:</strong> Are anti-static precautions still needed? <strong>A:</strong> Largely not, since flammable agents are obsolete; fire risks now come from diathermy, lasers, O₂ and alcohol preps.</li>
+</ul>
+<h2 id="12-traps">12. Traps</h2>
+<ul>
+<li><strong>Resistance is frequency independent; impedance is frequency dependent.</strong></li>
+<li><strong>Capacitors pass high</strong> frequency; <strong>inductors pass low</strong> frequency and DC.</li>
+<li><strong>CF</strong> leakage limit is <strong>10 µA</strong> normal condition (<strong>50 µA single fault</strong>); B and BF <strong>100 µA</strong> (500 µA single fault).</li>
+<li><strong>Class III</strong> still allows <strong>microshock</strong>.</li>
+<li>UK mains is <strong>230 V</strong> (podcast: 240 V).</li>
+<li>"8 mA causes burns" (podcast) is not a standard threshold: burns depend on <strong>current density and duration</strong>, not a single value.</li>
+<li>"Ensuring cracked humidity" in the podcast means <strong>correct humidity</strong> (&gt; 50%).</li>
+</ul>
+<h2 id="13-rapid-recall">13. Rapid recall</h2>
+<ul>
+<li>Thresholds: <strong>1 mA</strong> feel; <strong>5 mA</strong> pain; <strong>10–20 mA</strong> let-go; <strong>50 mA</strong> respiratory paralysis; <strong>100 mA</strong> VF; <strong>6 A</strong> sustained contraction.</li>
+<li>Microshock VF <strong>50–100 µA</strong>; CF limit <strong>10 µA</strong>.</li>
+<li>B/BF <strong>100 µA</strong>; CF <strong>10 µA</strong> (single fault 500/50).</li>
+<li>SELV <strong>≤ 24 V AC / 50 V DC</strong>.</li>
+<li>RCD trips at <strong>30 mA</strong> in <strong>~30 ms</strong>.</li>
+<li>Mains <strong>230 V, 50 Hz</strong>.</li>
+<li>Anti-static: humidity <strong>&gt; 50%</strong>, temp <strong>&gt; 20 °C</strong>.</li>
+</ul>
+</article></div><iframe id="notes-pdf" hidden data-src="../pdf/primary/physics-electrical-safety.pdf#view=FitH" title="PDF"></iframe></div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
     <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
@@ -41,6 +361,6 @@
 </div>
 <footer class="foot"><a class="fprev" href="../primary/physics-defibrilators.html"><small>Previous</small>← Defibrillators</a><div id="caption"></div><a class="fnext" href="../primary/physics-electricity.html"><small>Next</small>Electricity →</a></footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-electrical-safety", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-electrical-safety", "title": "Electrical Safety", "category": "Physics", "prev": {"href": "../primary/physics-defibrilators.html", "title": "Defibrillators"}, "next": {"href": "../primary/physics-electricity.html", "title": "Electricity"}};window.CARDS=[];window.MCQS=[];</script>
+<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-electrical-safety", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-electrical-safety", "title": "Electrical Safety", "category": "Physics", "prev": {"href": "../primary/physics-defibrilators.html", "title": "Defibrillators"}, "next": {"href": "../primary/physics-electricity.html", "title": "Electricity"}};window.CARDS=[{"f": "Ohm's law", "b": "V = IR."}, {"f": "Resistance vs impedance", "b": "Resistance = DC opposition, frequency independent; impedance = AC opposition, frequency dependent."}, {"f": "Capacitive vs inductive reactance", "b": "Xc = 1/(2πfC) (passes high f); XL = 2πfL (passes low f)."}, {"f": "Most dangerous mains frequency", "b": "50–60 Hz."}, {"f": "Factors in electrical injury", "b": "Current size, AC/DC and frequency, pathway, current density, duration."}, {"f": "Current effects ladder", "b": "1 mA feel; 5 mA pain; 10–20 mA let-go; 50 mA resp paralysis; 100 mA VF."}, {"f": "Microshock threshold", "b": "50–100 µA direct to heart."}, {"f": "Class I / II / III", "b": "Earthed casing + fuse / double insulation / SELV ≤ 24 V AC."}, {"f": "Type B / BF / CF leakage", "b": "100 µA / 100 µA / 10 µA (normal condition)."}, {"f": "CF symbol", "b": "Heart in a square; between capacitor plates = defibrillator-proof."}, {"f": "BF symbol", "b": "Figure in a square."}, {"f": "RCD trip", "b": "30 mA, ~30 ms; senses live–neutral imbalance."}, {"f": "Isolating transformer", "b": "Unearthed secondary; single contact with live does not complete a circuit."}, {"f": "Line isolation monitor", "b": "Alarms when leakage potential to earth rises."}, {"f": "Equipotential earthing", "b": "Bonding all metal in cardiac areas to one earth point (microshock prevention)."}, {"f": "Anti-static humidity and temperature", "b": "> 50% RH, > 20 °C."}, {"f": "UK mains", "b": "230 V RMS, 50 Hz."}];window.MCQS=[{"t": "mtf", "s": "Regarding electrical shock:", "i": [{"a": true, "x": "Alternating current at 50 Hz is more dangerous than DC of the same magnitude", "e": "AC causes tetany and VF at lower currents."}, {"a": true, "x": "About 1 mA is the threshold of perception", "e": "Tingling is felt at around 1 mA."}, {"a": false, "x": "Ventricular fibrillation from macroshock occurs at about 100 µA", "e": "Macroshock VF needs about 100 mA; 100 µA is the microshock threshold."}, {"a": true, "x": "Wet skin increases the risk of injury", "e": "Skin impedance falls dramatically when wet."}, {"a": false, "x": "The risk of VF is greatest with diathermy frequencies", "e": "At > 300 kHz, tissue is not excited."}]}, {"t": "mtf", "s": "Equipment classification:", "i": [{"a": true, "x": "Class I equipment has an earthed casing", "e": "Faults blow the fuse via the earth wire."}, {"a": false, "x": "Class II equipment requires an earth wire", "e": "It has double or reinforced insulation and no earth."}, {"a": true, "x": "Class III equipment uses safety extra-low voltage", "e": "≤ 24 V AC or 50 V DC."}, {"a": false, "x": "Type BF equipment is safe for direct cardiac connection", "e": "Only CF is safe for direct cardiac connection."}, {"a": true, "x": "Type CF equipment has a maximum leakage current of 10 µA under normal conditions", "e": "50 µA under single fault condition."}]}, {"t": "mtf", "s": "Microshock:", "i": [{"a": true, "x": "Can occur via an external pacing wire", "e": "It provides a low-resistance path to the myocardium."}, {"a": true, "x": "Can cause VF with currents below 100 µA", "e": "Current density at the endocardium is very high."}, {"a": false, "x": "Is prevented by Class III equipment alone", "e": "Leakage current can still reach the heart."}, {"a": true, "x": "Is reduced by equipotential earthing", "e": "No potential differences between touchable metal surfaces."}, {"a": false, "x": "Requires mains voltage to be applied to the skin", "e": "It involves small leakage currents applied internally."}]}, {"t": "mtf", "s": "Residual current devices:", "i": [{"a": true, "x": "Compare current flowing in live and neutral conductors", "e": "Imbalance indicates current leaking to earth."}, {"a": true, "x": "Typically trip at about 30 mA", "e": "Fast enough (~30 ms) to prevent VF from macroshock."}, {"a": false, "x": "Protect against microshock", "e": "30 mA is far above microshock thresholds."}, {"a": false, "x": "Need the equipment to be earthed to work", "e": "They detect any leakage path, including through a person."}, {"a": true, "x": "Use a toroidal transformer to detect imbalance", "e": "Unbalanced magnetic flux induces a current in the sensing coil."}]}, {"t": "sba", "s": "Which equipment type is required for a device whose applied part is connected directly to the heart?", "o": ["Type B", "Type BF", "Type CF", "Class II", "Class III"], "a": 2, "e": "Type CF (cardiac floating) has a leakage limit of 10 µA and is suitable for direct cardiac connection."}, {"t": "sba", "s": "A theatre nurse touches a faulty infusion pump casing while adjusting a patient's epicardial pacing wire. The patient develops VF. What is the mechanism?", "o": ["Macroshock", "Capacitive coupling", "Microshock", "Static discharge", "Diathermy burn"], "a": 2, "e": "Leakage current passes through the nurse and the pacing wire directly to the myocardium, causing VF at microampere levels."}, {"t": "sba", "s": "Which device detects a leakage current through a person to earth and disconnects the supply?", "o": ["Fuse", "Isolating transformer", "Residual current device", "Line isolation monitor", "Uninterruptible power supply"], "a": 2, "e": "An RCD detects live–neutral imbalance of ~30 mA and trips the supply; a LIM only alarms."}];</script>
 <script src="../assets/config.js?v=5"></script><script src="../assets/catalog.js?v=5"></script><script src="../assets/store.js?v=5"></script><script src="../assets/auth.js?v=5"></script><script src="../assets/app.js?v=5"></script><script src="../assets/topic.js?v=5"></script>
 </body></html>

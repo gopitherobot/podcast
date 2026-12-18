@@ -32,8 +32,178 @@
       <div class="related"><b>More in Physics</b><a href="../primary/physics-biological-signals.html">Biological Signals</a><a href="../primary/physics-blood-pressure-measurement.html">Blood Pressure Measurement</a><a href="../primary/physics-breathing-systems.html">Breathing Systems</a><a href="../primary/physics-capnography.html">Capnography</a><a href="../primary/physics-cardiac-output-measurement.html">Cardiac Output Measurement</a><a href="../primary/physics-cylinders-and-gas-supply.html">Cylinders and Gas Supply</a><a href="../primary/physics-electrical-safety.html">Electrical Safety</a><a href="../primary/physics-electricity.html">Electricity</a></div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span></div>
-    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Defibrillators</h1></div><div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article></div></div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span><a class="pill" href="../pdf/primary/physics-defibrilators.pdf" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button></div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Defibrillators</h1></div>
+<div class="gist"><h2 id="gist">Gist</h2>
+<p>A <strong>defibrillator</strong> stores electrical energy in a <strong>capacitor</strong> and releases it across the chest in a <strong>controlled pulse</strong>. The pulse <strong>depolarises a critical mass of myocardium</strong> at once, ending re-entrant circuits (VF, pulseless VT) and letting the <strong>SA node</strong> resume control. Key physics: <strong>capacitance C = Q/V</strong> (farads); <strong>stored energy E = ½QV = ½CV²</strong>; an <strong>inductor</strong> shapes and prolongs the discharge. Modern devices are <strong>biphasic</strong> (current reverses direction mid-pulse), <strong>impedance-compensated</strong>, and defibrillate at <strong>lower energy</strong> with <strong>less myocardial injury</strong> than monophasic devices. <strong>Synchronised cardioversion</strong> times the shock to the <strong>R wave</strong> to avoid the vulnerable T wave. Current practice (<strong>Resuscitation Council UK / ERC 2021</strong>) uses <strong>self-adhesive pads</strong>, a <strong>first biphasic shock of at least 150 J</strong> (escalating if possible), and minimal pauses in compressions.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Power source</strong></td>
+<td>Mains AC or <strong>battery</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Step-up transformer</strong></td>
+<td>Raises voltage to several <strong>kV</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Rectifier (diodes)</strong></td>
+<td>Converts AC to <strong>DC</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Capacitor</strong></td>
+<td><strong>Stores charge</strong> (E = ½CV²)</td>
+</tr>
+<tr class="odd">
+<td><strong>Charge/discharge switch</strong></td>
+<td>Isolates the charging circuit from the patient</td>
+</tr>
+<tr class="even">
+<td><strong>Inductor</strong> (monophasic) / <strong>switching circuitry (H-bridge)</strong> (biphasic)</td>
+<td><strong>Shapes and prolongs</strong> the pulse; biphasic reverses polarity</td>
+</tr>
+<tr class="odd">
+<td><strong>Pads or paddles</strong></td>
+<td>Deliver current; paddle/pad switches complete the discharge circuit</td>
+</tr>
+<tr class="even">
+<td><strong>ECG and impedance sensing</strong></td>
+<td>Rhythm analysis (AED), <strong>synchronisation</strong>, <strong>impedance compensation</strong></td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="1-capacitance-and-capacitors">1. Capacitance and capacitors</h2>
+<ul>
+<li><strong>Capacitance</strong>: ability to <strong>store charge</strong>; <strong>C = Q / V</strong>. Unit <strong>farad (F)</strong>: 1 F stores <strong>1 coulomb per volt</strong>. Defibrillator capacitors are typically tens to ~200 <strong>µF</strong>.</li>
+<li><strong>Capacitor</strong>: two <strong>conducting plates separated by an insulator (dielectric)</strong>. Symbol: two parallel lines.</li>
+<li><strong>Capacitance increases with</strong>: larger <strong>plate area</strong>, <strong>smaller separation</strong>, higher <strong>permittivity</strong> of the dielectric (<strong>C = εA/d</strong>). (The podcast's answer to "what improves storage" is muddled: these are the physical determinants.)</li>
+<li><strong>DC</strong>: current flows only while the capacitor charges, then stops (<strong>blocks DC</strong>). Charging and discharging are <strong>exponential</strong> with <strong>time constant τ = RC</strong> (63% in one τ; ~99% in 5τ).</li>
+<li><strong>AC</strong>: continuous charging and discharging, so current flows. <strong>Capacitive reactance Xc = 1/(2πfC)</strong>: capacitors pass <strong>high-frequency</strong> current easily (used in <strong>diathermy</strong> return circuits and <strong>filters</strong>).</li>
+<li><strong>Energy stored</strong>: <strong>E = ½QV = ½CV² = Q²/2C</strong>. Example: 100 µF at 2500 V stores ½ × 10⁻⁴ × 6.25 × 10⁶ ≈ <strong>312 J</strong>.</li>
+<li><strong>Clinical capacitance</strong>: <strong>capacitive coupling</strong> between mains cables/theatre lights and the patient (air as dielectric) causes <strong>50 Hz ECG interference</strong>; electrodes, the patient and the ECG amplifier inputs form stray capacitances.</li>
+</ul>
+<h2 id="2-inductance-and-inductors">2. Inductance and inductors</h2>
+<ul>
+<li><strong>Inductance</strong>: an <strong>EMF is induced</strong> in a circuit by a <strong>changing current</strong> in that circuit (<strong>self-inductance</strong>) or a neighbouring one (<strong>mutual inductance</strong>, the basis of <strong>transformers</strong>). Unit <strong>henry (H)</strong>.</li>
+<li><strong>Inductor</strong>: a <strong>coil of wire</strong> (often with iron core). Opposes <strong>change in current</strong> (Lenz's law). <strong>Inductive reactance XL = 2πfL</strong>: passes <strong>low frequencies</strong> and <strong>DC</strong>, opposes high frequencies.</li>
+<li><strong>In a monophasic defibrillator</strong>: the inductor <strong>slows the rise</strong> and <strong>prolongs</strong> the discharge (to ~<strong>4–5 ms</strong>), producing a <strong>damped sinusoidal (Lown/Edmark) waveform</strong>. This improves efficacy and reduces burns and myocardial damage.</li>
+<li>Delivered energy is <strong>less than stored energy</strong> because of losses in the <strong>internal resistance</strong>, inductor and leads (the podcast says the inductor "absorbs" charge; mostly energy is <strong>dissipated as heat</strong> in circuit resistance).</li>
+</ul>
+<h2 id="3-how-a-defibrillator-works">3. How a defibrillator works</h2>
+<ul>
+<li><strong>Charging circuit</strong>: power source → <strong>step-up transformer</strong> → <strong>rectifier</strong> → <strong>capacitor</strong> charged to <strong>~2–5 kV DC</strong> (podcast: 5000 V).</li>
+<li><strong>Discharge circuit</strong>: switch moves from charging to discharge; operator presses <strong>shock buttons</strong> (on both paddles, or on the unit for pads) to complete the circuit through the <strong>patient</strong>.</li>
+<li><strong>Current through the heart</strong>: only ~<strong>4–25%</strong> of the delivered current crosses the heart; the rest passes through chest wall and lungs.</li>
+<li><strong>Transthoracic impedance (TTI)</strong>: typically <strong>50–150 Ω</strong> (average ~70–80 Ω). Reduced by <strong>larger pads</strong>, good <strong>contact/gel</strong>, <strong>firm paddle pressure</strong> (~8 kg), shocking at <strong>end-expiration</strong>, removing <strong>chest hair</strong>, and repeated shocks.</li>
+<li><strong>Current, not energy, defibrillates</strong>. Biphasic devices <strong>measure TTI</strong> before or during the shock and <strong>adjust voltage or pulse duration</strong> (impedance compensation) to deliver the target current.</li>
+</ul>
+<h2 id="4-waveforms">4. Waveforms</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>Monophasic</th>
+<th>Biphasic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Current direction</td>
+<td><strong>One direction</strong></td>
+<td><strong>Reverses</strong> after first phase</td>
+</tr>
+<tr class="even">
+<td>Typical waveforms</td>
+<td><strong>Damped sinusoidal (MDS)</strong>, monophasic truncated exponential</td>
+<td><strong>Biphasic truncated exponential (BTE)</strong>, <strong>rectilinear biphasic</strong></td>
+</tr>
+<tr class="odd">
+<td>Energy (adult)</td>
+<td><strong>360 J</strong></td>
+<td><strong>150–200 J</strong> first shock (up to 360 J)</td>
+</tr>
+<tr class="even">
+<td>First-shock success for VF</td>
+<td>Lower</td>
+<td><strong>Higher</strong> (~90%)</td>
+</tr>
+<tr class="odd">
+<td>Myocardial injury, burns</td>
+<td>More</td>
+<td>Less (lower peak current)</td>
+</tr>
+<tr class="even">
+<td>Impedance compensation</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Mechanism</td>
+<td>Depolarises myocardium</td>
+<td>Second phase may <strong>"burp" residual charge</strong>, reducing re-fibrillation; lower defibrillation threshold</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Biphasic devices (since the late 1990s) are now universal; monophasic devices are no longer manufactured.</li>
+</ul>
+<h2 id="5-clinical-use-current-guidance">5. Clinical use (current guidance)</h2>
+<ul>
+<li><strong>Defibrillation (VF/pVT)</strong> (<strong>RCUK/ERC 2021</strong>): continue CPR while charging; <strong>minimise pre-shock pause (&lt; 5 s)</strong>; <strong>first biphasic shock ≥ 150 J</strong> (use manufacturer's recommendation; escalate energy for subsequent shocks if the device allows); <strong>single shocks</strong> with 2 min CPR between rhythm checks.</li>
+<li><strong>Three stacked shocks</strong> for <strong>witnessed, monitored VF/pVT</strong> when the defibrillator is immediately available (cath lab, <strong>after cardiac surgery</strong>, CCU).</li>
+<li><strong>Refractory VF</strong>: consider changing pad position (<strong>anterior–posterior</strong>: <strong>vector change</strong>). The <strong>DOSE-VF trial (2022)</strong> found better survival with vector change and with <strong>double sequential external defibrillation (DSED)</strong>; guidance still regards DSED evidence as limited.</li>
+<li><strong>Paediatrics</strong>: <strong>4 J/kg</strong> (max adult dose).</li>
+<li><strong>Synchronised cardioversion</strong>: shock timed to the <strong>R wave</strong> to avoid the <strong>relative refractory period (T wave)</strong>, which could induce VF ("R on T"). Used for <strong>AF</strong> (biphasic <strong>120–150 J</strong>, escalating; ERC 2021 suggests up to maximum), <strong>atrial flutter and regular narrow-complex SVT</strong> (<strong>70–120 J</strong>), <strong>VT with a pulse</strong> (120–150 J). Requires <strong>sedation/anaesthesia</strong>, <strong>anticoagulation</strong> for AF &gt; 48 h (or TOE to exclude LA thrombus).</li>
+<li><strong>Pads vs paddles</strong>: <strong>self-adhesive pads</strong> preferred (hands-free, safer, faster). <strong>Positions</strong>: <strong>sternal-apical</strong> (right infraclavicular and left mid-axillary V6 position), or <strong>anterior–posterior</strong>. Keep pads <strong>≥ 8 cm from implanted devices</strong> (pacemaker/ICD), and avoid placing over the device.</li>
+<li><strong>AEDs</strong>: analyse rhythm automatically, advise shock; used by lay people; essential for <strong>public-access defibrillation</strong>.</li>
+<li><strong>Implantable cardioverter-defibrillators (ICDs)</strong>: transvenous or subcutaneous; anti-tachycardia pacing and shocks (~<strong>30–40 J</strong>). <strong>Perioperatively</strong>: deactivate tachy-therapies (or magnet) if diathermy is used, with external pads applied (see pacemakers in Final topics).</li>
+<li><strong>Internal (open-chest) defibrillation</strong>: paddles directly on the heart, <strong>10–20 J</strong> (start ~10 J biphasic).</li>
+</ul>
+<h2 id="6-hazards-and-safety">6. Hazards and safety</h2>
+<ul>
+<li><strong>Staff electrocution</strong>: "<strong>Stand clear, oxygen away</strong>", nobody touching patient/bed; remove <strong>oxygen</strong> to ≥ <strong>1 m</strong> (fire risk from sparks); leave O₂ on a closed circuit/ventilator.</li>
+<li><strong>Burns</strong> (poor contact, dry pads, GTN patches: remove patches), <strong>myocardial injury</strong>, post-shock <strong>arrhythmias</strong> or asystole, <strong>damage to implanted devices</strong>, <strong>fire</strong>, <strong>muscle injury</strong>.</li>
+<li>The patient <strong>circuit is isolated</strong> (floating); paddle switches prevent inadvertent discharge; internal <strong>dump resistor</strong> discharges the capacitor safely if the shock is cancelled.</li>
+<li>Daily <strong>checking</strong> of defibrillators (battery, self-test, pads in date).</li>
+</ul>
+<h2 id="7-viva-practice">7. Viva practice</h2>
+<ul>
+<li><strong>Q:</strong> Define capacitance and give its unit. <strong>A:</strong> The ability to store charge; C = Q/V; farad = 1 coulomb per volt.</li>
+<li><strong>Q:</strong> Draw a defibrillator circuit. <strong>A:</strong> Power source → step-up transformer → rectifier → capacitor (charging circuit); switch → inductor → paddles and patient (discharge circuit), with paddle switches.</li>
+<li><strong>Q:</strong> How much energy is stored in a capacitor? <strong>A:</strong> E = ½QV = ½CV².</li>
+<li><strong>Q:</strong> What is the role of the inductor? <strong>A:</strong> It opposes rapid change in current, prolonging and smoothing the pulse into a damped sinusoid (~5 ms) for effective defibrillation with fewer burns.</li>
+<li><strong>Q:</strong> Why are biphasic defibrillators better? <strong>A:</strong> Lower energy needed, higher first-shock success, less myocardial damage, impedance compensation.</li>
+<li><strong>Q:</strong> Why synchronise for cardioversion? <strong>A:</strong> A shock during the T wave (vulnerable period) can induce VF; synchronising to the R wave avoids it.</li>
+<li><strong>Q:</strong> What factors affect transthoracic impedance? <strong>A:</strong> Pad size and contact, gel, paddle pressure, phase of ventilation, chest hair, body habitus, number of previous shocks.</li>
+<li><strong>Q:</strong> What energy would you use for AF cardioversion? <strong>A:</strong> Synchronised biphasic 120–150 J, escalating to maximum if needed, after sedation and with appropriate anticoagulation.</li>
+</ul>
+<h2 id="8-traps">8. Traps</h2>
+<ul>
+<li>The podcast writes "biophasic": the term is <strong>biphasic</strong>.</li>
+<li><strong>Energy stored &gt; energy delivered</strong> (losses in internal resistance and circuit).</li>
+<li><strong>Capacitors block DC but pass AC</strong>; <strong>inductors pass DC but oppose high-frequency AC</strong>.</li>
+<li><strong>Current</strong>, not energy, determines successful defibrillation; impedance compensation matters.</li>
+<li><strong>Synchronised mode</strong> must be re-selected for each shock on many devices (it often resets after a shock), and must be <strong>off</strong> for VF (no R wave to sync to, so no shock would be delivered).</li>
+<li><strong>GTN patches</strong> and <strong>oxygen</strong> near pads risk burns or fire.</li>
+</ul>
+<h2 id="9-rapid-recall">9. Rapid recall</h2>
+<ul>
+<li><strong>C = Q/V</strong>; <strong>E = ½CV²</strong>; <strong>τ = RC</strong>.</li>
+<li><strong>Xc = 1/(2πfC)</strong>; <strong>XL = 2πfL</strong>.</li>
+<li>Charging voltage <strong>~2–5 kV</strong>; pulse <strong>~4–10 ms</strong>.</li>
+<li>TTI <strong>50–150 Ω</strong>.</li>
+<li>Adult biphasic <strong>≥ 150 J</strong>; monophasic <strong>360 J</strong>; child <strong>4 J/kg</strong>.</li>
+<li>AF <strong>120–150 J</strong> sync; flutter/SVT <strong>70–120 J</strong> sync.</li>
+<li>Internal defibrillation <strong>10–20 J</strong>.</li>
+<li>Pads <strong>≥ 8 cm</strong> from pacemaker/ICD; O₂ <strong>≥ 1 m</strong> away.</li>
+</ul>
+</article></div><iframe id="notes-pdf" hidden data-src="../pdf/primary/physics-defibrilators.pdf#view=FitH" title="PDF"></iframe></div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
     <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
@@ -41,6 +211,6 @@
 </div>
 <footer class="foot"><a class="fprev" href="../primary/physics-cylinders-and-gas-supply.html"><small>Previous</small>← Cylinders and Gas Supply</a><div id="caption"></div><a class="fnext" href="../primary/physics-electrical-safety.html"><small>Next</small>Electrical Safety →</a></footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-defibrilators", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-defibrilators", "title": "Defibrillators", "category": "Physics", "prev": {"href": "../primary/physics-cylinders-and-gas-supply.html", "title": "Cylinders and Gas Supply"}, "next": {"href": "../primary/physics-electrical-safety.html", "title": "Electrical Safety"}};window.CARDS=[];window.MCQS=[];</script>
+<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-defibrilators", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-defibrilators", "title": "Defibrillators", "category": "Physics", "prev": {"href": "../primary/physics-cylinders-and-gas-supply.html", "title": "Cylinders and Gas Supply"}, "next": {"href": "../primary/physics-electrical-safety.html", "title": "Electrical Safety"}};window.CARDS=[{"f": "Capacitance equation and unit", "b": "C = Q/V; farad (coulomb per volt)."}, {"f": "Energy in capacitor", "b": "E = ½QV = ½CV²."}, {"f": "Determinants of capacitance", "b": "Plate area, separation (inverse), dielectric permittivity: C = εA/d."}, {"f": "Capacitive reactance", "b": "Xc = 1/(2πfC): falls with frequency."}, {"f": "Inductive reactance", "b": "XL = 2πfL: rises with frequency."}, {"f": "Role of inductor in defibrillator", "b": "Shapes and prolongs pulse (damped sinusoid ~5 ms)."}, {"f": "Defibrillator charging voltage", "b": "~2–5 kV DC."}, {"f": "Biphasic advantages", "b": "Lower energy, higher first-shock success, less injury, impedance compensation."}, {"f": "Adult first shock (RCUK 2021)", "b": "Biphasic ≥ 150 J; 360 J monophasic."}, {"f": "Paediatric defibrillation", "b": "4 J/kg."}, {"f": "Why synchronise?", "b": "Avoid shock on T wave (vulnerable period) → VF."}, {"f": "AF cardioversion energy", "b": "Synchronised biphasic 120–150 J, escalate."}, {"f": "Flutter/SVT cardioversion energy", "b": "Synchronised 70–120 J."}, {"f": "Stacked shocks indication", "b": "Witnessed, monitored VF/pVT (cath lab, post-cardiac surgery)."}, {"f": "Transthoracic impedance", "b": "~50–150 Ω."}, {"f": "Internal defibrillation energy", "b": "10–20 J."}, {"f": "Pad distance from pacemaker", "b": "≥ 8 cm."}];window.MCQS=[{"t": "mtf", "s": "Capacitors:", "i": [{"a": true, "x": "Store charge on two plates separated by an insulator", "e": "The dielectric prevents direct conduction between plates."}, {"a": true, "x": "Allow alternating current to flow", "e": "Repeated charging and discharging produces current; reactance falls as frequency rises."}, {"a": false, "x": "Allow steady direct current to flow continuously", "e": "DC flows only briefly while the capacitor charges."}, {"a": true, "x": "Store energy equal to half the capacitance multiplied by the voltage squared", "e": "E = ½CV²."}, {"a": false, "x": "Have capacitance that increases as the plates are moved apart", "e": "C = εA/d; capacitance falls as separation increases."}]}, {"t": "mtf", "s": "In a defibrillator:", "i": [{"a": true, "x": "A rectifier converts AC to DC for charging", "e": "The capacitor must be charged with DC."}, {"a": true, "x": "An inductor prolongs the discharge in monophasic devices", "e": "It opposes rapid change in current, producing a damped sinusoidal pulse."}, {"a": false, "x": "Delivered energy equals stored energy", "e": "Some energy is lost in internal resistance and circuitry."}, {"a": true, "x": "Biphasic waveforms defibrillate at lower energies", "e": "First-shock success is higher at 150–200 J than monophasic at 360 J."}, {"a": false, "x": "Most of the delivered current passes through the heart", "e": "Only about 4–25% crosses the myocardium."}]}, {"t": "mtf", "s": "Transthoracic impedance is reduced by:", "i": [{"a": true, "x": "Using larger pads", "e": "Larger area lowers impedance and current density."}, {"a": true, "x": "Shocking at end-expiration", "e": "Less air in the lungs between electrodes."}, {"a": false, "x": "Applying paddles with light pressure", "e": "Firm pressure (~8 kg) reduces impedance."}, {"a": true, "x": "Successive shocks", "e": "Impedance falls slightly with repeated shocks."}, {"a": false, "x": "Dry skin without conductive gel", "e": "Poor contact increases impedance and burn risk."}]}, {"t": "mtf", "s": "Synchronised cardioversion:", "i": [{"a": true, "x": "Times the shock to the R wave", "e": "Avoids the vulnerable period during the T wave."}, {"a": false, "x": "Should be used for ventricular fibrillation", "e": "VF has no R wave; unsynchronised defibrillation is needed."}, {"a": true, "x": "Is appropriate for unstable VT with a pulse", "e": "Synchronised shock 120–150 J biphasic."}, {"a": true, "x": "Requires sedation or anaesthesia in a conscious patient", "e": "The shock is painful."}, {"a": false, "x": "Never needs anticoagulation considerations in AF", "e": "AF > 48 h needs anticoagulation or TOE to exclude thrombus."}]}, {"t": "sba", "s": "A 100 µF capacitor is charged to 2000 V. How much energy is stored?", "o": ["100 J", "200 J", "400 J", "2000 J", "20 J"], "a": 1, "e": "E = ½CV² = 0.5 × 10⁻⁴ × 4 × 10⁶ = 200 J."}, {"t": "sba", "s": "In a monophasic defibrillator, which component chiefly shapes the waveform into a damped sinusoid lasting several milliseconds?", "o": ["Rectifier", "Step-up transformer", "Inductor", "Capacitor", "Fuse"], "a": 2, "e": "The inductor opposes rapid change in current, smoothing and prolonging the pulse."}, {"t": "sba", "s": "A patient in VF has had three unsuccessful biphasic shocks via sternal-apical pads. What change is supported by current ERC guidance?", "o": ["Switch to monophasic 360 J", "Change to anterior–posterior pad position (vector change)", "Stop CPR during charging", "Use synchronised mode", "Reduce energy to 100 J"], "a": 1, "e": "For refractory VF, ERC 2021 suggests considering an alternative pad position (e.g. anterior–posterior)."}];</script>
 <script src="../assets/config.js?v=5"></script><script src="../assets/catalog.js?v=5"></script><script src="../assets/store.js?v=5"></script><script src="../assets/auth.js?v=5"></script><script src="../assets/app.js?v=5"></script><script src="../assets/topic.js?v=5"></script>
 </body></html>
