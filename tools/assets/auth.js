@@ -3,7 +3,7 @@
    Without config the site runs in guest mode (progress kept in this browser only). */
 window.PAuth = (function () {
   const C = window.PODCAST_CONFIG || {}, P = window.PStore;
-  const URL_ = (C.supabaseUrl || '').replace(/\/$/, ''), KEY = C.supabaseAnonKey || '';
+  const URL_ = (C.supabaseUrl || '').replace(/\/$/, ''), KEY = C.supabaseAnonKey || C.supabasePublishableKey || '';
   const enabled = !!(URL_ && KEY);
   const SK = 'podcast:auth';
   let sess = null, syncState = 'idle', lastSync = 0, pushTimer = null;

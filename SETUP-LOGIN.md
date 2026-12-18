@@ -21,7 +21,7 @@ create policy "update own" on public.progress for update using (auth.uid() = use
 
 3. **Authentication → URL Configuration**: set Site URL to `https://gopitherobot.github.io/podcast/` and add the same as a Redirect URL.
 4. Optional: **Authentication → Providers → Email**, turn off *Confirm email* so friends can sign in straight away.
-5. **Project Settings → API**: copy the **Project URL** and the **anon public** key into `assets/config.js`:
+5. **Project Settings → API**: copy the **Project URL** and the **publishable** key (`sb_publishable_…`, or the legacy **anon public** key) into `assets/config.js`:
 
 ```js
 window.PODCAST_CONFIG = { supabaseUrl: 'https://xxxx.supabase.co', supabaseAnonKey: 'eyJ...' };
