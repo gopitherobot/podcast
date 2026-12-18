@@ -32,8 +32,358 @@
       <div class="related"><b>More in Physics</b><a href="../primary/physics-blood-pressure-measurement.html">Blood Pressure Measurement</a><a href="../primary/physics-breathing-systems.html">Breathing Systems</a><a href="../primary/physics-capnography.html">Capnography</a><a href="../primary/physics-cardiac-output-measurement.html">Cardiac Output Measurement</a><a href="../primary/physics-cylinders-and-gas-supply.html">Cylinders and Gas Supply</a><a href="../primary/physics-defibrilators.html">Defibrillators</a><a href="../primary/physics-electrical-safety.html">Electrical Safety</a><a href="../primary/physics-electricity.html">Electricity</a></div></div>
   </section>
   <section class="col" id="col-right">
-    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span></div>
-    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Biological Signals</h1></div><div class="pending"><b>Revision notes for this topic are being written.</b><br>Every examiner question and model answer is in the transcript on the left, synced to the audio. Use the 🎤 Viva self-test to practise it now.</div></article></div></div>
+    <div class="colbar"><button class="rtab on" data-p="r-notes">Notes</button><button class="rtab" data-p="r-cards">Flashcards <i id="cd-count"></i></button><button class="rtab" data-p="r-mcq">MCQs <i id="mq-count"></i></button><button class="rtab" data-p="r-marks">My marks <i id="mk-count"></i></button><span class="sp"></span><a class="pill" href="../pdf/primary/physics-biological-signals.pdf" download title="Notes + full transcript">⬇ PDF</a><button class="pill" id="btn-pdfview" title="Show the PDF pages">PDF view</button></div>
+    <div class="rpane" id="r-notes"><div class="scroll notes-wrap" id="notes-html"><article class="paper"><div class="doc-head"><small>Primary FRCA · Physics</small><h1>Biological Signals</h1></div>
+<div class="gist"><h2 id="gist">Gist</h2>
+<p>Excitable tissues (heart, brain, muscle, nerve) generate <strong>electrical potentials</strong> that can be detected at the skin, <strong>amplified</strong>, <strong>filtered</strong> and <strong>displayed</strong>. Each signal has a characteristic <strong>amplitude</strong> and <strong>frequency range</strong>. This lets a monitor's <strong>bandwidth</strong> be set to pass the wanted signal and reject <strong>noise</strong> (mains 50 Hz, diathermy, movement, other biological signals).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Signal</th>
+<th>Amplitude (at skin)</th>
+<th>Frequency range</th>
+<th>Origin</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>ECG</strong></td>
+<td><strong>~1 mV</strong> (0.5–2 mV)</td>
+<td><strong>0.05–150 Hz</strong> diagnostic; <strong>0.5–40 Hz</strong> monitoring mode</td>
+<td>Synchronous depolarisation of myocardium</td>
+</tr>
+<tr class="even">
+<td><strong>EEG</strong></td>
+<td><strong>~1–200 µV</strong> (typically ~50 µV)</td>
+<td><strong>0.5–30 Hz</strong> (up to ~100 Hz; gamma &gt; 30 Hz)</td>
+<td><strong>Post-synaptic potentials</strong> of <strong>cortical pyramidal cells</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>EMG</strong></td>
+<td><strong>~0.1–5 mV</strong> (surface), larger with needle electrodes</td>
+<td><strong>~10–2000 Hz</strong> (up to 10 kHz for needle)</td>
+<td>Muscle action potentials</td>
+</tr>
+<tr class="even">
+<td><strong>Evoked potentials</strong> (SSEP, VEP, BAEP)</td>
+<td><strong>0.1–20 µV</strong> (buried in EEG: need averaging)</td>
+<td>1–3000 Hz</td>
+<td>Sensory pathways</td>
+</tr>
+<tr class="odd">
+<td><strong>Nerve conduction</strong></td>
+<td>µV–mV</td>
+<td>Up to 10 kHz</td>
+<td>Compound nerve AP</td>
+</tr>
+<tr class="even">
+<td><strong>Electro-oculogram (EOG)</strong></td>
+<td>~0.5 mV</td>
+<td>0–100 Hz</td>
+<td>Corneoretinal potential</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Signal processing chain</strong>: <strong>electrodes</strong> (Ag/AgCl, low impedance, skin prep) → <strong>pre-amplifier/differential amplifier</strong> with <strong>high input impedance</strong> and <strong>high common-mode rejection ratio (CMRR)</strong> → <strong>filters</strong> (high-pass, low-pass, band-pass, <strong>notch</strong>) → <strong>analogue-to-digital conversion</strong> (sampling ≥ <strong>2 × highest frequency</strong>: Nyquist) → <strong>display/processing</strong> (averaging, Fourier analysis, BIS). <strong>Shielding</strong>, <strong>twisted leads</strong>, short cables, a <strong>Faraday cage</strong> (MRI) and <strong>isolated (floating) patient circuits</strong> reduce interference and protect the patient.</p>
+</div><h2 id="1-origins-of-biological-potentials">1. Origins of biological potentials</h2>
+<ul>
+<li><strong>Resting membrane potential</strong> (−70 to −90 mV) from <strong>K⁺ permeability</strong> and Na⁺/K⁺-ATPase; <strong>action potentials</strong> propagate along membranes; extracellular currents create <strong>potential differences</strong> across the body (volume conductor).</li>
+<li><strong>Size of surface signal</strong> depends on: number of cells <strong>depolarising synchronously</strong>, <strong>duration</strong> of the AP, cell geometry/orientation (dipoles), distance and tissue between source and electrode.</li>
+<li><strong>Heart</strong>: large mass of synchronously depolarising cells with a long AP (~250–300 ms) → largest surface signal (~1 mV).</li>
+<li><strong>Brain</strong>: neuronal APs are brief and asynchronous; the EEG reflects <strong>summed excitatory and inhibitory post-synaptic potentials</strong> from sheets of parallel <strong>pyramidal neurones</strong> in cortical layers <strong>III and V</strong> (the podcast says III and IV), modulated by <strong>thalamocortical</strong> pacemaker circuits → tiny (µV) signals.</li>
+<li><strong>Muscle</strong>: many motor units firing asynchronously → high-frequency, complex signal.</li>
+</ul>
+<h2 id="2-ecg">2. ECG</h2>
+<ul>
+<li><strong>Amplitude</strong> ~1 mV; <strong>frequency content</strong> 0.05–150 Hz.</li>
+<li><strong>Monitoring mode</strong>: <strong>0.5–40 Hz</strong> bandwidth (reduces baseline wander and muscle artefact) but <strong>distorts ST segments</strong> (low-frequency cut-off &gt; 0.05 Hz can mimic ST changes).</li>
+<li><strong>Diagnostic mode</strong>: <strong>0.05–150 Hz</strong> (preserves ST segment and high-frequency QRS detail).</li>
+<li><strong>Pacemaker spikes</strong> need high sampling rates to be detected.</li>
+<li>(Lead systems and interpretation: see Electrocardiogram topic.)</li>
+</ul>
+<h2 id="3-eeg">3. EEG</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Band</th>
+<th>Frequency</th>
+<th>Amplitude</th>
+<th>Associated state</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Delta (δ)</strong></td>
+<td><strong>0.5–4 Hz</strong></td>
+<td>High (up to 200 µV)</td>
+<td><strong>Deep sleep</strong>, deep anaesthesia, infants, pathology (focal lesions, encephalopathy)</td>
+</tr>
+<tr class="even">
+<td><strong>Theta (θ)</strong></td>
+<td><strong>4–8 Hz</strong></td>
+<td>Moderate</td>
+<td>Drowsiness, light sleep, children, anaesthesia</td>
+</tr>
+<tr class="odd">
+<td><strong>Alpha (α)</strong></td>
+<td><strong>8–13 Hz</strong></td>
+<td>~50 µV</td>
+<td><strong>Awake, relaxed, eyes closed</strong> (occipital); <strong>frontal alpha</strong> under propofol/sevoflurane GA</td>
+</tr>
+<tr class="even">
+<td><strong>Beta (β)</strong></td>
+<td><strong>13–30 Hz</strong></td>
+<td>Low (&lt; 20 µV)</td>
+<td><strong>Alert, eyes open</strong>, light anaesthesia (paradoxical excitation), benzodiazepines</td>
+</tr>
+<tr class="odd">
+<td><strong>Gamma (γ)</strong></td>
+<td><strong>&gt; 30 Hz</strong></td>
+<td>Very low</td>
+<td>Cognitive processing (often contaminated by EMG)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Mnemonic</strong> (increasing frequency): <strong>D-T-A-B-G</strong> ("Don't Take A Big Gulp").</li>
+<li><strong>Recording</strong>: <strong>international 10–20 system</strong> of electrode placement (scalp electrodes at 10% or 20% intervals between landmarks); electrode impedance &lt; 5 kΩ.</li>
+<li><strong>Effects of anaesthesia</strong> (GABAergic agents): awake (α, β) → light anaesthesia (<strong>↑ β: paradoxical excitation</strong>) → surgical anaesthesia (<strong>↑ frontal α and slow δ waves</strong>) → deep (<strong>burst suppression</strong>) → <strong>isoelectric</strong> (~2 MAC, high-dose propofol/thiopentone).</li>
+<li><strong>Ketamine, N₂O, xenon</strong> increase high-frequency activity (BIS unreliable).</li>
+<li><strong>Burst suppression</strong>: alternating high-voltage bursts and flat periods; <strong>suppression ratio</strong> (% time suppressed in a 63-s epoch).</li>
+</ul>
+<h2 id="4-processed-eeg-and-depth-of-anaesthesia-monitors">4. Processed EEG and depth of anaesthesia monitors</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Monitor</th>
+<th>Principle</th>
+<th>Scale</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Bispectral index (BIS)</strong></td>
+<td>Proprietary algorithm combining <strong>time-domain</strong> (burst suppression), <strong>frequency-domain</strong> (<strong>beta ratio</strong>: log(30–47 Hz / 11–20 Hz)) and <strong>bispectral analysis</strong> (<strong>phase coupling</strong> between frequencies: <strong>SynchFastSlow</strong>); updates every few seconds (15–30 s smoothing)</td>
+<td><strong>0–100</strong>: <strong>&gt; 80–100 awake</strong>, <strong>40–60 general anaesthesia</strong>, &lt; 40 deep, <strong>0 isoelectric</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Entropy (GE)</strong></td>
+<td><strong>Spectral entropy</strong> of EEG: irregularity; <strong>state entropy</strong> (0.8–32 Hz, EEG) and <strong>response entropy</strong> (0.8–47 Hz, includes frontalis <strong>EMG</strong>)</td>
+<td>SE 0–91, RE 0–100; target <strong>40–60</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Narcotrend</strong></td>
+<td>EEG classification (stages A–F)</td>
+<td>0–100</td>
+</tr>
+<tr class="even">
+<td><strong>SedLine (PSI)</strong></td>
+<td>4-channel, density spectral array</td>
+<td>25–50 GA</td>
+</tr>
+<tr class="odd">
+<td><strong>Auditory evoked potentials (AAI)</strong></td>
+<td>Mid-latency AEP amplitude/latency</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Density spectral array (DSA, spectrogram)</strong>: colour plot of power by frequency over time; recognises <strong>alpha–delta pattern</strong> of adequate GABAergic anaesthesia, and age-related reduction in alpha power.</li>
+<li><strong>Evidence and guidance</strong>: <strong>NICE DG6 (2012)</strong> recommends processed EEG as an option during GA in patients at higher risk of awareness or excessive depth; the <strong>Association of Anaesthetists/SIVA (2018)</strong> recommends pEEG <strong>during TIVA with neuromuscular blockade</strong>; <strong>NAP5</strong> awareness risk ~1:19,000 overall, higher with NMB, TIVA, obstetric and cardiac surgery; <strong>B-Unaware</strong>/BAG-RECALL: ETAC protocol (≥ 0.7 MAC) as good as BIS for volatile GA; <strong>Balanced (2019)</strong>: BIS 35 vs 50 did not change 1-year mortality; ENGAGES: EEG-guided GA did not reduce delirium.</li>
+<li><strong>Limitations</strong>: <strong>EMG artefact</strong> (↑ BIS falsely; NMBs lower it), <strong>ketamine, N₂O, xenon</strong> (BIS high), <strong>dexmedetomidine</strong> (low BIS yet rousable), hypothermia, hypoglycaemia, cerebral ischaemia, elderly (low-amplitude EEG), <strong>diathermy/pacemakers</strong>, <strong>paediatrics &lt; 1 y</strong>, <strong>time lag</strong> (15–30 s); doesn't predict movement (spinal effect).</li>
+</ul>
+<h2 id="5-emg">5. EMG</h2>
+<ul>
+<li>Surface or <strong>needle</strong> electrodes; amplitude <strong>~0.1–5 mV</strong>, frequencies <strong>~10 Hz to several kHz</strong>.</li>
+<li><strong>Uses</strong>: diagnosis of <strong>myopathy</strong> vs <strong>neuropathy</strong> vs <strong>NMJ disorders</strong> (with nerve conduction studies: e.g. decrement on repetitive stimulation in <strong>myasthenia</strong>, increment in <strong>Lambert–Eaton</strong>), <strong>neuromuscular monitoring</strong> (<strong>electromyography-based quantitative TOF</strong>, e.g. TetraGraph), <strong>intraoperative nerve monitoring</strong> (recurrent laryngeal nerve in thyroid surgery: EMG tube), <strong>facial nerve monitoring</strong>, <strong>motor evoked potentials</strong> (spinal surgery).</li>
+<li><strong>EMG is noise for EEG and ECG</strong>: frontalis EMG raises BIS; shivering causes ECG artefact.</li>
+</ul>
+<h2 id="6-evoked-potentials">6. Evoked potentials</h2>
+<ul>
+<li><strong>Somatosensory (SSEP)</strong>: stimulate peripheral nerve (median, posterior tibial) → record cortical response (<strong>latency ↑ and amplitude ↓ &gt; 50%</strong> = warning); <strong>motor evoked potentials (MEP)</strong>: transcranial electrical stimulation → muscle EMG response (spinal cord monitoring, scoliosis surgery); <strong>visual (VEP)</strong>, <strong>brainstem auditory (BAEP)</strong> (acoustic neuroma surgery).</li>
+<li><strong>Signal averaging</strong>: the tiny EP (µV) is <strong>time-locked</strong> to a stimulus while EEG noise is random → averaging n sweeps improves signal-to-noise ratio by <strong>√n</strong>.</li>
+<li><strong>Anaesthetic effects</strong>: <strong>volatile agents</strong> ↓ amplitude and ↑ latency (MEPs very sensitive: <strong>TIVA preferred</strong>, avoid NMBs for MEPs); N₂O depresses; <strong>propofol, opioids</strong> relatively compatible; <strong>hypothermia, hypotension, hypoxia</strong> degrade signals.</li>
+</ul>
+<h2 id="7-electrodes">7. Electrodes</h2>
+<ul>
+<li><strong>Silver/silver chloride (Ag/AgCl)</strong> electrodes with <strong>conductive gel</strong>: <strong>non-polarisable</strong>, stable half-cell potential, low noise, low impedance.</li>
+<li><strong>Skin impedance</strong> (stratum corneum) is reduced by cleaning, light abrasion and gel; <strong>electrode impedance</strong> should be low and <strong>equal</strong> at both electrodes (improves common-mode rejection).</li>
+<li><strong>Problems</strong>: <strong>polarisation</strong> of metal electrodes (baseline drift), drying gel, <strong>motion artefact</strong>, burns (poor contact with diathermy return), <strong>electrode potentials</strong> (half-cell potentials) that offset the signal.</li>
+</ul>
+<h2 id="8-amplifiers">8. Amplifiers</h2>
+<ul>
+<li><strong>Amplifier</strong>: increases signal amplitude (<strong>gain = output / input</strong>, often in decibels: <strong>dB = 20 log₁₀ (V_out/V_in)</strong>) with minimal distortion.</li>
+<li><strong>Required characteristics</strong> for biological signals:
+<ul>
+<li><strong>High input impedance</strong> (≫ skin–electrode impedance, ~10 MΩ) so little current is drawn and the signal is not attenuated.</li>
+<li><strong>Adequate gain</strong> (ECG ×1000; EEG ×10⁵–10⁶).</li>
+<li><strong>Appropriate bandwidth</strong> (frequency response flat across the signal's frequencies).</li>
+<li><strong>High CMRR</strong> (&gt; <strong>100 dB</strong>, i.e. 100,000:1).</li>
+<li><strong>Low noise</strong>, <strong>linearity</strong>, <strong>stability</strong> (no drift), <strong>isolation</strong> from mains earth (<strong>isolation amplifier</strong>, optical or transformer coupling) for electrical safety (<strong>CF-rated</strong> for cardiac connections).</li>
+</ul></li>
+<li><strong>Bandwidth</strong>: the range of frequencies over which gain is maintained (between <strong>−3 dB points</strong>: where output power halves/voltage falls to ~70.7%).</li>
+</ul>
+<h3 id="differential-amplifier-and-common-mode-rejection">Differential amplifier and common-mode rejection</h3>
+<ul>
+<li><strong>Two inputs</strong>; the amplifier <strong>amplifies the difference</strong> between them (equivalent to <strong>inverting one signal and summing</strong>).</li>
+<li><strong>Common-mode signals</strong> (identical at both inputs: <strong>mains hum, distant interference</strong>) cancel; the <strong>differential signal</strong> (the biological signal, which differs between electrodes) is amplified.</li>
+<li><strong>CMRR</strong> = <strong>differential gain / common-mode gain</strong> (usually in <strong>dB</strong>: <strong>CMRR (dB) = 20 log₁₀ (Ad/Acm)</strong>); <strong>100 dB = 100,000:1</strong>. In practical terms (podcast example), with CMRR 10,000:1 an interference voltage common to both electrodes would have to be <strong>10,000 times larger</strong> than a differential signal to produce the same output.</li>
+<li><strong>Third (reference/earth) electrode</strong> (e.g. right leg drive in ECG) improves rejection.</li>
+<li><strong>CMRR is degraded</strong> by <strong>unequal electrode impedances</strong> (converts common-mode to differential signal) → good skin preparation matters.</li>
+</ul>
+<h2 id="9-filters">9. Filters</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Filter</th>
+<th>Passes</th>
+<th>Removes</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>High-pass</strong> (low-cut)</td>
+<td>Frequencies <strong>above</strong> cut-off</td>
+<td><strong>Low-frequency</strong> drift: <strong>baseline wander, respiration, movement</strong>, DC offset</td>
+<td>ECG monitoring 0.5 Hz</td>
+</tr>
+<tr class="even">
+<td><strong>Low-pass</strong> (high-cut)</td>
+<td>Frequencies <strong>below</strong> cut-off</td>
+<td><strong>High-frequency</strong> noise: <strong>EMG, diathermy, radio</strong></td>
+<td>ECG 40 Hz (monitoring) or 150 Hz</td>
+</tr>
+<tr class="odd">
+<td><strong>Band-pass</strong></td>
+<td>Between two cut-offs</td>
+<td>Both ends</td>
+<td>EEG 0.5–30 Hz</td>
+</tr>
+<tr class="even">
+<td><strong>Notch (band-stop)</strong></td>
+<td>All except a narrow band</td>
+<td><strong>Mains 50 Hz (48–52 Hz)</strong> (60 Hz in USA)</td>
+<td>ECG, EEG</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Cut-off frequency</strong> defined at the <strong>−3 dB point</strong> (voltage 70.7%, power 50%); filters have a <strong>roll-off</strong> (dB per octave); filters introduce <strong>phase shift</strong> and can <strong>distort</strong> waveforms (ST segment).</li>
+<li><strong>Analogue</strong> (RC circuits: capacitor and resistor) or <strong>digital</strong> (software).</li>
+<li><strong>Over-filtering</strong> can remove part of the wanted signal; <strong>notch filters</strong> can distort signals with components near 50 Hz (EEG gamma, QRS detail).</li>
+</ul>
+<h2 id="10-interference-noise-and-how-to-reduce-it">10. Interference (noise) and how to reduce it</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Frequency</th>
+<th>Mechanism</th>
+<th>Reduction</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Mains electricity</strong></td>
+<td><strong>50 Hz</strong></td>
+<td><strong>Capacitive coupling</strong> (electric fields) and <strong>inductive coupling</strong> (magnetic fields: loops in leads)</td>
+<td><strong>Differential amplifier (CMRR)</strong>, <strong>notch filter</strong>, <strong>shielded/screened cables</strong> (earthed), <strong>twisted leads</strong>, short leads, keep away from power cables, isolated power</td>
+</tr>
+<tr class="even">
+<td><strong>Surgical diathermy</strong></td>
+<td><strong>0.3–3 MHz</strong> (radiofrequency, with lower-frequency modulation)</td>
+<td>Radiated and conducted RF</td>
+<td><strong>Low-pass filters</strong>, RF filters, shielding; many monitors freeze/blank during diathermy</td>
+</tr>
+<tr class="odd">
+<td><strong>Radio, mobile phones</strong></td>
+<td>MHz–GHz</td>
+<td>Electromagnetic radiation</td>
+<td>Shielding, filters, distance</td>
+</tr>
+<tr class="even">
+<td><strong>Patient movement, shivering</strong></td>
+<td>Low (movement) or high (EMG 10–500 Hz)</td>
+<td>Motion artefact, muscle potentials</td>
+<td>Electrode fixation, filters, warming</td>
+</tr>
+<tr class="odd">
+<td><strong>Electrode problems</strong></td>
+<td>DC–low</td>
+<td>Polarisation, half-cell potentials, poor contact</td>
+<td>Ag/AgCl, gel, skin prep</td>
+</tr>
+<tr class="even">
+<td><strong>Other biological signals</strong></td>
+<td>ECG in EEG; EMG in ECG/EEG</td>
+<td></td>
+<td>Filters, electrode positioning</td>
+</tr>
+<tr class="odd">
+<td><strong>Static electricity</strong></td>
+<td>DC/transient</td>
+<td>Friction (clothes, staff)</td>
+<td>Antistatic materials</td>
+</tr>
+</tbody>
+</table>
+<h2 id="11-monitoring-in-mri">11. Monitoring in MRI</h2>
+<ul>
+<li><strong>Hazards</strong>: <strong>static magnetic field</strong> (1.5–3 T: projectile risk of <strong>ferromagnetic</strong> objects, implant movement, device malfunction), <strong>rapidly switching gradient fields</strong> (induced currents: <strong>burns</strong> in looped cables/ECG leads, peripheral nerve stimulation, <strong>noise</strong> &gt; 100 dB), <strong>radiofrequency pulses</strong> (tissue heating: SAR), <strong>cryogens</strong> (helium quench: asphyxia), remote location, limited patient access, transfer.</li>
+<li><strong>Effects on monitoring</strong>:
+<ul>
+<li><strong>ECG</strong>: <strong>gradient artefact</strong> and the <strong>magnetohydrodynamic effect</strong> (blood flowing in the field generates a voltage: <strong>↑ T wave/ST changes</strong>, mimics ischaemia); use <strong>MR-conditional</strong> ECG with short, non-looped carbon/fibre leads, filtering, wireless telemetry; ST segment unreliable.</li>
+<li><strong>Pulse oximetry</strong>: <strong>fibre-optic</strong> cables (no metal at patient; avoids burns).</li>
+<li><strong>NIBP</strong>: non-ferrous connectors, long tubing; <strong>invasive</strong> pressure with MR-conditional transducers.</li>
+<li><strong>Capnography</strong>: <strong>side-stream</strong> with long sampling line → <strong>delay</strong> (and some dampening).</li>
+<li><strong>Temperature</strong>: fibre-optic probes.</li>
+</ul></li>
+<li><strong>Equipment labels</strong>: <strong>MR safe</strong> (no hazard in any MR environment), <strong>MR conditional</strong> (safe under specified conditions: field strength, spatial gradient, SAR; e.g. fringe field <strong>gauss line</strong> limits), <strong>MR unsafe</strong>.</li>
+<li><strong>Faraday cage</strong> (copper mesh) around the scanner room blocks external RF from degrading images and stops RF escaping; cables pass through <strong>waveguides/filtered penetration panels</strong>.</li>
+<li>(Patient and anaesthetic factors: classify into patient (children, ICU, claustrophobia, implants), equipment, environment (remote, noise, access), drugs and staff.)</li>
+</ul>
+<h2 id="12-analogue-to-digital-conversion-and-display">12. Analogue-to-digital conversion and display</h2>
+<ul>
+<li><strong>Sampling theorem (Nyquist–Shannon)</strong>: sample at <strong>≥ 2 × the highest frequency</strong> present (<strong>Nyquist frequency</strong>), in practice 5–10×; under-sampling → <strong>aliasing</strong> (false low-frequency signal); <strong>anti-aliasing low-pass filter</strong> before sampling.</li>
+<li><strong>Resolution</strong> depends on <strong>bit depth</strong> (e.g. 12-bit = 4096 levels).</li>
+<li><strong>Fourier analysis</strong>: any complex periodic waveform = sum of <strong>sine waves</strong> (fundamental + harmonics); <strong>fast Fourier transform (FFT)</strong> gives the <strong>power spectrum</strong> (used in EEG processing, arterial waveform analysis: ≥ 10 harmonics needed).</li>
+</ul>
+<h2 id="13-viva-practice">13. Viva practice</h2>
+<ul>
+<li><strong>Q:</strong> Which biological signals do we measure? <strong>A:</strong> ECG (~1 mV, 0.05–150 Hz), EEG (~1–200 µV, 0.5–30 Hz) and EMG (~0.1–5 mV, up to kHz), plus evoked potentials.</li>
+<li><strong>Q:</strong> Why is the EEG so much smaller than the ECG? <strong>A:</strong> It arises from asynchronous post-synaptic potentials in cortical pyramidal cells, far fewer and briefer than synchronous myocardial depolarisation, and is attenuated by skull and scalp.</li>
+<li><strong>Q:</strong> Name the EEG frequency bands. <strong>A:</strong> Delta 0.5–4, theta 4–8, alpha 8–13, beta 13–30, gamma &gt; 30 Hz.</li>
+<li><strong>Q:</strong> How does the BIS monitor work? <strong>A:</strong> Processes frontal EEG using time-domain, frequency (beta ratio) and bispectral (phase coupling) analysis to produce a 0–100 index; 40–60 for GA.</li>
+<li><strong>Q:</strong> What are the requirements of an amplifier for biological signals? <strong>A:</strong> High input impedance, appropriate gain and bandwidth, high CMRR, low noise, linearity, stability, patient isolation.</li>
+<li><strong>Q:</strong> Explain a differential amplifier and CMRR. <strong>A:</strong> It amplifies the difference between two inputs so signals common to both (mains) cancel; CMRR is the ratio of differential to common-mode gain (&gt; 100 dB).</li>
+<li><strong>Q:</strong> Describe types of filter. <strong>A:</strong> High-pass removes low-frequency drift, low-pass removes high-frequency noise, band-pass keeps a range, notch removes 50 Hz.</li>
+<li><strong>Q:</strong> What are the sources of interference? <strong>A:</strong> Mains (50 Hz; capacitive and inductive), diathermy (MHz), radio/phones, movement/EMG, electrode problems, static.</li>
+<li><strong>Q:</strong> What are the problems of monitoring in MRI? <strong>A:</strong> Ferromagnetic hazards, induced currents and burns, ECG distortion (magnetohydrodynamic effect), remote access, need for MR-conditional equipment, fibre-optic oximetry, long sampling lines delaying capnography.</li>
+</ul>
+<h2 id="14-traps">14. Traps</h2>
+<ul>
+<li><strong>ECG monitoring mode (0.5–40 Hz) distorts the ST segment</strong>; use diagnostic mode (0.05 Hz) for ST analysis.</li>
+<li><strong>CMRR</strong> is differential gain ÷ common-mode gain (bigger is better), usually quoted in dB.</li>
+<li><strong>Unequal electrode impedances degrade CMRR</strong>.</li>
+<li><strong>High input impedance</strong> is needed so the amplifier does not load the signal.</li>
+<li><strong>BIS is affected by EMG, ketamine, N₂O and dexmedetomidine</strong>, and lags by 15–30 s.</li>
+<li><strong>Diathermy</strong> is removed by <strong>low-pass</strong> filtering (it is high frequency); <strong>baseline wander</strong> by <strong>high-pass</strong> filtering.</li>
+<li><strong>The magnetohydrodynamic effect</strong> in MRI mimics ST/T changes.</li>
+<li><strong>Nyquist</strong>: sample at more than twice the highest frequency or aliasing occurs.</li>
+</ul>
+<h2 id="15-rapid-recall">15. Rapid recall</h2>
+<ul>
+<li><strong>ECG</strong>: 1 mV, 0.05–150 Hz (monitor 0.5–40).</li>
+<li><strong>EEG</strong>: 1–200 µV, 0.5–30 Hz; δ &lt; 4, θ 4–8, α 8–13, β 13–30, γ &gt; 30.</li>
+<li><strong>EMG</strong>: 0.1–5 mV, 10 Hz–kHz.</li>
+<li><strong>Amplifier</strong>: high input impedance, gain, bandwidth, CMRR &gt; 100 dB, isolation.</li>
+<li><strong>Filters</strong>: high-pass (drift), low-pass (noise), band-pass, notch (50 Hz).</li>
+<li><strong>BIS</strong>: 40–60 for GA.</li>
+<li><strong>Nyquist</strong>: ≥ 2 × max frequency.</li>
+</ul>
+</article></div><iframe id="notes-pdf" hidden data-src="../pdf/primary/physics-biological-signals.pdf#view=FitH" title="PDF"></iframe></div>
     <div class="rpane scroll" id="r-cards" hidden><div id="cards"></div></div>
     <div class="rpane scroll" id="r-mcq" hidden><div id="mcq"></div></div>
     <div class="rpane scroll" id="r-marks" hidden><div id="marks-list"></div></div>
@@ -41,6 +391,6 @@
 </div>
 <footer class="foot"><a class="fprev" href="../primary/pharmacology-suxamethonium.html"><small>Previous</small>← Suxamethonium</a><div id="caption"></div><a class="fnext" href="../primary/physics-blood-pressure-measurement.html"><small>Next</small>Blood Pressure Measurement →</a></footer>
 <div id="toast" hidden></div>
-<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-biological-signals", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-biological-signals", "title": "Biological Signals", "category": "Physics", "prev": {"href": "../primary/pharmacology-suxamethonium.html", "title": "Suxamethonium"}, "next": {"href": "../primary/physics-blood-pressure-measurement.html", "title": "Blood Pressure Measurement"}};window.CARDS=[];window.MCQS=[];</script>
+<script>window.ROOT='../';window.TOPIC={"id": "primary/physics-biological-signals", "seg": "primary", "segName": "Primary FRCA", "slug": "physics-biological-signals", "title": "Biological Signals", "category": "Physics", "prev": {"href": "../primary/pharmacology-suxamethonium.html", "title": "Suxamethonium"}, "next": {"href": "../primary/physics-blood-pressure-measurement.html", "title": "Blood Pressure Measurement"}};window.CARDS=[{"f": "ECG amplitude and frequency?", "b": "~1 mV; 0.05–150 Hz."}, {"f": "ECG monitoring-mode bandwidth?", "b": "0.5–40 Hz."}, {"f": "EEG amplitude?", "b": "~1–200 µV."}, {"f": "EEG source?", "b": "Post-synaptic potentials of cortical pyramidal cells."}, {"f": "Delta band?", "b": "0.5–4 Hz."}, {"f": "Theta band?", "b": "4–8 Hz."}, {"f": "Alpha band?", "b": "8–13 Hz."}, {"f": "Beta band?", "b": "13–30 Hz."}, {"f": "EMG amplitude and frequency?", "b": "0.1–5 mV; 10 Hz–kHz."}, {"f": "BIS target for GA?", "b": "40–60."}, {"f": "BIS components?", "b": "Burst suppression, beta ratio, bispectral SynchFastSlow."}, {"f": "Differential amplifier?", "b": "Amplifies difference between two inputs; common signals cancel."}, {"f": "CMRR?", "b": "Differential gain / common-mode gain (> 100 dB)."}, {"f": "Why high input impedance?", "b": "Avoid loading/attenuating the signal."}, {"f": "High-pass filter removes?", "b": "Low-frequency drift."}, {"f": "Low-pass filter removes?", "b": "High-frequency noise (EMG, diathermy)."}, {"f": "Notch filter use?", "b": "Remove 50 Hz mains."}, {"f": "Diathermy frequency?", "b": "0.3–3 MHz."}, {"f": "Nyquist criterion?", "b": "Sample > 2 × highest frequency."}, {"f": "Signal averaging SNR improvement?", "b": "√n."}, {"f": "Best electrode type?", "b": "Ag/AgCl with gel."}, {"f": "MRI ECG artefact?", "b": "Magnetohydrodynamic effect (↑ T waves)."}, {"f": "MRI pulse oximetry?", "b": "Fibre-optic cables."}];window.MCQS=[{"t": "mtf", "s": "Regarding biological signals:", "i": [{"a": true, "x": "The surface ECG has an amplitude of about 1 mV", "e": "Large because many myocytes depolarise synchronously."}, {"a": false, "x": "The EEG has an amplitude of 1–2 mV", "e": "EEG amplitude is in microvolts (about 1–200 µV)."}, {"a": true, "x": "Alpha rhythm is 8–13 Hz", "e": "Seen in relaxed wakefulness with eyes closed."}, {"a": true, "x": "EMG contains higher frequencies than the ECG", "e": "EMG extends into the kHz range."}, {"a": false, "x": "Delta waves are characteristic of alert wakefulness", "e": "Delta waves occur in deep sleep and deep anaesthesia."}]}, {"t": "mtf", "s": "Amplifiers for biological signals should have:", "i": [{"a": true, "x": "High input impedance", "e": "To avoid drawing current and attenuating the signal."}, {"a": false, "x": "Low common-mode rejection ratio", "e": "CMRR should be high (> 100 dB)."}, {"a": true, "x": "A bandwidth matched to the signal", "e": "Flat gain over the signal's frequency range."}, {"a": true, "x": "Electrical isolation of the patient circuit", "e": "For patient safety."}, {"a": false, "x": "Maximal gain at 50 Hz", "e": "50 Hz is mains interference and is rejected."}]}, {"t": "mtf", "s": "Filters:", "i": [{"a": true, "x": "A high-pass filter removes baseline wander", "e": "Low-frequency drift is blocked."}, {"a": false, "x": "A low-pass filter removes mains interference without affecting the ECG", "e": "A notch filter is used for 50 Hz; a low-pass cut-off below 50 Hz would distort the ECG."}, {"a": true, "x": "A notch filter can remove 50 Hz interference", "e": "Rejects a narrow band around 50 Hz."}, {"a": true, "x": "Monitoring-mode ECG filtering can distort the ST segment", "e": "The 0.5 Hz high-pass cut-off alters low-frequency components."}, {"a": false, "x": "Diathermy interference is removed by a high-pass filter", "e": "Diathermy is high frequency and is removed by a low-pass filter."}]}, {"t": "sba", "s": "During TIVA with neuromuscular blockade, a BIS value of 45 is displayed. Which factor could make this value falsely high?", "o": ["Hypothermia", "Frontalis EMG activity", "Dexmedetomidine infusion", "Deep propofol anaesthesia", "Cerebral hypoperfusion"], "a": 1, "e": "EMG activity in the high-frequency band raises BIS; NMBs abolish it, and the others lower BIS."}, {"t": "sba", "s": "Which ECG artefact is specific to MRI scanning?", "o": ["50 Hz mains interference", "Baseline wander from respiration", "Magnetohydrodynamic T-wave augmentation", "Shivering artefact", "Pacemaker spikes"], "a": 2, "e": "Blood flowing through the magnetic field generates a voltage that alters the ST/T segment."}];</script>
 <script src="../assets/config.js?v=5"></script><script src="../assets/catalog.js?v=5"></script><script src="../assets/store.js?v=5"></script><script src="../assets/auth.js?v=5"></script><script src="../assets/app.js?v=5"></script><script src="../assets/topic.js?v=5"></script>
 </body></html>
