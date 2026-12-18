@@ -193,7 +193,7 @@ A:
 - F :: Therapeutic hypothermia to 32–35 °C is recommended for raised ICP :: Eurotherm3235: worse outcome.
 
 ### 2. Intracranial pressure:
-- T :: Normal ICP in a supine adult is 5–15 mmHg :: 
+- T :: Normal ICP in a supine adult is 5–15 mmHg :: Rises with coughing and straining.
 - T :: CPP equals MAP minus ICP :: Or minus CVP if higher.
 - F :: P1 is larger than P2 when intracranial compliance is poor :: P2 exceeds P1.
 - T :: Lundberg A waves are plateau waves of 50–100 mmHg :: Ominous.
